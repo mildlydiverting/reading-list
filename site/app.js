@@ -72,8 +72,8 @@ const render=()=>{
   }else{
     $('focus').hidden=true;
     $('focus').innerHTML='';
-    const q=$('q').value.trim().toLowerCase(), t=$('type').value, d=$('detail').checked, src=$('src').value;
-    rows=data.filter(w=>(!cat||w.cat===cat)&&(!t||w.type===t)&&(!src||w.venues.includes(src))&&(!d||w.desc)&&(!q||w._s.includes(q)));
+    const terms=fold($('q').value).split(/\s+/).filter(Boolean), t=$('type').value, d=$('detail').checked, src=$('src').value;
+    rows=data.filter(w=>(!cat||w.cat===cat)&&(!t||w.type===t)&&(!src||w.venues.includes(src))&&(!d||w.desc)&&terms.every(x=>w._s.includes(x)));
   }
   $('count').textContent=f?'':`${plural(rows.length,'entry','entries')}${cat?' in '+cat:''} of ${data.length}`;
   $('empty').hidden=rows.length>0;
@@ -83,6 +83,10 @@ const render=()=>{
   $('more').hidden=left<=0;
   if(left>0) $('moreBtn').textContent=`Show ${Math.min(STEP,left)} more of ${left}`;
 };
+
+// Search text and query are folded alike: no capitals, accents or curly apostrophes.
+const LETTERS={'ø':'o','æ':'ae','œ':'oe','ł':'l','ß':'ss','’':"'",'‘':"'"};
+const fold=s=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[øæœłß’‘]/g,c=>LETTERS[c]);
 
 const setCat=c=>{
   cat=c;shown=STEP;
@@ -95,7 +99,7 @@ const setCat=c=>{
 
 fetch('data.json').then(r=>r.json()).then(j=>{
   venues=j.venues||[];
-  data=(j.works||j).map(w=>({...w,series:w.series||[],members:w.members||[],venues:w.venues||[],_s:[w.title,w.creator,w.type,...(w.bisac||[]),...(w.lcsh||[]),...(w.topics||[]),w.desc,...(w.series||[]).map(s=>s.title),...w.recs.flatMap(r=>[r.ctx,r.who,...r.also,r.thread])].join(' ').toLowerCase()}));
+  data=(j.works||j).map(w=>({...w,series:w.series||[],members:w.members||[],venues:w.venues||[],_s:fold([w.title,w.creator,w.type,...(w.bisac||[]),...(w.lcsh||[]),...(w.topics||[]),w.desc,w.why,...(w.series||[]).map(s=>s.title),...w.recs.flatMap(r=>[r.ctx,r.who,...r.also,r.thread])].join(' '))}));
   for(const w of data) byId[w.id]=w;
   // Fill the counts marked data-count in the page's own text.
   const counts={lists:new Set(data.flatMap(w=>w.recs.map(r=>r.url))).size, sources:venues.length, entries:data.length};
