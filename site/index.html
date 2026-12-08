@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT: the browser tab title -->
+<title>A Crowdsourced Contemporary Art Reading List - mildlydiverting.com</title>
+<!-- EDIT: the description search engines and link previews show -->
+<meta name="description" content="Books, writers, artists, films and links recommended in r/ContemporaryArt threads and other art reading lists.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+
+<!-- EDIT: the heading and intro. Numbers in <span data-count="…"> are filled in from the data when the page loads. -->
+<header>
+  <h1>Art Reading List</h1>
+  <p>Want to know more about contemporary art, but don't know where to start? Want to find a good present for the <em>avantgardiste</em> in your life? Well, this list tries to help (but might just bamboozle).</p>
+  <p>Tabs let you sort books from videos. Search for terms to find something more specific - try 'introduction' or 'ecology'.</p>
+  <p>The books, writers, artists, films and links recommended here are taken from <span data-count="lists">102</span> reddit threads, instagram post comments and other reading lists. The score is the number of recommendations each gets, plus the replies agreeing with them.</p>
+  <p>Links marked with an * are affiliate links: I may earn a small commission if you buy through them (Auntie needs new shoes).</p>
+</header>
+
+<div class="cats" id="cats" aria-label="Category"></div>
+<div class="controls">
+  <label class="field">Search
+    <input id="q" type="search" placeholder="Title, person, subject or list" autocomplete="off">
+  </label>
+  <label class="field">Type
+    <span class="select"><select id="type"><option value="">All types</option></select></span>
+  </label>
+  <label class="field">Source
+    <span class="select"><select id="src"><option value="">All sources</option></select></span>
+  </label>
+  <label class="check"><input id="detail" type="checkbox"> Only entries with full details</label>
+</div>
+<p class="count" id="count" aria-live="polite"></p>
+
+<div class="focus" id="focus" hidden></div>
+<ol class="list" id="list"></ol>
+<p class="empty" id="empty" hidden>Nothing matches. Try a shorter search or another category.</p>
+<div class="more-row" id="more" hidden><button type="button" id="moreBtn"></button></div>
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -8,7 +8,7 @@ It:
      lists, platforms, venues and topics_suggested
   3. rewrites the "Recommended in" block at the end of each work file
   4. writes data/works.csv (one row per work, for spreadsheets)
-  5. writes outputs/page/ (the web page, its data and covers)
+  5. writes outputs/page/ (site/ copied, plus the page's data and covers)
   6. writes outputs/reading-list.xlsx if openpyxl is installed
   7. writes TODO.md from the #TODO notes in works/*.md
 
@@ -175,7 +175,9 @@ def main():
     out = OUTPUTS / "page"
     (out / "covers").mkdir(parents=True, exist_ok=True)
     (out / "images").mkdir(parents=True, exist_ok=True)
-    shutil.copy(ROOT / "scripts" / "page-template.html", out / "index.html")
+    for f in (ROOT / "site").iterdir():  # the page itself: markup, tokens, styles, script
+        if f.is_file():
+            shutil.copy(f, out / f.name)
     used = {v for p in page for v in p["venues"]}
     payload = {
         "venues": [{"id": k, "name": v["name"], "platform": v["platform"], "url": v["url"], "scored": yes(v["scored"])}

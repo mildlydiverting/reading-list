@@ -2,14 +2,14 @@ topic_id,label,facet,broader,scope_note,aat,lcsh,wikidata,status
 photography,Photography,subject,,,300054225,sh85101206,Q11633,draft
 painting,Painting,subject,,,300054216,sh85096661,Q11629,draft
 drawing,Drawing,subject,,,300033973,sh85039408,Q93184,draft
-sculpture,Sculpture,subject,,,300047090,,Q860861,draft
+sculpture,Sculpture,subject,,,300264383,sh85119004,Q11634,draft
 installation-art,Installation art,subject,,,300047896,,Q212431,draft
 printmaking,Printmaking and prints,subject,,,300131119,,Q271588,draft
 graphic-design,Graphic design,subject,,,300054181,,Q185925,draft
 illustration,Illustration,subject,,,300015578,,Q178659,draft
 performance-art,Performance art,subject,,,300121445,sh85099809,Q213156,draft
 video-art,Video art,subject,,,,sh85143195,Q682010,draft
-art-and-technology,Art and technology,subject,,"Art that uses, or is about, technology and machines.",,,,draft
+art-and-technology,Art and technology,subject,,"Art that uses, or is about, technology and machines. No single equivalent in AAT, LCSH or Wikidata.",,,,draft
 new-media-art,New media art,subject,art-and-technology,,300386814,,Q378604,draft
 digital-art,Digital art,subject,new-media-art,,300386810,sh85029482,Q860372,draft
 internet-art,Internet art,subject,new-media-art,,300419940,,Q1569950,draft
@@ -18,34 +18,34 @@ interactive-and-immersive-art,Interactive and immersive art,subject,new-media-ar
 virtual-reality,Virtual and augmented reality,subject,new-media-art,,300238469,sh92000880,Q170519,draft
 artificial-intelligence,Artificial intelligence,subject,art-and-technology,,300251574,sh85008180,Q11660,draft
 minimalism,Minimalism,subject,,,300065758,,Q6865348,draft
-social-practice,Social practice,subject,,Socially engaged art: art made with and among people.,,,,draft
+social-practice,Social practice,subject,,"Socially engaged art: art made with and among people. Ids are for participatory art, the closest match.",300417632,,Q13581293,draft
 relational-art,Relational art,subject,social-practice,,300391190,sh2004000675,Q2566149,draft
 afrofuturism,Afrofuturism,subject,,,,sh2018002914,Q3362516,draft
 environment-and-ecology,Environment and ecology,subject,,,300249275,,Q21036728,draft
-labour,Labour and work,subject,,,,,,draft
-time,Time,subject,,,,,,draft
-materials-and-process,Materials and process,subject,,How artists work with materials and make things.,,,,draft
+labour,Labour and work,subject,,,300263340,sh90004091,Q268378,draft
+time,Time,subject,,"No single equivalent in AAT, LCSH or Wikidata.",,,,draft
+materials-and-process,Materials and process,subject,,"How artists work with materials and make things. No single equivalent in AAT, LCSH or Wikidata.",,,,draft
 motherhood,Motherhood,subject,,,,sh85087522,Q1956046,draft
 art-market,Art market,subject,,,300055675,sh2007101418,Q1239532,draft
-art-world,Art world,subject,,"How the art world works: its people, gossip and politics.",,,,draft
+art-world,Art world,subject,,"How the art world works: its people, gossip and politics.",,,Q2493043,draft
 museums-and-galleries,Museums and galleries,subject,,,300312281,sh85088723,Q33506,draft
 korean-art,Korean art,subject,,,,sh85007749,Q929402,draft
 african-american-art,African American art,subject,,,,sh85001790,Q4689680,draft
-art-since-2000,Art since 2000,subject,,What has happened in art in the last twenty years or so.,,,,draft
-culture-and-society,Culture and society,subject,,Books that help you understand the culture art is made in.,,,,draft
+art-since-2000,Art since 2000,subject,,"What has happened in art in the last twenty years or so. Ids are for contemporary art, a broader term.",300264737,,Q186030,draft
+culture-and-society,Culture and society,subject,,"Books that help you understand the culture art is made in. Ids are for culture, a broader term.",300055768,sh85034755,Q11042,draft
 feminist,Feminist,lens,,,300055786,sh85047741,Q7252,draft
 race,Race,lens,,,300256475,sh85110232,Q3254959,draft
 black-studies,Black studies,lens,race,,,sh85001992,Q383968,draft
 criticism,Criticism,form,,,300168233,sh85007989,Q1143847,draft
 theory,Theory and aesthetics,form,,Art theory and philosophy of art.,300054280,sh85001441,Q35986,draft
 survey,Surveys and histories,form,,,300054233,sh85007488,Q50637,draft
-artists-writings,Artists' writings,form,,"Artists writing about their own work: essays, letters, diaries.",,,,draft
+artists-writings,Artists' writings,form,,"Artists writing about their own work: essays, letters, diaries. No equivalent found in Wikidata.",,,,draft
 biography,Biography,form,,,,sh85014152,Q36279,draft
 fiction,Fiction,form,,,300202580,,Q8261,draft
 essays,Essays,form,,,300026291,sh85044914,Q35760,draft
 periodicals,Magazines and journals,form,,,300026657,sh85099890,Q1002697,draft
 audiobook,Audiobooks,form,,,300266747,sh93004333,Q106833,draft
 introduction,Introductions,use,,For someone new to contemporary art.,,,,draft
-art-education,Art school and self-education,use,,"Preparing for, or standing in for, art school.",,,,draft
+art-education,Art school and self-education,use,,"Preparing for, or standing in for, art school.",300174155,sh85007505,Q1757598,draft
 studio-practice,Studio practice,use,,Books to feed an artist's own work.,,,,draft
 professional-practice,Careers and professional practice,use,,Working as an artist or in the art world.,,,,draft

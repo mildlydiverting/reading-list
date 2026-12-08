@@ -1,0 +1,79 @@
+/* Design tokens for the reading list page.
+   Colours, type, space and radius follow the mildlydiverting.com design system
+   (tokens.json, synced 2026-11-25). Values marked LOCAL are not in the design
+   system yet; settle them there and copy them back here.
+   Change a value here and every part of the page that uses it follows. */
+
+:root {
+  color-scheme: light dark;
+
+  /* ---- Colour: design-system tokens, light / dark ---- */
+  --color-bg: light-dark(#ffffff, #171a1e);
+  --color-text: light-dark(#000000, #e6eaf0);
+  --color-neutral-100: light-dark(#f4f4f4, #202327);
+  --color-neutral-300: light-dark(#c8c7c4, #3a3d42);
+  --color-neutral-700: light-dark(#54524f, #b4b8bd);
+  --color-control: light-dark(#8b8984, #71757a);
+  --color-accent-text: light-dark(#bd463b, #e36460);
+  --color-accent-text-hover: light-dark(#862f27, #ee8a80);
+  --color-accent-100: light-dark(#fbefed, #47211c);
+
+  /* ---- Colour: what this page uses them for ---- */
+  --page-bg: var(--color-bg);
+  --ink: var(--color-text);
+  --muted: var(--color-neutral-700);          /* meta text, labels, eyebrows */
+  --fill-quiet: var(--color-neutral-100);     /* subjects box, inputs, placeholders */
+  --rule: var(--color-neutral-300);           /* 1px rules between entries */
+  --control-border: var(--color-control);     /* buttons, inputs, tags */
+  --link: var(--color-accent-text);           /* links, big numbers, focus */
+  --link-hover: var(--color-accent-text-hover);
+  --hover-tint: var(--color-accent-100);
+
+  /* ---- Type ---- */
+  --font-body: "Karla", system-ui, sans-serif;
+  --weight-body: 400;        /* design system says 330 for body: to settle */
+  --weight-medium: 500;
+  --weight-bold: 700;
+  --leading-body: 1.55;
+  --leading-heading: 1.12;
+  --leading-tight: 1;
+  --tracking-heading: -0.015em;
+  --tracking-eyebrow: 0.08em;
+
+  --size-h1: clamp(32px, 5vw, 42px);  /* h1, fluid */
+  --size-h4: 20px;                    /* entry titles */
+  --size-tab: 20px;                   /* category tabs (design system h4) */
+  --size-body: 16px;
+  --size-ui: 15px;                    /* LOCAL: buttons, mentions, secondary text */
+  --size-meta: 14px;                  /* LOCAL: meta lines, counts */
+  --size-small: 13px;                 /* labels, tags (design system "small") */
+  --size-eyebrow: 13px;               /* design system h6: uppercase eyebrow */
+  --size-score: 42px;                 /* big number (h1 size) */
+  --size-score-narrow: 32px;          /* big number on phones (h2 size) */
+
+  /* ---- Space ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --half: 14px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --leading: 28px;
+  --space-8: 32px;
+
+  /* ---- Layout ---- */
+  --page-max: 1120px;                        /* LOCAL: whole page, centred */
+  --page-pad-y: clamp(24px, 4vw, 56px);
+  --page-pad-x: max(5vw, 16px);
+  --measure: 72ch;                           /* longest line of running text */
+  --intro-measure: 66ch;
+  --side-col: 96px;                          /* cover and score column */
+  --side-col-narrow: 72px;
+  --tap: 44px;                               /* smallest tap target */
+  --rule-width: 1px;
+  --tab-underline: 3px;
+  --radius: 0;                               /* always square */
+}
+
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }

@@ -16,6 +16,12 @@ For whoever picks this up next (person or model). Read `README.md` for the routi
 
 Page last republished 2026-12-05 (version 1796473841-384c, text for 222 books; batches 5 to 11 are not on it yet; covers only for the first 105) with the new design: category tabs, series, mentions in an accordion, link buttons, a subjects box and Lucide icons where there is no image.
 
+## 2026-12-08 (night): page split into site/
+
+- `scripts/page-template.html` (in `_to_delete/`) is now `site/`: `index.html`, `tokens.css`, `styles.css`, `app.js`. All CSS values come from `tokens.css`, named after the mildlydiverting.com design system tokens; values not in the design system are marked LOCAL (`--size-ui` 15px, `--size-meta` 14px, `--page-max`). `--weight-body` is 400 pending Kim's decision on text weight (the design system says 330).
+- Design changes: page centred, max 1120px, text measure 72ch; "Score" eyebrow above the number; no rule above the mentions when a subjects box precedes them; dropdowns styled the same in every browser (Safari drew its own).
+- Topic ids filled for sculpture, labour, art world, art education; closest broader matches (noted in scope_note) for social practice, art since 2000, culture and society.
+
 ## 2026-12-08 (night): no personal paths in scripts
 
 - Kim's paths moved out of the scripts into `config.toml` (gitignored; `config.example.toml` is the template). `clip_folder` is the Obsidian inbox `pull-inbox.py` reads; `obsidian_root` is the path used in TODO.md links (defaults to the folder itself). Kim's own `config.toml` is set up on her Mac.
@@ -87,6 +93,8 @@ Update, later on 8 Dec: 22 of the 23 leftover people are now enriched (batch 10,
 - Prefer UK print editions; `year` is first publication; the citation names the edition cited. Most of the first 42 are US editions, so a UK-edition pass is still to do.
 - Descriptions and "why it matters" in our own words, two or three sentences, never copied from publisher blurbs.
 - British English; short sentences; plain words.
+- Web page: HTML, CSS and JS stay in separate files in `site/`; every CSS value comes from `tokens.css`.
+- **Kim's edits come first.** Before changing files, run `git status`; if a file you're about to change has uncommitted edits, stop and ask Kim. Make targeted edits, never whole-file rewrites; re-read a file right before changing it. Kim edits source files only (`site/`, `works/`, the hand-kept CSVs, docs); `outputs/`, `data/works.csv`, `TODO.md` and build fields are generated and get overwritten.
 - Mark anything unresolved with `#TODO - <task>` in the work file.
 
 ## Enrichment routine
