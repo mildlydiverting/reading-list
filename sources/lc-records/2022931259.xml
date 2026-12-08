@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>If these apples should fall</title>
+    <subTitle>Cézanne and the present</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Clark, T. J. (Timothy J.),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <nameIdentifier>https://isni.org/isni/0000000108597030</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Cézanne, Paul,</namePart>
+    <namePart type="date">1839-1906</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Biographies.</genre>
+  <genre authority="fast">Criticism, interpretation, etc.</genre>
+  <genre authority="lcgft">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thames &amp; Hudson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thames &amp; Hudson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>239 pages, 1 unnumbered page : illustrations (chiefly color), portraits (some color) ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A penetrating analysis of the work of one of the most influential painters in the history of modern art by one of the world's most respected art historians. For more than a century the art of Paul Cézanne was deemed to hold the key to modernity. His painting was a touchstone for Samuel Beckett as much as Henri Matisse. Rilke revered him deeply, as did Picasso. If we lost touch with his sense of life, they thought, we lost an essential element in our self-understanding. 'If These Apples Should Fall: Cézanne and the Present' looks back on Cézanne from a moment--our own--when such judgments may seem to need justifying. What was it, the book asks, that held Cézanne's viewers spellbound? At the heart of Cézanne lies a sense of disquiet: a homelessness haunting the vividness, an anxiety underlying the appeal of colour. T.J. Clark addresses this strangeness head-on, examining the art of Pissarro, Matisse and others in relation to it. Above all, he speaks to the uncanniness and beauty of Cézanne's achievement."-- Publisher's description.</abstract>
+  <tableOfContents type="Contents">Introduction -- Pissarro and Cézanne -- Cézanne's material -- Cézanne and the outside world -- Peasants -- Matisse in the garden -- Conclusion.</tableOfContents>
+  <note type="statement of responsibility">T.J. Clark.</note>
+  <note>Publication information from page 240.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note type="language">Includes quotations in French.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Cézanne, Paul,</namePart>
+      <namePart type="date">1839-1906</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Cézanne, Paul,</namePart>
+      <namePart type="date">1839-1906</namePart>
+    </name>
+    <topic>Influence</topic>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Cézanne, Paul,</namePart>
+      <namePart type="date">1839-1906</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <temporal>1800-1899</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painting, French</topic>
+    <temporal>19th century</temporal>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01050830">
+    <topic>Painting, French</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00972484">
+    <topic>Influence (Literary, artistic, etc.)</topic>
+  </subject>
+  <classification authority="lcc">ND553.C33 C53 2022</classification>
+  <classification authority="ddc" edition="23">759.4</classification>
+  <identifier type="isbn">9780500025284</identifier>
+  <identifier type="isbn">0500025282</identifier>
+  <identifier type="lccn">2022931259</identifier>
+  <identifier type="oclc">1334122855</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">220124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112242.8</recordChangeDate>
+    <recordIdentifier>22393775</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

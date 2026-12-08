@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On freedom</title>
+    <subTitle>four songs of care and constraint</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nelson, Maggie,</namePart>
+    <namePart type="date">1973-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Medical Subject Headings">Essay</genre>
+  <genre authority="aat">essays.</genre>
+  <genre authority="bisacsh">LITERARY COLLECTIONS / Essays.</genre>
+  <genre authority="bisacsh">PHILOSOPHY / Criticism.</genre>
+  <genre authority="bisacsh">ART / Criticism &amp; Theory.</genre>
+  <genre authority="fast">Essays.</genre>
+  <genre authority="gsafd">Essays.</genre>
+  <genre authority="lcgft">Essays.</genre>
+  <genre authority="rvmgf">Essais.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis, Minnesota :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Graywolf Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>288 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">So often deployed as a jingoistic, even menacing rallying cry, or limited by a focus on passing moments of liberation, the rhetoric of freedom both rouses and repels. Does it remain key to our autonomy, justice, and well-being, or is freedom's long star turn coming to a close? Does a continued obsession with the term enliven and emancipate, or reflect a deepening nihilism (or both)? On Freedom examines such questions by tracing the concept's complexities in four distinct realms: art, sex, drugs, and climate. Drawing on a vast range of material, from critical theory to pop culture to the intimacies and plain exchanges of daily life, Maggie Nelson explores how we might think, experience, or talk about freedom in ways responsive to the conditions of our day. Her abiding interest lies in ongoing "practices of freedom" by which we negotiate our interrelation with--indeed, our inseparability from--others, with all the care and constraint that entails, while accepting difference and conflict as integral to our communion. For Nelson, thinking publicly through the knots in our culture--from recent art-world debates to the turbulent legacies of sexual liberation, from the painful paradoxes of addiction to the lure of despair in the face of the climate crisis--is itself a practice of freedom, a means of forging fortitude, courage, and company. On Freedom is an invigorating, essential book for challenging times. -- Publisher description.</abstract>
+  <tableOfContents type="Contents">Art song -- The ballad of sexual optimism -- Drug fugue -- Riding the blinds.</tableOfContents>
+  <note type="statement of responsibility">Maggie Nelson.</note>
+  <note type="bibliography">Includes bibliographical references (pages 255-279) and index.</note>
+  <subject authority="lcsh">
+    <topic>Liberty</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Liberty</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Liberty</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Freedom and art</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sex</topic>
+    <topic>Social aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Drugs of abuse</topic>
+    <topic>Social aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Climate change mitigation</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="mesh">
+    <topic>Freedom</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Liberté</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Liberté</topic>
+    <topic>Philosophie</topic>
+  </subject>
+  <subject authority="aat">
+    <topic>freedom</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00997251">
+    <topic>Liberty</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00997259">
+    <topic>Liberty</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="nli">
+    <topic>Liberty</topic>
+  </subject>
+  <subject authority="nli">
+    <topic>Liberty</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="nli">
+    <topic>Liberty</topic>
+    <topic>Political aspects</topic>
+  </subject>
+  <subject authority="nli">
+    <topic>Liberty</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="nli">
+    <topic>Freedom and art</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="nli">
+    <topic>Sex</topic>
+    <topic>Social aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="nli">
+    <topic>Drugs of abuse</topic>
+    <topic>Social aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="nli">
+    <topic>Climate change mitigation</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <classification authority="lcc">HM1266 .N45 2022</classification>
+  <classification authority="ddc" edition="23/eng/20221012">323.44</classification>
+  <identifier type="isbn">9781644450628</identifier>
+  <identifier type="isbn">1644450623</identifier>
+  <identifier type="isbn">9781644452028</identifier>
+  <identifier type="isbn">1644452022</identifier>
+  <identifier type="lccn">2020951351</identifier>
+  <identifier type="oclc">1266188873</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NjBwBT</recordContentSource>
+    <recordCreationDate encoding="marc">201202</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104024.4</recordChangeDate>
+    <recordIdentifier>21828103</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

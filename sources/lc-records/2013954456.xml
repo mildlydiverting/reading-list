@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>short guide to writing about art</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Barnet, Sylvan,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Eleventh edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Boston :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pearson Education Inc.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xv, 368 pages : illustrations ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">This book is intended for art courses where there is a writing component. This text guides art students through the writing process. Students are shown how to analyze pictures (drawings, paintings, photographs), sculptures and architecture. The text includes: coverage of essential writing assignments including formal analysis, comparison, research paper, review of an exhibition, essay examination; clear step-by-step writing instructions guiding students though the research and writing processes; sample essays, with analytic comments by the author, demonstrating the virtues of effective writing.</abstract>
+  <tableOfContents type="Contents">Writing about art -- Writing about art : the big picture -- Formal analysis and style -- Analytic thinking -- Writing a comparison -- Writing an entry in an exhibition catalog -- Writing a review of an exhibition -- Virtual exhibitions : writing text panels and other materials -- How to write an effective essay -- Style in writing -- Art-historical research -- Some critical approaches -- Writing a research paper -- Manuscript form -- Writing essay examinations.</tableOfContents>
+  <note type="statement of responsibility">Sylvan Barnet, Tufts University.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Art criticism</topic>
+    <topic>Authorship</topic>
+  </subject>
+  <classification authority="lcc">N7476 .B37 2015</classification>
+  <classification authority="ddc" edition="22">808/.0667</classification>
+  <identifier type="isbn">020588699X</identifier>
+  <identifier type="isbn">9780205886999</identifier>
+  <identifier type="isbn">0205933491</identifier>
+  <identifier type="isbn">9780205933495</identifier>
+  <identifier type="isbn">0205949525</identifier>
+  <identifier type="isbn">9780205949526</identifier>
+  <identifier type="lccn">2013954456</identifier>
+  <identifier type="oclc">867606036</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">131104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607055146.2</recordChangeDate>
+    <recordIdentifier>17929260</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

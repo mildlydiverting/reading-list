@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>medium is the massage</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McLuhan, Marshall,</namePart>
+    <namePart type="date">1911-1980</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Fiore, Quentin.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1967</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bantam Books</namePart>
+    </agent>
+    <dateIssued>[1967]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>159 p. (chiefly illus.) 18 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[by] Marshall McLuhan [and] Quentin Fiore. Co-ordinated by Jerome Agel.</note>
+  <subject authority="lcsh">
+    <topic>Communication</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Technology and civilization</topic>
+  </subject>
+  <classification authority="lcc">P90 .M258 1967a</classification>
+  <classification authority="ddc">001.5</classification>
+  <identifier type="lccn">67017773</identifier>
+  <identifier type="oclc">203688</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">720112</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608050928.8</recordChangeDate>
+    <recordIdentifier>9885390</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

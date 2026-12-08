@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Infinity net</title>
+    <subTitle>the autobiography of Yayoi Kusama</subTitle>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Mugen no ami : Kusama Yayoi jiden. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Kusama, Yayoi.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>McCarthy, Ralph F.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tate</namePart>
+    </agent>
+    <dateIssued>2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">jpn</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>239 p. : ill. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">translated by Ralph McCarthy.</note>
+  <note>First published in Japanese as: Mugen no ami : Kusama Yayoi jiden. Tōkyō : Sakuhinsha, 2002.</note>
+  <note type="thesis">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ja---</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Kusama, Yayoi.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women artists</topic>
+    <geographic>Japan</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>Japan</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">N6537.K878 A213 2011</classification>
+  <classification authority="ddc" edition="22">709.2</classification>
+  <identifier type="isbn">9781854379658</identifier>
+  <identifier type="isbn">1854379658</identifier>
+  <identifier type="lccn">2011535334</identifier>
+  <identifier type="oclc">738374409</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">111012</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045024.7</recordChangeDate>
+    <recordIdentifier>17078675</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

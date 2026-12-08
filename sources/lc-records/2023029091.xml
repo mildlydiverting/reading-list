@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Only the young</title>
+    <subTitle>experimental art in Korea, 1960s-1970s</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>An, Kyung,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kang, Su-jŏng</namePart>
+    <namePart type="termsOfAddress">(Art museum curator),</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Kungnip Hyŏndae Misulgwan,</namePart>
+    <role>
+      <roleTerm type="text">organizer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">host institution</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Solomon R. Guggenheim Museum,</namePart>
+    <role>
+      <roleTerm type="text">organizer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">host institution</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Hammer Museum,</namePart>
+    <role>
+      <roleTerm type="text">host institution</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <genre authority="lcgft">Illustrated works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Guggenheim,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2023]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>275 pages : illustrations ; 28 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The 1960s and 1970s marked a period of exceptional change in Korea, propelled by rapid urbanization and modernization, and influenced by an authoritarian state at home and a globalizing world beyond. Young artists of the era were not immune to these unprecedented socioeconomic, political and material conditions, responding with a groundbreaking and genre-defying body of avantgarde art known broadly as Experimental art (silheom misul). Both as individuals and in collectives, these artists broke definitively with their predecessors, redefining the boundaries of traditional painting and sculpture while embracing innovative-and often provocative-approaches to materials and process through performance, installation, photography and video. Only the Young: Experimental Art in Korea, 1960s-1970s accompanies the first exhibition in North America to examine this influential but understudied period. Featuring incisive new scholarship and lavish photography of works drawn from public and private collections across the globe, the volume also brings together translations of articles, artist manifestos and other primary sources that offer a firsthand perspective on the ideas and discourses then shaping Korean art. What emerges is the story of how this generation of young Korean artists harnessed the power of art to confront and reimagine an ever-shifting present. Artists include: Choi Boonghyun, Choi Byungso, Chung Chanseung, Ha Chong- Hyun, Han Youngsup, Jung Kangja, Kang Kukjin, Kim Hanyong, Kim Kulim, Kim Tchahsup, Kim Youngjin, Lee Hyangmi, Lee Hyeonjae, Lee Kang-So, Lee Kun-Yong, Lee Seungjio, Lee Seung-taek, Lee Taehyun, Limb Eungsik, Moon Bokcheol, Nam Sanggyun, Park Hyunki, Shim Moon-seup, Shin Hakchul, Song Burnsoo, Suh Seungwon, Sung Neungkyung and Yeo Un"-- Provided by publisher.</abstract>
+  <tableOfContents type="Partial contents">From Avant-Garde Experiments to Experimental Art : A History of Alternative Korean Modernism / Cho Soojin -- The Global Village : At the Paris Biennial of 1973 / Kyung An -- Korean Contemporary Art and the ST (1981) / Lee Kun-Yong.</tableOfContents>
+  <note type="statement of responsibility">edited by Kyung An and Kang Soojung ; with essays by Kyung An, Cho Soojin, Kang Soojung, Joan Kee, and Yoon Jin-sup.</note>
+  <note>Cocurated by Kyung An, Associate Curator, Asian Art, Solomon R. Guggenheim Museum, and Kang Soojung, Senior Curator, National Museum of Modern and Contemporary Art.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ko---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Korean</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arts</topic>
+    <geographic>Korea (South)</geographic>
+    <topic>Experimental methods</topic>
+  </subject>
+  <classification authority="lcc">N7365 .O28 2023</classification>
+  <classification authority="ddc" edition="23/eng/20230627">709.5195/0747471</classification>
+  <identifier type="isbn">9780892075614</identifier>
+  <identifier type="lccn">2023029091</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230627</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260224121018.0</recordChangeDate>
+    <recordIdentifier>23201979</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

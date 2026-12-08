@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Into the universe of technical images</title>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Ins Universum der technischen Bilder. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Flusser, Vilém,</namePart>
+    <namePart type="date">1920-1991</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Minneapolis</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of Minnesota Press</namePart>
+    </agent>
+    <dateIssued>c2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxvii, 192 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Vilém Flusser ; introduction by Mark Poster ; translated by Nancy Ann Roth.</note>
+  <note>Translation of: Ins Universum der technischen Bilder.</note>
+  <note type="bibliography">Includes bibliographical references (o. xxv-xxvii) and index.</note>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <classification authority="lcc">TR183 .F5813 2011</classification>
+  <classification authority="ddc" edition="22">770.1</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Electronic mediations</title>
+      <partNumber>v. 32</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780816670208</identifier>
+  <identifier type="isbn">081667020X</identifier>
+  <identifier type="isbn">9780816670215</identifier>
+  <identifier type="isbn">0816670218</identifier>
+  <identifier type="lccn">2010030720</identifier>
+  <identifier type="oclc">653476362</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100803</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040002.8</recordChangeDate>
+    <recordIdentifier>16373910</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

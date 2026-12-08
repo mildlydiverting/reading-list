@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>See/saw</title>
+    <subTitle>looking at photographs : essays 2010-2020</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dyer, Geoff,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">essay</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Essays.</genre>
+  <genre authority="fast">Criticism, interpretation, etc.</genre>
+  <genre authority="lcgft">Essays.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">stk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Edinburgh :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Canongate Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>330 pages : color illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <abstract>See/Saw' is an illuminating history of how photographs frame and change our perspectives. Starting from single images by the world's most important photographers - from Eugene Atget to Alex Webb - Geoff Dyer shows us how to read a photograph, as he takes us through a series of close readings that are by turns moving, funny, prescient and surprising.00Following Dyer's previous books on photography, 'The Ongoing Moment' and 'The Street Philosophy of Garry Winogrand', 'See/Saw' brilliantly combines visual scrutiny and stylistic flair. It shows us how a photograph can simultaneously record and invent the world, and reveals a master seer at work.00In the spirit of the intellectual curiosity of Berger, Sontag and Didion, Geoff Dyer helps us to see the world around us, and within us, afresh -- Source other than Library of Congress.</abstract>
+  <tableOfContents type="Contents">Part one. Encoutners: Eugène Atget's Paris ; Alvin Langdon Coburn's London and New York ; August Sander's people ; Ilse Bing's Garbo ; Helen Levitt's streets ; Vivian Maier ; The boy in a photography by Eli Weinberg ; Roy DeCarava : John Contrane, Ben Webster and Elvin Jones ; Old sparky : Andy Warhol ; Dennis Hopper ; They : William Eggleston in black and white ; Fred Herzog ; Lee Friedlander's American monuments ; Bevan Davies's Los Angeles, 1976 ; Luigi Ghirri ; Peter Mitchell's scarecrows ; Nicholas Nixon : The Brown Sisters ; Lynn Saville and the archaeology of overnight ; Philip-Lorca diCorcia's magic ; Alex Webb ; Vegas dreamtime : Fred Sigman's motels ; The undeniable Struth ; Andreas Gursky ; Thomas Ruff ; Prabuddha Dasgupta's Longing ; Photojournalism and history painting : Gary Knight ; Pavel Maria Smejkal's Fatescapes ; Chris Dorley-Brown's corners ; Dayanita Singh : now we can see ; Oliver Curtis : Volte-face ; Tom Hunter : the persistence of elegy ; Fernando Maquieira and the Maja at night ; Spirit and flesh in Napes ; Zoe Strauss ; Matt Stuart : why he does this every day ; Stay-at-home street photographers : Michael Wolf, Jon Rafman and Doug Rickard ; Mike Brodie : A Period of Juvenile Prosperity ; Chloe Dewe Mathews : Shot at Dawn -- Part two. Exposures: Franco Pagetti : Aleppo, Syria, 19 February 2013 ; Tomas van Houtryve : Philadelphia, USA, 10 November 2013 ; Jason Reed : Melbourne, Australia, 17 January 2014 ; Bullit Marquez : Manila, Philippines, 27 January 2014 ; Thomas Peter : Perevalne, Ukraine, 5 March 2014 ; Marko Djurica : Donetsk, Ukraine, 22 April 2014 ; Nikolay Doychiov : Draginovo, Bulgaria, 4 May 2014 ; Finbarr O'Reilly : Gaza Strip, 24 July 2014 ; Kim Ludbrook : Pretoria, South Africa, 11 September 2014 ; Justin Sullivan : Dellwood, Missouri, USA, 26 November 2014 -- Part three. Writers: Roland Barthes : Camera Lucida ; Michael Fried : Why Photography Matters as Art as Never Before ; John Berger : Understanding a Photograph.</tableOfContents>
+  <note type="statement of responsibility">Geoff Dyer.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Photography, Artistic</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Photographie artistique</topic>
+    <topic>Histoire</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>PHOTOGRAPHY</topic>
+    <topic>General</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01061964">
+    <topic>Photography, Artistic</topic>
+  </subject>
+  <classification authority="lcc">TR145 .D94 2021</classification>
+  <classification authority="udc">77.01 DYE</classification>
+  <classification authority="ddc" edition="23">770</classification>
+  <relatedItem displayLabel="Electronic version:" otherType="Electronic version:" type="otherFormat">
+    <titleInfo>
+      <title>See/saw</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Edinburgh : Canongate Books, 2021</publisher>
+    </originInfo>
+    <identifier type="isbn">9781838852108</identifier>
+    <identifier type="local">(OCoLC)1237362924</identifier>
+    <name>
+      <namePart>Dyer, Geoff.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">1838852093</identifier>
+  <identifier type="isbn">9781838852092</identifier>
+  <identifier invalid="yes" type="isbn">9781838852108</identifier>
+  <identifier type="lccn">2022360806</identifier>
+  <identifier type="oclc">1201683569</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">230223</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120734.5</recordChangeDate>
+    <recordIdentifier>22984701</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Difficult loves</title>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Short stories. Selections. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Calvino, Italo,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Weaver, William,</namePart>
+    <namePart type="date">1923-2013</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Goldstein, Ann,</namePart>
+    <namePart type="date">1949-</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Colquhoun, Archibald,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">short story</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Short stories.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Mariner Books edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Boston ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mariner Books/Houghton Mifflin Harcourt,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Mariner Books/Houghton Mifflin Harcourt,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ita</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>ix, 304 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Intricate interior lives are brilliantly explored in these short stories, now presented in one definitive collection as Calvino intended them. In Difficult Loves, Italy's master storyteller weaves tales in which cherished deceptions and illusions of love--including self-love--are swept away in magical instants of recognition. A soldier is reduced to quivering fear by the presence of a full-figured woman in his train compartment; a young clerk leaves a lady's bed at dawn; a young woman is isolated from bathers on a beach by the loss of her bikini bottom. Each of them discovers hidden truths beneath the surface of everyday life. This is the first edition in English to present the collection as Calvino originally envisioned it, and includes two stories newly translated by Ann Goldstein"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Italo Calvino ; translated from the Italian by William Weaver, Ann Goldstein, and Archibald Colquhoun.</note>
+  <note>"The stories in this collection were written during the 1950s and collected in the anthology I racconti (Turin: Einaudi, 1958). The Adventure of a Skier and The Adventure of a Motorist were translated by Ann Goldstein for this volume. The Argentine Ant was translated by Archibald Colquhoun for the volume Adam, One Afternoon (London: William Collins &amp; Sons), 1957). The remaining stories were translated by William Weaver: The Adventure of a Crook, The Adventure of a Wife, and The Adventure of the Married Couple for the volume Difficult Loves (London: Secker &amp; Warburg, 1983); Smog for the volume The Watcher and Other Stories (New York: Harcourt Brace, 1971); and all others for the volume Difficult Loves (New York: Harcourt Brace, 1984)."--Editor's note.</note>
+  <note>"First published in Italy by Giulio Einaudi Editore, S.p.A. as Gli Amori Difficili"--Title page verso.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Calvino, Italo</namePart>
+    </name>
+    <genre>Translations into English</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Literary</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Classics</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Short Stories (single author)</topic>
+  </subject>
+  <classification authority="lcc">PQ4809.A45 A2 2017</classification>
+  <classification authority="ddc" edition="23">853/.914</classification>
+  <classification authority="bisacsh">FIC019000 FIC004000 FIC029000</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Difficult loves</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Boston : Mariner Books/Houghton Mifflin Harcourt, 2017</publisher>
+      <edition>First Mariner Books edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780544133419</identifier>
+    <identifier type="local">(DLC) 2017028833</identifier>
+    <name>
+      <namePart>Calvino, Italo, author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780544959125</identifier>
+  <identifier type="lccn">2017012827</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170503</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607075026.0</recordChangeDate>
+    <recordIdentifier>19621226</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

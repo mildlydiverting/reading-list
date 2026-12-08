@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Through the flower</title>
+    <subTitle>my struggle as a woman artist</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Chicago, Judy,</namePart>
+    <namePart type="date">1939-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Garden City, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday</namePart>
+    </agent>
+    <dateIssued>1975</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xi, 226 p., [24] leaves of plates : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Judy Chicago ; with an introd. by Anais Nin.</note>
+  <note>Autobiographical.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Chicago, Judy,</namePart>
+      <namePart type="date">1939-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painters</topic>
+    <geographic>United States</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <classification authority="lcc">ND237.C492 A28</classification>
+  <classification authority="ddc">759.13</classification>
+  <identifier type="isbn">0385097824</identifier>
+  <identifier type="isbn">9780385097826</identifier>
+  <identifier type="lccn">74012680</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">740917</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607153559.3</recordChangeDate>
+    <recordIdentifier>3623293</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

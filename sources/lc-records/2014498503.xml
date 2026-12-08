@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Sculpture today</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Collins, Judith,</namePart>
+    <namePart type="date">1946-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>483 pages : color illustrations ; 29 cm</extent>
+  </physicalDescription>
+  <abstract type="Review">"Sculpture Today is a survey of the astonishing changes that the art of sculpture has undergone from the 1960s onwards. Written from a global perspective and generously illustrated with almost 500 images, this book takes the reader on a journey through a story of evolving and often revolutionary attitudes to materials, methods and ideas. The result of these explorations is a vast diversity of contemporary art in three dimensions." "As the heyday of Modernism drew to a close in the second half of the twentieth century, artists and critics began to see sculpture as a more vital discipline than painting because of its physical presence and immediacy. Consequently, sculptors journeyed into new realms - encompassing such varied topics as the human body, politics, identity, clothing, architecture , memory, anthropology and creating elaborate environments. Others addressed more traditional subjects - including nature, scale, surface and colour - while nevertheless taking them to unconventional ends."--Publisher description.</abstract>
+  <tableOfContents type="Contents">The figure -- The body fragmented -- Strange creatures -- Post-pop objects -- Architecture &amp; furniture -- Cultural diversity -- Traditional materials -- Ephemeral effects -- Inspired by nature -- Colour, surface &amp; light -- Memory -- Clothing -- Monumentality -- Installation -- Gravity -- Size &amp; scale -- Accumulation -- Minimalism.</tableOfContents>
+  <note type="statement of responsibility">Judith Collins.</note>
+  <note>First published 2007; reprinted 2008, 2010; reprinted in paperback 2014.</note>
+  <note type="bibliography">Includes bibliographical references (pages 476) and index.</note>
+  <subject authority="fast">
+    <temporal>1900 - 2099</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sculpture, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sculpture, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01109788">
+    <topic>Sculpture, Modern</topic>
+  </subject>
+  <classification authority="lcc">NB198 .C64 2014</classification>
+  <classification authority="ddc" edition="22">735.24</classification>
+  <identifier type="isbn">9780714857633</identifier>
+  <identifier type="isbn">0714857637</identifier>
+  <identifier type="lccn">2014498503</identifier>
+  <identifier type="oclc">880847111</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">SZR</recordContentSource>
+    <recordCreationDate encoding="marc">150109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607062832.3</recordChangeDate>
+    <recordIdentifier>18442993</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

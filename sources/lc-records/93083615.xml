@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mining the museum</title>
+    <subTitle>an installation</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wilson, Fred,</namePart>
+    <namePart type="date">1954-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Corrin, Lisa G.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Contemporary (Museum : Baltimore, Md.)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mdu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Baltimore</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Contemporary</namePart>
+    </agent>
+    <agent>
+      <namePart>New Press</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by W.W. Norton</namePart>
+    </agent>
+    <dateIssued>c1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>lxxii, 87 p. : ill. (some col.) ; 31 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Fred Wilson ; edited by Lisa G. Corrin ; with contributions by Leslie King-Hammond and Ira Berlin.</note>
+  <note>Includes 31 unnumbered plates all appearing at the beginning of the book.</note>
+  <note type="bibliography">Includes bibliographical references (p. 81-87).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-md</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Wilson, Fred,</namePart>
+      <namePart type="date">1954-</namePart>
+    </name>
+    <topic>Exhibitions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Maryland Historical Society</namePart>
+    </name>
+    <topic>Exhibitions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Installations (Art)</topic>
+    <geographic>Maryland</geographic>
+    <geographic>Baltimore</geographic>
+    <topic>Exhibitions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Museum techniques</topic>
+    <topic>Exhibitions</topic>
+  </subject>
+  <classification authority="lcc">N6537.W546 A4 1994</classification>
+  <classification authority="ddc" edition="20">709/.2</classification>
+  <identifier type="isbn">1565841085 :</identifier>
+  <identifier type="isbn">9781565841086</identifier>
+  <identifier type="lccn">93083615</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930310</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606165539.5</recordChangeDate>
+    <recordIdentifier>1110052</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

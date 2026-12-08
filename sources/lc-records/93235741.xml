@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Time within time</title>
+    <subTitle>the diaries, 1970-1986</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tarkovskiĭ, Andrei Arsenʹevich,</namePart>
+    <namePart type="date">1932-1986</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1993</dateIssued>
+    <copyrightDate encoding="marc">1991</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Verso</namePart>
+    </agent>
+    <dateIssued>1993, c1991</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">rus</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>viii, 392 p., [51] p. of plates : ill. (some col.) ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Andrey Tarkovsky ; translated by Kitty Hunter-Blair.</note>
+  <note>Autobiographical.</note>
+  <note>Diary of a Russian motion picture director.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-ur---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Tarkovskiĭ, Andreĭ Arsenʹevich,</namePart>
+      <namePart type="date">1932-1986</namePart>
+    </name>
+    <topic>Diaries</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motion picture producers and directors</topic>
+    <geographic>Soviet Union</geographic>
+    <topic>Diaries</topic>
+  </subject>
+  <classification authority="lcc">PN1998.3.T36 A3 1993</classification>
+  <classification authority="ddc" edition="20">791.43023309 B</classification>
+  <identifier type="isbn">0860914070</identifier>
+  <identifier type="isbn">9780860914075</identifier>
+  <identifier type="lccn">93235741</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">931126</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607135059.3</recordChangeDate>
+    <recordIdentifier>2536026</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

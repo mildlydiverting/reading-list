@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paul Thek</title>
+    <subTitle>Diver, a retrospective</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Diver, a retrospective</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sussman, Elisabeth,</namePart>
+    <namePart type="date">1939-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Thek, Paul.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Zelevansky, Lynn.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Baker, George (George Thomas),</namePart>
+    <namePart type="date">1970-</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Whitney Museum of American Art.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Carnegie Museum of Art.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Hammer Museum.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Pittsburgh</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New Haven [Conn.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Whitney Museum of American Art</namePart>
+    </agent>
+    <agent>
+      <namePart>Carnegie Museum of Art</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by Yale University Press</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>304 p. : ill. (some col.) ; 29 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Life is just a bowl of cherries : the life and art of Paul Thek / Lynn Zelevansky -- Photography in life and death : Paul Thek and photography / Elisabeth Sussman -- "Magnificently schizophrenic" : Paul Thek and an Italian lesson / David Breslin -- Paul Thek and the sixties surreal / Scott Rothkopf -- A work in progress or, necessity is the mother of invention : the making of A procession in honor of aesthetic progress : objects to theoretically wear, carry, pull or wave / Michael Nickel -- Beatitudes : remembering Paul Thek / Ann Wilson -- Paul Thek at documenta 5 : the case of an American-European reception / Susanne Neubauer.</tableOfContents>
+  <note type="statement of responsibility">Elisabeth Sussman and Lynn Zelevansky ; with contributions by George Baker ... [et al.].</note>
+  <note>Published on the occasion of an exhibition held at the Whitney Museum of American Art, N.Y., Oct. 21, 2010-Jan. 9, 2011, the Carnegie Museum of Art, Pittsburgh, Feb. 5-May 1, 2011, and the Hammer Museum, Los Angeles, May 22-Sept. 4, 2011.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Thek, Paul</namePart>
+    </name>
+    <topic>Themes, motives</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Thek, Paul</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <classification authority="lcc">N6537.T47 A4 2010</classification>
+  <classification authority="ddc" edition="22">709.2</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A Whitney Museum of American Art book</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780300165951</identifier>
+  <identifier type="isbn">0300165951</identifier>
+  <identifier type="lccn">2010017514</identifier>
+  <identifier type="oclc">601348037</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1106/2010017514-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1106/2010017514-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100422</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607034723.8</recordChangeDate>
+    <recordIdentifier>16199637</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

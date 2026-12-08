@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Where art belongs</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kraus, Chris.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles, Calif</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Cambridge, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>Semiotext(e)</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by the MIT Press</namePart>
+    </agent>
+    <dateIssued>c2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>173 p. ; 18 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In Where Art Belongs, Chris Kraus examines artistic enterprises of the past decade that reclaim the use of lived time as a material in the creation of visual art. In four interlinked essays, Kraus expands the argument begun in her earlier book Video Green that 'the art world is interesting only insofar as it reflects the larger world outside it.' Moving from New York to Berlin to Los Angeles to the Pueblo Nuevo barrio of Mexicali, Kraus addresses such subjects as the ubiquity of video, the legacy of the 1960s Amsterdam underground newspaper Suck, and the activities of the New York art collective Bernadette Corporation. She examines the uses of boredom, poetry, privatized prisons, community art, corporate philanthropy, vertically integrated manufacturing, and discarded utopias, revealing the surprising persistence of microcultures within the matrix"--Publisher's description.</abstract>
+  <tableOfContents type="Contents">1. No more utopias. You are invited to be the last tiny creature -- The complete poem, Bernadette Corporation -- No more utopias -- 2. Body not apart. May '69 -- Detour -- Description over plot -- 3. Matrix. Long century -- Indelible video -- Untreated strangeness -- 4. Drift. Twelve words, nine days -- The failed collective.</tableOfContents>
+  <note type="statement of responsibility">Chris Kraus.</note>
+  <note>Contains some previously published essays.</note>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+    <topic>Themes, motives</topic>
+  </subject>
+  <classification authority="lcc">N6497 .K73 2011</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Semiotext(e) intervention series</title>
+      <partNumber>8</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">1584350989</identifier>
+  <identifier type="isbn">9781584350989</identifier>
+  <identifier type="lccn">2011283545</identifier>
+  <identifier type="oclc">676725786</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">110802</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607043709.6</recordChangeDate>
+    <recordIdentifier>16900368</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

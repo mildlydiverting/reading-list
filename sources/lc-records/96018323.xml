@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>return of the real</title>
+    <subTitle>the avant-garde at the end of the century</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Foster, Hal.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1996</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cambridge, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>MIT Press</namePart>
+    </agent>
+    <dateIssued>c1996</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xix, 299 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Hal Foster.</note>
+  <note>"An October book."</note>
+  <note type="bibliography">Includes bibliographical references (p. [227]-292) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art criticism</topic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Avant-garde (Aesthetics)</topic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">N7475 .F67 1996</classification>
+  <classification authority="ddc" edition="20">701/.18/09045</classification>
+  <identifier type="isbn">0262061872</identifier>
+  <identifier type="isbn">0262561077</identifier>
+  <identifier type="isbn">9780262061872</identifier>
+  <identifier type="isbn">9780262561075</identifier>
+  <identifier type="lccn">96018323</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960415</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607165802.2</recordChangeDate>
+    <recordIdentifier>4470548</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

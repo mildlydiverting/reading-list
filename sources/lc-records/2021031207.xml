@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Gerhard Richter</title>
+    <subTitle>painting after the subject of history</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Buchloh, B. H. D.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Cambridge, Massachusetts :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The MIT Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxxi, 661 pages : chiefly illustrations (some color) ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"An extended, critical appraisal of the contemporary German artist Gerhard Richter"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Benjamin H.D. Buchloh.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Richter, Gerhard,</namePart>
+      <namePart type="date">1932-</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <classification authority="lcc">ND588.R48 B83 2022</classification>
+  <classification authority="ddc" edition="23">759.3</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>October books</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780262543538</identifier>
+  <identifier type="lccn">2021031207</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">210729</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607110449.5</recordChangeDate>
+    <recordIdentifier>22156098</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

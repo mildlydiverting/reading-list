@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Atlas of AI</title>
+    <subTitle>power, politics, and the planetary costs of artificial intelligence</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Crawford, Kate,</namePart>
+    <namePart type="date">1976-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New Haven :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yale University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>327 pages : illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"What happens when artificial intelligence saturates political life and depletes the planet? How is AI shaping our understanding of ourselves and our societies? Drawing on more than a decade of research, award-winning scholar Kate Crawford reveals how AI is a technology of extraction: from the minerals drawn from the earth, to the labor pulled from low-wage information workers, to the data taken from every action and expression. This book reveals how this planetary network is fueling a shift toward undemocratic governance and increased inequity. Rather than taking a narrow focus on code and algorithms, Crawford offers us a material and political perspective on what it takes to make AI and how it centralizes power. This is an urgent account of what is at stake as technology companies use artificial intelligence to reshape the world."-- Provided by publisher</abstract>
+  <tableOfContents type="Contents">Introduction -- Earth -- Labor -- Data -- Classification -- Affect -- State -- Conclusion : Power -- Coda : Space</tableOfContents>
+  <note type="statement of responsibility">Kate Crawford.</note>
+  <note type="bibliography">Includes bibliographical references (pages 269-313) and index.</note>
+  <note type="biographical/historical">Kate Crawford is a senior principal researcher at Microsoft Research, the inaugural visiting chair of AI and Justice at the École Normale Supérieure, and the Miegunyah distinguished visiting fellow at the University of Melbourne. She co-founded the AI Now Institute at New York University, and leads the Foundations of Machine Learning international working group. She lives in New York City.</note>
+  <subject authority="lcsh">
+    <topic>Artificial intelligence</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artificial intelligence</topic>
+    <topic>Sociological aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artificial intelligence</topic>
+    <topic>Political aspects</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00817247">
+    <topic>Artificial intelligence</topic>
+  </subject>
+  <classification authority="lcc">Q335 .C63 2021</classification>
+  <classification authority="ddc" edition="23">006.301</classification>
+  <classification authority="ddc" edition="23">006.3</classification>
+  <identifier type="isbn">9780300209570</identifier>
+  <identifier type="isbn">0300209576</identifier>
+  <identifier invalid="yes" type="isbn">9780300252392</identifier>
+  <identifier invalid="yes" type="isbn">0300252390</identifier>
+  <identifier type="lccn">2020947842</identifier>
+  <identifier type="oclc">1111967630</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">201013</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103415.8</recordChangeDate>
+    <recordIdentifier>21749951</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

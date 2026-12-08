@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Art as an investment?</title>
+    <subTitle>a survey of comparative assets</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gerlis, Melanie.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Farnham, Surrey ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lund Humphries,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">Burlington, VT :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Lund Humphries,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>192 pages ; 24 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction: risks &amp; returns -- Art &amp; stock markets -- Art &amp; gold -- Art &amp; wine -- Art &amp; property -- Art &amp; private equity -- Art &amp; luxury goods.</tableOfContents>
+  <note type="statement of responsibility">Melanie Gerlis.</note>
+  <note type="bibliography">Includes bibliographical references (pages 182-188) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art as an investment</topic>
+  </subject>
+  <classification authority="lcc">N8600 .G45 2014</classification>
+  <classification authority="ddc" edition="23">332.63</classification>
+  <identifier type="isbn">9781848221345</identifier>
+  <identifier invalid="yes" type="isbn">9781848221536 (ebook)</identifier>
+  <identifier invalid="yes" type="isbn">9781848221529 (epub)</identifier>
+  <identifier type="lccn">2013042345</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">131023</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607055044.8</recordChangeDate>
+    <recordIdentifier>17914449</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

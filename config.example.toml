@@ -1,0 +1,11 @@
+# Local settings for this reading list. Copy this file to config.toml and edit.
+# config.toml is not committed, so your own paths stay on your machine.
+# Every setting is optional.
+
+# Where you save Reddit clips, if not straight into lists/_inbox/.
+# scripts/pull-inbox.py moves new ones from here into lists/_inbox/.
+# clip_folder = "~/Documents/Obsidian/MyVault/Clippings"
+
+# This folder's path as Obsidian sees it, for the obsidian:// links in TODO.md.
+# Only needed if the build runs somewhere other than the machine you open Obsidian on.
+# obsidian_root = "/Users/you/Development/dt-readinglist"

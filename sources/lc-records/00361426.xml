@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>It hurts</title>
+    <subTitle>New York art from Warhol to now</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Collings, Matthew.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>MacMillan, Ian,</namePart>
+    <namePart type="date">1965-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026044">Anecdotes.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>21 Pub.</namePart>
+    </agent>
+    <dateIssued>1998</dateIssued>
+    <dateCreated>(1999 printing)</dateCreated>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>229 p. : ill. (some col.) ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Matthew Collings ; photographs by Ian MacMillan.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, American</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+    <genre>Anecdotes</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Avant-garde (Aesthetics)</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">N6535.N5 C65 1998</classification>
+  <identifier type="isbn">1901785033</identifier>
+  <identifier type="isbn">9781901785036</identifier>
+  <identifier type="lccn">00361426</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000509</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606181942.1</recordChangeDate>
+    <recordIdentifier>12002334</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

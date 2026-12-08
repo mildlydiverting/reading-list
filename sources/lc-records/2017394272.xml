@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>complete atlas of human anatomy and surgery =</title>
+    <subTitle>Atlas d'anatomie humaine et de chirurgie = Atlas der menschlichen anatomie und der chirurgie</subTitle>
+  </titleInfo>
+  <titleInfo type="translated">
+    <title>Atlas d'anatomie humaine et de chirurgie</title>
+  </titleInfo>
+  <titleInfo type="translated">
+    <title>Atlas der menschlichen anatomie und der chirurgie</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bourgery, J. M. (Jean Marc),</namePart>
+    <namePart type="date">1797-1849</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Jacob, N. H. (Nicolas Henri),</namePart>
+    <namePart type="date">1781-1871</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Le Minor, Jean-Marie,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Sick, Henri,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Atlases.</genre>
+  <genre authority="lcgft">Atlases.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Complete edition of the coloured plates.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Köln :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Taschen,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>829 pages : color illustrations ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Comprises the 8 volumes of illustrations which accompanied Bourgery's Traité complet de l'anatomie de l'homme. Paris : Delaunay, 1831-1854.-- Source other than Library of Congress.</abstract>
+  <abstract type="Summary">We owe a great debt to Jean Baptiste Marc Bourgery (1797-1849) for his Atlas of Anatomy, which was not only a massive event in medical history, but also remains one of the most comprehensive and beautifully illustrated anatomical treatises ever published.  Bourgery began work on his magnificent atlas in 1830 in cooperation with illustrator Nicolas Henri Jacob (1782-1871), a student of the French painter Jacques Louis David. The first volumes were published the following year, but completion of the treatise required nearly two decades of dedication; Bourgery lived just long enough to finish his labor of love, but the last of the treatise's eight volumes was not published in its entirety until five years after his death.  The eight volumes of Bourgery's treatise cover descriptive anatomy, surgical anatomy and techniques (exploring in detail nearly all the major operations that were performed during the first half of the 19th century), general anatomy and embryology, and microscopic anatomy. Jacob's spectacular hand-colored, life-size lithographs are remarkable for their clarity, color, and aesthetic appeal, reflecting a combination of direct laboratory observation and illustrative research. Unsurpassed to this day, the images offer exceptional anatomical insight, not only for those in the medical field but also for artists, students, and anyone interested in the workings and wonder of the human body.-- Source other than Library of Congress.</abstract>
+  <note type="statement of responsibility">J.M. Bourgery &amp; N.H. Jacob ; edited by Jean-Marie Le Minor &amp; Henri Sick.</note>
+  <note type="bibliography">Includes bibliographical references (pages 826-828) and indexes.</note>
+  <note type="language">Text in English, French and German.</note>
+  <subject authority="lcsh">
+    <topic>Human anatomy</topic>
+    <genre>Atlases</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Surgery</topic>
+    <genre>Atlases</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00962785">
+    <topic>Human anatomy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01139351">
+    <topic>Surgery</topic>
+  </subject>
+  <classification authority="lcc">QM25 .B688 2015</classification>
+  <classification authority="ddc">611.00222</classification>
+  <relatedItem>
+    <titleInfo>
+      <title>Traité complet de l'anatomie de l'homme</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Bourgery, J. M. (Jean Marc),</namePart>
+      <namePart type="date">1797-1849</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Bibliotheca universalis (Taschen (Firm))</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9783836556620</identifier>
+  <identifier type="isbn">3836556626</identifier>
+  <identifier type="lccn">2017394272</identifier>
+  <identifier type="oclc">934737311</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">SIITE</recordContentSource>
+    <recordCreationDate encoding="marc">170617</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607075841.5</recordChangeDate>
+    <recordIdentifier>19725850</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

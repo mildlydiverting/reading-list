@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>complete printmaker</title>
+    <subTitle>techniques, traditions, innovations</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ross, John,</namePart>
+    <namePart type="date">1921-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Romano, Clare.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Ross, Tim.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Roundtable Press.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Free Press</namePart>
+    </agent>
+    <agent>
+      <namePart>Collier Macmillan Publishers</namePart>
+    </agent>
+    <dateIssued>c1990</dateIssued>
+    <edition>Rev. and expanded ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>viii, 352 p. : ill. (some col.) ; 31 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">John Ross, Clare Romano, Tim Ross ; edited and produced by Roundtable Press.</note>
+  <note type="bibliography">Includes bibliographical references (p. 344-346).</note>
+  <subject authority="lcsh">
+    <topic>Prints</topic>
+    <topic>Technique</topic>
+  </subject>
+  <classification authority="lcc">NE850 .R59 1990</classification>
+  <classification authority="ddc" edition="20">760/.28</classification>
+  <identifier type="isbn">0029273714 :</identifier>
+  <identifier type="isbn">0029273722</identifier>
+  <identifier type="isbn">9780029273715</identifier>
+  <identifier type="isbn">9780029273722</identifier>
+  <identifier type="lccn">89011900</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890607</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607155955.1</recordChangeDate>
+    <recordIdentifier>3870943</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

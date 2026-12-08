@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Emerging ecologies</title>
+    <subTitle>architecture and the rise of environmentalism : a field guide</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Chan, Carson,</namePart>
+    <namePart type="date">1980-</namePart>
+    <nameIdentifier>https://isni.org/isni/0000000400339450</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Wagstaffe, Matthew.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Lowry, Glenn D.,</namePart>
+    <role>
+      <roleTerm type="text">writer of foreword</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Museum of Modern Art (New York, N.Y.),</namePart>
+    <role>
+      <roleTerm type="text">issuing body</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">host institution</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="rdacontent">cartographic image</genre>
+  <genre authority="aat">exhibition catalogs.</genre>
+  <genre authority="fast" valueURI="https://id.worldcat.org/fast/1424028">Exhibition catalogs.</genre>
+  <genre authority="lcgft">Exhibition catalogs.</genre>
+  <genre authority="rvmgf">Catalogues d'exposition.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2017027217">Architectural drawings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Museum of Modern Art,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2023]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>224 pages : illustrations, plans, maps ; 31 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"During the 1960s, as Western notions of endless progress and growth gave way to concerns over industrial pollution, resource depletion and ecological limits, attitudes toward the environment became social, political and ideological. Published to accompany the first expansive survey of the history of environmental thinking in architecture, Emerging Ecologies: Architecture and the Rise of Environmentalism looks at the role architects have played in defining our understanding of 'nature' and the 'environment,' specifically during the rise of environmental discourse. The richly illustrated publication presents over 45 architectural contributions--from Eleanor Raymond and Mária Telkes' groundbreaking work on solar houses to Buckminster Fuller's world resource management system and the environmental symbolism of Emilio Ambasz--to explore the role designers played in both promoting ecological concerns and in outlining the very terms of this nascent field. Through an introductory essay by curator Carson Chan and brief texts on each of the featured projects, Emerging Ecologies documents the proximity between ecology, design and statecraft, allowing readers to take stock of historic milestones as architecture confronts today's climate emergencies"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Foreword / Glenn D. Lowry -- Introduction to a field guide / Carson Chan -- Plates with extended captions / by Matthew Wagstaffe -- Emilio Ambasz -- Ant Farm -- Phyllis Birkby -- Cambridge Seven Associates -- Serge Chermayeff -- Cosanti Foundation -- Carolyn Dry -- Eames Office and Kevin Roche John Dinkeloo and Associates -- Environmental Communications -- Howard T. Fisher -- Fort McDowell Yavapai Nation -- R. Buckminster Fuller -- Anna Halprin and Lawrence Halprin -- Wolf Hilbertz -- Ralph Knowles -- John C. Lilly with Margaret Howe Lovatt -- Ian McHarg -- Murphy &amp; Mackey -- NASA, Gerard K. O'Neill -- Richard Neutra -- New Alchemy Institute -- Aladar Olgyay and Victor Olgyay -- Gaetano Pesce -- Michael Reynolds -- Glen Small -- Mária Telkes and Eleanor Raymond -- Eugene Tssui -- Oswald Mathias Ungers -- Sim Van der Ryn -- Warren County Citizens Concerned about PCB -- Malcolm Wells -- Beverly Willis -- James Wines/SITE -- Frank Lloyd Wright -- Timeline.</tableOfContents>
+  <note type="statement of responsibility">Carson Chan, Matthew Wagstaffe.</note>
+  <note>Published on the occasion of the exhibition "Emerging Ecologies: Architecture and the Rise of Environmentalism" held at The Museum of Modern Art, New York, September 17, 2023-January 20, 2024.</note>
+  <note type="bibliography">Includes bibliographical references (pages 215-217).</note>
+  <subject authority="lcsh">
+    <topic>Architecture</topic>
+    <topic>Environmental aspects</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Architects</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sustainable architecture</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sustainable buildings</topic>
+    <genre>Designs and plans</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Architecture</topic>
+    <topic>Aspect de l'environnement</topic>
+    <genre>Expositions</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art et architecture</topic>
+    <genre>Expositions</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="https://id.worldcat.org/fast/813425">
+    <topic>Architecture</topic>
+    <topic>Environmental aspects</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="https://id.worldcat.org/fast/1738998">
+    <topic>Art and architecture</topic>
+  </subject>
+  <classification authority="lcc">NA2542.35 .E44 2023</classification>
+  <classification authority="ddc" edition="23">720.47</classification>
+  <identifier type="isbn">9781633451544</identifier>
+  <identifier type="isbn">1633451542</identifier>
+  <identifier type="lccn">2023935895</identifier>
+  <identifier type="oclc">1393180974</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">230404</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121222.5</recordChangeDate>
+    <recordIdentifier>23047563</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

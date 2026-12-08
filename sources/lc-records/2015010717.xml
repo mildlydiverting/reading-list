@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Big magic</title>
+    <subTitle>creative living beyond fear</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gilbert, Elizabeth,</namePart>
+    <namePart type="date">1969-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Riverhead Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>276 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"From the worldwide bestselling author of Eat Pray Love: the path to the vibrant, fulfilling life you've dreamed of.  Readers of all ages and walks of life have drawn inspiration and empowerment from Elizabeth Gilbert's books for years. Now this beloved author digs deep into her own generative process to share her wisdom and unique perspective about creativity. With profound empathy and radiant generosity, she offers potent insights into the mysterious nature of inspiration. She asks us to embrace our curiosity and let go of needless suffering. She shows us how to tackle what we most love, and how to face down what we most fear. She discusses the attitudes, approaches, and habits we need in order to live our most creative lives. Balancing between soulful spirituality and cheerful pragmatism, Gilbert encourages us to uncover the "strange jewels" that are hidden within each of us. Whether we are looking to write a book, make art, find new ways to address challenges in our work,  embark on a dream long deferred, or simply infuse our everyday lives with more mindfulness and passion, Big Magic cracks open a world of wonder and joy"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Elizabeth Gilbert.</note>
+  <subject authority="lcsh">
+    <topic>Creative ability</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Inspiration</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Magical thinking</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Confidence</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Courage</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conduct of life</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>SELF-HELP / Motivational &amp; Inspirational</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>BODY, MIND &amp; SPIRIT / Inspiration &amp; Personal Growth</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>SELF-HELP / Personal Growth / General</topic>
+  </subject>
+  <classification authority="lcc">BF408 .G464 2015</classification>
+  <classification authority="ddc" edition="23">153.3/5</classification>
+  <classification authority="bisacsh">SEL021000 OCC019000 SEL031000</classification>
+  <identifier type="isbn">9781594634710</identifier>
+  <identifier invalid="yes" type="isbn">9781594634970 (international edition)</identifier>
+  <identifier type="lccn">2015010717</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150327</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607063542.7</recordChangeDate>
+    <recordIdentifier>18544166</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

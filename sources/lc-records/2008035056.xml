@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Seven days in the art world</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thornton, Sarah (Sarah L.)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>W.W. Norton</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xix, 274 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">The art market has been booming. Museum attendance is surging. More people than ever call themselves artists. Contemporary art has become a mass entertainment, a luxury good, a job description, and, for some, a kind of alternative religion. In a series of narratives, Sarah Thornton investigates the drama of a Christie's auction, the workings in Takashi Murakami's studios, the elite at the Basel Art Fair, the eccentricities of Artforum magazine, the competition behind an important art prize, life in a notorious art-school seminar, and the wonderland of the Venice Biennale. She reveals the new dynamics of creativity, taste, status, money, and the search for meaning in life. A judicious and juicy account of the institutions that have the power to shape art history, based on hundreds of interviews with high-profile players, Thornton's entertaining ethnography will change the way you look at contemporary culture.</abstract>
+  <tableOfContents type="Contents">The auction -- The crit -- The fair -- The prize -- The magazine -- The studio visit -- The biennale.</tableOfContents>
+  <note type="statement of responsibility">Sarah Thornton.</note>
+  <note type="bibliography">Includes bibliographical references (p. 263-265) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Marketing</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Competitions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art auctions</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art criticism</topic>
+  </subject>
+  <classification authority="lcc">N8600 .T485 2008</classification>
+  <classification authority="ddc" edition="22">709.05</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip0825/2008035056.html</url>
+  </location>
+  <identifier type="isbn">039306722X</identifier>
+  <identifier type="isbn">9780393067224</identifier>
+  <identifier type="lccn">2008035056</identifier>
+  <identifier type="oclc">227016651</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">080806</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607024941.0</recordChangeDate>
+    <recordIdentifier>15401052</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

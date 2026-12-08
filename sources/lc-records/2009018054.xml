@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Overlooking the visual</title>
+    <subTitle>demystifying the art of design</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Moore, Kathryn (Kathryn J.)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Abingdon, Oxon</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xiii, 254 p. : ill. (some col.), maps ; 23 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction -- The sensory interface and other myths and legends -- Teaching the unknowable -- Aesthetics: the truth, the whole truth and universal truth -- Objectivity without neutrality -- Studied ignorance -- Seeing is believing -- Theory into practice.</tableOfContents>
+  <note type="statement of responsibility">Kathryn Moore.</note>
+  <note type="bibliography">Includes bibliographical references (p. 237-243) and indexes.</note>
+  <subject authority="lcsh">
+    <topic>Design</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <classification authority="lcc">NK1505 .M66 2010</classification>
+  <classification authority="ddc" edition="22">745.401</classification>
+  <identifier type="isbn">9780415308694</identifier>
+  <identifier type="isbn">9780415308700</identifier>
+  <identifier type="isbn">9780203167656</identifier>
+  <identifier type="lccn">2009018054</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090429</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031308.5</recordChangeDate>
+    <recordIdentifier>15717872</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

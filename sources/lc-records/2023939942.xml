@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Exit interview</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Buchloh, B. H. D.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">interviewer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">interviewee</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Foster, Hal,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">interviewer</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">interviewee</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition of 2,000.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>No Place Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>179 pages : illustrations (chiefly color) ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Exit Interview offers insight into the intellectual foundations and motivations of two of art history's most important critical voices, Hal Foster, Townsend Martin Professor of Art and Archeology at Princeton, and Benjamin H.D. Buchloh, recently retired Andrew W. Mellon Professor of Modern and Contemporary Art at Harvard University. Over three conversations, Foster engages Buchloh on his childhood influences and aspirations; his time in Berlin communes, where he was close with Gudrun Ensslin and other members of the Red Army Faction; his experiences in London as an aspiring fiction writer; and his return to Germany in 1971 to work at art galleries, publish the short-lived but influential magazine Interfunktionen, and teach at the Dusseldorf Academy. Together they chart Buchloh's path from Europe to North America--first to Nova Scotia, then Los Angeles, and finally New York--and they discuss the important role of other art historians and critics like Rosalind Krauss and Annette Michelson. Foster and Buchloh delve into their successes and critical significance, as well as their oversights and omissions. Building on years of collaboration and friendship, Foster and Buchloh's compelling conversations have been edited, framed, and sequenced by the authors, building from biography and anecdote to important reflection on one's critical life as a whole"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Benjamin H. D. Buchloh, Hal Foster.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Buchloh, B. H. D.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Buchloh, B. H. D.</namePart>
+    </name>
+    <genre>Interviews</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art critics</topic>
+    <geographic>United States</geographic>
+    <genre>Interviews</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art critics</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">N7483.B833 A68 2024</classification>
+  <identifier type="isbn">9781949484069</identifier>
+  <identifier type="lccn">2023939942</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230602</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607122221.0</recordChangeDate>
+    <recordIdentifier>23169393</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

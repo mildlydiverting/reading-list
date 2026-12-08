@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Jacques Louis David</title>
+    <subTitle>radical draftsman</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>David, Jacques Louis,</namePart>
+    <namePart type="date">1748-1825</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">art</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Stein, Perrin,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">edt</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Metropolitan Museum of Art (New York, N.Y.),</namePart>
+    <role>
+      <roleTerm type="text">host institution</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Exhibition catalogs.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Metropolitan Museum of Art,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>308 pages : illustrations ; 28 cm</extent>
+  </physicalDescription>
+  <abstract>"Jacques Louis David: Radical Draftsman will be the first exhibition devoted to works on paper by the celebrated French artist who navigated vast artistic and political divides throughout his life - from his birth in Paris in 1748 to his death in exile in Brussels in 1825. His iconic works captured the aspirations and suffering of a nation, while addressing timeless themes that continue to resonate today.  Through the lens of his preparatory studies, the exhibition looks beyond his public successes to chart the moments of inspiration and the progress of ideas. Visitors will follow the artist's process as he gave form to the neoclassical style and created major canvases that shaped the public's perceptions of historical events in the years before, during, and after the French Revolution.  Organized chronologically, the exhibition will feature more than eighty drawings and oil sketches - including rarely loaned or newly discovered works - drawn from the collections of The Met and dozens of institutional and private lenders." -- Museum website</abstract>
+  <note type="statement of responsibility">edited by Perrin Stein</note>
+  <note>"This catalogue is published in conjunction with the exhibition Jacques Louis David: Radical Draftsman, on view at The Metropolitan Museum of Art, New York, from February 17 to May 15, 2022" -- Colophon</note>
+  <note type="bibliography">Includes bibliographical references (pages 290-301) and index</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>David, Jacques Louis,</namePart>
+      <namePart type="date">1748-1825</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>David, Jacques Louis,</namePart>
+      <namePart type="date">1748-1825</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">ND553.D25 A4 2021</classification>
+  <classification authority="ddc" edition="23">759.4</classification>
+  <identifier type="isbn">1588397467</identifier>
+  <identifier type="isbn">9781588397461</identifier>
+  <identifier type="lccn">2022288001</identifier>
+  <identifier type="oclc">1262189623</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">220321</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112838.5</recordChangeDate>
+    <recordIdentifier>22473331</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

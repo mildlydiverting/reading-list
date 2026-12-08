@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>society of the spectacle</title>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Société du spectacle. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Debord, Guy,</namePart>
+    <namePart type="date">1931-1994</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Zone Books</namePart>
+    </agent>
+    <dateIssued>1994</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>154 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Guy Debord.</note>
+  <subject authority="lcsh">
+    <topic>Social psychology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Proletariat</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Social classes</topic>
+  </subject>
+  <classification authority="lcc">HM291 .D413 1994</classification>
+  <classification authority="ddc" edition="20">302</classification>
+  <identifier type="isbn">0942299795</identifier>
+  <identifier type="isbn">0942299809</identifier>
+  <identifier type="isbn">9780942299793</identifier>
+  <identifier type="isbn">9780942299809</identifier>
+  <identifier type="lccn">89039940</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890825</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607160007.0</recordChangeDate>
+    <recordIdentifier>3873335</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

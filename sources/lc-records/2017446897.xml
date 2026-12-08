@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>David Hammons</title>
+    <subTitle>Bliz-aard Ball Sale</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Bliz-aard Ball Sale</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Blizaard Ball Sale</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Filipovic, Elena,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Criticism, interpretation, etc.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Afterall Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <originInfo eventType="distribution">
+    <place>
+      <placeTerm type="text">Cambridge, MA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The MIT Press</namePart>
+      <role>
+        <roleTerm>distributor</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>157 pages : illustrations (some color) ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract>One wintry day in 1983, alongside other street sellers in the East Village, David Hammons peddled snowballs of various sizes. He had neatly laid them out in graduated rows and spent the day acting as obliging salesman. He called the evanescent and unannounced street action 'Bliz-aard Ball Sale', thus inscribing it into a body of work that, from the late 1960s to the present, has used a lexicon of ephemeral actions and self-consciously black materials to comment on the nature of the artwork, the art world, and race in America. And although 'Bliz-aard Ball Sale' has been frequently cited and is increasingly influential, it has long been known only through a mix of eyewitness rumors and a handful of photographs. Its details were as elusive as the artist himself; even its exact date was unrecorded. Like so much of the artist's work, it was conceived, it seems, to slip between our fingers -- to trouble the grasp of the market, as much as of history and knowability.0In this study, Elena Filipovic collects a vast oral history of the ephemeral action, uncovering rare images and documents, and giving us singular insight into an artist who made an art of making himself difficult to find.</abstract>
+  <tableOfContents type="Contents">Machine generated contents note: pt. 1 What We Know -- The Images -- The Myth -- pt. 2 The Evasions of David Hammons -- Where He's From -- Making a Stereotype Literal -- Outside -- The Bad Guy -- Exit -- pt. 3 Stalking Bliz-aard Ball Sale -- A Blizzard -- The Daringness of the Act -- Fugitive Evidence -- Temporary Business Ventures -- The Colour of Money -- As Black as Their Art is White -- Like Dirt to a Snowball -- Black Skin, White Cubes -- Colour Theory -- Ice and Dust and Rumours -- The Last Snowball -- What It Is.</tableOfContents>
+  <note type="statement of responsibility">Elena Filipovic.</note>
+  <note type="bibliography">Includes bibliographical references (pages 141-157).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hammons, David,</namePart>
+      <namePart type="date">1943-</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <subject authority="rvm">
+    <name type="personal">
+      <namePart>Hammons, David,</namePart>
+      <namePart type="date">1943-</namePart>
+    </name>
+    <topic>Critique et interprétation</topic>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Hammons, David,</namePart>
+      <namePart type="date">1943-</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">N6537.H3455 F55 2017</classification>
+  <classification authority="ddc">700.411</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>One work</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781846381867</identifier>
+  <identifier type="isbn">184638186X</identifier>
+  <identifier type="lccn">2017446897</identifier>
+  <identifier type="oclc">978286351</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">171106</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607083253.0</recordChangeDate>
+    <recordIdentifier>20129329</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

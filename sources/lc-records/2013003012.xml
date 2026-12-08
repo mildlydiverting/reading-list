@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Anywhere or not at all</title>
+    <subTitle>philosophy of contemporary art</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Osborne, Peter,</namePart>
+    <namePart type="date">1958-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition, paperback.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Verso,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Verso,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2013.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>v, 282 pages : illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Peter Osborne.</note>
+  <note type="bibliography">Includes bibliographical references (pages 215-270) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+    <topic>Philosophy</topic>
+  </subject>
+  <classification authority="lcc">N6490 .O733 2013</classification>
+  <classification authority="ddc" edition="23">709.05/101</classification>
+  <identifier type="isbn">9781781680940</identifier>
+  <identifier type="isbn">9781781681138</identifier>
+  <identifier type="lccn">2013003012</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">130124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607052817.1</recordChangeDate>
+    <recordIdentifier>17600838</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

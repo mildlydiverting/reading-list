@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Self-portrait</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Paul, Celia,</namePart>
+    <namePart type="date">1959-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>New York Review of Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="rdamedia" type="media">computer</form>
+    <form authority="rdacarrier" type="carrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"One of Britain's most important contemporary painters, Celia Paul has written a reflective, intimate memoir of her life as an artist. Self-Portrait tells the artist's story in her own words, drawn from early journal entries as well as memory, of her childhood in India and her days as a art student at London's Slade School of Fine Art; of her intense decades-long relationship with the older esteemed painter Lucian Freud and the birth of their son; of the challenges of motherhood, the unresolvable conflict between caring for a child and remaining commited to art; of the "invisible skeins between people," the profound familial connections Paul communicates through her paintings of her mother and sisters; and finally, of the mystical presence in her own solitary vision of the world around her. With over seventy illustrations, Self-Portrait is a powerful, liberating evocation of a life and of a life-long dedication to art"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Celia Paul.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Paul, Celia,</namePart>
+      <namePart type="date">1959-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painters</topic>
+    <geographic>Great Britain</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">ND497.P363</classification>
+  <classification authority="ddc" edition="23">759.2</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>New York Review Books</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem displayLabel="Print version:" otherType="Print version:" type="otherFormat">
+    <titleInfo>
+      <title>Self-portait</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : New York Review of Books, [2020]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781681374826</identifier>
+    <identifier type="local">(DLC) 2020000920</identifier>
+    <name>
+      <namePart>Paul, Celia, 1959-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781681374833</identifier>
+  <identifier invalid="yes" type="isbn">9781681374826</identifier>
+  <identifier type="lccn">2020000921</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100932.9</recordChangeDate>
+    <recordIdentifier>21419852</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Arts of living on a damaged planet</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Tsing, Anna Lowenhaupt,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis :</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of Minnesota Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2017]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>2 volumes, 348 pages : illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">volume 1. Ghosts. Introduction : haunted landscapes of the Anthropocene / Elaine Gan, Nils Bubandt, Anna Tsing, and Heather Swanson -- A garden or a grave? : the canyonic landscape of the Tijuana-San Diego region / Lesley Stern -- Marie Curie's fingerprint : nuclear spelunking in the Chernobyl zone / Kate Brown -- Shimmer : when all you love is being trashed / Deborah Bird Rose -- Future megafaunas : a historical perspective on the scope for a wilder Anthropocene / Jens-Christian Svenning -- Ladders, trees, complexity, and other metaphors in evolutionary thinking / Andreas Hejnol -- No small matter : mushroom clouds, ecologies of nothingness, and strange topologies of spacetimemattering / Karen Barad -- Haunted geologies : spirits, stones, and the necropolitics of the Anthropocene / Nils Bubandt -- Ghostly forms and forest histories / Andrew S. Mathews -- Establishing new worlds : the lichens of Petersham / Anne Pringle -- Coda : concept and chronotope / Mary Louise Pratt.</tableOfContents>
+  <tableOfContents type="Contents">volume 2. Monsters. Introduction : bodies tumbled into bodies / Heather Swanson, Anna Tsing, Nils Bubandt, and Elaine Gan -- Deep in admiration / Ursula K. Le Guin -- Symbiogenesis, sympoiesis, and art Science activisms for staying with the trouble / Donna Haraway -- Noticing microbial worlds : the postmodern synthesis in biology / Margaret McFall-Ngai -- Holobiont by birth : multilineage individuals as the concretion of cooperative processes / Scott F. Gilbert -- Wolf, or, Homo homini lpus / Carla Freccero -- Unruly appetites : salmon domestication "all the way down" / Marianne Elisabeth Lien -- Without planning : the evolution of collective behavior in ant colonies / Deborah M. Gordon -- Synchronies at risk : the Intertwined lives of horseshoe crabs and red knot birds / Peter Funch -- Remembering in our amnesia, seeing in our blindness / Ingrid M. Parker -- Coda : beautiful monsters : terra in the Cyanocene / Dorion Sagan.</tableOfContents>
+  <note type="statement of responsibility">Anna Tsing, Heather Swanson, Elaine Gan, and Nils Bubandt, editors.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Nature</topic>
+    <topic>Effect of human beings on</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Human ecology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Global environmental change</topic>
+  </subject>
+  <classification authority="lcc">GF75 .A65 2017</classification>
+  <classification authority="ddc" edition="23">304.2</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Arts of living on a damaged planet</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Minneapolis : University of Minnesota Press, [2017]</publisher>
+    </originInfo>
+    <identifier type="isbn">9781452954493</identifier>
+    <identifier type="local">(DLC) 2017004525</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781517902360</identifier>
+  <identifier type="isbn">9781517902377</identifier>
+  <identifier type="lccn">2016043339</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170123</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073854.4</recordChangeDate>
+    <recordIdentifier>19459204</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

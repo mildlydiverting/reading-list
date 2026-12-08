@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Authenticity is a feeling</title>
+    <subTitle>my life in PME-ART</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wren, Jacob,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Toronto :</placeTerm>
+    </place>
+    <agent>
+      <namePart>BookThug,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <originInfo eventType="distribution">
+    <place>
+      <placeTerm type="text">[Berkeley, California] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Distributed in the United States by Small Press Distribution</namePart>
+      <role>
+        <roleTerm>distributor</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>299 pages : illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Authenticity is a Feeling: My Life in PME-ART is a compelling hybrid of history, memoir, and performance theory. It tells the story of the interdisciplinary performance group PME-ART and their ongoing endeavour to make a new kind of highly collaborative theatre dedicated to the fragile but essential act of "being yourself in a performance situation." Written, among other things, to celebrate PME-ART's twentieth anniversary, the book begins when Jacob Wren meets Sylvie Lachance and Richard Ducharme, moves from Toronto to Montreal to make just one project, but instead ends up spending the next twenty years creating an eccentric, often bilingual, art. It is a book about being unable to learn French yet nonetheless remaining Co-Artistic Director of a French-speaking performance group, about the Spinal Tap-like adventures of being continuously on tour, about the rewards and difficulties of intensive collaborations, about making performances that break the mold and confronting the repercussions of doing so. A book that aims to change the rules for how interdisciplinary performance can be written about today."-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">by Jacob Wren ; with contributions from Caroline Dubois, Richard Ducharme, Claudia Fancello, Marie Claire Forté, Adam Kinner, Sylvie Lachance, Nadia Ross, Yves Sheriff, Kathrin Tiedemann and Ashlea Watkin ; with an afterword by Kathrin Tiedemann.</note>
+  <note type="additional physical form">Issued also in electronic format.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-cn-qu</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Wren, Jacob.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Performance artists</topic>
+    <geographic>Québec (Province)</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Performance art</topic>
+    <geographic>Québec (Province)</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Performance art</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <classification authority="lcc">PR9199.3.W653 A3 2018</classification>
+  <identifier type="isbn">9781771663892</identifier>
+  <identifier invalid="yes" type="isbn">9781771663885</identifier>
+  <identifier type="lccn">2018377219</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180705</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090639.6</recordChangeDate>
+    <recordIdentifier>20568788</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

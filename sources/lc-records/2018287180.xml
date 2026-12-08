@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>sweet flypaper of life</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>DeCarava, Roy,</namePart>
+    <role>
+      <roleTerm type="text">photographer</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hughes, Langston,</namePart>
+    <namePart type="date">1902-1967</namePart>
+    <role>
+      <roleTerm type="text">writer of text</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>DeCarava, Sherry Turner,</namePart>
+    <role>
+      <roleTerm type="text">writer of afterword</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Pictorial works.</genre>
+  <genre authority="lcgft">Illustrated works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>Fourth English language edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>First Print Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>98 pages : illustrations ; 19 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">First published in 1955, the book, widely considered a classic of photographic visual literature, was reprinted by public demand several times. This fourth printing, the Heritage Edition, is the first authorized English-language edition since 1983 and includes an afterword by Sherry Turner DeCarava tracing the history and ongoing importance of this book. -- Publisher's website.</abstract>
+  <abstract type="Summary">The sweet flypaper of life describes, in words and pictures, what the authors have seen and known and felt deeply about their people. Life in Harlem may be hard; getting up each morning and going to work, knowing that today will be like yesterday and tomorrow. Yet their are rewards, moments - a man walking in the sun, a woman laughing, couples in the park, the watering of a garden on a window sill, a father's touch, a child's glance. "We've had so many books about how bad life is," Langston Hughes says. "Maybe it's time to have one showing how good it is." -- back cover.</abstract>
+  <note type="statement of responsibility">photographs by Roy DeCarava ; story by Langston Hughes.</note>
+  <note>This book is published in celebration of the Centennial of Roy DeCarva.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African Americans</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00799558">
+    <topic>African Americans</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Harlem (New York, N.Y.)</geographic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>New York (N.Y.)</geographic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204333">
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01312318">
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+    <geographic>Harlem</geographic>
+  </subject>
+  <classification authority="lcc">F128.9.N3 D4 2018</classification>
+  <classification authority="ddc" edition="23">305.896/07307471</classification>
+  <identifier type="isbn">9780999843826</identifier>
+  <identifier type="isbn">0999843826</identifier>
+  <identifier type="isbn">9780999843819</identifier>
+  <identifier type="isbn">0999843818</identifier>
+  <identifier type="lccn">2018287180</identifier>
+  <identifier type="oclc">1050864329</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">TOH</recordContentSource>
+    <recordCreationDate encoding="marc">181211</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092107.9</recordChangeDate>
+    <recordIdentifier>20776219</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

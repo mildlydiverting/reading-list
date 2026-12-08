@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Photography after capitalism</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Burbridge, Benedict,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Goldsmiths Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>viii, 230 pages : illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">A lively and polemical analysis of photography and today's vernacular photographic culture. In Photography After Capitalism, Benedict Burbridge makes the case for a radically expanded conception of photography, encompassing the types of labor too often obscured by black-boxed technologies, slick platform interfaces, and the compulsion to display lives to others. His lively and polemical analysis of today's vernacular photographic cultures shines new light on the hidden work of smartphone assembly teams, digital content moderators, Street View car drivers, Google "Scan-Ops", low-paid gallery interns, homeless participant photographers, and the photo-sharing masses -- Source other than Library of Congress.</abstract>
+  <note type="statement of responsibility">Ben Burbridge.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Economic aspects</topic>
+  </subject>
+  <classification authority="lcc">TR147 .B87 2020</classification>
+  <classification authority="ddc" edition="23">770.1</classification>
+  <identifier type="isbn">191268599X</identifier>
+  <identifier type="isbn">9781912685998</identifier>
+  <identifier type="lccn">2020418151</identifier>
+  <identifier type="oclc">1142019778</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">201123</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104435.1</recordChangeDate>
+    <recordIdentifier>21885419</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Talking prices</title>
+    <subTitle>symbolic meanings of prices on the market for contemporary art</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Velthuis, Olav,</namePart>
+    <namePart type="date">1972-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Princeton</placeTerm>
+    </place>
+    <agent>
+      <namePart>Princeton University Press</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xii, 264 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Olav Velthuis.</note>
+  <note>Revision of the author's thesis (Ph. D.--Erasmus University, Rotterdam).</note>
+  <note type="bibliography">Includes bibliographical references (p. [237]-253) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+    <geographicCode authority="marcgac">e-ne---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+    <topic>Prices</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+    <topic>Prices</topic>
+    <geographic>Netherlands</geographic>
+    <geographic>Amsterdam</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pricing</topic>
+    <topic>Social aspects</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pricing</topic>
+    <topic>Social aspects</topic>
+    <geographic>Netherlands</geographic>
+    <geographic>Amsterdam</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art dealers</topic>
+    <topic>Psychology</topic>
+  </subject>
+  <classification authority="lcc">N6490 .V375 2005</classification>
+  <classification authority="ddc" edition="22">381/.457</classification>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0654/2004051062-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0654/2004051062-t.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0734/2004051062-b.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Princeton studies in cultural sociology</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0691121664</identifier>
+  <identifier type="isbn">9780691121666</identifier>
+  <identifier type="lccn">2004051062</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0654/2004051062-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0734/2004051062-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">040701</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606211021.8</recordChangeDate>
+    <recordIdentifier>13642457</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

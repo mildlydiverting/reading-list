@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How to write about contemporary art</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Williams, Gilda,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <copyrightDate encoding="marc">2014</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thames &amp; Hudson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thames &amp; Hudson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>264 pages : illustrations ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">How to Write About Contemporary Art is the definitive guide to writing engagingly about the art of our time. Invaluable for students, arts professionals and other aspiring writers, the book first navigates readers through the key elements of style and content, from the aims and structure of a piece to its tone and language. Brimming with practical tips that range across the complete spectrum of art-writing, the second part of the book is organized around its specific forms, including academic essays; press releases and news articles; texts for auction and exhibition catalogues, gallery guides and wall labels; op-ed journalism and exhibition reviews; and writing for websites and blogs. In counselling the reader against common pitfalls such as jargon and poor structure, Gilda Williams points instead to the power of close looking and research, showing how to deploy language effectively; how to develop new ideas; and how to construct compelling texts. More than 30 illustrations throughout support closely analysed case studies of the best writing, in Source Texts by 64 authors, including Claire Bishop, Thomas Crow, T.J. Demos, Okwui Enwezor, Dave Hickey, John Kelsey, Chris Kraus, Rosalind Krauss, Stuart Morgan, Hito Steyerl, and Adam Szymczyk. Supplemented by a general bibliography, advice on the use and misuse of grammar, and tips on how to construct your own contemporary art library, How to Write About Contemporary Art is the essential handbook for all those interested in communicating about the art of today.-- Source other than Library of Congress.</abstract>
+  <tableOfContents type="Contents">Introduction. There is no single 'best' way to write about art ; 'International Art English' ; Anyone can learn to write competently about art -- The Job: Why Write About Contemporary Art?. Explaining v. evaluating ; Art-words and artworks ; Artist/dealer/curator/critic/blogger/'Kunstworker'/journalist/historian ; Out of the blue: where art-criticism came from ; Art-writing sans frontières -- The Practice: How to Write About Contemporary Art. 'Fear is the root of bad writing' ; How to substantiate your ideas ; The audience: grounding specialists and non-specialists ; Practical 'how-to's -- The Ropes: How to Write Contemporary Art Formats. How to write an academic essay ; 'Explaining' texts ; 'Evaluating' texts ; How to write an artist's statement ; Writing formats compared: one artist, many writers -- Conclusion: How to read about contemporary art ; Notes.</tableOfContents>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">Gilda Williams.</note>
+  <note>"34 illustrations and 64 source texts."</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Art criticism</topic>
+    <topic>Authorship</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00815493">
+    <topic>Art criticism</topic>
+    <topic>Authorship</topic>
+  </subject>
+  <classification authority="lcc">N7476 .W55 2014</classification>
+  <classification authority="ddc" edition="23">808.066</classification>
+  <classification authority="bcl">20.30</classification>
+  <classification authority="bcl">05.16</classification>
+  <identifier type="isbn">9780500291573</identifier>
+  <identifier type="isbn">0500291578</identifier>
+  <identifier type="lccn">2014932798</identifier>
+  <identifier type="oclc">890828965</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">AU@</recordContentSource>
+    <recordCreationDate encoding="marc">140206</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607055924.2</recordChangeDate>
+    <recordIdentifier>18033472</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

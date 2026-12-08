@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Vitamin 3-D</title>
+    <subTitle>new perspectives in sculpture and installation</subTitle>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026057">Catalogs.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026111">Illustrated works.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York, NY</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ita</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>352 p. : ill. (chiefly col.) ; 29 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Survey of current global developments in comtemporary sculpture and installation with 332 outstanding artists.</abstract>
+  <tableOfContents type="Contents">Preface -- Introduction. Motley efforts : sculpture's ever-expanding field / Anne Ellegood -- Adel Abdessemed -- Ai Weiwei -- Allora + Calzadilla -- David Altmejd -- Micol Assael -- Nairy Baghramian -- Claire Barclay -- Frank Benson -- Michael Beutler -- Huma Bhabha -- Alexandra Bircken -- Karla Black -- Carol Bove -- Martin Boyce -- Matti Braun -- Berlinde De Buyckere -- Christoph Buchel -- Michal Budny -- Tom Burr -- Jedediah Caesar -- Valentin Carron -- Marcelo Cidade -- Steven Claydon -- Peter Coffin -- William Cordova -- Abraham Cruzvillegas -- Alexandre da Cunha -- Jan De Cock -- Thea Djordjadze -- Trisha Donnelly -- Tara Donovan -- Jim Drain -- Latifa Echakhch -- Iran do Espirito Santo -- Chris Evans -- Geoffrey Farmer -- Mounir Fatmi -- Lara Favaretto -- Vincent Fecteau -- Urs Fischer -- Daphne Fitzpatrick -- Ryan Gander -- Gelitin -- Loris Greaud --Rachel Harrison -- Jay Heikes -- Jeppe Hein -- Roger Hiorns -- Evan Holloway -- Christian Holstad -- Thomas Houseago -- Matthew Day Jackson -- Koo Jeong-A -- Daniel Joglar -- Matt Johnson -- Brian Jungen -- Kitty Kraus -- Gabriel Kuri -- Robert Kusmirowski -- Lisa Lapinski -- Camilla Low -- Renata Lucas -- Nathan Mabry -- Goshka Macuga -- Mark Manders -- Marepe -- Kris Martin -- Josephine Meckseper -- Michaela Meise -- Matthew Monahan -- Mike Nelson -- Ernesto Neto -- Rivane Neuenschwander -- Ruben Ochoa -- Damian Ortega -- Mitzi Pederson -- Mai-Thu Perret -- Falke Pisano -- Wilfredo Prieto -- Tobias Putrih -- Michael Queenland -- Michael Rakowitz -- Lisi Raskin -- David Renggli --Mandla Reuter -- Lili Reynaud-Dewar -- Eva Rothschild -- Heather Rowe -- Sterling Ruby -- Tomas Saraceno -- Bojan Sarcevic -- Arcangelo Sassolino -- Felix Schramm -- Nora Schultz -- Anna Sew Hoy -- Mindy Shapero -- Ranjani Shettar -- Sudarshan Shetty -- Gedi Sibony -- Lucy Skaer -- Monika Sosnowska -- Simon Starling -- Katja Strunz -- Ricky Swallow -- Mika Tajima -- Luca Trevisani -- Tatiana Trouve -- Oscar Tuazon -- Francis Upritchard -- Rebecca Warren -- Phoebe Washburn -- Gary Webb -- Klaus Weber -- Eric Wesley -- Haegue Yang -- Tarek Zaki -- Thomas Zipp -- Bibliographies -- Index.</tableOfContents>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note type="language">Text in English, some chapters translated from French, German or Italian.</note>
+  <subject authority="swd">
+    <temporal>Geschichte 2000-2008</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sculpture, Modern</topic>
+    <temporal>21st century</temporal>
+    <genre>Catalogs</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Installations (Art)</topic>
+    <temporal>21st century</temporal>
+    <genre>Catalogs</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sculpture, Modern</topic>
+    <temporal>21st century</temporal>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Installations (Art)</topic>
+    <temporal>21st century</temporal>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject authority="gtt">
+    <topic>Plastieken</topic>
+  </subject>
+  <subject authority="gtt">
+    <topic>Installaties (beeldende kunst)</topic>
+  </subject>
+  <subject authority="swd">
+    <topic>Plastik</topic>
+  </subject>
+  <subject authority="swd">
+    <topic>Installation (Kunst)</topic>
+  </subject>
+  <classification authority="lcc">NB198.6 .V58 2009</classification>
+  <classification authority="ddc" edition="22">730</classification>
+  <classification authority="bcl">21.52</classification>
+  <classification authority="bcl">21.99</classification>
+  <identifier type="isbn">9780714849744</identifier>
+  <identifier type="isbn">071484974X</identifier>
+  <identifier type="lccn">2010280837</identifier>
+  <identifier type="oclc">308158685</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">YDXCP</recordContentSource>
+    <recordCreationDate encoding="marc">100803</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040000.7</recordChangeDate>
+    <recordIdentifier>16373239</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

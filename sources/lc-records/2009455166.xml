@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>thinking hand</title>
+    <subTitle>existential and embodied wisdom in arthitecture</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Pallasmaa, Juhani.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Chichester, U.K</placeTerm>
+    </place>
+    <agent>
+      <namePart>Wiley</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>159 p. : ill. (some col.) ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Surveys the multiple essences of the hand, its biological evolution and its role in the shaping of culture, highlighting how the hand-tool union and eye-hand-mind fusion are essential for dexterity and how ultimately the body and the senses play a crucial role in memory and creative work.</abstract>
+  <note type="statement of responsibility">Juhani Pallasmaa.</note>
+  <note type="bibliography">Includes bibliographical references (p. 150) and index.</note>
+  <subject authority="lcsh">
+    <topic>Architecture</topic>
+    <topic>Aesthetics</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Architecture</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <classification authority="lcc">NA2500 .P355 2009</classification>
+  <classification authority="ddc" edition="22">720.1</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>AD primers</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0470779284</identifier>
+  <identifier type="isbn">9780470779286</identifier>
+  <identifier type="isbn">0470779292</identifier>
+  <identifier type="isbn">9780470779293</identifier>
+  <identifier type="lccn">2009455166</identifier>
+  <identifier type="oclc">276334307</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UKM</recordContentSource>
+    <recordCreationDate encoding="marc">090624</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031823.8</recordChangeDate>
+    <recordIdentifier>15788850</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

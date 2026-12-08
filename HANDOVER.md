@@ -1,0 +1,140 @@
+# Handover
+
+For whoever picks this up next (person or model). Read `README.md` for the routine and `SCHEMA.md` for the fields; this file covers state, decisions and pitfalls. `LOG.md` has the history.
+
+## Current state (2026-12-08)
+
+| | Count |
+| --- | --- |
+| Lists | 102 (101 Reddit, 1 Instagram) from 2 venues |
+| Mentions | 1,353 |
+| Works | 1,024 (Collings "High Art Lite / Blimey!" split into `stallabrass-high-art-lite` and `collings-blimey`; the 948 plus 75 from the Candace Hicks Instagram post on 7 Dec); 46 books still to enrich |
+| Enriched | 509 books: batches 1 to 11. Batches 10 and 11 (7 Dec) took the score-1 books in title order from 'The Family of Man' to 'Writings' (Agnes Martin), skipping 'needs you' items |
+| To enrich | 515 (46 books, all score 1: 5 ready to do, the rest waiting on a human, see below) |
+| Covers | 102 in `sources/covers/`; 3 refused in `sources/covers-rejected/`; batches 2 to 11 (402 books) need `get-covers.sh` |
+| LC records | 80 whole; batches 2 to 11 LCCNs waiting for `get-covers.sh` |
+
+Page last republished 2026-12-05 (version 1796473841-384c, text for 222 books; batches 5 to 11 are not on it yet; covers only for the first 105) with the new design: category tabs, series, mentions in an accordion, link buttons, a subjects box and Lucide icons where there is no image.
+
+## 2026-12-08 (night): no personal paths in scripts
+
+- Kim's paths moved out of the scripts into `config.toml` (gitignored; `config.example.toml` is the template). `clip_folder` is the Obsidian inbox `pull-inbox.py` reads; `obsidian_root` is the path used in TODO.md links (defaults to the folder itself). Kim's own `config.toml` is set up on her Mac.
+- README now says: clip straight into `lists/_inbox/` from Web Clipper, or set `clip_folder` and use `pull-inbox.py`.
+
+## 2026-12-08 (later still): own repo and GitHub Pages
+
+- Folder moved again, to `~/Development/dt-readinglist`, to be its own public repo (the dt-knowledge-base repo is private). `OBSIDIAN_ROOT` updated.
+- `.github/workflows/pages.yml` builds and publishes `outputs/page/` to https://mildlydiverting.github.io/dt-readinglist/ on every push to `main`.
+- Kim to do: `git init -b main`, create the public `dt-readinglist` repo on GitHub, push, and set Settings → Pages → Source to "GitHub Actions".
+- Plan for mildlydiverting.github.io: the `mildlydiverting.github.io` repo holds only a small home page linking to each project; each project repo publishes itself at its own path.
+
+## 2026-12-08 (later): folder moved
+
+- Kim moved this folder from `_assets/r-contemporaryart reading list` to `dt-knowledge-base/readinglist`. `OBSIDIAN_ROOT` in `scripts/rl.py` updated; no other script had the path hard-coded. Venue Instagram (Candace Hicks) is now scored.
+
+## 2026-12-08 (evening): threads became lists; topics drafted
+
+- **Threads are now lists**, grouped by **venue**. `threads.csv` → `lists.csv` (old file in `_to_delete/`), `thread_id` → `list_id`, folder `threads/` → `lists/`. New `data/venues.csv`: `r-contemporaryart` (Reddit, scored) and `instagram-candace-hicks` (not scored). See SCHEMA.md, "How sources fit together".
+- **Score counts scored lists only.** Kim's rule: Reddit, plus any source she says to add. The Candace Hicks post was briefly unscored, then scored at Kim's request the same evening, so scores are back to before. `mentions` and `agreements` still count everything.
+- New build fields in every work: `lists` (replaces `threads`), `platforms`, `venues`, `topics_suggested`.
+- **Topics drafted:** 50 in `data/topics.csv`, in four facets (subject, lens, form, use), all `status: draft`, with AAT, LCSH and Wikidata ids from Wikidata. 82 of 102 lists have topics in `lists.csv`; 775 works now have `topics_suggested`. No work's `topics` has been filled: Kim confirms.
+- `works.base` has new views: By source, Reddit only, Not from Reddit, Topics to confirm.
+- The page has a Source filter and reads `data.json` as `{venues, works}`. Not republished.
+- Next: Kim to review the topic list; then process the Ruskin BFA 1994 and 2024 lists, a gallery list and an RA list as curated lists (`mode: curated`, `section` per mention, 2024 `edition_of` 1994).
+
+## 2026-12-08 state of play
+
+- **All 556 books are now enriched.** Still to enrich: artists 199, writers 97, websites 56, films 38, articles 32, organisations 25, podcasts 8, series 4. The three covers still to replace are Baudrillard, Bourriaud *Postproduction* and *The Radicant*.
+- All 59 "needs you" items Kim settled are tidied and in. TODO.md is down to 34 catalogue/cover checks, 0 needing Kim.
+- **Bookshop links:** every link in `works/` was tested with `fetch('/a/18816/<isbn>')` from a uk.bookshop.org tab (200 with `/p/books/` in the final URL = good; 404 = dead; 429 = back off). 118 works got a replacement ISBN found via Bookshop's own search, 145 with no working edition lost the `bookshop` field (ISBN and Amazon link kept). Where the ISBN changed, the citation was only updated for the ones checked against a catalogue (Kristeva, Bataille, Dali, Tolstoy, Agamben, Guibert, Heti, Paul, Wilk); the rest may cite a different edition from the linked ISBN, so check before relying on publisher/year.
+- Bookshop search is a good way to find an in-stock ISBN, but it matches on title and author only: check the edition.
+- Not republished.
+
+## 2026-12-08 (later): people
+
+- 276 of 299 artists and writers are enriched. 23 have a `#TODO` (no reliable source yet). The counts in the table above are out of date.
+- Still to enrich: websites 56, films 38, articles 32, organisations 25, podcasts 8, series 4.
+- Batch format and method: `scripts/enrich-people.py`.
+- T. J. Demos and Curtis Cuffie are still book-style records filed as people.
+
+Update, later on 8 Dec: 22 of the 23 leftover people are now enriched (batch 10, sources in each entry's Notes). Speculative realism and German media theory are now two `movement` entries. TODO.md has 17 items (14 minor ones for Kim to close or keep, 3 covers).
+
+## Where things live outside this folder
+
+- **Web page (Claude artifact):** "Reddit art reading list", slug `32d24b6b-c24f-4e34-871e-999003c42e1a`, https://claude.ai/artifact/7GzHowRyyy8YyhYTupM3nH. Published from `outputs/page/` (index.html, data.json, covers/). Republish with the artifact tool's `publish_files`, mode `patch`, after `build.py`. Remote images are blocked on artifact pages, so covers must be shipped as files.
+- **Claude Sheet (artifact):** "Reddit art reading list", slug `4653ed25-985e-45c2-a6f7-71bd12aa5575`. **Stale**: it predates the move to files. Either re-import `outputs/reading-list.xlsx` into it or leave it; don't edit it as a source.
+- **Original clips:** `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/art-reference/_inbox/reading list/`. Its `_covers/` subfolder is a now-redundant copy; Kim can delete it.
+- **Design system for the page:** the "mildlydiverting.com" Design System artifact (slug `b0e1502a-f17f-488b-89f4-e5804355694d`): Karla, white / #171a1e, Venetian red #bd463b for links and big numbers only, zero radius, flush left, sparing 1px rules, no tiny text.
+
+## Decisions Kim has made
+
+- **Files are the master.** Work prose lives in Markdown (easy to edit); tables are generated. Don't hand-edit `data/works.csv` or `outputs/`.
+- **Mentions stay in CSV**, written only by the extraction step, so re-processing can't overwrite Kim's edits to work files. The build copies them into each work file between `<!-- build:mentions -->` markers.
+- **Score = mentions + agreements, from scored lists only.** Reddit is scored; any other source only when Kim says "add this to the score". "What everyone thinks" matters more than institutional lists. See README.
+- **Reddit is a group of venues.** Each subreddit (r/ContemporaryArt, r/ArtHistory, r/learnart…) is its own venue, so they can be told apart.
+- **Other lists are welcome** (Instagram, Ruskin BFA reading lists, gallery and RA lists), as venues with `scored: no`. Keep their context in a transcript in `lists/` and the original in `lists/_originals/`. `pull-inbox.py` only picks up Reddit clips; copy others into `lists/_inbox/` by hand.
+- **Topics are faceted** (subject, lens, form, use) and Kim confirms them; list topics only ever become suggestions.
+- **Separate from the dt-knowledge-base vault** for now. Ids follow the vault's `surname-year-title` pattern so works can be linked later. Don't add these to the vault.
+- **Categories:** Read (books, articles, series), Watch & listen (film, podcast), People (artists, writers), Resources (websites, organisations).
+- **Series:** a `series` work lists its books; each book names it in `series`. Current series: Whitechapel Documents of Contemporary Art, Phaidon Vitamin, Taschen Art Now, Afterall One Work. *The Artist's Joke* is not mentioned in any thread yet.
+- **Images:** book covers by ISBN; other types get a show logo or video still (`image_url`, or a YouTube thumbnail) and a Lucide icon until then.
+- **Page details Kim asked for:** mentions behind an accordion ("Mentioned by u/… – see all mentions"); shop links as buttons; subjects in a boxout; cover above the score; asterisk after affiliate links with a note in the intro; citation in the block under the title; "creator · year · type" bold in the main text colour; no "Why it matters" label; LC headings shown whole.
+- **Affiliate codes:** Bookshop.org 18816 (not 2773, which is Backlisted's); Amazon UK `mildlydiverti-21`. Link formats are in SCHEMA.md.
+
+## Conventions to keep
+
+- Check every ISBN, date and publisher against a catalogue (Open Library, LC, Google Books via the Books and citations MCP). Never from memory.
+- Prefer UK print editions; `year` is first publication; the citation names the edition cited. Most of the first 42 are US editions, so a UK-edition pass is still to do.
+- Descriptions and "why it matters" in our own words, two or three sentences, never copied from publisher blurbs.
+- British English; short sentences; plain words.
+- Mark anything unresolved with `#TODO - <task>` in the work file.
+
+## Enrichment routine
+
+Look each book up with the Books and citations MCP (LC record first: it gives ISBN, LCCN, publisher and place). Write checked records to `data/enrichment/<date>-books-batch-N.json`, then run `python3 scripts/enrich-batch.py <file>` and `python3 scripts/build.py`. Never write an ISBN, publisher or date from memory; if it can't be confirmed, add a `#TODO` note.
+
+## Pitfalls
+
+- **`TODO.md` is generated** by `build.py` (via `scripts/todo.py`) from the Notes sections only. Close an item by deleting its `#TODO` line in the work file. Its obsidian:// links use `OBSIDIAN_ROOT` in `rl.py` (the Mac path) and only open if this folder sits inside an Obsidian vault. A copy of the list (7 Dec) is in Workflowy under Dev > dt-knowledge-base; it does not update itself.
+
+- **`enrich-batch.py` ignores `series`.** Set it by hand afterwards (done for *Jeff Wall: Picture for Women* → `afterall-one-work`).
+- **Ebook ISBNs:** Google Books and some LC records give ebook ISBNs (Routledge 97813…, Bloomsbury pub-date records). Flag with `#TODO` rather than link them.
+
+- **Network:** the Linux shell on Kim's Mac (device_bash) and the cloud container both had no internet. Anything that downloads (covers, LC records) has to be run by Kim in her own Terminal via `scripts/get-covers.sh`.
+- **lccn.loc.gov** often answers with an HTML "No Connections Available" page instead of XML. The script detects this and retries only those on the next run.
+- **The Books MCP flattens LC headings** into separate terms ("Art, Modern; Philosophy"). Whole headings come only from the MODS records via `update-lc-subjects.py`.
+- **Google Books** sometimes returns ebook ISBNs; check for a print record (LC records with a page count are print).
+- **Deleting files** in connected folders needs Kim's permission in this setup; prefer not to create temporary files there. Files to delete go in `_to_delete/` (currently 7 stale work-file copies from a rename on 2026-12-07); Kim can empty it.
+- **Obsidian inbox:** processed clips are moved to `_inbox/reading list/_done/` rather than deleted.
+- **Check covers by eye before publishing.** Open Library sometimes returns a blank or a scanned text page. Move a bad one to `sources/covers-rejected/` (and `outputs/covers-rejected/`) so `get-covers.sh` skips it, and add a `#TODO` to the work.
+- `build.py` rewrites only the four build fields in frontmatter and the generated block; `update-lc-subjects.py` rewrites a work's whole frontmatter (key order follows `FIELDS` in `scripts/rl.py`).
+
+## Next steps, in Kim's order of interest
+
+**Waiting on Kim:** run `bash scripts/get-covers.sh`, then `python3 scripts/update-lc-subjects.py`, then `python3 scripts/build.py`, then ask Claude to republish (send `covers/` and `images/` as well as `index.html` and `data.json`).
+
+0. ~~Process the 60 new thread clips~~ Done 2026-12-05. Unresolved items are marked `#TODO` in their work files (`grep -l '#TODO' works/*.md`).
+1. ~~Re-run the LC download~~ Done 2026-12-04: all 39 LC records whole, page republished.
+2. **Enrich the remaining books** (score 1). Batches 1 to 11 done (10 and 11 on 2026-12-07; 85 books). Next: five books are ready, in title order: 'Wyeth at Kuerners', 'You Are an Artist' (Green), 'You Are Here' (Kholeif), 'You See I Am Here After All' (Leonard), 'Your Brain on Art' (Magsamen). After that only skipped books remain. Skipped (need a human to identify the book or pick an edition; each has a #TODO): the earlier list (Bill Traylor monograph, Catholic Tastes, Cinema 2, Dansaekhwa, Hockney autobiography, Wojnarowicz diaries, For Dummies, Doré, Eco-Visionaries, Egon Schiele, Fifteen Pictures, Give My Regards to Eighth Street, High Art Lite / Blimey!, Hokusai Manga, Ithell Colquhoun, Marjorie Cameron, Max Beckmann letters, Paul Klee letters, Nina Chanel Abney, Taschen 'Sculpture', Diamond Sutra, Symposium, Supervision, Talking Art 2, Sega Mega Drive/Genesis, The Art Book for Children, Tender Buttons, Ethics of Ambiguity, The Big Idea, The Evolution of Mimi, The Experimenters) plus, from batch 11: The Vimalakirti Nirdesa Sutra (pick a translation), Tracey Emin's writings (which book?), Thin Places (Karpowicz: no record), Who's Afraid of Contemporary Art? (no author).
+   - Batch 10 and 11 notes: titles corrected for 'The Organic Line' (now 'Toward a Topology of Modernism'), 'The Yes of the No' (was 'The Yes and the No'), 'Time Within Time', 'Wendy' (Walter Scott), 'Writings / Schriften' (Martin); creators corrected for Eno ('Bette Adriaanse'). Records with no usable ISBN get an Open Library works link only and a #TODO: Wilde, Christle, Groom, McLuhan (Medium is the Massage), Trend, Eno, Fox, Martin. Open Library-only or Google-only records flagged: Small, Gnyp, Hodge, Steyerl, Cocker, Flusser, Aranda et al., Vitamin V. Hudek has no LC record. 'The Short Story of Contemporary Art', 'Wendy' and others are US/Canadian or Google-sourced editions, which is fine under the new policy.
+   - Batch 7 and 8 notes: most are US editions with a `#TODO` asking for a UK print edition. Several have only an Open Library record (Poor Artists, Campany, Cotton, Dvořák and Parikka, Hershberger, Hickey's Pirates and Farmers, O'Connor, Weber, Martínez Celaya, Sybil Andrews), each flagged. For translations (Kristeva, Bachelard) `year` is the first English edition.
+3. **Enrich other types** via Wikidata (connector available): artists and writers (dates, nationality, description, Wikipedia/site, Getty ULAN id); films (year, director, where to watch); articles via Crossref (DOI); websites and organisations (URL, one line).
+4. **Topics.** Draft of 50 in `data/topics.csv` (2026-12-08), waiting for Kim to review. Then confirm topics per work from `topics_suggested`.
+5. **UK editions** for the first 42 where one exists.
+6. Once the inbox routine has run once or twice, turn it into a saved skill ("process the reading list inbox").
+
+## Processing a new Reddit thread (for the model doing it)
+
+1. Read the clip in `lists/_inbox/`. Its Reddit id is in the `source:` link (`/comments/<id>/`). If the id is in `data/lists.csv`, stop: already done.
+2. If the subreddit has no row in `data/venues.csv`, add one (`r-<subreddit>`, platform `reddit`, scored `yes`). Add a row to `lists.csv` (venue, title, question from `description:`, posted, url, file name, mode `crowd`, topics from `data/topics.csv` if the question names a subject).
+3. Read every comment. For each work named: find it in `works/` by id, title or `aliases`; append a row to `mentions.csv` (`mention_id` = `<list_id>-<nnn>`), putting agreeing usernames in `also`. Count works the OP names in the question, with `recommended_by` = `OP (in question)` and `in_question` = `yes`.
+4. New works: create `works/<id>.md` with `status: to enrich`, the same section layout as existing files, and any variant names in `aliases`.
+5. Move the clip from `_inbox/` to `lists/`.
+6. Run `python3 scripts/build.py`, fix anything it lists, and tell Kim what was added and what you couldn't match.
+
+## Edition and link policy (from 7 Dec, applies to batch 10 onwards)
+
+- US editions are fine to cite. Don't add a "UK print edition not found" #TODO.
+- A working link matters more than the edition. Where Open Library has a works page (`/works/OL…W`), link that in preference to an edition page or a Bookshop.org ISBN URL.
+- Only link a Bookshop.org URL if the ISBN is confirmed in a catalogue; many existing ones 404.
+- Later task: check every Bookshop.org link in `works/` (many 404). Needs a script run on the Mac, as the workspace shell has no network.

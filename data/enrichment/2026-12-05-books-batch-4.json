@@ -1,0 +1,369 @@
+[
+{
+"id": "adam-dark-side-of-the-boom",
+"title": "Dark Side of the Boom: The Excesses of the Art Market in the 21st Century",
+"creator": "Georgina Adam",
+"year": 2017,
+"isbn": "9781848222229",
+"citation": "Adam, G. (2017) *Dark Side of the Boom: The Excesses of the Art Market in the 21st Century*. London: Lund Humphries.",
+"desc": "An art market journalist looks at the shadier side of the contemporary art boom: speculation, forgery, money laundering and the flipping of young artists' work.",
+"why": "A clear-eyed insider guide to how the market goes wrong."
+},
+{
+"id": "de-visser-de-tweede-helft",
+"title": "De tweede helft: beeldende kunst na 1945",
+"creator": "Ad de Visser",
+"year": 1998,
+"isbn": "9789063037833",
+"lccn": "98187932",
+"citation": "de Visser, A. (1998) *De tweede helft: beeldende kunst na 1945*. Nijmegen: SUN.",
+"desc": "A Dutch-language history of visual art since 1945, from post-war abstraction to the 1990s.",
+"why": "A thorough survey that a Dutch reader rates highly; there is no English translation."
+},
+{
+"id": "hatton-design",
+"creator": "Richard G. Hatton",
+"year": 1902,
+"lccn": "03012918",
+"citation": "Hatton, R.G. (1902) *Design: An Exposition of the Principles and Practice of the Making of Patterns*. London: Chapman and Hall.",
+"note": "#TODO - no in-print edition found; modern reprints are print-on-demand",
+"desc": "An Edwardian teaching book on pattern design: repetition, symmetry, borders and how plant and animal forms become ornament.",
+"why": "A practical classic of design teaching from the Arts and Crafts era."
+},
+{
+"id": "palahniuk-diary",
+"title": "Diary: A Novel",
+"creator": "Chuck Palahniuk",
+"year": 2003,
+"isbn": "9780385509473",
+"lccn": "2003043900",
+"aliases": [
+"Diary"
+],
+"citation": "Palahniuk, C. (2003) *Diary: A Novel*. New York: Doubleday.",
+"desc": "A dark novel told through the diary of Misty, a failed painter living on an island resort, whose husband lies in a coma after a suicide attempt.",
+"why": "A satire about art, inspiration and exploitation, from the author of Fight Club."
+},
+{
+"id": "calvino-difficult-loves",
+"creator": "Italo Calvino",
+"year": 1970,
+"isbn": "9780544959125",
+"lccn": "2017012827",
+"citation": "Calvino, I. (2017) *Difficult Loves*. Translated by W. Weaver, A. Colquhoun, P. Wright and A. Goldstein. Boston: Mariner Books.",
+"desc": "Short stories in which everyday moments, such as a soldier on a train or a woman losing her swimsuit, become small revelations about desire and illusion.",
+"why": "Recommended as non-art inspiration: precise, playful stories about looking."
+},
+{
+"id": "paul-digital-art",
+"creator": "Christiane Paul",
+"year": 2003,
+"isbn": "9780500204801",
+"lccn": "2022931528",
+"citation": "Paul, C. (2023) *Digital Art*. 4th edn. London: Thames & Hudson.",
+"desc": "A World of Art survey of digital art from early computer art to internet art, VR, AI and NFTs.",
+"why": "The standard short introduction to digital art, by a curator at the Whitney."
+},
+{
+"id": "troika-digital-by-design",
+"title": "Digital by Design: Crafting Technology for Products and Environments",
+"creator": "Conny Freyer, Sebastien Noel and Eva Rucki (Troika)",
+"year": 2008,
+"isbn": "9780500514382",
+"lccn": "2009277806",
+"citation": "Freyer, C., Noel, S. and Rucki, E. (2008) *Digital by Design: Crafting Technology for Products and Environments*. London: Thames & Hudson.",
+"desc": "The design studio Troika surveys designers and artists who use electronics and code to make objects, spaces and interactions.",
+"why": "A good visual source on the crossover between art, design and technology."
+},
+{
+"id": "stanchfield-drawn-to-life",
+"title": "Drawn to Life: 20 Golden Years of Disney Master Classes, Volume 1",
+"creator": "Walt Stanchfield (ed. Don Hahn)",
+"year": 2009,
+"isbn": "9780240810966",
+"lccn": "2009284551",
+"citation": "Stanchfield, W. (2009) *Drawn to Life: 20 Golden Years of Disney Master Classes*. Volume 1. Edited by D. Hahn. Amsterdam: Focal Press.",
+"desc": "Handouts from Stanchfield's gesture-drawing classes for Disney animators, on capturing action, weight and feeling in a few lines.",
+"why": "Much loved by figure-drawing teachers and students for its focus on gesture over anatomy."
+},
+{
+"id": "tomkins-duchamp",
+"creator": "Calvin Tomkins",
+"year": 1996,
+"isbn": "9780870708923",
+"lccn": "96003080",
+"citation": "Tomkins, C. (2014) *Duchamp: A Biography*. New York: Museum of Modern Art.",
+"note": "#TODO - confirm publisher of the 2014 edition (ISBN prefix is MoMA's)",
+"desc": "The standard life of Marcel Duchamp by the New Yorker writer, from his family in Normandy to the readymades, chess and his secret last work.",
+"why": "A readable, authoritative biography of the artist who changed what art could be."
+},
+{
+"id": "hesse-diaries",
+"creator": "Eva Hesse",
+"year": 2016,
+"isbn": "9780300185508",
+"lccn": "2015952587",
+"citation": "Hesse, E. (2016) *Eva Hesse: Diaries*. New Haven: Hauser & Wirth Publishers and Yale University Press.",
+"desc": "Hesse's diaries and journals from 1955, covering Yale, a year in Germany and her circle in New York, including Sol LeWitt and Lucy Lippard.",
+"why": "A frank record of an artist's doubts and ambitions; readers find it moving and charming."
+},
+{
+"id": "chan-emerging-ecologies",
+"title": "Emerging Ecologies: Architecture and the Rise of Environmentalism",
+"creator": "Carson Chan and Matthew Wagstaffe",
+"year": 2023,
+"isbn": "9781633451544",
+"lccn": "2023935895",
+"citation": "Chan, C. and Wagstaffe, M. (2023) *Emerging Ecologies: Architecture and the Rise of Environmentalism*. New York: Museum of Modern Art.",
+"desc": "The book of a MoMA exhibition on how architects helped shape ideas of nature and the environment in the 20th century, with over 45 projects.",
+"why": "A useful history for art and design about ecology."
+},
+{
+"id": "foster-exit-interview",
+"creator": "Benjamin H. D. Buchloh and Hal Foster",
+"year": 2024,
+"isbn": "9781949484069",
+"lccn": "2023939942",
+"citation": "Buchloh, B.H.D. and Foster, H. (2024) *Exit Interview*. New York: No Place Press.",
+"desc": "Three conversations in which Hal Foster interviews Benjamin Buchloh about his life and work, from Berlin in the 1960s to Harvard.",
+"why": "An inside view of two of the most influential critics of the October circle."
+},
+{
+"id": "clark-farewell-to-an-idea",
+"title": "Farewell to an Idea: Episodes from a History of Modernism",
+"creator": "T. J. Clark",
+"year": 1999,
+"isbn": "9780300075328",
+"lccn": "98049433",
+"citation": "Clark, T.J. (1999) *Farewell to an Idea: Episodes from a History of Modernism*. New Haven: Yale University Press.",
+"desc": "Clark studies moments in modernism, from David's Death of Marat to Pollock, to ask what modernism was and why it ended.",
+"why": "A major, demanding book of art history that reads modernism alongside politics."
+},
+{
+"id": "sillman-faux-pas",
+"title": "Faux Pas: Selected Writings and Drawings",
+"creator": "Amy Sillman",
+"year": 2020,
+"isbn": "9782955948651",
+"citation": "Sillman, A. (2020) *Faux Pas: Selected Writings and Drawings*. Edited by C. Houette, F. Lancien-Guilberteau and B. Thorel. Paris: After 8 Books.",
+"desc": "Essays and talks by the painter on abstraction, awkwardness, colour and shape, with drawings made for the book.",
+"why": "Sharp, funny writing about painting by an artist; widely loved by painters."
+},
+{
+"id": "rainer-feelings-are-facts",
+"creator": "Yvonne Rainer",
+"year": 2006,
+"isbn": "9780262525107",
+"lccn": "2005053429",
+"citation": "Rainer, Y. (2013) *Feelings Are Facts: A Life*. Cambridge, MA: MIT Press.",
+"desc": "The memoir of the dancer, choreographer and film-maker, from San Francisco to the Judson Dance Theater in 1960s New York and her turn to film.",
+"why": "A key first-hand account of 1960s dance, performance and the New York avant-garde."
+},
+{
+"id": "hickey-feint-of-heart",
+"title": "Feint of Heart: Art Writings, 1982–2002",
+"creator": "Dave Hickey",
+"year": 2024,
+"isbn": "9781644231272",
+"lccn": "2024004920",
+"citation": "Hickey, D. (2024) *Feint of Heart: Art Writings, 1982–2002*. New York: David Zwirner Books.",
+"desc": "Twenty of Hickey's catalogue essays, mostly long out of print, on artists from Bridget Riley and Ed Ruscha to Norman Rockwell, edited by Jarrett Earnest.",
+"why": "A companion to Air Guitar and The Invisible Dragon."
+},
+{
+"id": "hatton-figure-drawing-and-composition",
+"creator": "Richard G. Hatton",
+"year": 1895,
+"lccn": "01025128",
+"citation": "Hatton, R.G. (1900) *Figure Drawing and Composition*. London: Chapman and Hall.",
+"note": "#TODO - no in-print edition found; modern reprints are print-on-demand",
+"desc": "A Victorian teaching book on drawing the human figure and arranging figures in compositions.",
+"why": "An old-fashioned but useful drawing manual, valued by people who teach figure drawing."
+},
+{
+"id": "carse-finite-and-infinite-games",
+"creator": "James P. Carse",
+"year": 1986,
+"isbn": "9780029059807",
+"lccn": "86014304",
+"citation": "Carse, J.P. (1986) *Finite and Infinite Games*. New York: Free Press.",
+"desc": "A short book of numbered reflections contrasting finite games, played to win, with infinite games, played to keep the play going.",
+"why": "Recommended alongside social practice reading as a way to think about open-ended work."
+},
+{
+"id": "lethaby-form-in-civilization",
+"title": "Form in Civilization: Collected Papers on Art & Labour",
+"creator": "W. R. Lethaby",
+"year": 1922,
+"lccn": "22015500",
+"citation": "Lethaby, W.R. (1922) *Form in Civilization: Collected Papers on Art & Labour*. London: Oxford University Press.",
+"note": "#TODO - no in-print edition found",
+"desc": "Essays by the Arts and Crafts architect and teacher on design, work, cities and the link between good making and a good society.",
+"why": "A founding voice in British design education; still relevant to craft and labour."
+},
+{
+"id": "collier-form-space-and-vision",
+"title": "Form, Space, and Vision: An Introduction to Drawing and Design",
+"creator": "Graham Collier",
+"year": 1963,
+"isbn": "9780133294422",
+"lccn": "84011662",
+"citation": "Collier, G. (1985) *Form, Space, and Vision: An Introduction to Drawing and Design*. Englewood Cliffs, NJ: Prentice-Hall.",
+"desc": "A teaching book of exercises in drawing and design: line, shape, space, form and structure.",
+"why": "A classic foundation text, though rooted in modernist ideas of design."
+},
+{
+"id": "buchloh-formalism-and-historicity",
+"creator": "Benjamin H. D. Buchloh",
+"year": 2015,
+"isbn": "9780262028523",
+"lccn": "2014022595",
+"citation": "Buchloh, B.H.D. (2015) *Formalism and Historicity: Models and Methods in Twentieth-Century Art*. Cambridge, MA: MIT Press.",
+"note": "#TODO - check subtitle",
+"desc": "Collected essays by the October critic on European and American art after 1945, from Beuys and Broodthaers to Richter.",
+"why": "Rigorous, influential criticism. Demanding but rewarding."
+},
+{
+"id": "deleuze-francis-bacon",
+"creator": "Gilles Deleuze",
+"year": 1981,
+"isbn": "9780816643417",
+"lccn": "2003013280",
+"citation": "Deleuze, G. (2004) *Francis Bacon: The Logic of Sensation*. Translated by D.W. Smith. Minneapolis: University of Minnesota Press.",
+"desc": "Deleuze's study of Bacon's paintings, arguing that they paint forces and sensations rather than stories or likenesses.",
+"why": "Surprisingly readable for Deleuze, and much read by painters."
+},
+{
+"id": "laing-funny-weather",
+"creator": "Olivia Laing",
+"year": 2020,
+"isbn": "9781529027662",
+"citation": "Laing, O. (2020) *Funny Weather: Art in an Emergency*. London: Picador.",
+"desc": "Essays and reviews on art and artists, from Basquiat to O'Keeffe, and on loneliness, the body and politics.",
+"why": "Warm, accessible writing that argues art can change how we live."
+},
+{
+"id": "okeeffe-georgia-okeeffe",
+"creator": "Georgia O'Keeffe",
+"year": 1976,
+"isbn": "9780670337088",
+"lccn": "76023452",
+"citation": "O'Keeffe, G. (1976) *Georgia O'Keeffe*. New York: Viking Press.",
+"desc": "A large book of O'Keeffe's paintings with her own short texts about making them and about her life.",
+"why": "The artist's own view of her work, in her plain, vivid voice."
+},
+{
+"id": "buchloh-gerhard-richter",
+"creator": "Benjamin H. D. Buchloh",
+"year": 2022,
+"isbn": "9780262543538",
+"lccn": "2021031207",
+"citation": "Buchloh, B.H.D. (2022) *Gerhard Richter: Painting After the Subject of History*. Cambridge, MA: MIT Press.",
+"desc": "A large critical study of Richter's painting by a critic who has written about him since the 1970s.",
+"why": "The most thorough critical account of a key contemporary painter."
+},
+{
+"id": "gillen-german-art",
+"title": "German Art: From Beckmann to Richter: Images of a Divided Country",
+"creator": "Eckhart Gillen (ed.)",
+"year": 1997,
+"isbn": "9780300073249",
+"lccn": "97080501",
+"citation": "Gillen, E. (ed.) (1997) *German Art: From Beckmann to Richter: Images of a Divided Country*. Cologne: DuMont.",
+"desc": "The catalogue of a Berlin exhibition of German art from 1945 to the 1990s, from East and West.",
+"why": "A broad view of post-war German art and its history."
+},
+{
+"id": "guibert-ghost-image",
+"creator": "Hervé Guibert",
+"year": 1981,
+"isbn": "9781892295057",
+"citation": "Guibert, H. (1998) *Ghost Image*. Translated by R. Bononno. Los Angeles: Green Integer.",
+"note": "#TODO - confirm publisher and date of this edition",
+"desc": "Short essays on photography by the French writer and photographer, often about pictures that were never taken or have been lost.",
+"why": "A personal, poetic book on photography, often read alongside Barthes's Camera Lucida."
+},
+{
+"id": "adler-hanne-darboven",
+"creator": "Dan Adler",
+"year": 2009,
+"isbn": "9781846380501",
+"lccn": "2009464041",
+"citation": "Adler, D. (2009) *Hanne Darboven: Cultural History 1880–1983*. London: Afterall Books.",
+"desc": "A short book in Afterall's One Work series on Hanne Darboven's vast installation of photographs, documents and number tables.",
+"why": "A close reading of a key work of conceptual art about time and history."
+},
+{
+"id": "glimcher-happenings",
+"creator": "Mildred Glimcher",
+"year": 2012,
+"isbn": "9781580933070",
+"lccn": "2011043179",
+"citation": "Glimcher, M. (2012) *Happenings: New York, 1958–1963*. New York: Monacelli Press.",
+"desc": "An illustrated history of the Happenings by Kaprow, Oldenburg, Dine, Whitman and others, with many photographs by Robert McElroy.",
+"why": "A vivid record of performance art's roots."
+},
+{
+"id": "szeemann-selected-writings",
+"creator": "Harald Szeemann",
+"year": 2018,
+"isbn": "9781606065549",
+"lccn": "2017036175",
+"citation": "Szeemann, H. (2018) *Harald Szeemann: Selected Writings*. Los Angeles: Getty Research Institute.",
+"desc": "Texts by the Swiss curator of When Attitudes Become Form and documenta 5, on exhibitions, artists and the curator's role.",
+"why": "Essential for the history of curating."
+},
+{
+"id": "dissanayake-homo-aestheticus",
+"title": "Homo Aestheticus: Where Art Comes From and Why",
+"creator": "Ellen Dissanayake",
+"year": 1992,
+"isbn": "9780029078853",
+"lccn": "91045335",
+"citation": "Dissanayake, E. (1992) *Homo Aestheticus: Where Art Comes From and Why*. New York: Free Press.",
+"desc": "Dissanayake argues that art is a basic human behaviour, 'making special', with roots in evolution and ritual.",
+"why": "An influential anthropological view of why humans make art."
+},
+{
+"id": "desouza-how-art-can-be-thought",
+"creator": "Allan deSouza",
+"year": 2018,
+"isbn": "9781478000365",
+"lccn": "2018008220",
+"citation": "deSouza, A. (2018) *How Art Can Be Thought: A Handbook for Change*. Durham, NC: Duke University Press.",
+"desc": "A handbook of the words used in art schools and critiques, from 'context' to 'quality', and how they shape what gets valued.",
+"why": "Helps artists and teachers think and talk about work more critically and fairly."
+},
+{
+"id": "guilbaut-how-new-york-stole-the-idea",
+"title": "How New York Stole the Idea of Modern Art: Abstract Expressionism, Freedom, and the Cold War",
+"creator": "Serge Guilbaut",
+"year": 1983,
+"isbn": "9780226310398",
+"lccn": "83006506",
+"citation": "Guilbaut, S. (1983) *How New York Stole the Idea of Modern Art: Abstract Expressionism, Freedom, and the Cold War*. Translated by A. Goldhammer. Chicago: University of Chicago Press.",
+"desc": "Guilbaut shows how Abstract Expressionism became a symbol of American freedom in the early Cold War, and how New York replaced Paris as the centre of modern art.",
+"why": "A classic social history of art; the source of much talk about art and the CIA."
+},
+{
+"id": "miller-digital-storytelling",
+"title": "Digital Storytelling: A Creator's Guide to Interactive Entertainment",
+"creator": "Carolyn Handler Miller",
+"year": 2004,
+"isbn": "9781138341586",
+"lccn": "2019025194",
+"citation": "Miller, C.H. (2019) *Digital Storytelling: A Creator's Guide to Interactive Entertainment*. 4th edn. New York: Routledge.",
+"desc": "A guide to writing and producing interactive stories for games, VR, transmedia and immersive experiences, with many case studies.",
+"why": "A practical reference for anyone making interactive or immersive work.",
+"note": "#TODO - check place of publication"
+},
+{
+"id": "hokusai-great-picture-book-of-everything",
+"creator": "Timothy Clark",
+"year": 2021,
+"isbn": "9780714124896",
+"citation": "Clark, T. (2021) *Hokusai: The Great Picture Book of Everything*. London: British Museum Press.",
+"desc": "The first publication of 103 rediscovered drawings Hokusai made for an encyclopedia that was never printed, with commentary.",
+"why": "A delight for anyone who teaches or loves drawing."
+}
+]

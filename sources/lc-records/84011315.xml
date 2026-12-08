@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>originality of the avant-garde and other modernist myths</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Krauss, Rosalind E.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1985</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cambridge, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>MIT Press</namePart>
+    </agent>
+    <dateIssued>c1985</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>307 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Rosalind E. Krauss.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Avant-garde (Aesthetics)</topic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Modernism (Art)</topic>
+    <topic>Themes, motives</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Creation (Literary, artistic, etc.)</topic>
+    <topic>Psychological aspects</topic>
+  </subject>
+  <classification authority="lcc">N6490 .K727 1985</classification>
+  <classification authority="ddc" edition="19">709/.04</classification>
+  <identifier type="isbn">0262110938</identifier>
+  <identifier type="isbn">9780262110938</identifier>
+  <identifier type="lccn">84011315</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840515</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608043458.9</recordChangeDate>
+    <recordIdentifier>951484</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

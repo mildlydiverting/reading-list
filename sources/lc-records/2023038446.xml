@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>work of art</title>
+    <subTitle>how something comes from nothing</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Moss, Adam,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Penguin Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="rdamedia" type="media">computer</form>
+    <form authority="rdacarrier" type="carrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"From former editor-in-chief of New York magazine Adam Moss, a collection of illuminating conversations examining the very personal, rigorous, complex, and elusive work of making art. What is the work of art? In this guided tour inside the artist's head, Adam Moss traces the evolution of transcendent novels, paintings, jokes, movies, songs, and more. Weaving conversations with some of the most accomplished artists of our time together with the journal entries, napkin doodles, and sketches that were their tools, Moss breaks down the work-the tortuous paths and artistic decisions-that led to great art. From first glimmers to second thoughts, roads not taken, crises, breakthroughs, on to one triumphant finish after another"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Adam Moss.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Psychology</topic>
+  </subject>
+  <classification authority="lcc">N71</classification>
+  <classification authority="ddc" edition="23/eng/20231218">701/.15</classification>
+  <relatedItem displayLabel="Print version:" otherType="Print version:" type="otherFormat">
+    <titleInfo>
+      <title>Work of art</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Penguin Press, 2024</publisher>
+    </originInfo>
+    <identifier type="isbn">9780593297582</identifier>
+    <identifier type="local">(DLC) 2023038445</identifier>
+    <name>
+      <namePart>Moss, Adam.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593297599</identifier>
+  <identifier invalid="yes" type="isbn">9780593297582</identifier>
+  <identifier type="lccn">2023038446</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">231214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607124259.7</recordChangeDate>
+    <recordIdentifier>23451423</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

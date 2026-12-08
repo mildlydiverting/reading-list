@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Drawn to life</title>
+    <subTitle>20 golden years of Disney master classes</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>20 golden years of Disney master classes</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stanchfield, Walt,</namePart>
+    <namePart type="date">1919-2000</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hahn, Don.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ne</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Amsterdam</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Focal Press/Elsevier</namePart>
+    </agent>
+    <dateIssued>c2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>2 v. : ill. (some col.), music ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Walt Stanchfield ; edited by Don Hahn.</note>
+  <subject authority="lcsh">
+    <topic>Drawing</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Animation (Cinematography)</topic>
+  </subject>
+  <classification authority="lcc">NC1765 .S67 2009</classification>
+  <classification authority="ddc" edition="22">741.58</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Walt Stanchfield lectures</title>
+      <partNumber>v. 1-v. 2</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Stanchfield, Walt,</namePart>
+      <namePart type="date">1919-2000</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780240810966</identifier>
+  <identifier type="isbn">0240810961</identifier>
+  <identifier type="lccn">2009284551</identifier>
+  <identifier type="oclc">302067319</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UKM</recordContentSource>
+    <recordCreationDate encoding="marc">090629</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031847.9</recordChangeDate>
+    <recordIdentifier>15794861</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

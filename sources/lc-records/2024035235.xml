@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>We need your art</title>
+    <subTitle>stop messing around and make something</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McNee, Amie,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Penguin Life,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2025]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xvi, 256 pages ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"From Amie McNee, the voice behind Inspired to Write, a manifesto on the vital, human importance of creating, with guidance for all artists in all endeavors, whether they're starting their journey or seeking a fresh perspective. In We Need Your Art, Amie McNee calls artists and aspiring artists of all kinds to do the work they're meant to do: create. Using her own experiences as a novelist and the inspiration she's shared as a creative coach, Amie guides you on why we need your art and how you can make it happen-starting with a two-week reset plan to help you kick-start your creative habit. This isn't about writing your great novel in a month or painting a masterpiece in a flurry of inspiration. Rather, this process is about practicing small, sustainable creative steps every day over time-five hundred words of writing each day, a pencil sketch every evening-so that you avoid burnout, produce consistent, reliable content on your own terms, and begin to see yourself as an artist. With frank and empowering conversations on the many issues creatives face, including impostor syndrome, perfectionism, procrastination, and the inner critic, as well as invitations to coronate yourself and celebrate your ambition, Amie provides the framework and encouragement you need to begin to take your art seriously. Each chapter also includes journal prompts that help you apply what you have learned to your new life. We Need Your Art is a revolutionary reprogramming of everything we have been taught and told about being a creative, removing the shame and fear we may feel at dubbing ourselves artists and inviting us to create proudly, with celebration. This book is a warm hug, a pep talk, the wise teacher you always wanted, the loving parent you needed, and the fire in your belly that you need to get roaring"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Amie McNee.</note>
+  <note type="bibliography">Includes bibliographical references (pages 255-256).</note>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <topic>Psychology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Creative ability</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Vocational guidance</topic>
+  </subject>
+  <classification authority="lcc">N71 .M33 2025</classification>
+  <classification authority="ddc" edition="23/eng/20241126">701/.15</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>We need your art</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Penguin Life, 2025</publisher>
+    </originInfo>
+    <identifier type="isbn">9780593833018</identifier>
+    <identifier type="local">(DLC) 2024035236</identifier>
+    <name>
+      <namePart>McNee, Amie.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593833001</identifier>
+  <identifier invalid="yes" type="isbn">9780593833018</identifier>
+  <identifier type="lccn">2024035235</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240812</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131058.3</recordChangeDate>
+    <recordIdentifier>23821095</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

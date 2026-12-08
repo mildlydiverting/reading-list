@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>auctioneer</title>
+    <subTitle>adventures in the art trade</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>De Pury, Simon,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Stadiem, William,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First Edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>St. Martin's Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>x, 228 pages, 8 unnumbered pages of plates : illustrations (some color) ; 25 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Just as William Goldman, the ultimate screenwriter, took us inside Hollywood, Simon de Pury, the ultimate art player, will take us inside an even more secretive business, whose staggering prices, famous collectors, and high crimes are front page news almost every day. The former Chairman of Sotheby's Europe, the former owner of Sotheby's rival Phillips de Pury, and currently a London-based dealer and advisor to great collectors around the world, Simon has one of the highest profiles of any non-artist in the art world. Even though he has an ancient title and the aura of an elegant Swiss banker, Simon is famous as an iconoclast and is known as "The Mick Jagger of Auctions" for his showmanship and exuberance. His whole life in art has been devoted to bringing art to the public and to the juxtaposition of high and low. Movie stars, musicians, and athletes compete with hedge funders and billionaires for the great art, and Simon is their pied piper; he wants to turn the world to art and this book will be his message"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Simon de Pury and William Stadiem.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-sz---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>De Pury, Simon.</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Auctioneers</topic>
+    <geographic>Switzerland</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Economic aspects</topic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Economic aspects</topic>
+    <topic>History</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>BIOGRAPHY &amp; AUTOBIOGRAPHY / Artists, Architects, Photographers</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / Art &amp; Politics</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / Business Aspects</topic>
+  </subject>
+  <classification authority="lcc">N8605.S92 D43 2016</classification>
+  <classification authority="ddc" edition="23">381/.17092 B</classification>
+  <classification authority="bisacsh">BIO001000 ART037000 ART043000</classification>
+  <identifier type="isbn">9781250059789</identifier>
+  <identifier invalid="yes" type="isbn">9781250094094 (e-book)</identifier>
+  <identifier type="lccn">2015048746</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">151214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607065924.0</recordChangeDate>
+    <recordIdentifier>18894283</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

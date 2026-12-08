@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>What are you looking at?</title>
+    <subTitle>the surprising, shocking, and sometimes strange story of 150 years of modern art</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gompertz, Will,</namePart>
+    <namePart type="date">1965-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>1st edition</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dutton,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2012]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxi, 435 pages : illustrations (some color) ; 25 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"We all know what Modern Art looks like. We've seen Monet's water lilies, we've admired Picasso's nudes, and we've gawked at Damien's shark, as well as the price tag. But what does it all mean? What is Modern Art? Who started it? Why do we love/hate it? And why is it such big money? What Are You Looking At? takes the reader on a captivating tour of modern art from Impressionism to the present day, telling the story of the movements, the artists and the wonderful works that not only changed art forever, but helped create and define the modern world. Refreshing, irreverent and extremely accessible, the book is rich with extraordinary tales and anecdotes - a coffee morning in Paris with Monet and the Impressionists, Marcel Duchamp purchasing his famous urinal, Sir Nicholas Serota, the Director of the Tate Empire confessing his terror at not knowing what to think every time he encounters a work of art for the first time. It also lifts the lid on the astronomically expensive art sales - how buying modern art has become a sound investment- and explains how the market really works - the artists, the dealers, the auction houses and the curators. With wonderful humor, down-to-earth storytelling, and a flair for odd details that spark insights, Will Gompertz is the perfect tour guide for Modern Art. He is a former director of the Tate Gallery in London and the BBC Arts Editor, so he brings both considerable expertise and genuine love of the subject to this informative and engaging narrative. What Are You Looking At? doesn't just tell you if a work of art is any good or not; it does much better than that. Will Gompertz arms us with the knowledge to be in a position to make our own minds up by telling us the one thing that we've always wanted to know: what are we looking at?"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Will Gompertz.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Art movements</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>19th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / History / Modern (late 19th Century to 1945)</topic>
+  </subject>
+  <classification authority="lcc">N6447.5 .G66 2012</classification>
+  <classification authority="ddc" edition="23">709</classification>
+  <classification authority="bisacsh">ART015100</classification>
+  <identifier type="isbn">9780525952671</identifier>
+  <identifier type="lccn">2012027995</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120801</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051406.7</recordChangeDate>
+    <recordIdentifier>17411009</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

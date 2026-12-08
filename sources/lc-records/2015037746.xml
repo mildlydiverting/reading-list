@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>storm of creativity</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Leski, Kyna,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Maeda, John,</namePart>
+    <role>
+      <roleTerm type="text">writer of foreword</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Cambridge, Massachusetts :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The MIT Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxiii, 186 pages ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Kyna Leski ; foreword by John Maeda.</note>
+  <note type="bibliography">Includes bibliographical references (pages 173-178) and index.</note>
+  <subject authority="lcsh">
+    <topic>Creative ability</topic>
+  </subject>
+  <classification authority="lcc">BF408 .L47 2016</classification>
+  <classification authority="ddc" edition="23">153.3/5</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Simplicity : design, technology, business, life</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780262029940</identifier>
+  <identifier type="isbn">9780262539494</identifier>
+  <identifier type="lccn">2015037746</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150929</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607065310.6</recordChangeDate>
+    <recordIdentifier>18798629</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

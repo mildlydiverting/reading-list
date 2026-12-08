@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Pressplay</title>
+    <subTitle>contemporary artists in conversation</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Press play</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Contemporary artists in conversation</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon</namePart>
+    </agent>
+    <dateIssued>2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>714 p., [96] p. of plates : ill. (some col.) ; 26 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Vito Acconci -- Doug Aitken -- Uta Barth -- Christian Boltanski -- Louise Bourgeois -- Cai Guo-Qiang -- Maurizio Cattelan -- Vija Celmins -- Richard Deacon -- Mark Dion -- Stan Douglas -- Marlen Dumas -- Jimmie Durham -- Olafur Eliasson -- Peter Fischli and David Weiss -- Tom Friedman -- Isa Genzken -- Antony Gormley -- Dan Graham -- Paul Graham -- Hans Haacke -- Mona Hatoum -- Thomas Hirschhorn -- Jenny Holzer -- Roni Horn -- Ilya Kabakov -- Alex Katz -- Mike Kelley -- Mary Kelly -- William Kentridge -- Yayoi Kusama -- Robert Mangold -- Christian Marclay -- Paul McCarthy -- Cildo Meireles -- Lucy Orta -- Raymond Pettibon -- Richard Prince -- Pipilotti Rist -- Doris Salcedo -- Thomas Schütte -- Lorna Simpson -- Nancy Spero -- Jessica Stockholder -- Wolfgang Tillmans -- Luc Tuymans -- Jeff Wall -- Gillian Wearing -- Lawrence Weiner -- Franz West.</tableOfContents>
+  <note>"Drawing together the complete Phaidon interviews with artists since 1995"--Cover flap.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <genre>Interviews</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">N6490 .P74 2005</classification>
+  <classification authority="ddc" edition="21">709.22</classification>
+  <classification authority="bcl">20.30</classification>
+  <identifier type="isbn">0714845337</identifier>
+  <identifier type="isbn">9780714845333</identifier>
+  <identifier type="lccn">2006283956</identifier>
+  <identifier type="oclc">63658187</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">TEF</recordContentSource>
+    <recordCreationDate encoding="marc">061004</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607014553.4</recordChangeDate>
+    <recordIdentifier>14582550</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

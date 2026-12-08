@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Glitch feminism</title>
+    <subTitle>a manifesto</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Russell, Legacy,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Artists' books.</genre>
+  <genre authority="fast">Manifestos.</genre>
+  <genre authority="lcgft">Manifestos.</genre>
+  <genre authority="lcgft">Artists' books.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <copyrightDate encoding="marc">2020</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Verso,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Verso,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>178 pages : illustrations ; 18 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A new manifesto for cyberfeminism. The divide between the digital and the real world no longer exists: we are connected all the time. How do we find out who we are within this digital era? Where do we create the space to explore our identity? How can we come together and create solidarity? The glitch is often dismissed as an error, a faulty overlaying, but, as Legacy Russell shows, liberation can be found within the fissures between gender, technology and the body that it creates. The glitch offers the opportunity for us to perform and transform ourselves in an infinite variety of identities. In Glitch Feminism, Russell makes a series of radical demands through memoir, art and critical theory, and the work of contemporary artists who have travelled through the glitch in their work. Timely and provocative, Glitch Feminism shows how the error can be a revolution."-- Publisher's website</abstract>
+  <tableOfContents type="Contents">Introduction -- Glitch Refuses -- Glitch Is Cosmic -- Glitch Throws Shade -- Glitch Ghosts -- Glitch Is Error -- Glitch Encrypts -- Glitch Is Anti-Body -- Glitch Is Skin -- Glitch Is Virus -- Glitch Mobilizes -- Glitch Is Remix -- Glitch Survives.</tableOfContents>
+  <note type="statement of responsibility">Legacy Russell.</note>
+  <note type="bibliography">Includes bibliographical references (pages 163-178).</note>
+  <subject authority="fast">
+    <temporal>2000-2099</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cyberfeminism</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Internet and women</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Feminism and art</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Feminist art criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Self-knowledge in art</topic>
+  </subject>
+  <subject authority="eflch">
+    <topic>Society</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00885776">
+    <topic>Cyberfeminism</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00922727">
+    <topic>Feminism and art</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00922756">
+    <topic>Feminist art criticism</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00977230">
+    <topic>Internet and women</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01896136">
+    <topic>Self-knowledge in art</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Digitalisierung</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Fehler</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Feminismus</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Geschlechtsidentität</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Internet</topic>
+  </subject>
+  <subject authority="ukslc">
+    <topic>Society</topic>
+  </subject>
+  <classification authority="lcc">HQ1178 .R877 2020</classification>
+  <classification authority="ddc" edition="23">305.42</classification>
+  <identifier type="isbn">9781786632661</identifier>
+  <identifier type="isbn">1786632667</identifier>
+  <identifier invalid="yes" type="isbn">9781786632685</identifier>
+  <identifier invalid="yes" type="isbn">9781786632692</identifier>
+  <identifier type="lccn">2021289506</identifier>
+  <identifier type="oclc">1199995610</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">GUA</recordContentSource>
+    <recordCreationDate encoding="marc">210908</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607111012.3</recordChangeDate>
+    <recordIdentifier>22226197</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

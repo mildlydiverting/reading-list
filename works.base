@@ -1,0 +1,138 @@
+filters:
+  and:
+    - file.inFolder("works")
+    - file.ext == "md"
+properties:
+  creator:
+    displayName: Creator
+  year:
+    displayName: Year
+  type:
+    displayName: Type
+  score:
+    displayName: Score
+  mentions:
+    displayName: Mentions
+  agreements:
+    displayName: Agreements
+  lists:
+    displayName: Lists
+  platforms:
+    displayName: Platforms
+  venues:
+    displayName: Sources
+  topics:
+    displayName: Topics
+  topics_suggested:
+    displayName: Suggested topics
+  status:
+    displayName: Status
+  checked:
+    displayName: Checked
+views:
+  - type: table
+    name: All works
+    order:
+      - title
+      - creator
+      - year
+      - type
+      - score
+      - mentions
+      - agreements
+      - lists
+      - platforms
+      - status
+      - checked
+    sort:
+      - property: type
+        direction: ASC
+      - property: status
+        direction: DESC
+    summaries:
+      score: Sum
+  - type: table
+    name: To enrich
+    filters:
+      and:
+        - status == "to enrich"
+    groupBy:
+      property: type
+      direction: ASC
+    order:
+      - title
+      - creator
+      - type
+      - score
+  - type: table
+    name: Books
+    filters:
+      and:
+        - type == "book"
+    order:
+      - title
+      - creator
+      - year
+      - score
+      - status
+      - checked
+      - lc_subjects
+      - topics
+  - type: table
+    name: To check
+    filters:
+      and:
+        - status == "enriched"
+        - checked != true
+    order:
+      - title
+      - creator
+      - year
+      - citation
+      - isbn
+  - type: table
+    name: By source
+    groupBy:
+      property: venues
+      direction: ASC
+    order:
+      - title
+      - creator
+      - type
+      - score
+      - mentions
+      - lists
+  - type: table
+    name: Reddit only
+    filters:
+      and:
+        - 'platforms.contains("reddit")'
+    order:
+      - title
+      - creator
+      - type
+      - score
+      - venues
+  - type: table
+    name: Not from Reddit
+    filters:
+      and:
+        - '!platforms.contains("reddit")'
+    order:
+      - title
+      - creator
+      - type
+      - mentions
+      - venues
+  - type: table
+    name: Topics to confirm
+    filters:
+      and:
+        - 'topics_suggested.length > 0'
+    order:
+      - title
+      - creator
+      - type
+      - score
+      - topics
+      - topics_suggested

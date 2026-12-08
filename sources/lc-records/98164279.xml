@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>More brilliant than the sun</title>
+    <subTitle>adventures in sonic fiction</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eshun, Kodwo.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Quartet Books</namePart>
+    </agent>
+    <dateIssued>1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>17, 222 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">concept engineered by Kodwo Eshun.</note>
+  <note type="bibliography">Includes bibliographical references (p. 215-218), discographies, and filmographies.</note>
+  <subject authority="lcsh">
+    <topic>Popular music</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Black people</topic>
+    <topic>Music</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <classification authority="lcc">ML3470 .E85 1998</classification>
+  <classification authority="ddc" edition="21">780/.9/04</classification>
+  <identifier type="isbn">0704380250</identifier>
+  <identifier type="isbn">9780704380257</identifier>
+  <identifier type="lccn">98164279</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980625</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101540.1</recordChangeDate>
+    <recordIdentifier>2150450</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

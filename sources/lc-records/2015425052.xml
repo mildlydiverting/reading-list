@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>During the exhibition the gallery will be closed</title>
+    <subTitle>contemporary art and the paradoxes of conceptualism</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Winkel, Camiel van.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft">Conceptual art.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ne</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Amsterdam</placeTerm>
+    </place>
+    <agent>
+      <namePart>Valiz</namePart>
+    </agent>
+    <agent>
+      <namePart>Distribution, USA, DAP</namePart>
+    </agent>
+    <dateIssued>©2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>299 pages : illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">In this compilation of essays Camiel van Winkel uncovers the conceptual roots of contemporary art. He shows that the art of today as a whole is essentially 'post-conceptual'. The production and reception of art are determined by circumstances and factors that conceptual artists in the years 1965-75 were the first to announce: the cultural dominance of information, the professionalization of artistic practices, and the applicability of the criteria of 'good design'. This post-conceptual perspective offers a new and revealing insight into the systematics of contemporary art and artisthood, in particular with regard to the relationship between conceptual and visual aspects, the meaning of theoretical discourse, and the role of institutions and mediators.</abstract>
+  <tableOfContents type="Contents">pt. I. Unfortunate implications -- Collecting information and -- or as -- experience -- The obsession with a pure idea -- pt. II. Conceptual art in a visual world -- Information and visualisation : the artist as designer -- Artists and critics in the culture of design -- Living with art -- pt. III. Conceptual art and photography -- After the dilettantes : photography as conceptual art form -- Jeff Wall : photography as proof of photography -- Conclusion : Conceptual art and the ironies of history.</tableOfContents>
+  <note type="statement of responsibility">Camiel van Winkel.</note>
+  <note>Originally presented as the author's thesis (Ph. D.) -- Universiteit van Amsterdam.</note>
+  <note type="bibliography">Includes bibliographical references (pages 287-292) and index.</note>
+  <subject authority="fast">
+    <temporal>1900-1999</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Conceptual art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00816615">
+    <topic>Art, Modern</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00872980">
+    <topic>Conceptual art</topic>
+  </subject>
+  <subject authority="sao">
+    <topic>Konceptkonst</topic>
+  </subject>
+  <subject authority="sao">
+    <topic>Konst</topic>
+    <topic>teori, filosofi</topic>
+  </subject>
+  <classification authority="lcc">N6494.C63 W56 2012</classification>
+  <classification authority="ddc">700.411</classification>
+  <identifier type="isbn">9789078088561</identifier>
+  <identifier type="isbn">9078088567</identifier>
+  <identifier type="lccn">2015425052</identifier>
+  <identifier type="oclc">754712017</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">ERASA</recordContentSource>
+    <recordCreationDate encoding="marc">110921</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607064212.8</recordChangeDate>
+    <recordIdentifier>18637316</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

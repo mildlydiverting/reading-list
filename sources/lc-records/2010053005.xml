@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Van Gogh</title>
+    <subTitle>The Life</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Naifeh, Steven,</namePart>
+    <namePart type="date">1952-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Smith, Gregory White.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House</namePart>
+    </agent>
+    <dateIssued>[2011]</dateIssued>
+    <edition>First U.S. Edition.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xiii, 953 pages : some colored illustrations, maps ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Steven Naifeh and Gregory White Smith.</note>
+  <note type="bibliography">Includes bibliographical references (pages [895]-918) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-ne---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Gogh, Vincent van,</namePart>
+      <namePart type="date">1853-1890</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Gogh, Vincent van,</namePart>
+      <namePart type="date">1853-1890</namePart>
+    </name>
+    <topic>Psychology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>Netherlands</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">N6953.G3 N35 2011</classification>
+  <classification authority="ddc" edition="22">759.9492 B</classification>
+  <identifier type="isbn">9780375507489</identifier>
+  <identifier invalid="yes" type="isbn">9781588360472 (ebook)</identifier>
+  <identifier type="lccn">2010053005</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">101216</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607041457.0</recordChangeDate>
+    <recordIdentifier>16581721</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

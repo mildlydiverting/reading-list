@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Women in the picture</title>
+    <subTitle>women, art and the power of looking</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>McCormack, Catherine,</namePart>
+    <namePart type="date">1980-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">History.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Icon,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>vii, 231 pages : illustrations ; 20 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">A feminist visual manifesto. Women in the Picture is a fierce challenge to the ways we depict, and are taught to see, women's bodies. Plunging into the realms of art history, popular visual culture and advertising, McCormack opens our eyes to how archetypal depictions of women - as mothers, daughters, Venuses, whores or 'nasty women' - have encouraged us to objectify and subjugate, and to normalise violence towards them. Taking in classic works of art by the likes of Titian and Picasso, as well as contemporary representations of women in everything from Hollywood films to perfume advertisements to censored Instagram images, we'll reconsider the context in which images of women have been produced, displayed and reproduced - and the appeal to 'beauty' that has stopped us from seeing the misogyny of some of the world's 'greatest' artists and public figures. It's time to learn new ways of seeing.-- Source other than the Library of Congress.</abstract>
+  <tableOfContents type="Contents">Preface -- Venus -- Mothers -- Maidens and dead damsels -- Monstrous women -- Epilogue.</tableOfContents>
+  <note type="statement of responsibility">Catherine McCormack.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Women in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sex role in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women in popular culture</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Body image in art</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Femmes dans l'art</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Rôle selon le sexe dans l'art</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art</topic>
+    <topic>Histoire</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Critique d'art</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Femmes dans la culture populaire</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Image du corps dans l'art</topic>
+  </subject>
+  <subject authority="aat">
+    <topic>art history</topic>
+  </subject>
+  <subject authority="aat">
+    <topic>art criticism</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00815177">
+    <topic>Art</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00815492">
+    <topic>Art criticism</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00835355">
+    <topic>Body image in art</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01177826">
+    <topic>Women in art</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01177953">
+    <topic>Women in popular culture</topic>
+  </subject>
+  <classification authority="lcc">N7630 .M392 2021</classification>
+  <classification authority="udc">7.041.2-055.2 MAC</classification>
+  <classification authority="ddc" edition="23">704.9/424</classification>
+  <relatedItem displayLabel="ebook version :" otherType="ebook version :" type="otherFormat">
+    <identifier type="isbn">9781785785900</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781785785894</identifier>
+  <identifier type="isbn">1785785893</identifier>
+  <identifier type="isbn">9781785786952</identifier>
+  <identifier type="isbn">1785786954</identifier>
+  <identifier invalid="yes" type="isbn">9781785785900</identifier>
+  <identifier type="lccn">2022300236</identifier>
+  <identifier type="oclc">1235871642</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">221109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115845.9</recordChangeDate>
+    <recordIdentifier>22858084</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

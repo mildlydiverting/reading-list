@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Kerry James Marshall</title>
+    <subTitle>mastry</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Mastry</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Marshall, Kerry James,</namePart>
+    <namePart type="date">1955-</namePart>
+    <role>
+      <roleTerm type="text">artist</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Molesworth, Helen Anne,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Alteveer, Ian,</namePart>
+    <role>
+      <roleTerm type="text">writer of supplementary textual content</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Roelstraete, Dieter,</namePart>
+    <role>
+      <roleTerm type="text">writer of supplementary textual content</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Tattersall, Lanka,</namePart>
+    <role>
+      <roleTerm type="text">writer of supplementary textual content</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Museum of Contemporary Art (Chicago, Ill.),</namePart>
+    <role>
+      <roleTerm type="text">host institution</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">issuing body</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Metropolitan Museum of Art (New York, N.Y.),</namePart>
+    <role>
+      <roleTerm type="text">host institution</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Museum of Contemporary Art (Los Angeles, Calif.),</namePart>
+    <role>
+      <roleTerm type="text">host institution</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Source not specified">Exhibition catalogs.</genre>
+  <genre authority="fast">Exhibition catalogs.</genre>
+  <genre authority="lcgft">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <copyrightDate encoding="marc">2016</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Museum of Contemporary Art Chicago ;</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Skira Rizzoli Publications,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>280 pages : illustrations (chiefly color) ; 30 cm</extent>
+  </physicalDescription>
+  <abstract>This long-awaited volume celebrates the work of Kerry James Marshall, one of America's greatest living painters. Born before the passage of the Civil Rights Act, in Birmingham, Alabama, and witness to the Watts riots in 1965, Marshall has long been an inspired and imaginative chronicler of the African American experience. Best known for large-scale interiors, landscapes, and portraits featuring powerful black figures, Marshall explores narratives of African American history from slave ships to the present and draws upon his deep knowledge of art history from the Renaissance to twentieth-century abstraction, as well as other sources such as the comic book and the muralist tradition. With luscious color and brushstrokes and highly detailed patterning, his direct and intimate scenes of black middle-class life conjure a wide range of emotions, resulting in powerful paintings that confront the position of African Americans throughout American history. Richly illustrated, this monumental book features essays by noted curators as well as the artist, and more than 100 paintings from throughout the artist's career arranged thematically by subject: history painting; beauty, as expressed through the nude, portraiture, and self-portraiture; landscape; religion; and the politics of black nationalism. Exhibition: Museum of Contemporary Art, Chicago, USA (23.04-09.09.2016) / Metropolitan Museum of Art, New York, USA (09.2016-01.2017) / Museum of Contemporary, Los Angeles, USA (spring 2017).</abstract>
+  <tableOfContents type="Contents">Foreword / Madeleine Grynsztejn -- Directors' acknowledgments / Thomas P. Campbell, Madeleine Grynsztejn, Philippe Vergne -- Curators' acknowledgments / Ian Alteveer, Helen Molesworth, Dieter Roelstraete -- A different light : Kerry James Marshall's western exposure / Ian Alteveer -- Thinking of a Mastr Plan : Kerry James Marshall and the Museum / Helen Molesworth -- Visible man : Kerry James Marshall, realist / Dieter Roelstraete -- Black lives, matter / Lanka Tattersall -- Shall I compare thee ...? / Kerry James Marshall -- Plates, with catalogue entries by Anna Katz, Karsten Lund, Abigail Winograd -- Writings by Kerry James Marshall, 2000-15 : Foreword from Kerry James Marshall (2000) ; A thousand words : Kerry James Marshall talks about Rythm Mastr (2000) ; Sticks and stones ..., but names ... (2004) ; Young artist to be (2006) ; Mickalene's Harlem (2008) ; Just because (2010) ; The legend of Sun Man continues (2010) ; Horace Pippin : the way I see him (2015) -- Artist's biography -- Kerry James Marshall selects : works from the Metropolitan Museum of Art -- Lenders to the exhibition -- Exhibition sponsors -- Contributors -- Index -- Credits -- Rythm Mastr : Selections.</tableOfContents>
+  <note type="statement of responsibility">edited by Helen Molesworth.</note>
+  <note>This book is published on the occasion of the exhibition organized by and held at the Museum of Contemporary Art Chicago (April 23-September 25, 2016); The Metropolitan Museum of Art, New York (October 25, 2016-January 29, 2017); and The Museum of Contemporary Art, Los Angeles (March 12-July 2, 2017).</note>
+  <note type="bibliography">Includes bibliographical references (pages 258-260) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Marshall, Kerry James,</namePart>
+      <namePart type="date">1955-</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Marshall, Kerry James,</namePart>
+      <namePart type="date">1955-</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <temporal>2000-2099</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African American artists</topic>
+    <temporal>21st century</temporal>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists, Black</topic>
+    <temporal>21st century</temporal>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African Americans in art</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painting, American</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00799017">
+    <topic>African American artists</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00799722">
+    <topic>African Americans in art</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00817711">
+    <topic>Artists, Black</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01050648">
+    <topic>Painting, American</topic>
+  </subject>
+  <classification authority="lcc">ND237.M24623 A4 2016</classification>
+  <classification authority="ddc" edition="23">759.13</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://swbplus.bsz-bw.de/bsz470072539inh.htm</url>
+  </location>
+  <identifier type="isbn">9780847848331</identifier>
+  <identifier type="isbn">0847848337</identifier>
+  <identifier type="lccn">2015960391</identifier>
+  <identifier type="oclc">948822926</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NLF</recordContentSource>
+    <recordCreationDate encoding="marc">151221</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607070053.5</recordChangeDate>
+    <recordIdentifier>18913186</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>natural way to draw</title>
+    <subTitle>a working plan for art study</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nicolaïdes, Kimon,</namePart>
+    <namePart type="date">1892-1938</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Deutsch</namePart>
+    </agent>
+    <dateIssued>1972</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xv, 221 p. illus., port. 26 cm.</extent>
+  </physicalDescription>
+  <subject authority="lcsh">
+    <topic>Drawing</topic>
+    <topic>Study and teaching</topic>
+  </subject>
+  <classification authority="lcc">NC650 .N5 1972</classification>
+  <classification authority="ddc">741.2</classification>
+  <identifier type="isbn">0233963448</identifier>
+  <identifier type="isbn">9780233963440</identifier>
+  <identifier type="lccn">73158540</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730504</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607153524.1</recordChangeDate>
+    <recordIdentifier>3617651</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

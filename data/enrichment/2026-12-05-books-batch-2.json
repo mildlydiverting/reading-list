@@ -1,0 +1,492 @@
+[
+{
+"id": "danchev-100-artists-manifestos",
+"title": "100 Artists' Manifestos: From the Futurists to the Stuckists",
+"creator": "Alex Danchev (ed.)",
+"year": 2011,
+"isbn": "9780141932156",
+"citation": "Danchev, A. (ed.) (2011) *100 Artists' Manifestos: From the Futurists to the Stuckists*. London: Penguin Books.",
+"note": "#TODO - check this ISBN is the print paperback, not an ebook",
+"aliases": [
+"100 Artists' Manifestos"
+],
+"desc": "An anthology of a hundred artists' manifestos from Marinetti's Futurist manifesto of 1909 to the Stuckists, each with a short introduction.",
+"why": "A handy, cheap source of artists' own statements of intent across the 20th century. Good for teaching and for reading movements in their own words."
+},
+{
+"id": "beers-100-painters-of-tomorrow",
+"creator": "Kurt Beers",
+"year": 2014,
+"isbn": "9780500239230",
+"lccn": "2014930111",
+"citation": "Beers, K. (2014) *100 Painters of Tomorrow*. London: Thames & Hudson.",
+"desc": "A survey of a hundred emerging painters chosen from an open call by the curator Kurt Beers and a panel of artists and critics. Each gets a short text and several images.",
+"why": "A wide, international snapshot of painting in the 2010s. Valued for visual inspiration and for finding painters you haven't heard of."
+},
+{
+"id": "ai-weiwei-1000-years-of-joys-and-sorrows",
+"title": "1000 Years of Joys and Sorrows: A Memoir",
+"creator": "Ai Weiwei",
+"year": 2021,
+"isbn": "9781847923509",
+"citation": "Ai, W. (2021) *1000 Years of Joys and Sorrows: A Memoir*. London: Jonathan Cape.",
+"aliases": [
+"1000 Years of Joys and Sorrows"
+],
+"desc": "Ai Weiwei's memoir, told alongside the life of his father, the poet Ai Qing, who was exiled during the Cultural Revolution. It covers his childhood in exile, years in New York, return to China and detention in 2011.",
+"why": "Puts Ai Weiwei's art and activism in the context of a century of Chinese history. Readers find it moving as well as informative."
+},
+{
+"id": "dali-50-secrets-of-magic-craftsmanship",
+"creator": "Salvador Dalí",
+"year": 1948,
+"isbn": "9780486271323",
+"lccn": "91043350",
+"citation": "Dalí, S. (1992) *50 Secrets of Magic Craftsmanship*. Translated by H.M. Chevalier. New York: Dover.",
+"desc": "Dalí's eccentric manual of painting technique, mixing practical advice on materials and method with theatrical anecdote and mock-solemn rules.",
+"why": "Part autobiography, part treatise, part performance. Read for Dalí's views on craft as much as for usable tips."
+},
+{
+"id": "levy-book-about-ray",
+"creator": "Ellen Levy",
+"year": 2024,
+"isbn": "9780262048743",
+"lccn": "2023028860",
+"citation": "Levy, E. (2024) *A Book About Ray*. Cambridge, MA: MIT Press.",
+"desc": "A study of Ray Johnson, the collagist and performance artist called 'New York's most famous unknown artist', and of the mail art network he is said to have founded.",
+"why": "Gives Johnson's correspondence art its due as a kind of proto-internet. Good on networks, collage and art outside the market."
+},
+{
+"id": "yourgrau-man-jumps-out-of-an-airplane",
+"creator": "Barry Yourgrau",
+"year": 1984,
+"isbn": "9781559704861",
+"lccn": "98054262",
+"citation": "Yourgrau, B. (1999) *A Man Jumps Out of an Airplane: Stories*. New York: Arcade.",
+"desc": "A collection of very short, dreamlike stories, many only a page long, in which absurd events are told in a matter-of-fact voice.",
+"why": "Not about art, but recommended as inspiration: compact, strange and inventive. Often paired with Yourgrau's Wearing Dad's Head."
+},
+{
+"id": "dewdney-natural-history",
+"title": "The Natural History",
+"creator": "Christopher Dewdney",
+"year": 2002,
+"isbn": "9781550225136",
+"lccn": "2002437279",
+"aliases": [
+"A Natural History"
+],
+"citation": "Dewdney, C. (2002) *The Natural History*. Toronto: MisFit/ECW Press.",
+"note": "#TODO - check this is the book meant (the thread says 'A Natural History')",
+"desc": "A book of poetry by the Canadian poet, who often writes about geology, fossils and the natural world.",
+"why": "Recommended as non-art inspiration. Dewdney's poems mix science and lyric in a way artists may find useful."
+},
+{
+"id": "honour-world-history-of-art",
+"creator": "Hugh Honour and John Fleming",
+"year": 1982,
+"isbn": "9780205645435",
+"lccn": "2009289847",
+"citation": "Honour, H. and Fleming, J. (2010) *A World History of Art*. Upper Saddle River, NJ: Prentice Hall.",
+"desc": "A one-volume history of world art from prehistory to the present, first published in 1982 and revised several times since.",
+"why": "A respected survey that ties art to the history around it. Broader than many Western-centred textbooks."
+},
+{
+"id": "israel-year-in-the-art-world",
+"title": "A Year in the Art World: An Insider's View",
+"creator": "Matthew Israel",
+"year": 2020,
+"isbn": "9780500239926",
+"lccn": "2020933163",
+"aliases": [
+"A Year in the Art World"
+],
+"citation": "Israel, M. (2020) *A Year in the Art World: An Insider's View*. New York: Thames & Hudson.",
+"desc": "A walk through the art world's calendar, month by month: fairs, biennials, auctions, prizes and openings, and who does what at each.",
+"why": "A practical, accessible guide to how the art world's year works. Useful for newcomers and people starting gallery careers."
+},
+{
+"id": "adorno-aesthetic-theory",
+"creator": "Theodor W. Adorno",
+"year": 1970,
+"isbn": "9780826476913",
+"lccn": "2005276646",
+"citation": "Adorno, T.W. (2004) *Aesthetic Theory*. Translated by R. Hullot-Kentor. London: Continuum.",
+"desc": "Adorno's unfinished last work, published after his death. It argues that art's truth lies in its autonomy and its resistance to the society that produces it.",
+"why": "A major and difficult text of 20th-century aesthetics. Peter Osborne's philosophy of contemporary art sets out from it."
+},
+{
+"id": "dillon-affinities",
+"title": "Affinities: On Art and Fascination",
+"creator": "Brian Dillon",
+"year": 2023,
+"isbn": "9781681377261",
+"lccn": "2022021682",
+"aliases": [
+"Affinities"
+],
+"citation": "Dillon, B. (2023) *Affinities: On Art and Fascination*. New York: New York Review Books.",
+"desc": "Short essays on images and people that have held Dillon's attention, from photographs and paintings to writers and films, alongside reflections on what 'affinity' means.",
+"why": "Beautifully written essays on why particular images grip us. A model of personal, essayistic art writing."
+},
+{
+"id": "glimcher-agnes-martin",
+"title": "Agnes Martin: Paintings, Writings, Remembrances",
+"creator": "Arne Glimcher",
+"year": 2012,
+"isbn": "9781838663094",
+"lccn": "2022275439",
+"citation": "Glimcher, A. (2021) *Agnes Martin: Paintings, Writings, Remembrances*. London: Phaidon.",
+"desc": "Martin's dealer and friend presents 130 of her paintings and drawings with her writings and lecture notes, his memories of studio visits and their letters.",
+"why": "The best single source for Martin's own words alongside her work. Reissued in 2021."
+},
+{
+"id": "zylinska-ai-art",
+"creator": "Joanna Zylinska",
+"year": 2020,
+"isbn": "9781785420856",
+"lccn": "2024439351",
+"citation": "Zylinska, J. (2020) *AI Art: Machine Visions and Warped Dreams*. London: Open Humanities Press.",
+"desc": "A short critical book on art made with artificial intelligence, asking who or what is creative and what AI art shows about labour and power.",
+"why": "An early, thoughtful critique of AI art from a media theorist and artist. Open access as well as in print."
+},
+{
+"id": "weiwei-ai-weiweis-blog",
+"title": "Ai Weiwei's Blog: Writings, Interviews, and Digital Rants, 2006–2009",
+"creator": "Ai Weiwei (ed. Lee Ambrozy)",
+"year": 2011,
+"isbn": "9780262015219",
+"lccn": "2010024293",
+"citation": "Ai, W. (2011) *Ai Weiwei's Blog: Writings, Interviews, and Digital Rants, 2006–2009*. Edited and translated by L. Ambrozy. Cambridge, MA: MIT Press.",
+"desc": "Translated posts from the blog Ai Weiwei wrote before Chinese authorities shut it down in 2009, covering art, architecture, politics and the Sichuan earthquake.",
+"why": "Shows the artist's activism and writing as part of his practice. A record of online dissent."
+},
+{
+"id": "giacometti-alberto-giacometti-writings",
+"title": "Alberto Giacometti: Works, Writings, Interviews",
+"creator": "Ángel González",
+"year": 2006,
+"isbn": "9788434309500",
+"citation": "González, Á. (2006) *Alberto Giacometti: Works, Writings, Interviews*. Barcelona: Polígrafa.",
+"desc": "A compact illustrated book in Polígrafa's Works, Writings, Interviews series, pairing an essay on Giacometti with a selection of his own texts and interviews.",
+"why": "A short way into Giacometti's thinking about seeing and the figure, in his own words."
+},
+{
+"id": "berman-all-that-is-solid-melts-into-air",
+"title": "All That Is Solid Melts into Air: The Experience of Modernity",
+"creator": "Marshall Berman",
+"year": 1982,
+"isbn": "9780860917854",
+"citation": "Berman, M. (1983) *All That Is Solid Melts into Air: The Experience of Modernity*. London: Verso.",
+"desc": "Berman reads modernity through Goethe's Faust, Marx, Baudelaire, St Petersburg literature and New York, showing how modern life both liberates and destroys.",
+"why": "A classic account of modernity, often used in art history teaching to explain where modernism came from."
+},
+{
+"id": "bourriaud-altermodern",
+"title": "Altermodern: Tate Triennial 2009",
+"creator": "Nicolas Bourriaud (ed.)",
+"year": 2009,
+"isbn": "9781854378170",
+"citation": "Bourriaud, N. (ed.) (2009) *Altermodern: Tate Triennial 2009*. London: Tate Publishing.",
+"desc": "The catalogue of the Tate Triennial curated by Bourriaud, which proposed 'altermodern' as a new, global modernity based on travel, translation and networks.",
+"why": "Sets out Bourriaud's idea of the altermodern alongside the artists he chose. A companion to The Radicant."
+},
+{
+"id": "prince-american-prayer",
+"title": "Richard Prince: American Prayer",
+"creator": "Richard Prince",
+"year": 2011,
+"isbn": "9780847836499",
+"citation": "Prince, R. (2011) *Richard Prince: American Prayer*. New York: Rizzoli.",
+"desc": "Published with an exhibition at the Bibliothèque nationale de France, it pairs Prince's artworks with rare books from his collection, such as Naked Lunch and Lolita.",
+"why": "Shows the literary sources behind an appropriation artist's work."
+},
+{
+"id": "wyeth-andrew-wyeth-autobiography",
+"title": "Andrew Wyeth: Autobiography",
+"creator": "Andrew Wyeth",
+"year": 1995,
+"isbn": "9780821221594",
+"lccn": "94048305",
+"citation": "Wyeth, A. (1995) *Andrew Wyeth: Autobiography*. Boston: Bulfinch Press.",
+"desc": "Wyeth's own commentary on his paintings and drawings across his career, in conversation with Thomas Hoving.",
+"why": "The painter explaining his own pictures and places. Useful for anyone interested in realist painting and drawing."
+},
+{
+"id": "danto-andy-warhol",
+"creator": "Arthur C. Danto",
+"year": 2009,
+"isbn": "9780300135558",
+"lccn": "2009021638",
+"citation": "Danto, A.C. (2009) *Andy Warhol*. New Haven: Yale University Press.",
+"desc": "A short life of Warhol by the philosopher whose theory of art was sparked by Warhol's Brillo Boxes. It follows his work, films and the Factory.",
+"why": "A compact, readable account of why Warhol matters philosophically as well as historically."
+},
+{
+"id": "ponce-de-leon-another-aesthetics-is-possible",
+"title": "Another Aesthetics Is Possible: Arts of Rebellion in the Fourth World War",
+"creator": "Jennifer Ponce de León",
+"year": 2021,
+"isbn": "9781478012788",
+"lccn": "2020027259",
+"citation": "Ponce de León, J. (2021) *Another Aesthetics Is Possible: Arts of Rebellion in the Fourth World War*. Durham, NC: Duke University Press.",
+"desc": "A study of experimental art connected to left movements against neoliberalism, from the Zapatistas and Argentine social movements to struggles in Los Angeles.",
+"why": "Makes the case for art as part of political struggle, with examples from the Americas."
+},
+{
+"id": "burtynsky-anthropocene",
+"creator": "Edward Burtynsky, Jennifer Baichwal and Nicholas de Pencier",
+"year": 2018,
+"isbn": "9783958294899",
+"citation": "Burtynsky, E., Baichwal, J. and de Pencier, N. (2018) *Anthropocene*. Göttingen: Steidl.",
+"note": "#TODO - confirm publisher (Steidl)",
+"desc": "Large photographs of human impact on the planet: mines, landfills, burning ivory, sea defences. It includes poems by Margaret Atwood and essays, and is part of a project with a film and exhibition.",
+"why": "A key visual work on art and the climate crisis. The photographs are both beautiful and disturbing."
+},
+{
+"id": "antinomies-of-art-and-culture",
+"creator": "Terry Smith, Okwui Enwezor and Nancy Condee (eds)",
+"year": 2008,
+"isbn": "9780822341864",
+"lccn": "2008028478",
+"citation": "Smith, T., Enwezor, O. and Condee, N. (eds) (2008) *Antinomies of Art and Culture: Modernity, Postmodernity, Contemporaneity*. Durham, NC: Duke University Press.",
+"desc": "Essays by critics and historians on what comes after modernism and postmodernism, and on the idea of 'contemporaneity' in a global art world.",
+"why": "A key academic collection for the debate about what 'contemporary' means."
+},
+{
+"id": "osborne-anywhere-or-not-at-all",
+"creator": "Peter Osborne",
+"year": 2013,
+"isbn": "9781781680940",
+"lccn": "2013003012",
+"citation": "Osborne, P. (2013) *Anywhere or Not at All: Philosophy of Contemporary Art*. London: Verso.",
+"desc": "Osborne argues that contemporary art is 'postconceptual': art that can exist anywhere, in any medium, because its meaning is no longer tied to a material form.",
+"why": "A serious philosophy of contemporary art, building on Adorno. Demanding, but much cited."
+},
+{
+"id": "fowkes-art-and-climate-change",
+"creator": "Maja Fowkes and Reuben Fowkes",
+"year": 2022,
+"isbn": "9780500204757",
+"lccn": "2021943606",
+"citation": "Fowkes, M. and Fowkes, R. (2022) *Art and Climate Change*. London: Thames & Hudson.",
+"desc": "A World of Art survey of contemporary art that responds to the climate emergency, from extinction and extraction to the art of communities most affected.",
+"why": "A clear introduction to environmental art and the Anthropocene, with leads for further reading."
+},
+{
+"id": "greenberg-art-and-culture",
+"creator": "Clement Greenberg",
+"year": 1961,
+"isbn": "9780807066812",
+"lccn": "84012354",
+"citation": "Greenberg, C. (1984) *Art and Culture: Critical Essays*. Boston: Beacon Press.",
+"desc": "Greenberg's own selection of his essays, including 'Avant-Garde and Kitsch' and pieces on Pollock, collage and American-type painting.",
+"why": "The core of the formalist criticism that shaped post-war American art, and that later critics reacted against."
+},
+{
+"id": "mcevilley-art-and-discontent",
+"title": "Art & Discontent: Theory at the Millennium",
+"creator": "Thomas McEvilley",
+"year": 1991,
+"isbn": "9780929701134",
+"lccn": "90048316",
+"citation": "McEvilley, T. (1991) *Art & Discontent: Theory at the Millennium*. Kingston, NY: McPherson & Company.",
+"desc": "Essays by the critic and classicist questioning formalism and the Western idea of 'quality', and opening art criticism to other cultures.",
+"why": "A readable early critique of modernist taste. Good as a first book of contemporary art theory."
+},
+{
+"id": "gerlis-art-as-an-investment",
+"creator": "Melanie Gerlis",
+"year": 2014,
+"isbn": "9781848221345",
+"lccn": "2013042345",
+"citation": "Gerlis, M. (2014) *Art as an Investment? A Survey of Comparative Assets*. Farnham: Lund Humphries.",
+"desc": "An art market journalist compares art with gold, property, wine and shares, and asks whether it makes sense as an investment.",
+"why": "A clear, sceptical look at art as an asset class. Useful for understanding the market's claims."
+},
+{
+"id": "elkin-art-monsters",
+"creator": "Lauren Elkin",
+"year": 2023,
+"isbn": "9780374105952",
+"lccn": "2023021273",
+"citation": "Elkin, L. (2023) *Art Monsters: Unruly Bodies in Feminist Art*. New York: Farrar, Straus and Giroux.",
+"desc": "Elkin explores how feminist artists have made work about bodies, from Julia Margaret Cameron to Kara Walker and Eva Hesse.",
+"why": "A recent, personal and wide-ranging book on feminist art and the body."
+},
+{
+"id": "eimert-art-of-the-20th-century",
+"creator": "Dorothea Eimert",
+"year": 2013,
+"isbn": "9781781602355",
+"citation": "Eimert, D. (2013) *Art of the 20th Century*. New York: Parkstone Press.",
+"note": "#TODO - check place of publication",
+"desc": "A large illustrated survey of 20th-century art movements from Fauvism to Pop Art, with essays.",
+"why": "Broad coverage of modern movements; the thread found it heavy on text for its size."
+},
+{
+"id": "horowitz-art-of-the-deal",
+"creator": "Noah Horowitz",
+"year": 2011,
+"isbn": "9780691148328",
+"lccn": "2010021904",
+"citation": "Horowitz, N. (2011) *Art of the Deal: Contemporary Art in a Global Financial Market*. Princeton: Princeton University Press.",
+"desc": "A study of how the contemporary art market grew and changed after 2000, including video and experiential art and art as an investment.",
+"why": "A well-researched account of how money shaped contemporary art in the 2000s."
+},
+{
+"id": "hooks-art-on-my-mind",
+"creator": "bell hooks",
+"year": 1995,
+"isbn": "9781565842632",
+"lccn": "94045671",
+"citation": "hooks, b. (1995) *Art on My Mind: Visual Politics*. New York: The New Press.",
+"desc": "Essays and interviews on art, race and visual politics, including conversations with Carrie Mae Weems and Alison Saar and writing on Basquiat.",
+"why": "A key text on Black art and criticism, and on art's power in everyday life."
+},
+{
+"id": "taylor-art-today",
+"creator": "Brandon Taylor",
+"year": 2005,
+"isbn": "9781856694230",
+"citation": "Taylor, B. (2005) *Art Today*. London: Laurence King.",
+"note": "#TODO - check this is the 'Art Today' meant",
+"desc": "An illustrated history of art from Minimalism and conceptual art to video, installation and digital art, including the rise of curators and new museums.",
+"why": "A clear international survey of art since the 1970s."
+},
+{
+"id": "praznik-art-work",
+"creator": "Katja Praznik",
+"year": 2021,
+"isbn": "9781487508418",
+"lccn": "2021390033",
+"citation": "Praznik, K. (2021) *Art Work: Invisible Labour and the Legacy of Yugoslav Socialism*. Toronto: University of Toronto Press.",
+"desc": "Praznik argues that art is a form of work, made invisible by the idea that artists work for love. She uses the history of art workers in socialist Yugoslavia.",
+"why": "A strong case for treating artists as workers, with lessons for cultural policy now."
+},
+{
+"id": "siegel-art-works",
+"creator": "Katy Siegel and Paul Mattick",
+"year": 2004,
+"isbn": "9780500930045",
+"citation": "Siegel, K. and Mattick, P. (2004) *Art Works: Money*. London: Thames & Hudson.",
+"desc": "Part of the Art Works series, this illustrated book looks at artists who use money as a subject or material, with essays on art and economics.",
+"why": "An accessible look at how artists have dealt with money and value."
+},
+{
+"id": "taylor-art-an-enemy-of-the-people",
+"creator": "Roger L. Taylor",
+"year": 1978,
+"isbn": "9780855279417",
+"lccn": "79302498",
+"citation": "Taylor, R.L. (1978) *Art, an Enemy of the People*. Hassocks: Harvester Press.",
+"desc": "A polemic arguing that 'art' as a category serves the interests of a ruling class, using jazz and popular culture as counter-examples.",
+"why": "A radical, sceptical critique of high art. Out of print, so look for it second-hand."
+},
+{
+"id": "aira-artforum",
+"creator": "César Aira",
+"year": 2014,
+"isbn": "9780811229272",
+"citation": "Aira, C. (2020) *Artforum*. Translated by K. Silver. New York: New Directions.",
+"desc": "A short, funny book of linked stories about the narrator's obsession with collecting copies of Artforum magazine.",
+"why": "A playful send-up of art-world devotion by the Argentine novelist."
+},
+{
+"id": "bird-artists-letters",
+"title": "Artists' Letters: Leonardo da Vinci to David Hockney",
+"creator": "Michael Bird",
+"year": 2019,
+"isbn": "9780711241282",
+"lccn": "2019458704",
+"aliases": [
+"Artists' Letters"
+],
+"citation": "Bird, M. (2019) *Artists' Letters: Leonardo da Vinci to David Hockney*. London: White Lion Publishing.",
+"desc": "An illustrated anthology of letters by artists to friends, family, patrons and each other, with short introductions.",
+"why": "Shows artists as people, with their doubts and friendships."
+},
+{
+"id": "tsing-arts-of-living-on-a-damaged",
+"title": "Arts of Living on a Damaged Planet: Ghosts and Monsters of the Anthropocene",
+"creator": "Anna Lowenhaupt Tsing, Heather Anne Swanson, Elaine Gan and Nils Bubandt (eds)",
+"year": 2017,
+"isbn": "9781517902360",
+"lccn": "2016043339",
+"citation": "Tsing, A.L., Swanson, H.A., Gan, E. and Bubandt, N. (eds) (2017) *Arts of Living on a Damaged Planet: Ghosts and Monsters of the Anthropocene*. Minneapolis: University of Minnesota Press.",
+"desc": "Essays by anthropologists, biologists and writers on living with environmental damage, in two halves: ghosts and monsters.",
+"why": "An influential source for art and ecology. The 'arts' are ways of living, not just art."
+},
+{
+"id": "johnson-at-work",
+"creator": "Mark Dean Johnson (ed.)",
+"year": 2003,
+"isbn": "9781890771676",
+"lccn": "2003006809",
+"citation": "Johnson, M.D. (ed.) (2003) *At Work: The Art of California Labor*. San Francisco: California Historical Society Press.",
+"desc": "An illustrated survey of art about work and workers in California, published with the state's labour federation.",
+"why": "A focused source on labour as a subject in American art."
+},
+{
+"id": "bourgery-atlas-of-human-anatomy",
+"title": "The Complete Atlas of Human Anatomy and Surgery",
+"creator": "Jean-Marc Bourgery",
+"year": 1831,
+"isbn": "9783836556620",
+"lccn": "2017394272",
+"aliases": [
+"Atlas of Human Anatomy and Surgery"
+],
+"citation": "Bourgery, J.M. (2015) *The Complete Atlas of Human Anatomy and Surgery*. Cologne: Taschen.",
+"desc": "A reprint of Bourgery and Jacob's hand-coloured anatomical atlas, first published in parts from 1831 to 1854.",
+"why": "Among the most beautiful anatomical illustrations ever made. Used by artists for drawing the figure."
+},
+{
+"id": "wren-authenticity-is-a-feeling",
+"title": "Authenticity Is a Feeling: My Life in PME-ART",
+"creator": "Jacob Wren",
+"year": 2018,
+"isbn": "9781771663892",
+"lccn": "2018377219",
+"aliases": [
+"Authenticity Is a Feeling"
+],
+"citation": "Wren, J. (2018) *Authenticity Is a Feeling: My Life in PME-ART*. Toronto: BookThug.",
+"desc": "Part memoir, part history and part theory, about twenty years in the Montreal performance group PME-ART and its aim of 'being yourself in a performance situation'.",
+"why": "An honest account of collaboration and touring in performance art."
+},
+{
+"id": "carson-autobiography-of-red",
+"title": "Autobiography of Red: A Novel in Verse",
+"creator": "Anne Carson",
+"year": 1998,
+"isbn": "9780375701290",
+"lccn": "97049472",
+"aliases": [
+"Autobiography of Red"
+],
+"citation": "Carson, A. (1999) *Autobiography of Red: A Novel in Verse*. New York: Vintage.",
+"desc": "A novel in verse retelling the Greek myth of Geryon, the red winged monster, as a modern coming-of-age story about a young photographer.",
+"why": "A celebrated, inventive book that crosses poetry, myth and photography."
+},
+{
+"id": "andel-avant-garde-page-design-19001950",
+"creator": "Jaroslav Anděl",
+"year": 2002,
+"isbn": "9780929445090",
+"lccn": "2003440435",
+"citation": "Anděl, J. (2002) *Avant-Garde Page Design, 1900–1950*. New York: Delano Greenidge Editions.",
+"desc": "A large illustrated history of avant-garde book, magazine and poster design across Europe from Futurism to the mid-century.",
+"why": "A key visual reference for experimental typography and layout."
+},
+{
+"id": "fischl-bad-boy",
+"creator": "Eric Fischl and Michael Stone",
+"year": 2012,
+"isbn": "9780770435578",
+"lccn": "2012038226",
+"citation": "Fischl, E. and Stone, M. (2012) *Bad Boy: My Life On and Off the Canvas*. New York: Crown.",
+"desc": "The painter's memoir of a troubled suburban childhood, art school at CalArts and success in the 1980s New York art boom.",
+"why": "An engaging artist's memoir about painting, the market and addiction."
+}
+]

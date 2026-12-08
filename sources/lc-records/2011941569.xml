@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Living as form</title>
+    <subTitle>socially engaged art from 1991-2011</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Thompson, Nato.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">catalog</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, N.Y. :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Creative Time ;</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">Cambridge, Mass. ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>MIT Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>MIT Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2012.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>259 pages : illustrations (some color) ; 26 cm</extent>
+  </physicalDescription>
+  <abstract>'Living as Form' grew out of a major exhibition at Creative Time in New York City. Like the exhibition, the book is a landmark survey of more than 100 projects selected by a 30-person curatorial advisory team; each project is documented by a selection of colour images.</abstract>
+  <tableOfContents type="Contents">Living as form / Nato Thompson -- Participation and spectacle: where are we now? / Claire Bishop -- Returning on bikes: notes on social practice / Maria Lind -- Democratizing urbanization and the search for a new civic imagination / Teddy Cruz -- Microutopias: public practice in the public sphere / Carol Becker -- Eventwork: the fourfold matrix of contemporary social movements / Brian Holmes -- Living takes many forms / Shannon Jackson -- Projects. Ai Weiwei ; Ala Plástica ; Jennifer Allora and Guillermo Calzadilla ; Lara Almarcegui and Begoña Movellán ; Alternate ROOTS ; Francis Alÿs ; Appalshop ; Julieta Aranda and Anton Vidokle ; Claire Barclay ; Barefoot Artists ; Basurama ; BijaRi ; Bread and Puppet Theater ; Tania Bruguera ; CAMP ; Cemeti Art House ; Paul Chan ; Mel Chin et al. ; Chto Delat? (What is to be done?) ; Santiago Cirugeda ; Cambalache Colectivo ; Phil Collins ; Céline Condorelli and Gavin Wade ; Cornerstone Theater Company ; Alice Creischer and Andreas Siekmann ; Minerva Cuevas ; Decolonizing Architecture Art Residency ; Jeremy Deller ; Mark Dion, J. Morgan Puett, and collaborators ; Marilyn Douala-Bell and Didier Schaub ; Election Night, Harlem, New York ; Fallen Fruit ; Bita Fayyazi, Ata Hasheminejad, Khosrow Hassanzadeh, Farid Jahangir and Sassan Nassiri ; Finishing School ; Free Class Frankfurt/M ; Frente 3 de Fevereiro ; Theaster Gates ; Alonso Gil and Federico Guzmán ; Paul Glover ; Josh Greene ; Fritz Haeg ; Haha ; Helena Producciones ; Stephen Hobbs and Marcus Neustetter ; Fran Ilich ; Tellervo Kalleinen and Oliver Kochta-Kalleinen ; Amal Kenawy ; Surasi Kusolwong ; Bronwyn Lace and Anthea Moys ; Suzanne Lacy ; Land Foundation ; Long March Project ; Los Angeles Poverty Department ; Mammalian Diving Reflex ; Mardi Gras Indian Community ; Angela Melitopoulos ; Zayd Minty ; The Mobile Academy ; Mujeres Creando ; Vik Muniz ; Navin Production Studio ; Neue Slowenische Kunst (NSK) ; Nuts Society ; John O'Neal ; Oda Projesi ; Park Fiction and the Right to the City Network Hamburg ; Pase Usted ; Piratbyrån (The Bureau of Piracy) ; Platforma 9.81 ; Public Movement ; Pulska Grupa ; Pedro Reyes ; Laurie Jo Reynolds ; Athi-Patra Ruga ; The San Francisco Cacophony Society ; The Sarai Programme at CSDS and Ankur ; Christoph Schlingensief ; Florian Schneider ; Katerina Šedá ; Chemi Rosado Seijo ; Michihiro Shimabuku ; Buster Simpson ; Slanguage ; SUPERFLEX ; Apolonija Šušteršič ; Tahrir Square ; Taller Popular de Serigrafía (Popular Silkscreen Workshop) ; Temporary Services ; Torolab ; Mierle Laderman Ukeles ; Ultra-red ; United Indian Health Services ; Urban Bush Women ; US Social Forum ; Bik van der Pol ; Wendelien van Oldenborgh ; Eduardo Vásquez Martín ; Voina ; Marion von Osten ; Peter Watkins ; WikiLeaks ; Elin Wikström ; WochenKlausur ; Women on Waves -- The Leonore Annenberg Prize for art and social change. The Yes Men ; Rick Lowe ; Jeanne van Heeswijk.</tableOfContents>
+  <note type="statement of responsibility">edited by Nato Thompson.</note>
+  <subject authority="lcsh">
+    <topic>Social movements in art</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Radicalism in art</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Social movements</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Social practice (Art)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+    <topic>Themes, motives</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <topic>Themes, motives</topic>
+    <genre>Exhibitions</genre>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">N8243.S65 L58 2012</classification>
+  <classification authority="ddc" edition="23">701.03</classification>
+  <identifier type="isbn">9780262017343</identifier>
+  <identifier type="isbn">0262017342</identifier>
+  <identifier type="lccn">2011941569</identifier>
+  <identifier type="oclc">758387852</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">111020</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607044548.9</recordChangeDate>
+    <recordIdentifier>17011858</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

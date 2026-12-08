@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">De  </nonSort>
+    <title>tweede helft</title>
+    <subTitle>beeldende kunst na 1945</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Beeldende kunst na 1945</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Visser, Ad de.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ne</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1998</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Nijmegen</placeTerm>
+    </place>
+    <agent>
+      <namePart>SUN</namePart>
+    </agent>
+    <dateIssued>c1998</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">dut</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>430 p. : ill. (some col.) ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Ad de Visser.</note>
+  <note type="bibliography">Includes bibliographical references (p. 417-421) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">N6490 .V57 1998</classification>
+  <identifier type="isbn">906303783X</identifier>
+  <identifier type="lccn">98187932</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">980825</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607174817.6</recordChangeDate>
+    <recordIdentifier>4989444</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

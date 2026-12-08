@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>100 painters of tomorrow</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>One hundred painters of tomorrow</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Beers, Kurt,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Biography.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thames &amp; Hudson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thames &amp; Hudson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>288 pages : illustrations (chiefly color) ; 32 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">This book is the culmination of a new project, initiated by curator Kurt Beers and Thames &amp; Hudson, to find the 100 most exciting painters at work today.</abstract>
+  <tableOfContents type="Contents">Introduction : 'Beware Wet Paint' -- 100 Painters of Tomorrow. Henny Acloque -- Dale Adcock -- Julieta Aguinaco -- Chechu Álava -- Kristina Ališauskaitė -- Michael Armitage -- Cornelia Baltes -- Aglaé Bassens -- Leslie Baum -- Emma Bennett -- Sze Yang Boo -- Nina Bovasso -- Dan Brault -- Sascha Braunig -- Benjamin Brett -- G L Brierley -- Andrew Brischler -- Peter Linde Busk -- Jane Bustin -- Carla Busuttil -- Jorge Castellanos -- CHOKRA -- Heman Chong -- Blake Daniels -- William Daniels -- Peter Davies -- Adam Dix -- Tomory Dodge -- Freya Douglas-Morris -- Milena Dragicevic -- Dejan Dukic -- Tim Ellis -- Matilda Enegren -- Stelios Faitakis -- Michael Fanta -- Madeline von Foerster -- Marc Freeman -- Robert Fry -- Nuno Gil -- Kate Gottgens -- Pablo Griss -- Ellen Gronemeyer -- Kate Groobey -- Alexander Gutsche -- Shahryar Hatami -- André Hemer -- Hannah Hewetson -- Akira Ikezoe -- Ewa Juszkiewicz -- Tamara K.E. -- Alon Kedem -- Jenny Kemp -- James Kudo -- Tala Madani -- Franz Maier -- Lael Marshall -- Tonje Moe -- Gorka Mohamed -- Guillermo Mora -- Ryan Mosley -- Caroline Mousseau -- Mark Nader -- Kinga Nowak -- Kaido Ole -- Oliver Osborne -- Sikelela Owen -- Djordje Ozbolt -- Selma Parlour -- Emily Platzer -- Yelena Popova -- Henrijs Preiss -- Heriberto Quesnel -- Anna Ring -- Omar Rodriguez-Graham -- Richard Roth -- Jayanta Roy -- James Ryan -- Andrew Salgado -- Andrew Sendor -- Benjamin Senior -- Alice Shintani -- Paweł Śliwiński -- Anj Smith -- David Brian Smith -- Nicola Stäglich -- Łukasz Stokłosa -- Evren Sungur -- Shaan Syed -- Emma Talbot -- Jirapat Tatsanasomboon -- Viktor Timofeev -- Aleksandar Todorovic -- Leila Tschopp -- Ivana de Vivanco -- Julia Wachtel -- Mathew Weir -- Wong Xiang Yi -- Caitlin Yardley -- Zhang Fan -- Jakub Julian Ziolkowski -- Juror's Pick -- Juror's Biographies -- List of Art Schools -- Further Reading -- List of Illustrations -- Acknowledgments.</tableOfContents>
+  <note type="statement of responsibility">Kurt Beers.</note>
+  <note>"330 illustrations, 320 in color."</note>
+  <note type="bibliography">Includes bibliographical references (pages 284-285).</note>
+  <subject authority="fast">
+    <temporal>2000 - 2099</temporal>
+  </subject>
+  <subject authority="sao">
+    <temporal>Sekelskiftet 2000</temporal>
+  </subject>
+  <subject authority="sao">
+    <temporal>2010-talet</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painting, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painters</topic>
+    <temporal>21st century</temporal>
+    <genre>Biography</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01050530">
+    <topic>Painters</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01050988">
+    <topic>Painting, Modern</topic>
+  </subject>
+  <subject authority="sao">
+    <topic>Målarkonst</topic>
+  </subject>
+  <classification authority="lcc">ND196.2 .B44 2014</classification>
+  <classification authority="ddc" edition="23">759.07</classification>
+  <identifier type="isbn">9780500239230</identifier>
+  <identifier type="isbn">0500239231</identifier>
+  <identifier type="lccn">2014930111</identifier>
+  <identifier type="oclc">890175515</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">AU@</recordContentSource>
+    <recordCreationDate encoding="marc">140103</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607055555.9</recordChangeDate>
+    <recordIdentifier>17987487</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

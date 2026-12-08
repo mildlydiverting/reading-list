@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Paul McCarthy</title>
+    <subTitle>head space, drawings 1963-2019</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Moshayedi, Aram,</namePart>
+    <namePart type="date">1981-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Butler, Cornelia H.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hainley, Bruce,</namePart>
+    <namePart type="date">1950-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Damman, Catherine,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Pulsinelli, Elizabeth,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Los Angeles :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hammer Museum, University of California, and DelMonico BooksPrestel,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"One of the world's most prolific social critics, Paul McCarthy is best known for his work in performance, installation, film, and sculpture. He is internationally known as one of the key figures of performance history in Los Angeles. His works reference American cultural archetypes such as Disneyland, B movies, soap operas, comic books and contemporary politics. His magnificent drawings and epic films skewer, often profanely, mass media and consumer-driven American society by pointing to its hypocrisy, double standards, and repression. McCarthy is also deeply influenced by European avant-garde art, especially by figures such as Joseph Beuys and Samuel Beckett, and Viennese Actionism. McCarthy's drawings share the same visual language as his three-dimensional works: violence, humor, sex, politics, art history and popular culture. Featuring works on paper in charcoal, pencil, pen and ink and collage, this selection includes pieces from McCarthy's renowned "White Snow" series, his contributions to the "Plato in L.A." project at the Getty Museum, and recent sketches in which, unsurprisingly given the current political climate, McCarthy's gloves-off approach feels both necessary and inevitable. This survey of McCarthy's drawings spans fifty years and reveals an important aspect of his varied drawings techniques, and situates his body of works on paper as one of the most significant archives in contemporary art"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Aram Moshayedi, Connie Butler, Bruce Hainley, Catherine Damman, Elizabeth Pulsinelli.</note>
+  <identifier type="isbn">9783791359465</identifier>
+  <identifier type="lccn">2019916122</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">191009</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607095426.5</recordChangeDate>
+    <recordIdentifier>21232381</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

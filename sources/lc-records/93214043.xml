@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>aesthetics of disappearance</title>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Esthétique de la disparition. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Virilio, Paul.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Beitchman, Philip,</namePart>
+    <namePart type="date">1939-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1991</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Semiotext(e)</namePart>
+    </agent>
+    <dateIssued>c1991</dateIssued>
+    <edition>1st English ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>127 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Paul Virilio ; translated by Philip Beitchman.</note>
+  <note type="bibliography">Includes bibliographical references (p. 120).</note>
+  <subject authority="lcsh">
+    <topic>Aesthetics</topic>
+  </subject>
+  <classification authority="lcc">BH39 .V55913 1991</classification>
+  <classification authority="ddc" edition="21">111/.85</classification>
+  <identifier type="isbn">093675642X</identifier>
+  <identifier type="lccn">93214043</identifier>
+  <identifier type="oclc">24486965</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">WMUW</recordContentSource>
+    <recordCreationDate encoding="marc">931004</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607165343.9</recordChangeDate>
+    <recordIdentifier>4426058</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

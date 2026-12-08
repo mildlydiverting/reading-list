@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Laurie Anderson</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Goldberg, RoseLee.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Anderson, Laurie,</namePart>
+    <namePart type="date">1947-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2000</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Harry N. Abrams</namePart>
+    </agent>
+    <dateIssued>c2000</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>204 p. : ill. (some col.) ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by RoseLee Goldberg.</note>
+  <note type="bibliography">Includes bibliographical references (p. 196-198) and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Anderson, Laurie,</namePart>
+      <namePart type="date">1947-</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <classification authority="lcc">NX512.A54 G65 2000</classification>
+  <classification authority="ddc" edition="21">700/.92</classification>
+  <identifier type="isbn">0810935821</identifier>
+  <identifier type="isbn">9780810935822</identifier>
+  <identifier type="lccn">99044944</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">990810</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606180000.0</recordChangeDate>
+    <recordIdentifier>11769924</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

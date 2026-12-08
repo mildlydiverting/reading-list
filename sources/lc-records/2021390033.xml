@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Art work</title>
+    <subTitle>invisible labour and the legacy of Yugoslav socialism</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Praznik, Katja,</namePart>
+    <namePart type="date">1978-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">onc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Toronto ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of Toronto Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">Buffalo ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of Toronto Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of Toronto Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2021]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>x, 217 pages : illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In Art Work, Katja Praznik counters the Western understanding of art--as an activity done out of love, a passion for self-expression, and without any concern for financial aspects--and instead builds a case for understanding art as a form of invisible labour. Focusing on the experiences of art workers and the history of labour regulation in the arts in socialist Yugoslavia, Praznik helps elucidate the contradiction at the heart of artistic production and the origins of the mystification of art as labour. This profoundly interdisciplinary book highlights the Yugoslav socialist model of culture as the blueprint for uncovering the interconnected aesthetic and economic mechanisms at work in the exploitation of artistic labour. It also shows the historical trajectory of how policies toward art and artistic labour changed by the end of the 1980s. Calling for a fundamental rethinking of the assumptions of Western art and exploitative labour practices across the world, Art Work will be of interest to scholars in East European studies, art theory, and cultural policy, as well as to practicing artists."-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Introduction: The Paradoxical Visibility of Yugoslav Art Workers, or Should Artists Strike? -- The Autonomy of Art and the Emancipation of Labour -- A Feminist Approach to the Disavowed Economy of Art -- The Making of Yugoslav Art Workers: Artistic Labour and the Socialist Institution of Art -- The Mystification of Artistic Labour under Socialism -- Art Workers and the Hidden Class Conflict of Late Socialism -- The Contradictions of 1980s Alternative Art -- Conclusion: Post-Yugoslav Dispossession and the Contradictions of Artistic Labour after Socialism.</tableOfContents>
+  <targetAudience authority="marctarget">general</targetAudience>
+  <note type="statement of responsibility">Katja Praznik.</note>
+  <note type="bibliography">Includes bibliographical references (pages 185-201) and index.</note>
+  <note type="additional physical form">Issued also in electronic format.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-yu---</geographicCode>
+  </subject>
+  <subject authority="fast">
+    <temporal>1900-1999</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Yugoslav</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Socialism and art</topic>
+    <geographic>Yugoslavia</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Economic aspects</topic>
+    <geographic>Yugoslavia</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Unpaid labor</topic>
+    <geographic>Yugoslavia</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art yougoslave</topic>
+    <temporal>20e siècle</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Socialisme et art</topic>
+    <geographic>Yougoslavie</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art</topic>
+    <topic>Aspect économique</topic>
+    <geographic>Yougoslavie</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Travail non rémunéré</topic>
+    <geographic>Yougoslavie</geographic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00815231">
+    <topic>Art</topic>
+    <topic>Economic aspects</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00817022">
+    <topic>Art, Yugoslav</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00885007">
+    <topic>Cultural policy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01123678">
+    <topic>Socialism and art</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01923145">
+    <topic>Unpaid labor</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Yugoslavia</geographic>
+    <topic>Cultural policy</topic>
+  </subject>
+  <subject authority="rvm">
+    <geographic>Yougoslavie</geographic>
+    <topic>Politique culturelle</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01279262">
+    <geographic>Yugoslavia</geographic>
+  </subject>
+  <classification authority="lcc">N7248 .P73 2021</classification>
+  <classification authority="ddc" edition="23">709.49709/04</classification>
+  <classification authority="lacc">cci1icc</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Art work</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Toronto ; Buffalo ; London: University of Toronto Press, 2021</publisher>
+    </originInfo>
+    <identifier type="isbn">1487538189</identifier>
+    <identifier type="isbn">9781487538187</identifier>
+    <identifier type="local">(OCoLC)1238010867</identifier>
+    <name>
+      <namePart>Praznik, Katja, 1978-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781487508418</identifier>
+  <identifier type="isbn">1487508417</identifier>
+  <identifier invalid="yes" type="isbn">9781487538194</identifier>
+  <identifier invalid="yes" type="isbn">9781487538187</identifier>
+  <identifier type="lccn">2021390033</identifier>
+  <identifier type="oclc">1223013551</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NLC</recordContentSource>
+    <recordCreationDate encoding="marc">220423</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113218.0</recordChangeDate>
+    <recordIdentifier>22521046</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

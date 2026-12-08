@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Borderlands</title>
+    <subTitle>la frontera : the new Mestiza</subTitle>
+  </titleInfo>
+  <titleInfo type="translated">
+    <title>Frontera</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Anzaldúa, Gloria.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026481">Poetry.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">San Francisco</placeTerm>
+    </place>
+    <agent>
+      <namePart>Aunt Lute Books</namePart>
+    </agent>
+    <dateIssued>c2012</dateIssued>
+    <edition>4th ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>300 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Gloria Anzaldúa.</note>
+  <note>"25th Anniversary"--T.p.</note>
+  <note type="bibliography">Includes bibliographical references (p. [287]-300).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+    <geographicCode authority="marcgac">n-mx---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Mexican American women</topic>
+    <genre>Poetry</genre>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Mexican-American Border Region</geographic>
+    <genre>Poetry</genre>
+  </subject>
+  <classification authority="lcc">PS3551.N95 B6 2012</classification>
+  <classification authority="ddc" edition="23">811/.54</classification>
+  <identifier type="isbn">9781879960855</identifier>
+  <identifier type="lccn">2012014640</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120409</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607050226.5</recordChangeDate>
+    <recordIdentifier>17247689</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

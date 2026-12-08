@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>ideology of the aesthetic</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Eagleton, Terry,</namePart>
+    <namePart type="date">1943-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ru</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Oxford, UK</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Cambridge, Mass., USA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Blackwell</namePart>
+    </agent>
+    <dateIssued>1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">rus</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>426 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Terry Eagleton.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Aesthetics, Modern</topic>
+  </subject>
+  <classification authority="lcc">BH151 .E2 1990</classification>
+  <classification authority="ddc" edition="20">111/.85/0903</classification>
+  <identifier type="isbn">0631163018 :</identifier>
+  <identifier type="isbn">0631163026 (pbk.) :</identifier>
+  <identifier type="isbn">9780631163015</identifier>
+  <identifier type="isbn">9780631163022</identifier>
+  <identifier type="lccn">89035824</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">890612</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607022643.5</recordChangeDate>
+    <recordIdentifier>1509887</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

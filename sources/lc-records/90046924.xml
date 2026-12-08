@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Comments on the society of the spectacle</title>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Commentaires sur la société du spectacle. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Debord, Guy,</namePart>
+    <namePart type="date">1931-1994</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Verso</namePart>
+    </agent>
+    <dateIssued>c1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>94 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Guy Debord ; translated by Malcolm Imrie.</note>
+  <note>Translation of: Commentaires sur la société du spectacle.</note>
+  <subject authority="lcsh">
+    <topic>Social psychology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Proletariat</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Social classes</topic>
+  </subject>
+  <classification authority="lcc">HM291 .D38813 1990</classification>
+  <classification authority="ddc" edition="20">302</classification>
+  <identifier type="isbn">0860913023</identifier>
+  <identifier type="isbn">0860915204</identifier>
+  <identifier type="isbn">9780860913023</identifier>
+  <identifier type="isbn">9780860915201</identifier>
+  <identifier type="lccn">90046924</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">900817</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607023934.7</recordChangeDate>
+    <recordIdentifier>1527094</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

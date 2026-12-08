@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>global contemporary and the rise of new art worlds</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Belting, Hans,</namePart>
+    <role>
+      <roleTerm type="text">editor of compilation</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Buddensieg, Andrea,</namePart>
+    <role>
+      <roleTerm type="text">editor of compilation</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Weibel, Peter,</namePart>
+    <role>
+      <roleTerm type="text">editor of compilation</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Zentrum für Kunst und Medientechnologie Karlsruhe,</namePart>
+    <role>
+      <roleTerm type="text">issuing body</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <copyrightDate encoding="marc">2013</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Karlsruhe, Germany :</placeTerm>
+    </place>
+    <agent>
+      <namePart>ZKM/Center for Art and Media ;</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">Cambridge, MA ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>The MIT Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">London, England :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The MIT Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2013]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>496 pages : color illustrations ; 28 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The geography of the visual arts changed with the end of the Cold War. Contemporary art was no longer defined, exhibited, interpreted, and acquired according to a blueprint drawn up in New York, London, Paris, or Berlin. The art world distributed itself into art worlds. With the emergence of new art scenes in Asia and the Middle East and the explosion of biennials, the visual arts have become globalized as surely as the world economy has. This book offers a new map of contemporary art's new worlds. The Global Contemporary and the Rise of New Art Worlds documents the globalization of the visual arts and the rise of the contemporary over the last twenty years. Lavishly illustrated, with color throughout, it tracks developments ranging from exhibition histories and the rise of new art spaces to art's branding in such emerging markets as Hong Kong and the Gulf States. Essays treat such subjects as curating after the global turn; art and the migration of pictures; the end of the canon; and new strategies of representation."--Publisher's website.</abstract>
+  <note type="statement of responsibility">edited by Hans Belting, Andrea Buddensieg, and Peter Weibel.</note>
+  <note>"After the exhibition The Global Contemporary: Art Worlds after 1989 at ZKM ended in February 2012, our next task was to prepare the present volume, which is conceived as a companion guide to the topic of the exhibition and furthermore seeks to contextualize its aims."--Page 17.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Art and globalization</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Globalization in art</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Biennials (Art fairs)</topic>
+  </subject>
+  <classification authority="lcc">N72.G55 G53 2013</classification>
+  <classification authority="ddc">709.04</classification>
+  <identifier type="isbn">0262518341</identifier>
+  <identifier type="isbn">9780262518345</identifier>
+  <identifier type="lccn">2012954123</identifier>
+  <identifier type="oclc">813540898</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDXCP</recordContentSource>
+    <recordCreationDate encoding="marc">121115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607052301.3</recordChangeDate>
+    <recordIdentifier>17530755</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

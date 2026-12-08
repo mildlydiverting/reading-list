@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Black utopias</title>
+    <subTitle>speculative life and the music of other worlds</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Brown, Jayna,</namePart>
+    <namePart type="date">1966-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Durham :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Duke University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="rdamedia" type="media">computer</form>
+    <form authority="rdacarrier" type="carrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Black Utopias posits a concept of utopia made possible by black people's exclusion from the human and expressed through the ecstatic practices, community creation, speculative fiction and music. Jayna Brown explores the practices and works of 19th century black women mystics as well as 20th century musicians and speculative fiction writers including mystics Sojourner Truth and Rebecca Cox Jackson, musicians Alice Coltrane and Sun Ra, and writers Samuel Delany and Octavia Butler"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Ecstasy -- Along the Psychic Highway: Black Women Mystics and Utopias of the Ecstatic --  Lovely Sky Boat: Alice Coltrane and the Metaphysics of Sound -- Evolution -- Our Place is Among the Stars: Octavia E. Butler and the Preservation of Species --  Speculative Life: Utopia Without the Human -- Sense and Matter --  In the Realm of the Senses: Heterotopias of Subjectivity, Desire, and Discourse -- The Freedom Not to Be: Sun Ra's Alternative Ontology.</tableOfContents>
+  <note type="statement of responsibility">Jayna Brown.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject authority="lcsh">
+    <topic>Philosophical anthropology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Philosophy, Black</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Utopias</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Racism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African Americans</topic>
+    <topic>Attitudes</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African Americans</topic>
+    <topic>Race identity</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Utopias in literature</topic>
+  </subject>
+  <classification authority="lcc">BD450</classification>
+  <classification authority="ddc" edition="23">128</classification>
+  <relatedItem displayLabel="Print version:" otherType="Print version:" type="otherFormat">
+    <titleInfo>
+      <title>Black utopias</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Durham : Duke University Press, 2021</publisher>
+    </originInfo>
+    <identifier type="isbn">9781478010548</identifier>
+    <identifier type="local">(DLC) 2020030935</identifier>
+    <name>
+      <namePart>Brown, Jayna, 1966-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781478021230</identifier>
+  <identifier invalid="yes" type="isbn">9781478010548</identifier>
+  <identifier invalid="yes" type="isbn">9781478011675</identifier>
+  <identifier type="lccn">2020030936</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">201109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103746.7</recordChangeDate>
+    <recordIdentifier>21797006</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

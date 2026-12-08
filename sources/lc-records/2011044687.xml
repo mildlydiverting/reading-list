@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Seeing power</title>
+    <subTitle>art and activism in the 21st century</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Thompson, Nato,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Brooklyn, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Melville House Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>ix, 165 pages : illustrations ; 22 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction -- Cultural production makes a world -- The didactic and the ambiguous in the paranoiac age -- Infrastructures of resonance -- Seeing through the haze of social and cultural capital -- Seeing power -- Seeing power in spaces -- Occupying space.</tableOfContents>
+  <note type="statement of responsibility">Nato Thompson.</note>
+  <subject authority="lcsh">
+    <topic>Arts</topic>
+    <topic>Political aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art and social action</topic>
+  </subject>
+  <classification authority="lcc">NX180.P64 T49 2015</classification>
+  <classification authority="ddc" edition="23">700.1/03</classification>
+  <identifier type="isbn">9781612190440</identifier>
+  <identifier type="isbn">1612190448</identifier>
+  <identifier type="lccn">2011044687</identifier>
+  <identifier type="oclc">918873453</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">https://www.loc.gov/catdir/enhancements/fy1612/2011044687-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">https://www.loc.gov/catdir/enhancements/fy1612/2011044687-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDXCP</recordContentSource>
+    <recordCreationDate encoding="marc">150921</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607065233.9</recordChangeDate>
+    <recordIdentifier>18790548</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Harald Szeemann</title>
+    <subTitle>selected writings</subTitle>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Works. Selections. English. 2018</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Szeemann, Harald,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Chon, Doris,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Phillips, Glenn,</namePart>
+    <namePart type="date">1974-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Rigolo, Pietro,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Blower, Jonathan,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Tucker, Elizabeth,</namePart>
+    <namePart type="date">1977-</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Getty Research Institute,</namePart>
+    <role>
+      <roleTerm type="text">issuing body</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Los Angeles :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Getty Research Institute,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>x, 408 pages : illustrations (mostly color) ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Harald Szeemann ; edited by Doris Chon, Glenn Phillips, and Pietro Rigolo ; translated by Jonathan Blower and Elizabeth Tucker.</note>
+  <note>"This volume translates Harald Szeemann, Museum der Obsessionen (Berlin: Merve Verlag, 1981), and Harald Szeemann, Individuelle Mythologien (Berlin: Merve Verlag, 1985)."</note>
+  <note>"This volume accompanies the exhibition Harald Szeemann: Museum of Obsessions, held at the Getty Research Institute from 6 February 2018 to 6 May 2018."</note>
+  <note>"Harald Szeemann: Selected Writings is an anthology of over seventy texts by Harald Szeemann (1933-2005) that brings the ideas of this important curator of twentieth-century art to an English-speaking readership for the first time."--ECIP Data View.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Szeemann, Harald</namePart>
+    </name>
+    <genre>Translations into English</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art criticism</topic>
+  </subject>
+  <classification authority="lcc">N7445.2 .S9413 2018</classification>
+  <classification authority="ddc" edition="23">709</classification>
+  <relatedItem displayLabel="Translation of:" otherType="Translation of:" type="otherVersion">
+    <titleInfo>
+      <title>Museum der Obsessionen</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Berlin : Merve Verlag, 1981</publisher>
+    </originInfo>
+    <identifier type="isbn">3883960209</identifier>
+    <identifier type="local">(DLC)   81189338</identifier>
+    <identifier type="local">(OCoLC)8953569</identifier>
+    <name>
+      <namePart>Szeemann, Harald.</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem displayLabel="Translation of:" otherType="Translation of:" type="otherVersion">
+    <titleInfo>
+      <title>Individuelle Mythologien</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Berlin [West] : Merve Verlag, ©1985</publisher>
+    </originInfo>
+    <identifier type="local">(OCoLC)19548713</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781606065549</identifier>
+  <identifier type="lccn">2017036175</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">JPG/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170731</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607081016.0</recordChangeDate>
+    <recordIdentifier>19866363</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>new art--the new life</title>
+    <subTitle>the collected writings of Piet Mondrian</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mondrian, Piet,</namePart>
+    <namePart type="date">1872-1944</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Holtzman, Harry.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>James, Martin S.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Da Capo</namePart>
+    </agent>
+    <dateIssued>1993</dateIssued>
+    <edition>1st Da Capo Press ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">dut</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxv, 414 p., [48] p. of plates : ill. ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited and translated by Harry Holtzman and Martin S. James.</note>
+  <note>Originally published: Boston : G.K. Hall, 1986.</note>
+  <note type="bibliography">Includes bibliographical references (p. 400-402) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-ne---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Mondrian, Piet,</namePart>
+      <namePart type="date">1872-1944</namePart>
+    </name>
+    <topic>Aesthetics</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Neoplasticism</topic>
+  </subject>
+  <classification authority="lcc">N6953.M64 A3 1993</classification>
+  <classification authority="ddc" edition="20">700</classification>
+  <identifier type="isbn">0306805081 :</identifier>
+  <identifier type="isbn">9780306805080</identifier>
+  <identifier type="lccn">92042145</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0832/92042145-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">921119</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606164516.5</recordChangeDate>
+    <recordIdentifier>1089619</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

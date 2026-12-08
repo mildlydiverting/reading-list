@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Artificial hells</title>
+    <subTitle>participatory art and the politics of spectatorship</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bishop, Claire.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Verso Books</namePart>
+    </agent>
+    <dateIssued>2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>382 pages : illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The social turn: collaboration and its discontents -- Artificial hells: the historic avant-garde -- Je participe, tu participes, il participe -- Social sadism made explicit -- The social under socialism -- Incidental people: APG and community arts -- Former West: art as project in the early 1990s -- Delegated performance: outsourcing authenticity -- Pedagogic projects: 'how do you bring a classroom to life as if it were a work of art?' -- Conclusion: spectacle and participation.</tableOfContents>
+  <note type="statement of responsibility">Claire Bishop.</note>
+  <note type="bibliography">Includes bibliographical references (pages 287-363) and index.</note>
+  <subject authority="lcsh">
+    <topic>Interactive art</topic>
+  </subject>
+  <classification authority="lcc">N6494.I57 B57 2012</classification>
+  <classification authority="ddc" edition="23">709.04/07</classification>
+  <identifier type="isbn">9781844676903</identifier>
+  <identifier invalid="yes" type="isbn">9781844677962 (ebook)</identifier>
+  <identifier type="lccn">2012010607</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120313</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045932.2</recordChangeDate>
+    <recordIdentifier>17208044</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

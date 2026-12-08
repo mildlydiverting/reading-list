@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Contemporary art decoded</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cerasi, Jessica,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tate :</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <agent>
+      <namePart>Ilex,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <originInfo eventType="distribution">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Distributed in the US by Hatchette Book Group ;</namePart>
+      <role>
+        <roleTerm>distributor</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">Toronto, Ontario, Canada :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Distributed in Canada by Canadian Manda Group</namePart>
+      <role>
+        <roleTerm>distributor</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>207 pages : illustrations ; 26 cm</extent>
+  </physicalDescription>
+  <abstract>How can you tell if that fire extinguisher on the wall is an installation piece, or a safety requirement? How can a Banksy increase in value even as it gets put through a shredder? And couldn't a five-year-old have done all of this, anyway? 'Contemporary Art Decoded' takes ten key questions about contemporary art and uses them to dissect and explain the contemporary art world. Jessica Cerasi digs deep into the ideas and concepts behind the art, but avoids unnecessary jargon. This book is guaranteed to make your next trip to a gallery a more rewarding experience. Chapters include: - What is contemporary art? - Where did it come from? - Where do you draw the line? - Does it matter who makes it? - Does it have to mean something? - Can anything be art? - What about art for art's sake? - Has it all been done before? - Does it have to be so serious? - What's next?</abstract>
+  <tableOfContents type="Contents">What is contemporary art? -- Where did it come from? -- Does it have to mean something? -- What about how it feels? -- Does it have to be so serious? -- Does it matter who makes it? -- Where do you draw the line? -- Can anything be art? -- Has it all been done before? -- What now?</tableOfContents>
+  <note type="statement of responsibility">Jessica Cerasi.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="fast">
+    <temporal>2000-2099</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art</topic>
+    <temporal>21e siècle</temporal>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00816615">
+    <topic>Art, Modern</topic>
+  </subject>
+  <classification authority="lcc">N6490 .C43 2021</classification>
+  <classification authority="udc">TATE-REF GENERAL</classification>
+  <classification authority="ddc" edition="23">709.05</classification>
+  <relatedItem displayLabel="ebook version :" otherType="ebook version :" type="otherFormat">
+    <identifier type="isbn">9781781578162</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781781577455</identifier>
+  <identifier type="isbn">1781577455</identifier>
+  <identifier invalid="yes" type="isbn">9781781578162 (ePub ebook)</identifier>
+  <identifier type="lccn">2024404372</identifier>
+  <identifier type="oclc">1242828730</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">240531</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130302.8</recordChangeDate>
+    <recordIdentifier>23714653</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

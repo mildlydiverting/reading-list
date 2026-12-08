@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Birth of the cool</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Barkley L. Hendricks</title>
+    <subTitle>birth of the cool</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hendricks, Barkley L.,</namePart>
+    <namePart type="date">1945-2017</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Schoonmaker, Trevor.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Nasher Museum of Art at Duke University.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Exhibition catalogs.</genre>
+  <genre authority="lcgft">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ncu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Durham, NC</placeTerm>
+    </place>
+    <agent>
+      <namePart>Nasher Museum of Art, Duke University</namePart>
+    </agent>
+    <dateIssued>2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>140 pages : illustrations (chiefly color) ; 28 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Director's foreword / Kimerly Rorschach -- Curator's acknowledgments / Trevor Schoonmaker -- Artist's acknowledgments / Barkley L. Hendricks -- Birth of the cool / Trevor Schoonmaker -- Barkley L. Hendricks, Anew / Richard J. Powell -- Conversation with Barkley Hendricks / Thelma Golden -- Barkley Hendricks: ordinary people / Franklin Sirmans -- Palette Scrapings / Barkley L. Hendricks -- Selected artist chronology / Barkley L. Hendricks.</tableOfContents>
+  <note type="statement of responsibility">Barkley L. Hendricks ; edited by Trevor Schoonmaker.</note>
+  <note>"Published in conjunction with the [traveling] exhibition, Barkley L. Hendricks : birth of the cool, Nasher Museum of Art at Duke University, February 7, 2008-July 13, 2008 ..."--Title page verso.</note>
+  <note type="bibliography">Includes bibliographical references (pages 133-135).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hendricks, Barkley L.,</namePart>
+      <namePart type="date">1945-2017</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Hendricks, Barkley L.,</namePart>
+      <namePart type="date">1945-2017</namePart>
+    </name>
+  </subject>
+  <subject authority="swd">
+    <name type="personal">
+      <namePart>Hendricks, Barkley L.</namePart>
+    </name>
+  </subject>
+  <subject>
+    <topic>African American art</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Malerei</topic>
+  </subject>
+  <classification authority="lcc">ND237.H46 A4 2008</classification>
+  <classification authority="ddc" edition="23">759.13</classification>
+  <identifier type="isbn">9780938989318</identifier>
+  <identifier type="isbn">0938989316</identifier>
+  <identifier type="lccn">2007941302</identifier>
+  <identifier type="oclc">179838912</identifier>
+  <identifier type="stock number">Duke Univ Pr, Attn: Michael Box 90660, Durham, NC, USA, 27708, (919)6885134</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">190507</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093351.4</recordChangeDate>
+    <recordIdentifier>20964755</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

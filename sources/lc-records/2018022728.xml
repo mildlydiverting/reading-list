@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>poetics of digital media</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Frosh, Paul,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Medford, MA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Polity Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xix, 220 pages : illustrations ; 22 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Prologue, Monster's Inc. as a poetic manifesto -- Introduction, media poetics -- Composite, the morality of inattention in pre-digital media -- Screenshot, the 'photographic' witnessing of digital worlds -- Tag, naming bodies and incarnating selves in social media -- Selfie, the digital image as gesture and performance -- Interface, remediated witnessing and embodied response -- Conclusion, to infinity and beyond.</tableOfContents>
+  <note type="statement of responsibility">Paul Frosh.</note>
+  <note type="bibliography">Includes bibliographical references (pages 193-214) and index.</note>
+  <subject authority="lcsh">
+    <topic>Mass media</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Digital media</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <classification authority="lcc">P90 .F7614 2019</classification>
+  <classification authority="ddc" edition="23">302.2301</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Poetics of digital media</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Medford, MA : Polity, 2018</publisher>
+    </originInfo>
+    <identifier type="isbn">9781509532681</identifier>
+    <identifier type="local">(DLC) 2018038836</identifier>
+    <name>
+      <namePart>Frosh, Paul, author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780745651323</identifier>
+  <identifier type="isbn">9780745651316</identifier>
+  <identifier invalid="yes" type="isbn">9781509532681 (epub)</identifier>
+  <identifier type="lccn">2018022728</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180606</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090413.3</recordChangeDate>
+    <recordIdentifier>20531351</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

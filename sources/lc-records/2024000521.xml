@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Disordered attention</title>
+    <subTitle>how we see art and performance today</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bishop, Claire,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Verso,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Verso,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Much has been written about the impact of the internet, smartphones, and social media on our attention spans-and most of it has been negative. But these debates do not adequately engage with the new conditions of spectatorship in contemporary culture. How has digital technology reorganized our attention? And how are artists processing, reacting to, and rejecting these developments? Across four provocative and insightful essays, art historian and critic Claire Bishop identifies trends in contemporary practice since the 1990s: research-based art, performance exhibitions, interventions, and invocations of modernism. She historicizes the present while suggesting that new frameworks of attention have come to replace the modernist ideal of rapt absorption"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Claire Bishop.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Arts, Modern</topic>
+    <temporal>21st century</temporal>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Engagement (Philosophy)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arts audiences</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arts and society</topic>
+    <topic>History</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <classification authority="lcc">NX460 .B47 2024</classification>
+  <classification authority="ddc" edition="23/eng/20240207">700.1/03</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Disordered attention</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>London ; New York : Verso, 2024</publisher>
+    </originInfo>
+    <identifier type="isbn">9781804292907</identifier>
+    <identifier type="local">(DLC) 2024000522</identifier>
+    <name>
+      <namePart>Bishop, Claire.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781804292884</identifier>
+  <identifier invalid="yes" type="isbn">9781804292907</identifier>
+  <identifier type="lccn">2024000521</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607124915.4</recordChangeDate>
+    <recordIdentifier>23523452</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

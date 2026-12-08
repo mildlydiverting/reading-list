@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Photography changes everything</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Heiferman, Marvin.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Washington, D.C</placeTerm>
+    </place>
+    <agent>
+      <namePart>Aperture</namePart>
+    </agent>
+    <agent>
+      <namePart>Smithsonian Institution</namePart>
+    </agent>
+    <dateIssued>c2012</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>263 p. : ill. (chiefly col.) ; 26 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">What we want -- What we see -- Who we are -- What we do -- Where we go -- What we remember.</tableOfContents>
+  <note type="statement of responsibility">edited by Marvin Heiferman ; foreword by Merry Foresta.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <classification authority="lcc">TR183 .P487 2012</classification>
+  <classification authority="ddc" edition="23">770.1</classification>
+  <identifier type="isbn">9781597111997</identifier>
+  <identifier type="isbn">1597111996</identifier>
+  <identifier type="lccn">2012004282</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120131</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045450.2</recordChangeDate>
+    <recordIdentifier>17142720</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

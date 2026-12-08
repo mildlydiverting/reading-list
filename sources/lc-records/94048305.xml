@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Andrew Wyeth</title>
+    <subTitle>autobiography</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wyeth, Andrew,</namePart>
+    <namePart type="date">1917-2009</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hoving, Thomas,</namePart>
+    <namePart type="date">1931-2009</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Nelson-Atkins Museum of Art.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1995</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Kansas City [Mo.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bulfinch Press</namePart>
+    </agent>
+    <agent>
+      <namePart>Nelson-Atkins Museum of Art</namePart>
+    </agent>
+    <dateIssued>c1995</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>168 p. : ill. (some col.) ; 27 x 29 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">introduction by Thomas Hoving ; with commentaries by Andrew Wyeth as told to Thomas Hoving.</note>
+  <note>Published on the occasion of the retrospective exhibition "Andrew Wyeth: autobiography" at the Nelson-Atkins Museum of Art, Kansas City, Sept. 29-Nov. 26, 1995.</note>
+  <note type="bibliography">Includes bibliographical references (p. 163-166) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Wyeth, Andrew,</namePart>
+      <namePart type="date">1917-2009</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painters</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">ND237.W93 A2 1995</classification>
+  <classification authority="ddc" edition="20">759.13 B</classification>
+  <identifier type="isbn">0821221590</identifier>
+  <identifier type="isbn">0821222171</identifier>
+  <identifier type="isbn">9780821221594</identifier>
+  <identifier type="isbn">9780821222171</identifier>
+  <identifier type="lccn">94048305</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">941212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606171133.3</recordChangeDate>
+    <recordIdentifier>1127202</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

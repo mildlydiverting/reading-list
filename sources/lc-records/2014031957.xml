@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Photography</title>
+    <subTitle>a critical introduction</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Photography (Wells)</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Wells, Liz,</namePart>
+    <namePart type="date">1948-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Fifth edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge, Taylor &amp; Francis Group,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge, Taylor &amp; Francis Group,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxi, 419 pages : illustrations (some color) ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Photography: A Critical Introduction was the first introductory textbook to examine key debates in photographic theory and place them in their social and political contexts, and is now established as one of the leading textbooks in its field. Written especially for students in further and higher education and for introductory college courses, this fully revised edition provides a coherent introduction to the nature of photographic seeing. Individual chapters cover: - Key debates in photographic theory and history - Documentary photography and photojournalism - Personal and popular photography - Photography and the human body - Photography and commodity culture - Photography as art This revised and updated fifth edition includes: - New case studies on topics such as: materialism and embodiment, the commodification of human experience, and landscape as genre. - 98 photographs and images, featuring work from: Bill Brandt, Susan Derges, Rineke Dijkstra, Fran Herbello, Hannah H</abstract>
+  <note type="statement of responsibility">edited by Liz Wells.</note>
+  <note type="bibliography">Includes bibliographical references (pages 375-399) and index.</note>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / History / General</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>PHOTOGRAPHY / General</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>PHOTOGRAPHY / History</topic>
+  </subject>
+  <classification authority="lcc">TR145 .P48 2015</classification>
+  <classification authority="ddc" edition="23">770</classification>
+  <classification authority="bisacsh">ART015000 PHO000000 PHO010000</classification>
+  <identifier type="isbn">9780415854283</identifier>
+  <identifier type="isbn">9780415854290</identifier>
+  <identifier invalid="yes" type="isbn">9781315727370 (ebk)</identifier>
+  <identifier type="lccn">2014031957</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140814</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061617.1</recordChangeDate>
+    <recordIdentifier>18266790</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

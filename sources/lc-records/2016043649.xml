@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Listening to images</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Campt, Tina,</namePart>
+    <namePart type="date">1964-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Durham :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Duke University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>viii, 140 pages : illustrations (some color) ; 23 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Tina M. Campt.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Identification photographs</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Portrait photography</topic>
+    <topic>Social aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Portrait photography</topic>
+    <topic>Political aspects</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Black people</topic>
+    <topic>Portraits</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Africans</topic>
+    <topic>Portraits</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African diaspora</topic>
+  </subject>
+  <classification authority="lcc">TR183 .C366 2017</classification>
+  <classification authority="ddc" edition="23">779</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Listening to images</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Durham : Duke University Press, 2017</publisher>
+    </originInfo>
+    <identifier type="isbn">9780822373582</identifier>
+    <identifier type="local">(DLC) 2016046044</identifier>
+    <name>
+      <namePart>Campt, Tina, 1964- author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780822362555</identifier>
+  <identifier type="isbn">9780822362708</identifier>
+  <identifier type="lccn">2016043649</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NcD/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160929</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607072753.3</recordChangeDate>
+    <recordIdentifier>19307014</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>shape of content</title>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n79085084">
+    <namePart>Shahn, Ben,</namePart>
+    <namePart type="date">1898-1969</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n79085084</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/n79146475">
+    <namePart>Gopnik, Adam</namePart>
+    <role>
+      <roleTerm type="text">author of introduction, etc</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aui</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n79146475</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent" valueURI="http://id.loc.gov/vocabulary/contentTypes/txt">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2025</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Cambridge, Massachusetts ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Belknap Press of Harvard University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">London, England :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Belknap Press of Harvard University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2025.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xi, 146 pages 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In six wide-ranging lectures on art history, the problems of form, and his own career, celebrated twentieth-century activist-painter Ben Shahn explores the labor of artistic creation, the confines of formal instruction, and the realization of a genuine artistic voice"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Artists in colleges -- The biography of a painting -- The shape of content -- On nonconformity -- Modern evaluations -- The education of an artist.</tableOfContents>
+  <note type="statement of responsibility">Ben Shahn ; foreword by Adam Gopnik.</note>
+  <note>includes index.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85007461">
+    <topic>Art</topic>
+  </subject>
+  <classification authority="lcc">N7445 .S516 2025</classification>
+  <classification authority="ddc" edition="23/eng/20250424">700</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Charles Eliot Norton lectures</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem displayLabel="Online version" otherType="Online version" type="otherFormat">
+    <titleInfo>
+      <title>The shape of content</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Cambridge, Massachusetts; London, England: The Belknap Press of Harvard University Press, 2025</publisher>
+    </originInfo>
+    <identifier type="isbn">9780674302983</identifier>
+    <identifier type="isbn">9780674302976</identifier>
+    <identifier type="local">(DLC)  2025009694</identifier>
+    <name>
+      <namePart>Shahn, Ben, 1898-1969</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780674302426</identifier>
+  <identifier invalid="yes" type="isbn">9780674302976</identifier>
+  <identifier invalid="yes" type="isbn">9780674302983</identifier>
+  <identifier type="lccn">2025009693</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">250306</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260518200848.9</recordChangeDate>
+    <recordIdentifier source="DLC">24052102</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

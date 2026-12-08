@@ -1,0 +1,389 @@
+[
+{
+"id": "schoonmaker-barkley-l-hendricks",
+"title": "Barkley L. Hendricks: Birth of the Cool",
+"creator": "Trevor Schoonmaker (ed.)",
+"year": 2008,
+"isbn": "9780938989318",
+"lccn": "2007941302",
+"citation": "Schoonmaker, T. (ed.) (2008) *Barkley L. Hendricks: Birth of the Cool*. Durham, NC: Nasher Museum of Art at Duke University.",
+"desc": "The catalogue of the first museum survey of Barkley L. Hendricks, known for his life-size portraits of Black Americans in the 1960s and 1970s, set against flat, bright grounds.",
+"why": "Brought renewed attention to a painter whose cool, stylish portraits shaped later Black portraiture."
+},
+{
+"id": "cohen-beautiful-losers",
+"creator": "Leonard Cohen",
+"year": 1966,
+"isbn": "9780679748250",
+"lccn": "93010916",
+"citation": "Cohen, L. (1993) *Beautiful Losers*. New York: Vintage Books.",
+"desc": "Leonard Cohen's experimental second novel, a fractured, erotic and religious story of a love triangle in Montreal, woven with the life of the 17th-century Mohawk saint Kateri Tekakwitha.",
+"why": "A cult avant-garde novel, recommended as non-art inspiration for its form and nerve."
+},
+{
+"id": "adams-beauty-in-photography",
+"creator": "Robert Adams",
+"year": 1981,
+"isbn": "9780893813680",
+"lccn": "88082874",
+"citation": "Adams, R. (1989) *Beauty in Photography: Essays in Defense of Traditional Values*. New York: Aperture.",
+"desc": "Short essays by the landscape photographer on beauty, form and truth in photography, and on photographers he admires.",
+"why": "A clear, humane statement of values by a key figure of the New Topographics. Often recommended to photographers for its calm good sense."
+},
+{
+"id": "marioni-beer-art-and-philosophy",
+"title": "Beer, Art, and Philosophy: A Memoir",
+"creator": "Tom Marioni",
+"year": 2003,
+"isbn": "9781891300172",
+"lccn": "2004304485",
+"aliases": [
+"Beer, Art and Philosophy"
+],
+"citation": "Marioni, T. (2003) *Beer, Art, and Philosophy: A Memoir*. San Francisco: Crown Point Press.",
+"desc": "The conceptual artist's memoir of the San Francisco art scene and his own work, including the long-running piece The Act of Drinking Beer with Friends Is the Highest Form of Art.",
+"why": "A fun, accessible insight into conceptual and social art from an artist who made conversation his medium."
+},
+{
+"id": "morris-believing-is-seeing",
+"creator": "Errol Morris",
+"year": 2011,
+"isbn": "9781594203015",
+"lccn": "2011013101",
+"citation": "Morris, E. (2011) *Believing Is Seeing: Observations on the Mysteries of Photography*. New York: Penguin Press.",
+"desc": "The documentary film-maker investigates famous photographs, such as Roger Fenton's Crimean War road and the Depression-era Farm Security Administration pictures, to ask what they really show.",
+"why": "A gripping lesson in how belief shapes what we see in photographs. Part detective story, part philosophy."
+},
+{
+"id": "gilbert-big-magic",
+"creator": "Elizabeth Gilbert",
+"year": 2015,
+"isbn": "9781594634710",
+"lccn": "2015010717",
+"citation": "Gilbert, E. (2015) *Big Magic: Creative Living Beyond Fear*. New York: Riverhead Books.",
+"desc": "The author of Eat Pray Love writes about creativity, fear, inspiration and persistence, drawing on her own experience as a writer.",
+"why": "Popular encouragement for creative work, recommended for the business and emotional side of making."
+},
+{
+"id": "butler-portraits",
+"creator": "Erica Warren (ed.)",
+"year": 2020,
+"isbn": "9780300254310",
+"lccn": "2020938040",
+"citation": "Warren, E. (ed.) (2020) *Bisa Butler: Portraits*. Chicago: Art Institute of Chicago.",
+"desc": "The first monograph on Bisa Butler, whose quilted portraits use layered African-print and other fabrics to depict Black American life and history.",
+"why": "Places her work between textile history, photography and portraiture. Useful for anyone interested in quilting as fine art."
+},
+{
+"id": "brown-black-utopias",
+"title": "Black Utopias: Speculative Life and the Music of Other Worlds",
+"creator": "Jayna Brown",
+"year": 2021,
+"isbn": "9781478021230",
+"lccn": "2020030936",
+"citation": "Brown, J. (2021) *Black Utopias: Speculative Life and the Music of Other Worlds*. Durham, NC: Duke University Press.",
+"desc": "Brown traces Black utopian thought through 19th-century women mystics, the music of Alice Coltrane and Sun Ra, and the fiction of Samuel Delany and Octavia Butler.",
+"why": "A key recent book for Afrofuturism and speculative Black thought."
+},
+{
+"id": "humphrey-blind-handshake",
+"creator": "David Humphrey",
+"year": 2009,
+"isbn": "9781934772324",
+"citation": "Humphrey, D. (2009) *Blind Handshake*. New York: Periscope.",
+"note": "#TODO - check place of publication",
+"desc": "Essays, reviews and interviews by the painter David Humphrey, many on New York artists and their work.",
+"why": "An artist's-eye view of a part of the New York scene, from someone inside it."
+},
+{
+"id": "nelson-bluets",
+"creator": "Maggie Nelson",
+"year": 2009,
+"isbn": "9781933517407",
+"lccn": "2009005830",
+"citation": "Nelson, M. (2009) *Bluets*. Seattle: Wave Books.",
+"desc": "240 short numbered prose poems about the colour blue, love, loss and philosophy, written after a break-up and a friend's injury.",
+"why": "A beloved book about colour and feeling that mixes memoir, philosophy and art."
+},
+{
+"id": "king-brunelleschis-dome",
+"title": "Brunelleschi's Dome: The Story of the Great Cathedral in Florence",
+"creator": "Ross King",
+"year": 2000,
+"isbn": "9780099526780",
+"citation": "King, R. (2008) *Brunelleschi's Dome: The Story of the Great Cathedral in Florence*. London: Vintage.",
+"desc": "The story of how Filippo Brunelleschi built the dome of Florence Cathedral in the 15th century, with no centring and new machines of his own design.",
+"why": "A readable history of Renaissance invention, rivalry and craft."
+},
+{
+"id": "ware-building-stories",
+"creator": "Chris Ware",
+"year": 2012,
+"isbn": "9780375424335",
+"citation": "Ware, C. (2012) *Building Stories*. New York: Pantheon Books.",
+"desc": "A box of 14 printed pieces, from books to broadsheets, telling the lives of people in one Chicago apartment building. They can be read in any order.",
+"why": "A landmark of comics as an art form, and of the book as a designed object."
+},
+{
+"id": "federici-caliban-and-the-witch",
+"title": "Caliban and the Witch: Women, the Body and Primitive Accumulation",
+"creator": "Silvia Federici",
+"year": 2004,
+"isbn": "9781570270598",
+"citation": "Federici, S. (2004) *Caliban and the Witch: Women, the Body and Primitive Accumulation*. New York: Autonomedia.",
+"desc": "A feminist history of the transition to capitalism, arguing that the European witch hunts disciplined women's bodies and unpaid labour.",
+"why": "A key text for feminist thinking on care work and labour, much read by artists working on those themes."
+},
+{
+"id": "marx-capital",
+"title": "Capital: A Critique of Political Economy",
+"creator": "Karl Marx",
+"year": 1867,
+"isbn": "9780140445688",
+"citation": "Marx, K. (1990) *Capital: A Critique of Political Economy*. Volume 1. Translated by B. Fowkes. London: Penguin Books.",
+"note": "Edition cited is Volume 1; volumes 2 and 3 are separate Penguin books.",
+"desc": "Marx's analysis of capitalism: commodities, value, labour, exploitation and accumulation. Volume 1, published in 1867, is the one most read.",
+"why": "The foundation for Marxist art history and theory, from Berger to Fisher."
+},
+{
+"id": "fisher-capitalist-realism",
+"title": "Capitalist Realism: Is There No Alternative?",
+"creator": "Mark Fisher",
+"year": 2009,
+"isbn": "9781846943171",
+"citation": "Fisher, M. (2009) *Capitalist Realism: Is There No Alternative?* Winchester: Zero Books.",
+"desc": "A short book arguing that capitalism now seems the only imaginable system, with effects on culture, education and mental health.",
+"why": "Hugely influential on art and culture writing since 2009, and an easy entry to Fisher."
+},
+{
+"id": "rivkin-chalk",
+"creator": "Joshua Rivkin",
+"year": 2018,
+"isbn": "9781612197180",
+"lccn": "2018034338",
+"citation": "Rivkin, J. (2018) *Chalk: The Art and Erasure of Cy Twombly*. Brooklyn, NY: Melville House.",
+"desc": "A searching biography of Cy Twombly, who rarely gave interviews, built from archives and conversations, from Black Mountain College to Rome.",
+"why": "The first full life of Twombly, and a reflection on how hard it is to know an artist."
+},
+{
+"id": "grosz-chaos-territory-art",
+"creator": "Elizabeth Grosz",
+"year": 2008,
+"isbn": "9780231145183",
+"lccn": "2007047572",
+"citation": "Grosz, E. (2008) *Chaos, Territory, Art: Deleuze and the Framing of the Earth*. New York: Columbia University Press.",
+"desc": "Short lectures arguing, after Deleuze, that art begins in nature: in animal display, territory and sexual selection.",
+"why": "A readable route into Deleuze's thinking about art and the body."
+},
+{
+"id": "giblin-chokepoint-capitalism",
+"title": "Chokepoint Capitalism",
+"creator": "Rebecca Giblin and Cory Doctorow",
+"year": 2022,
+"isbn": "9780807007068",
+"lccn": "2022013001",
+"citation": "Giblin, R. and Doctorow, C. (2022) *Chokepoint Capitalism*. Boston: Beacon Press.",
+"desc": "How big tech and media companies control the markets for creative work, from streaming to publishing, and what creators can do about it.",
+"why": "Practical and political on why artists earn so little from their work online."
+},
+{
+"id": "rankine-citizen",
+"creator": "Claudia Rankine",
+"year": 2014,
+"isbn": "9781555976903",
+"lccn": "2014935702",
+"citation": "Rankine, C. (2014) *Citizen: An American Lyric*. Minneapolis: Graywolf Press.",
+"desc": "A book of poetry, essay and images about everyday racism in the US, from small slights to public cases.",
+"why": "A landmark of contemporary poetry that uses artworks within the text; widely taught."
+},
+{
+"id": "taylor-collage",
+"creator": "Brandon Taylor",
+"year": 2004,
+"isbn": "9780500238165",
+"lccn": "2004100752",
+"citation": "Taylor, B. (2004) *Collage: The Making of Modern Art*. London: Thames & Hudson.",
+"desc": "A history of collage from Picasso and Braque through Dada, Surrealism and Pop to recent art.",
+"why": "The standard illustrated history of collage. Useful for illustrators and image-makers."
+},
+{
+"id": "mondrian-collected-writings",
+"title": "The New Art—The New Life: The Collected Writings of Piet Mondrian",
+"creator": "Piet Mondrian (ed. Harry Holtzman and Martin S. James)",
+"year": 1986,
+"isbn": "9780306805080",
+"lccn": "92042145",
+"aliases": [
+"Collected writings of Piet Mondrian"
+],
+"citation": "Mondrian, P. (1993) *The New Art—The New Life: The Collected Writings of Piet Mondrian*. Edited and translated by H. Holtzman and M.S. James. New York: Da Capo Press.",
+"desc": "All of Mondrian's essays and statements in English, setting out the ideas of Neo-Plasticism.",
+"why": "The primary source for Mondrian's thinking about abstraction."
+},
+{
+"id": "guston-collected-writings",
+"creator": "Philip Guston (ed. Clark Coolidge)",
+"year": 2011,
+"isbn": "9780520235090",
+"lccn": "2010020059",
+"citation": "Guston, P. (2011) *Collected Writings, Lectures, and Conversations*. Edited by C. Coolidge. Berkeley: University of California Press.",
+"desc": "The fullest collection of Guston's own words: talks, interviews and writings from across his career.",
+"why": "Essential for painters; much fuller than the Penguin selection."
+},
+{
+"id": "gurney-color-and-light",
+"title": "Color and Light: A Guide for the Realist Painter",
+"creator": "James Gurney",
+"year": 2010,
+"isbn": "9780740797712",
+"lccn": "2010924512",
+"citation": "Gurney, J. (2010) *Color and Light: A Guide for the Realist Painter*. Kansas City, MO: Andrews McMeel.",
+"desc": "A practical guide to how light and colour behave and how to paint them, by the creator of Dinotopia.",
+"why": "A widely used reference for painters and illustrators."
+},
+{
+"id": "finlay-colour",
+"creator": "Victoria Finlay",
+"year": 2002,
+"isbn": "9780340733295",
+"citation": "Finlay, V. (2002) *Colour: Travels Through the Paintbox*. London: Sceptre.",
+"desc": "A travel book and history of pigments, following each colour to its source, from ochre and lapis to Indian yellow.",
+"why": "An absorbing account of what paint is made of. Good for artists and teachers."
+},
+{
+"id": "debord-comments-on-the-society-of-the-spectacle",
+"creator": "Guy Debord",
+"year": 1988,
+"isbn": "9780860913023",
+"lccn": "90046924",
+"citation": "Debord, G. (1990) *Comments on the Society of the Spectacle*. Translated by M. Imrie. London: Verso.",
+"note": "#TODO - check translator",
+"desc": "Debord's short return, twenty years later, to the ideas of The Society of the Spectacle, describing a new 'integrated spectacle'.",
+"why": "Recommended as a shorter, easier way into Debord."
+},
+{
+"id": "dow-composition",
+"title": "Composition: A Series of Exercises in Art Structure for the Use of Students and Teachers",
+"creator": "Arthur Wesley Dow",
+"year": 1899,
+"isbn": "9780520207493",
+"citation": "Dow, A.W. (1997) *Composition: A Series of Exercises in Art Structure for the Use of Students and Teachers*. Introduction by J. Masheck. Berkeley: University of California Press.",
+"desc": "Dow's teaching book built on line, notan (dark and light) and colour, drawing on Japanese prints. It shaped American art education for decades.",
+"why": "A modernist classic of design teaching, still used for its exercises."
+},
+{
+"id": "engel-conservation-of-time-based-media-art",
+"creator": "Deena Engel and Joanna Phillips (eds)",
+"year": 2023,
+"isbn": "9780367460426",
+"lccn": "2022018149",
+"citation": "Engel, D. and Phillips, J. (eds) (2023) *Conservation of Time-Based Media Art*. London: Routledge.",
+"desc": "A large handbook on how museums acquire, document, install and preserve video, film, audio and software art.",
+"why": "The first full guide to a new field; useful for artists making time-based work as well as conservators."
+},
+{
+"id": "aira-contemporary-art",
+"title": "On Contemporary Art",
+"creator": "César Aira",
+"year": 2018,
+"isbn": "9781941701867",
+"aliases": [
+"Contemporary Art"
+],
+"citation": "Aira, C. (2018) *On Contemporary Art*. Translated by K. Silver. New York: David Zwirner Books.",
+"note": "#TODO - confirm publisher",
+"desc": "A short essay by the Argentine novelist on what contemporary art is and what it does.",
+"why": "A witty, original take on contemporary art from outside the art world."
+},
+{
+"id": "dumbadze-contemporary-art-1989",
+"creator": "Alexander Dumbadze and Suzanne Hudson (eds)",
+"year": 2013,
+"isbn": "9781444338669",
+"citation": "Dumbadze, A. and Hudson, S. (eds) (2013) *Contemporary Art: 1989 to the Present*. Chichester: Wiley-Blackwell.",
+"desc": "Short essays by critics and historians on themes in art since 1989, such as globalisation, the market, participation and media.",
+"why": "A good thematic reader for students starting on contemporary art."
+},
+{
+"id": "rorty-contingency-irony-and-solidarity",
+"creator": "Richard Rorty",
+"year": 1989,
+"isbn": "9780521353816",
+"lccn": "88023358",
+"citation": "Rorty, R. (1989) *Contingency, Irony, and Solidarity*. Cambridge: Cambridge University Press.",
+"desc": "Rorty argues there is no final truth behind our beliefs, and that literature and imagination, not philosophy, make us more caring.",
+"why": "An influential pragmatist book, recommended as inspiration outside art."
+},
+{
+"id": "stewart-creative-practices-for-visual-artists",
+"title": "Creative Practices for Visual Artists: Time, Space, Process",
+"creator": "Kenneth Steinbach",
+"year": 2018,
+"citation": "Steinbach, K. (2018) *Creative Practices for Visual Artists: Time, Space, Process*. New York: Routledge.",
+"note": "#TODO - author is Kenneth Steinbach, not Mary Stewart; find a print ISBN (catalogues only gave ebook ISBNs)",
+"desc": "A practical book about building and sustaining a studio practice: managing time, space and the process of making work.",
+"why": "Recommended for keeping a sustainable practice rather than for theory."
+},
+{
+"id": "lefebvre-critique-of-everyday-life",
+"creator": "Henri Lefebvre",
+"year": 1947,
+"isbn": "9781844671946",
+"lccn": "2008614222",
+"citation": "Lefebvre, H. (2008) *Critique of Everyday Life*. London: Verso.",
+"note": "#TODO - check which volume or edition this ISBN is",
+"desc": "Lefebvre's study of everyday life as the place where capitalism shapes and alienates us, and where change can start. It runs to three volumes.",
+"why": "Fed into the Situationists and much art about the everyday and the city."
+},
+{
+"id": "dixon-cybernetic-existentialism",
+"title": "Cybernetic-Existentialism: Freedom, Systems, and Being-for-Others in Contemporary Art and Performance",
+"creator": "Steve Dixon",
+"year": 2020,
+"isbn": "9780367142490",
+"lccn": "2019029772",
+"citation": "Dixon, S. (2020) *Cybernetic-Existentialism: Freedom, Systems, and Being-for-Others in Contemporary Art and Performance*. London: Routledge.",
+"desc": "Dixon reads contemporary art and performance through both existentialist philosophy and cybernetics, from feedback loops to the absurd.",
+"why": "An original theory for art about technology, systems and the self."
+},
+{
+"id": "cezanne-drawing",
+"creator": "Jodi Hauptman and Samantha Friedman (eds)",
+"year": 2021,
+"isbn": "9781633451261",
+"lccn": "2021933857",
+"citation": "Hauptman, J. and Friedman, S. (eds) (2021) *Cézanne Drawing*. New York: Museum of Modern Art.",
+"desc": "The catalogue of MoMA's survey of Cézanne's drawings and watercolours: landscapes, still lifes, bathers and portraits.",
+"why": "Shows drawing as the root of Cézanne's way of seeing; changed at least one reader's mind about him."
+},
+{
+"id": "currey-daily-rituals",
+"creator": "Mason Currey",
+"year": 2013,
+"isbn": "9780307273604",
+"lccn": "2012036279",
+"citation": "Currey, M. (2013) *Daily Rituals: How Artists Work*. New York: Alfred A. Knopf.",
+"desc": "Short accounts of the daily routines of over 150 writers, artists, composers and thinkers.",
+"why": "Fun and reassuring: it shows there are many ways to fit creative work into a life."
+},
+{
+"id": "dana-schutz-jupiters-lottery",
+"creator": "Dana Schutz",
+"year": 2025,
+"isbn": "9781644231548",
+"lccn": "2024947034",
+"citation": "Schutz, D. (2025) *Dana Schutz: Jupiter's Lottery*. New York: David Zwirner Books.",
+"desc": "The catalogue of Schutz's 2023 show at David Zwirner, with an essay by Jarrett Earnest on her paintings and her largest sculpture, Sea Group.",
+"why": "A recent look at a leading figurative painter moving into sculpture."
+},
+{
+"id": "danielle-mckinney-beyond-the-brushstroke",
+"creator": "Danielle Mckinney",
+"year": 2025,
+"isbn": "9781580937092",
+"lccn": "2025938384",
+"citation": "Mckinney, D. (2025) *Danielle Mckinney: Beyond the Brushstroke*. New York: Monacelli Press.",
+"desc": "A monograph on the painter Danielle Mckinney, known for intimate paintings of Black women at rest on dark grounds.",
+"why": "A new survey of a fast-rising contemporary painter."
+}
+]

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Another aesthetics is possible</title>
+    <subTitle>arts of rebellion in the Fourth World War</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ponce de León, Jennifer,</namePart>
+    <namePart type="date">1982-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Durham :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Duke University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="rdamedia" type="media">computer</form>
+    <form authority="rdacarrier" type="carrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Another Aesthetics is Possible argues that, because aesthetic practices can reconfigure how we perceive the world, they can participate in the multidimensional and collective labor of creating and defending another social reality. Drawing on over fifteen years of research, the volume shows how experimental artistic practices-including visual, literary, and performing arts-have been influenced by, and articulated with, left movements, popular uprisings, and social struggles that emerged in resistance to neoliberal capitalism. These include the Zapatista movement, urban social movements in Argentina, struggles against the criminalization and displacement of working-class communities in Los Angeles, and international movements against neoliberal "free trade" and U.S.-led imperialist militarism. By tracing out connections between these collective struggles and art practices that have emerged from them, Another Aesthetics is Possible brings to the fore the vitality and creativity of a contemporary cultural Left whose</abstract>
+  <tableOfContents type="Contents">Through an Anticolonial Looking Glass -- Historiographers of the Invisible -- Reframing Violence and Justice: Human Rights and Class Warfare -- State Theater, Security, T/Errorism -- Another Aesthetics-Another Politics-Is Possible.</tableOfContents>
+  <note type="statement of responsibility">Jennifer Ponce de León.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record and CIP data provided by publisher; resource not viewed.</note>
+  <subject>
+    <geographicCode authority="marcgac">s-ag---</geographicCode>
+    <geographicCode authority="marcgac">n-mx---</geographicCode>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art and society</topic>
+    <geographic>Argentina</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art and society</topic>
+    <geographic>Mexico</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art and society</topic>
+    <geographic>United States</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Social movements in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Political aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Aesthetics</topic>
+    <topic>Political aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Aesthetics</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <classification authority="lcc">N72.S6</classification>
+  <classification authority="ddc" edition="23">701/.03</classification>
+  <relatedItem displayLabel="Print version:" otherType="Print version:" type="otherFormat">
+    <titleInfo>
+      <title>Another aesthetics is possible</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Durham : Duke University Press, 2021</publisher>
+    </originInfo>
+    <identifier type="isbn">9781478010203</identifier>
+    <identifier type="local">(DLC) 2020027258</identifier>
+    <name>
+      <namePart>Ponce de León, Jennifer, 1982-</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Dissident acts</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781478012788</identifier>
+  <identifier invalid="yes" type="isbn">9781478010203</identifier>
+  <identifier invalid="yes" type="isbn">9781478011255</identifier>
+  <identifier type="lccn">2020027259</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">201130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607104014.5</recordChangeDate>
+    <recordIdentifier>21825209</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

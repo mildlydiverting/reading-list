@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Design</title>
+    <subTitle>an exposition of the principles and practice of the making of patterns</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n95095393">
+    <namePart>Hatton, Richard G. (Richard George),</namePart>
+    <namePart type="date">1864-1926</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n95095393</nameIdentifier>
+  </name>
+  <name type="personal" valueURI="http://id.loc.gov/authorities/names/no2011151817">
+    <namePart>Dean, Eva,</namePart>
+    <namePart type="date">1871-1954</namePart>
+    <role>
+      <roleTerm type="text">former owner</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/fmo</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2011151817</nameIdentifier>
+  </name>
+  <name type="corporate" valueURI="http://id.loc.gov/authorities/names/nr99007926">
+    <namePart>Richard Clay and Sons</namePart>
+    <role>
+      <roleTerm type="text">printer</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/prt</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/nr99007926</nameIdentifier>
+  </name>
+  <name type="corporate" valueURI="http://id.loc.gov/authorities/names/n92042580">
+    <namePart>Frederic W. Goudy Collection (Library of Congress)</namePart>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/n92042580</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent" valueURI="http://id.loc.gov/vocabulary/contentTypes/txt">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1902</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Chapman and Hall, Ld.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>1902.</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>182 pages illustrations 24 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <note type="statement of responsibility">by Richard G. Hatton ... with 177 illustrations.</note>
+  <note>"Richard Clay &amp; Sons, Limited, London &amp; Bungay."--Colophon.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85036229">
+    <topic>Decoration and ornament</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85098786">
+    <topic>Patternmaking</topic>
+  </subject>
+  <classification authority="lcc">NK1510 .H4</classification>
+  <identifier type="lccn">03012918</identifier>
+  <recordInfo>
+    <descriptionStandard>dcrmr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">820309</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260914173107.3</recordChangeDate>
+    <recordIdentifier source="DLC">5856318</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

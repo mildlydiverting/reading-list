@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Photography theory</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Elkins, James,</namePart>
+    <namePart type="date">1955-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2007</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge</namePart>
+    </agent>
+    <dateIssued>c2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>x, 470 p. : ill.  ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by James Elkins.</note>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <classification authority="lcc">TR185 .P55 2007</classification>
+  <classification authority="ddc" edition="22">770.1</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The art seminar</title>
+      <partNumber>2</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780415977821</identifier>
+  <identifier type="isbn">0415977827</identifier>
+  <identifier type="isbn">0415977835</identifier>
+  <identifier type="isbn">9780415977838</identifier>
+  <identifier type="lccn">2007271843</identifier>
+  <identifier type="oclc">76798103</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0710/2007271843-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UKM</recordContentSource>
+    <recordCreationDate encoding="marc">070209</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607015737.8</recordChangeDate>
+    <recordIdentifier>14729872</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

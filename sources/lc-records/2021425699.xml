@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Forget photography</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dewdney, Andrew,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Cambridge :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Goldsmiths,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xiii, 241 pages : illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <abstract>The central paradox this book explores is that at the moment of photography's replacement by the algorithm and data flow, photographic cultures proliferate as never before. The afterlife of photography, residual as it may technically be, maintains a powerful cultural and representational hold on reality, which is important to understand in relationship to the new conditions. Forgetting photography is a strategy to reveal the redundant historicity of the photographic constellation and the cultural immobility of its epicenter.0It attempts to liberate the image from these historic shackles, forged by art history and photographic theory. More important, perhaps, forgetting photography also entails rejecting the frame of reality it prescribes and delineates, and in doing so opens up other relationships between bodies, times, events, materials, memory, representation and the image.0Forgetting photography attempts to develop a systematic method for revealing the limits and prescriptions of thinking with photography, which no amount of revisionism of post-photographic theory can get beyond. The world urgently needs to unthink photography and go beyond it in order to understand the present constitution of the image as well as the reality or world it shows.0Forgetting photography will require a different way of organizing knowledge about the visual in culture that involves crossing different knowledges of visual culture, technologies, and mediums. It will also involve thinking differently about routine and creative labor and its knowledge practices within the institutions and organization of visual reproduction.-- Source other than the Library of Congress.</abstract>
+  <tableOfContents type="Contents">Machine generated contents note: Part I -- 1. Forget Photography -- 2. Zombie Photography -- 3. Post-Photography -- Part II -- 4. Philosophy, Technology and Photography -- 5. Photography and Modernism: A Case Study of Tate Modern and Tate Britain -- 6. Photography and Heritage: A Case Study of the Victoria and Albert Museum -- Part III -- 7. The Image after Photography -- 8. The Politics of the Image -- 9. The Hybrid Image.</tableOfContents>
+  <note type="statement of responsibility">Andrew Dewdney.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Computational photography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Psychological aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Information visualization</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Visual analytics</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>PHOTOGRAPHY / General</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01061815">
+    <topic>Photography</topic>
+    <topic>Psychological aspects</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01763534">
+    <topic>Computational photography</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00973185">
+    <topic>Information visualization</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01061781">
+    <topic>Photography</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01743387">
+    <topic>Visual analytics</topic>
+  </subject>
+  <classification authority="lcc">TR267.3 .D49 2021</classification>
+  <identifier type="isbn">9781912685820</identifier>
+  <identifier type="isbn">1912685825</identifier>
+  <identifier type="lccn">2021425699</identifier>
+  <identifier type="oclc">1233031105</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">220307</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112715.9</recordChangeDate>
+    <recordIdentifier>22455687</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

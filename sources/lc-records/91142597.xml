@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Unquiet landscape</title>
+    <subTitle>places and ideas in twentieth-century English painting</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Neve, Christopher.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Faber and Faber</namePart>
+    </agent>
+    <dateIssued>1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>ix, 166 p. : ill. (some col.) ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Christopher Neve.</note>
+  <note type="bibliography">Includes bibliographical references (p. 161-163) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk-en</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painting, English</topic>
+    <temporal>20th century</temporal>
+    <topic>Themes, motives</topic>
+  </subject>
+  <classification authority="lcc">ND468 .N39 1990</classification>
+  <classification authority="ddc" edition="20">758/.142/0942</classification>
+  <identifier type="isbn">0571152910 :£25.00</identifier>
+  <identifier type="isbn">9780571152919</identifier>
+  <identifier type="lccn">91142597</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">910417</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607143229.7</recordChangeDate>
+    <recordIdentifier>2966390</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Imaginative realism</title>
+    <subTitle>how to paint what doesn't exist</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gurney, James,</namePart>
+    <namePart type="date">1958-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Kansas City</placeTerm>
+    </place>
+    <agent>
+      <namePart>Andrews McMeel Pub.</namePart>
+    </agent>
+    <dateIssued>c2009</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>223 p. : ill. (chiely col.) ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">James Gurney.</note>
+  <subject authority="lcsh">
+    <topic>Painting</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Realism in art</topic>
+  </subject>
+  <classification authority="lcc">ND1505 .G87 2009</classification>
+  <classification authority="ddc" edition="22">709.03/43</classification>
+  <identifier type="isbn">9780740785504</identifier>
+  <identifier type="isbn">0740785508</identifier>
+  <identifier type="lccn">2009015708</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0909/2009015708-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0910/2009015708-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090414</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031141.6</recordChangeDate>
+    <recordIdentifier>15699767</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

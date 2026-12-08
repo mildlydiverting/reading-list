@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>postmodern condition</title>
+    <subTitle>a report on knowledge</subTitle>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Condition postmoderne. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Lyotard, Jean-François,</namePart>
+    <namePart type="date">1924-1998</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Minneapolis</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of Minnesota Press</namePart>
+    </agent>
+    <dateIssued>c1984</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxv, 110 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jean-François Lyotard ; translation from the French by Geoff Bennington and Brian Massumi ; foreword by Fredric Jameson.</note>
+  <note>Translation of: La condition postmoderne.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Knowledge, Theory of</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Civilization, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Postmodernism</topic>
+  </subject>
+  <classification authority="lcc">BD162 .L913 1984</classification>
+  <classification authority="ddc" edition="19">001</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Theory and history of literature</title>
+      <partNumber>v. 10</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0816611661 :</identifier>
+  <identifier type="isbn">0816611734 (pbk.) :</identifier>
+  <identifier type="isbn">9780816611669</identifier>
+  <identifier type="isbn">9780816611737</identifier>
+  <identifier type="lccn">83014717</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830714</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607141835.9</recordChangeDate>
+    <recordIdentifier>2823613</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Cybernetic-existentialism</title>
+    <subTitle>freedom, systems, and being-for-others in contemporary art and performance</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Dixon, Steve,</namePart>
+    <namePart type="date">1956-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge/Taylor &amp; Francis Group,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge/Taylor &amp; Francis Group,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>x, 324 pages : illustrations ; 25 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Cybernetic-Existentialism: Freedom, Systems, and Being-for-Others in Contemporary Art and Performance offers a unique discourse and an original aesthetic theory. It argues that fusing perspectives from the philosophy of Existentialism with insights from the 'universal science' of cybernetics provides a new analytical lens and deconstructive methodology to critique art. In this study, Steve Dixon examines how a range of artists' works reveal the ideas of Existentialist philosophers including Kierkegaard, Camus, de Beauvoir and Sartre on freedom, being and nothingness, eternal recurrence, the absurd, and being-for-others. Simultaneously, these artworks are shown to engage in complex explorations of concepts proposed by cyberneticians including Wiener, Shannon, and Bateson on information theory and 'noise', feedback loops, circularity, adaptive ecosystems, autopoiesis, and emergence. Dixon's ground-breaking book demonstrates how fusing insights and knowledge from these two fields can throw new light on pressing issues within contemporary arts and culture, including authenticity, angst and alienation, homeostasis, radical politics, and the human as system"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Steve Dixon.</note>
+  <note type="bibliography">Includes bibliographical references (pages 280-303) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art and philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Existentialism in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cybernetics in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arts, Modern</topic>
+    <topic>Themes, motives</topic>
+  </subject>
+  <classification authority="lcc">BH39 .D59 2020</classification>
+  <classification authority="ddc" edition="23">700.1/04</classification>
+  <identifier type="isbn">9780367142490</identifier>
+  <identifier invalid="yes" type="isbn">9780429030895</identifier>
+  <identifier type="lccn">2019029772</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190711</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607094122.4</recordChangeDate>
+    <recordIdentifier>21067839</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

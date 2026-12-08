@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>To life!</title>
+    <subTitle>eco art in pursuit of a sustainable planet</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Weintraub, Linda.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <copyrightDate encoding="marc">2012</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Berkeley :</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of California Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2012]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxxv, 340 pages : illustrations ; 27 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"To Life! Eco Art in Pursuit of a Sustainable Planet documents the burgeoning eco art movement from A to Z, presenting a panorama of artistic responses to environmental concerns, from Ant Farm's anti-consumer antics in the 1970s to Marina Zurkow's 2007 animation that anticipates the havoc wreaked upon the planet by global warming. This text is the first international survey of twentieth and twenty-first-century artists who are transforming the global challenges facing humanity and the Earth's diverse living systems. Their pioneering explorations are situated at today's cultural, scientific, economic, spiritual, and ethical frontiers. The text guides students of art, design, environmental studies, and interdisciplinary studies to integrate environmental awareness, responsibility, and activism into their professional and personal lives." -- Publisher's description.</abstract>
+  <tableOfContents type="Contents">Art genres -- Art strategies -- Eco issues -- Eco approaches -- Art: artistic infrastructure. Introduction -- Eco art is -- Eco art is not -- Eco: ecological operatives. Introduction -- Eco art themes -- Eco art aesthetics -- Eco art materials -- Twentieth-century eco art pioneers. Ant Farm (USA) : conspicuous consumption -- Herbert Bayer (Austria) : watershed management and beautification -- Joseph Beuys (Germany) : energy generation as social sculpture -- Hans Haacke (Germany) : ecological/political/cultural systems -- Helen and Newton Harrison (USA) : strategies to sustain life -- Friedensreich Hundertwasser (Austria) : built environments as living systems -- Allan Kaprow (USA) : performing a river -- Frans Krajcberg (Poland) : integral naturalism -- Mario Merz (Italy) : template of life and dynamism -- Carolee Schneemann (USA) : primal immersions -- Bonnie Ora Sherk (USA) : urban oasis -- Alan Sonfist (USA) : preservation of living systems -- Mierle Laderman Ukeles (USA) : honoring maintenance -- Twenty-first-century eco art explorers. Brandon Ballengée (USA) : species reclamation -- The Beehive Design Collective (USA) : the true cost of coal -- Mel Chin (USA) : soil remediation -- Chu Yun (China) : planned obsolescence -- Critical Art Ensemble (USA) : contestational biology -- Fernando García-Dory (Spain) : neo-pastoralism -- Bright Ugochukwu Eke (Nigeria) : acid rain check -- Nicole Fournier (Canada) : poly agriculture -- Amy Franceschini (USA) : do-it-yourself energy generation -- Gelitin (Austria) : one with nature -- Andy Goldsworthy (UK) : anthropocentric/ecocentric beauty -- Andy Gracie (UK) : bioelectronics -- Tue Greenfort (Denmark) : salvation through conservation -- Terike Haapoja (Finland) : cross-species affinity -- HeHe (UK and Germany) : air pollutants -- Natalie Jeremijenko (Australia) : citizen ecologists -- Yun-Fei Ji (China) : failings of an engineering triumph -- Eduardo Kac (Brazil) : painting with life -- Jae Rhim Lee (South Korea) : cultivating the human body -- Maya Lin (USA) : the sixth extinction -- Michael Mandiberg (USA) : tactical media campaign -- Viet Ngo (Vietnam) : corporate-scale eco art -- Marjetica Potrč (Slovenia) : DIY renewal for slums and condos -- Red Earth (UK) : deep time -- Pedro Reyes (Mexico) : pistols into spades -- Tomás Saraceno (Argentina) : sun/wind/flower power -- Simon Starling (UK) : energy foibles and follies -- Gerda Steiner and Jörg Lenzlinger (Switzerland) : twin perils--excess and scarcity -- Tavares Strachan (Bahamas) : prepping for global warming -- SUPERFLEX (Denmark) : toolbox for social justice -- Reverend Billy Talen (USA) : stop shopping gospel -- Tissue Culture &amp; Art Project (Finland and UK) : victimless leather and meat -- Lily Yeh (China) : holistic healing and renewal -- Marina Zurkow (USA) : turf wars and global warming.</tableOfContents>
+  <note type="statement of responsibility">Linda Weintraub.</note>
+  <note>"Ahmanson-Murphy fine arts imprint".</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ecology in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Environmental protection in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Environment (Art)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <classification authority="lcc">N6498.E26 W45 2012</classification>
+  <classification authority="ddc">701.08</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/enhancements/fy1408/2012941645-t.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1408/2012941645-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1408/2012941645-b.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Ahmanson Murphy fine arts imprint</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780520273627</identifier>
+  <identifier type="isbn">0520273621</identifier>
+  <identifier type="isbn">9780520273610</identifier>
+  <identifier type="isbn">0520273613</identifier>
+  <identifier type="lccn">2012941645</identifier>
+  <identifier type="oclc">788263529</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1408/2012941645-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1408/2012941645-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">120611</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607052742.8</recordChangeDate>
+    <recordIdentifier>17593865</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Thunderclap</title>
+    <subTitle>a memoir of art and life &amp; sudden death</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Cumming, Laura,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Simon and Schuster, Inc.,</namePart>
+    <role>
+      <roleTerm type="text">publisher</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="Library of Congress Subject Headings">Autobiographies.</genre>
+  <genre authority="aat">autobiographies (literary works)</genre>
+  <genre authority="fast">Autobiographies</genre>
+  <genre authority="fast">History</genre>
+  <genre authority="lcgft">Autobiographies.</genre>
+  <genre authority="rvmgf">Autobiographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <copyrightDate encoding="marc">2023</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First Scribner hardcover edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Scribner,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>263 pages : illustrations (chiefly color) ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Featuring beautiful full-color images of Dutch paintings throughout, this stunning book about one of the most vibrant periods in European art and life is centered around the fascinating, little-known story of the Thunderclap - an enormous explosion in 1654 Holland that claimed the life of one of the greatest artists of the 17th century."</abstract>
+  <abstract type="Summary">In 1654, an enormous explosion at a gunpowder store devastated the city of Delft, killing hundreds of people and injuring thousands more. Among those killed was the painter Carel Fabritius; his contemporary and rival Vermeer narrowly escaped death.  Using Fabritius's life as a frame, Cumming weaves a sequence of observations about paintings and how they relate to everyday life. Like Dutch art itself, the story gradually links country, city, town, street, house, interior-- all the way to the bird on its perch, the blue and white tile, the smallest seed in a loaf of bread. The impact of a painting and how it can enter our thoughts, influence our views, and understanding of the world is the heart of this book. -- adapted from jacket</abstract>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">Laura Cumming.</note>
+  <note type="bibliography">"List of illustrations" (pages 260-263).</note>
+  <subject>
+    <geographicCode authority="marcgac">e-ne---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Fabritius, Carel,</namePart>
+      <namePart type="date">1622-1654</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Cumming, James,</namePart>
+      <namePart type="date">1922-1991</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Cumming, Laura</namePart>
+    </name>
+    <topic>Childhood and youth</topic>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Cumming, James,</namePart>
+      <namePart type="date">1922-1991</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Fabritius, Carel,</namePart>
+      <namePart type="date">1622-1654</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <temporal>1600-1699</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Explosions</topic>
+    <geographic>Netherlands</geographic>
+    <geographic>Delft</geographic>
+    <topic>History</topic>
+    <temporal>17th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painting, Dutch</topic>
+    <temporal>17th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painters</topic>
+    <geographic>Netherlands</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Explosions</topic>
+    <geographic>Pays-Bas</geographic>
+    <geographic>Delft</geographic>
+    <topic>Histoire</topic>
+    <temporal>17e siècle</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Peintres</topic>
+    <geographic>Pays-Bas</geographic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>BIOGRAPHY &amp; AUTOBIOGRAPHY / Artists, Architects, Photographers</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / History / European / Baroque &amp; Rococo</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>HISTORY / Modern / 17th Century</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Childhood and youth of a person</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Explosions</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Painters</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Painting, Dutch</topic>
+  </subject>
+  <subject authority="fast">
+    <geographic>Netherlands</geographic>
+  </subject>
+  <subject authority="fast">
+    <geographic>Netherlands</geographic>
+    <geographic>Delft</geographic>
+  </subject>
+  <classification authority="lcc">ND653.F3 C86 2023</classification>
+  <classification authority="ddc" edition="23/eng/20230628">759.9492</classification>
+  <identifier type="isbn">9781982181741</identifier>
+  <identifier type="isbn">1982181745</identifier>
+  <identifier type="lccn">2024401508</identifier>
+  <identifier type="oclc">1389341992</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NjBwBT</recordContentSource>
+    <recordCreationDate encoding="marc">240606</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607130343.2</recordChangeDate>
+    <recordIdentifier>23722599</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

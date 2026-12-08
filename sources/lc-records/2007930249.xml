@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On ugliness</title>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Storia della bruttezza. English</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Eco, Umberto.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Rizzoli</namePart>
+    </agent>
+    <dateIssued>2007</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ita</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>455 p. : ill. (chiefly col.) ; 25 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">In a companion volume to his "History of Beauty," the renowned philosopher and cultural critic analyzes our attraction to the gruesome, horrific, and repellant in visual culture and the arts, drawing on abundant examples of painting and sculpture, ranging from antiquity to the works of Bosch, Goya, and others.</abstract>
+  <tableOfContents type="Contents">I. Ugliness in the classical world -- 1. A world dominated by beauty? -- 2. The Greek world and horror -- II. Passion, death, martyrdom -- 1. The "pancalistic" view of the universe -- 2. The suffering of Christ -- 3. Martyrs, hermits, penitents -- 4. The triumph of death -- III. The apocalypse, hell, and the devil -- 1. A universe of horrors -- 2. Hell -- 3. The metamorphoses of the devil -- IV. Monsters and portents -- 1. Prodigies and monsters -- 2. An aesthetic of the immeasurable -- 3. The moralization of monsters -- 4. The Mirabilia -- 5. The fate of monsters -- V. The ugly, the comic, and the obscene -- 1. Priapus -- 2. Satires on the peasantry and carnival festivities -- 3. Renaissance and liberation -- 4. Caricature -- VI. The ugliness of woman from antiquity to the baroque period -- 1. The anti-female tradition -- 2. Mannerism and the baroque -- VII. The devil in the modern world -- 1. From rebellious Satan to poor Mephistopheles -- 2. The demonstration of the enemy -- VIII. Witchcraft, satanism, sadism -- 1. Witches -- 2. Satanism, sadism, and the taste for cruelty -- IX. Physica curiosa -- 1. Lunar births and disembowelled corpses -- 2. Physiognomy -- X. Romanticism and the redemption of ugliness -- 1. The philosophies of ugliness -- 2. The ugly and the damned -- 3. The ugly and the unhappy -- 4. The unhappy and the ill -- XI. The uncanny -- XII. Iron towers and ivory towers -- 1. Industrial ugliness -- 2. Decadentism and the licentiousness and the ugly -- XIII. The avant-garde and the triumph of ugliness -- XIV. The ugliness of others, kitsch, and camp -- 1. The ugliness of others -- 2. Kitsch -- 3. Camp -- XV. Ugliness today.</tableOfContents>
+  <note type="statement of responsibility">edited by Umberto Eco ; translated by Alastair McEwen.</note>
+  <note type="bibliography">Includes bibliographical references (p. 441-446) and indexes.</note>
+  <subject authority="lcsh">
+    <topic>Ugliness</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Aesthetics</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Ugliness in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <classification authority="lcc">BH301.U5 S7613 2007</classification>
+  <classification authority="ddc" edition="22">111/.8509</classification>
+  <classification authority="ddc" edition="22">701/.17</classification>
+  <identifier type="isbn">9780847829866</identifier>
+  <identifier type="isbn">0847829863</identifier>
+  <identifier type="lccn">2007930249</identifier>
+  <identifier type="oclc">148996502</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0908/2007930249-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0908/2007930249-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">070605</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607020944.8</recordChangeDate>
+    <recordIdentifier>14879632</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

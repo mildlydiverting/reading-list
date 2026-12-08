@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Art and climate change</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Fowkes, Maja,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Fowkes, Reuben,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thames &amp; Hudson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thames &amp; Hudson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2022.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>294 pages : illustrations (chiefly color) ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A timely introduction to the fields of environmental art, art and ecology, art and climate change, art and activism, and art in the Anthropocene. Global awareness of climate change is increasing, and the scientific evidence is incontrovertible: an environmental crisis is upon us. Art and Climate Change presents an overview of ecologically conscious contemporary art that addresses the climate emergency, as artists across the world call for an active, collective engagement with the planet, and illuminate some of the structures that threaten humanity's survival. Across five chapters, curators Maja and Reuben Fowkes examine artworks that respond to the Anthropocene and its detrimental impact on our world, from scenes of nature decimated by ongoing extinction events and landscapes turned to waste by extraction, to art from marginalized communities most affected by the injustice of climate change. What guides the artists gathered together here is an ardent concern for the living, breathing subject of the Earth and all fellow terrestrials caught up in this fast-moving climate drama. Publisher's description.</abstract>
+  <tableOfContents type="Contents">Part I: Many anthropocenes. Geological records ; Scars of extraction ; Crude oil ; Synthetic environments ; Expanses of monoculture -- Part II: Reconfiguring the geosphere. Soil reserves ; Riverine ecologies ; Marine permutations ; Post-glacial landscapes ; Golden age of the sky -- Part III: Floral collectivism. Vegetal agency ; Botanical politics ; Self-management of plants ; Plants on the move ; Arboreal worlds -- Part IV: Animal solidarities. Animals in the museum ; Non-human persons ; Countering extinction ; Political ornithology ; Magnified natures -- Part V: Pluriversal ecologies. Entangled terrestrials ; Reparative histories ; Green protocols ; Climates of transformation ; Eco-futurisms.</tableOfContents>
+  <note type="statement of responsibility">Maja and Reuben Fowkes.</note>
+  <note type="bibliography">Includes bibliographical references (pages 275-280) and index.</note>
+  <subject authority="lcsh">
+    <topic>Ecology in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Political art</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Climat</topic>
+    <topic>Changements, dans l'art</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>SCIENCE / Global Warming &amp; Climate Change</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>SCI092000</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / General</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst02004119">
+    <topic>Climatic changes in art</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00901556">
+    <topic>Ecology in art</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst02003682">
+    <topic>Political art</topic>
+  </subject>
+  <classification authority="lcc">N8217.E28 F68 2022</classification>
+  <classification authority="ddc" edition="23">700.1/03</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>World of art</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780500204757</identifier>
+  <identifier type="isbn">0500204756</identifier>
+  <identifier type="lccn">2021943606</identifier>
+  <identifier type="oclc">1295404302</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">ERASA</recordContentSource>
+    <recordCreationDate encoding="marc">220831</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115229.4</recordChangeDate>
+    <recordIdentifier>22772995</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

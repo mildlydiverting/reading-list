@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>50 secrets of magic craftsmanship</title>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>50 secretos "magicos" para pintar. English</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Fifty secrets of magic craftsmanship</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Dalí, Salvador,</namePart>
+    <namePart type="date">1904-1989</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Chevalier, Haakon,</namePart>
+    <namePart type="date">1902-1985</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Dover</namePart>
+    </agent>
+    <dateIssued>1992</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>192 p. : ill. (some col.) ; 31 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Salvador Dalí ; translated by Haakon M. Chevalier.</note>
+  <note>Translation of: 50 secretos "magicos" para pintar.</note>
+  <note>Originally published: New York : Dial Press, 1948.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Painting</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Color in art</topic>
+  </subject>
+  <classification authority="lcc">ND1500 .D3513 1992</classification>
+  <classification authority="ddc" edition="20">751</classification>
+  <identifier type="isbn">0486271323</identifier>
+  <identifier type="isbn">9780486271323</identifier>
+  <identifier type="lccn">91043350</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/dover031/91043350.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">911118</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607160331.8</recordChangeDate>
+    <recordIdentifier>3907677</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

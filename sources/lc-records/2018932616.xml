@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Pink</title>
+    <subTitle>the history of a punk, pretty, powerful color</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Steele, Valerie,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Landis, Deborah Nadoolman,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Albinson, A. Cassandra,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Blaszczyk, Regina Lee,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Grisard, Dominique,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Melendez-Escalante, Tanya,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Monden, Masafumi,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Fashion Institute of Technology (New York, N.Y.).</namePart>
+    <namePart>Museum.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="fast">Exhibition catalogs.</genre>
+  <genre authority="fast">History.</genre>
+  <genre authority="lcgft">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thames &amp; Hudson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>205 pages : color illustrations ; 29 cm</extent>
+  </physicalDescription>
+  <abstract>"Today, with the advent of 'millennial pink', the colour formerly associated with Barbie has acquired a new identity. Nor is this the first time the symbolism of pink has been radically transformed. In this volume, in collaboration with a major exhibition at the Museum at the Fashion Institute of Technology, New York, curator and fashion historian Valerie Steele explores the history and significance of pink in fashion, art and culture from the 18th century to the present. Steele and her co-authors tell the whole story of this controversial colour, emphasizing how its meanings changed throughout the centuries and across the globe, in cultures as diverse as France, India, Japan, Mexico and the United States. In 18th-century France, men and women alike wore pink, which was a fashionably 'new' colour. A century later, however, pink had become feminized and eroticized in the West (although it took longer for pink-versus-blue gender coding to develop). 'Pink' is beautifully illustrated, with illustrations of stunning pink fashions given context by photographs, advertisements and works of art. It features essays by scholars across the disciplines, giving readers access to a wealth of research into subjects as diverse as Hollywood films and the symbolism of the pink triangle. This book will appeal to all those interested in fashion and culture, as well as those who love pink"--Publisher's description.</abstract>
+  <tableOfContents type="Contents">Pink : the history of a punk, pretty, powerful color / Valerie Steele -- Panavision pink : deceptively demure / Deborah Nadoolman Landis -- Feminine desire and fragility : pink in eighteenth-century portraiture / A. Cassandra Albinson -- Pink predictions / Regina Lee Blaszczyk -- In the pink of things : gender, sexuality, and race / Dominique Grisard -- Mexican rose / Tanya Melendez-Escalante -- The color of the day : many shades of pink in Japan / Masafumi Monden.</tableOfContents>
+  <note type="statement of responsibility">edited by Valerie Steele.</note>
+  <note>Publication accompanies an exhibition held at The Museum at FIT, The Fashion Institute of Technology, September 7th, 2018-January 5, 2019.</note>
+  <note>Includes texts by Valerie Steele, Deborah Nadoolman Landis, A. Cassandra Albinson, Regina Lee Blaszczyk, Dominique Grisard, Tanya Melendez-Escalante and Masafumi Monden ; exhibition curated by Valerie Steele, Director, The Museum at FIT.</note>
+  <note type="bibliography">Includes bibliographical references (pages 191-203).</note>
+  <subject authority="lcsh">
+    <topic>Color</topic>
+    <topic>Psychological aspects</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Color in clothing</topic>
+    <topic>Social aspects</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pink</topic>
+    <topic>History</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pink</topic>
+    <topic>Social aspects</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Pink</topic>
+    <topic>Psychological aspects</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Fashion</topic>
+    <topic>History</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00868512">
+    <topic>Color</topic>
+    <topic>Psychological aspects</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00921600">
+    <topic>Fashion</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01064324">
+    <topic>Pink</topic>
+  </subject>
+  <classification authority="lcc">TT502 .S74 2018</classification>
+  <classification authority="ddc" edition="23">746.9/2</classification>
+  <classification authority="ddc">700</classification>
+  <identifier type="isbn">9780500022269</identifier>
+  <identifier type="isbn">0500022267</identifier>
+  <identifier type="lccn">2018932616</identifier>
+  <identifier type="oclc">1042084021</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">ERASA</recordContentSource>
+    <recordCreationDate encoding="marc">180124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607084734.3</recordChangeDate>
+    <recordIdentifier>20305183</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

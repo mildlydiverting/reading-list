@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Regarding the pain of others</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sontag, Susan,</namePart>
+    <namePart type="date">1933-2004</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Farrar, Straus and Giroux</namePart>
+    </agent>
+    <dateIssued>2003</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>131 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Susan Sontag.</note>
+  <subject authority="lcsh">
+    <topic>War and society</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>War photography</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>War in art</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photojournalism</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Atrocities</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Violence</topic>
+  </subject>
+  <classification authority="lcc">HM554 .S65 2003</classification>
+  <classification authority="ddc" edition="21">303.6</classification>
+  <identifier type="isbn">0374248583</identifier>
+  <identifier type="isbn">9780374248581</identifier>
+  <identifier type="lccn">2002192527</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/hol051/2002192527.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/hol031/2002192527.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">021028</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606194929.8</recordChangeDate>
+    <recordIdentifier>12983366</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

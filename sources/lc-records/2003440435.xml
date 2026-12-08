@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Avant-garde page design, 1900-1950</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Anděl, Jaroslav.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2002</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Delano Greenidge Editions</namePart>
+    </agent>
+    <dateIssued>c2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">mul</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>388 p. : col. ill. ; 32 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Jaroslav Andel.</note>
+  <note type="bibliography">Includes bibliographical references (p. 378-384) and index.</note>
+  <note type="language">Text in English, French, and German.</note>
+  <subject>
+    <geographicCode authority="marcgac">e------</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Commercial art</topic>
+    <geographic>Europe</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Graphic design (Typography)</topic>
+    <geographic>Europe</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Avant-garde (Aesthetics)</topic>
+    <geographic>Europe</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">NC998.6.E87 A53 2002</classification>
+  <classification authority="ddc" edition="22">741.6/094/09041</classification>
+  <identifier type="isbn">0929445090</identifier>
+  <identifier type="isbn">9780929445090</identifier>
+  <identifier type="lccn">2003440435</identifier>
+  <identifier type="oclc">49759769</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">PL#</recordContentSource>
+    <recordCreationDate encoding="marc">020509</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606200803.1</recordChangeDate>
+    <recordIdentifier>13168007</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

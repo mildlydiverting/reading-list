@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Happenings</title>
+    <subTitle>New York, 1958-1963</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>New York, 1958-1963</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Glimcher, Mildred,</namePart>
+    <namePart type="date">1939-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>McElroy, Robert R.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Monacelli Press</namePart>
+    </agent>
+    <dateIssued>c2012</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>320 p. : ill. (some col.) ; 28 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction -- Provincetown : origins -- 1959/1960 : opening the space between art and life -- 1960/1961 : emotion/environment/performance -- 1961/1962 : beyond the gallery space -- 1962/1962 : toward a wider audience -- Epilogue.</tableOfContents>
+  <note type="statement of responsibility">Mildred L. Glimcher ; principal photography by Robert R. McElroy.</note>
+  <note type="bibliography">Includes bibliographical references and indexes.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ny</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Happenings (Art)</topic>
+    <geographic>New York (State)</geographic>
+    <geographic>New York</geographic>
+  </subject>
+  <classification authority="lcc">PN3203 .G59 2012</classification>
+  <classification authority="ddc" edition="23">709.04/074</classification>
+  <identifier type="isbn">9781580933070</identifier>
+  <identifier type="isbn">1580933076</identifier>
+  <identifier type="lccn">2011043179</identifier>
+  <identifier type="oclc">747527853</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1215/2011043179-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1215/2011043179-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">111017</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607044508.8</recordChangeDate>
+    <recordIdentifier>17003497</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

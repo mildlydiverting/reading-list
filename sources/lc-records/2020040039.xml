@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Routledge companion to contemporary art, visual culture, and climate change</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Demos, T. J.,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Scott, Emily Eliza,</namePart>
+    <namePart type="date">1971-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Banerjee, Subhankar,</namePart>
+    <namePart type="date">1967-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"International in scope, this volume brings together leading and emerging voices working at the intersection of contemporary art, visual culture, activism, and climate change, and addresses key questions, such as: why and how do art and visual culture, their ethics and values, matter with regard to a world increasingly shaped by climate breakdown? Foregrounding a decolonial and climate-justice based approach, this book joins efforts within the environmental humanities in seeking to widen considerations of climate change as it intersects with social, political, and cultural realms. It simultaneously expands the nascent branches of ecocritical art history and visual culture, and builds toward the advancement of a robust and critical interdisciplinarity appropriate to the complex entanglements of climate change. This book will be of special interest to scholars and practitioners of contemporary art and visual culture, environmental studies, cultural geography, and political ecology"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Extractivism -- Climate violence -- Sensing climates -- In/Visibilities -- Multispecies justice -- Ruptures, insurgencies, worldings.</tableOfContents>
+  <note type="statement of responsibility">edited by T.J. Demos, Emily Eliza Scott, and Subhankar Banerjee.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Climatic changes in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+    <topic>Themes, motives</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art and social action</topic>
+    <topic>History</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <classification authority="lcc">N6498.E26 R68 2021</classification>
+  <classification authority="ddc" edition="23">709.05</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Routledge companion to contemporary art, visual culture, and climate change</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Routledge, 2021</publisher>
+    </originInfo>
+    <identifier type="isbn">9780429321108</identifier>
+    <identifier type="local">(DLC) 2020040040</identifier>
+  </relatedItem>
+  <identifier type="isbn">9780367221102</identifier>
+  <identifier invalid="yes" type="isbn">9780429321108</identifier>
+  <identifier type="lccn">2020040039</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200831</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103015.3</recordChangeDate>
+    <recordIdentifier>21697121</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

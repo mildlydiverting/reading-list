@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>hatred of poetry</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lerner, Ben,</namePart>
+    <namePart type="date">1979-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Farrar, Straus and Giroux,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2016.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>86 pages ; 19 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"No art has been denounced as often as poetry. It's even bemoaned by poets: "I, too, dislike it," wrote Marianne Moore. "Many more people agree they hate poetry," Ben Lerner writes, "than can agree what poetry is. I, too, dislike it and have largely organized my life around it and do not experience that as a contradiction because poetry and the hatred of poetry are inextricable in ways it is my purpose to explore."In this inventive and lucid essay, Lerner takes the hatred of poetry as the starting point of his defense of the art. He examines poetry's greatest haters (beginning with Plato's famous claim that an ideal city had no place for poets, who would only corrupt and mislead the young) and both its greatest and worst practitioners, providing inspired close readings of Keats, Dickinson, McGonagall, Whitman, and others. Throughout, he attempts to explain the noble failure at the heart of every truly great and truly horrible poem: the impulse to launch the experience of an individual into a timeless communal existence. In The Hatred of Poetry, Lerner has crafted an entertaining, personal, and entirely original examination of a vocation no less essential for being impossible"-- Provided by publisher.</abstract>
+  <abstract type="Summary">"The novelist and poet Ben Lerner argues that our hatred of poetry is ultimately a sign of its nagging relevance"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Ben Lerner.</note>
+  <subject authority="lcsh">
+    <topic>Poetry</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Poetry</topic>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Poetics</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Poetry</topic>
+    <topic>Public opinion</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Poetry</topic>
+    <topic>Appreciation</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>LITERARY CRITICISM / Poetry</topic>
+  </subject>
+  <classification authority="lcc">PN1031 .L47 2016</classification>
+  <classification authority="ddc" edition="23">808.1</classification>
+  <classification authority="bisacsh">LIT014000</classification>
+  <identifier type="isbn">9780865478206</identifier>
+  <identifier invalid="yes" type="isbn">9780374712334 (e-book)</identifier>
+  <identifier type="lccn">2015038511</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">151125</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607065749.7</recordChangeDate>
+    <recordIdentifier>18872101</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

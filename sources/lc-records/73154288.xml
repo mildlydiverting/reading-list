@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Ways of seeing</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Berger, John.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Harmondsworth</placeTerm>
+    </place>
+    <agent>
+      <namePart>British Broadcasting Corporation</namePart>
+    </agent>
+    <agent>
+      <namePart>Penguin</namePart>
+    </agent>
+    <dateIssued>1972</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>165 p. illus. 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">a book made by John Berger [and others].</note>
+  <note>"Based on the BBC television series with John Berger."</note>
+  <subject authority="lcsh">
+    <topic>Visual perception</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Technique</topic>
+  </subject>
+  <classification authority="lcc">N7430.5 .W39</classification>
+  <classification authority="ddc">759.94</classification>
+  <identifier type="isbn">0140216316</identifier>
+  <identifier type="isbn">9780140216318</identifier>
+  <identifier type="lccn">73154288</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730503</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607144543.9</recordChangeDate>
+    <recordIdentifier>310298</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

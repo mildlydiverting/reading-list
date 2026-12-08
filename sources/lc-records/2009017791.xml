@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>I sold Andy Warhol (too soon)</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Polsky, Richard.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Other Press</namePart>
+    </agent>
+    <dateIssued>c2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>x, 268 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Documents the tumultuous recent period in the art world during which pieces soared in value and resulted in multi-million-dollar sales that baffled buyers and sellers, in an account that offers insight into the behind-the-scenes politics of auctions.</abstract>
+  <tableOfContents type="Contents">Introduction -- Ch. 1. Breaking up is hard to do -- Ch. 2. The way we were -- Ch. 3. Of stucco homes and ketchup bottles -- Ch. 4. Trouble at the Waldorf -- Ch. 5. The end -- Ch. 6. I'm not waiting in line -- Ch. 7. Flower power -- Ch. 8. Red Elvis -- Ch. 9. Dots and spots -- Ch. 10. When the stars align -- Ch. 11. It's all in the timing -- Ch. 12. The wonder -- Ch. 13. Not so simple Simon -- Ch. 14. David Row's dilemma -- Ch. 15. I want to be Ed Ruscha -- Ch. 16. Elbow room -- Ch. 17. The forgotten legacy of Leon Kraushar -- Ch. 18. The Landsman connection -- Ch. 19. Bye bye Fernwood -- Ch. 20. Made in Los Angeles -- Ch. 21. What's another fifty (thousand)? -- Ch. 22. No secrets in the art world -- Ch. 23. Buy high, sell higher -- Ch. 24. Too much is not enough -- Ch. 25. Here comes the sun -- Epilogue -- Acknowledgments -- Where to see artists -- Sources.</tableOfContents>
+  <note type="statement of responsibility">Richard Polsky.</note>
+  <note type="bibliography">Includes bibliographical references (p. [267]-268).</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Economic aspects</topic>
+    <topic>History</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Marketing</topic>
+    <topic>History</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Collectors and collecting</topic>
+    <topic>Psychology</topic>
+  </subject>
+  <classification authority="lcc">N8600 .P65 2009</classification>
+  <classification authority="ddc" edition="22">381/.45709</classification>
+  <identifier type="isbn">9781590513378</identifier>
+  <identifier type="isbn">1590513371</identifier>
+  <identifier type="isbn">9781590513743</identifier>
+  <identifier type="isbn">1590513746</identifier>
+  <identifier type="lccn">2009017791</identifier>
+  <identifier type="oclc">297147140</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">090429</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031308.6</recordChangeDate>
+    <recordIdentifier>15718019</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

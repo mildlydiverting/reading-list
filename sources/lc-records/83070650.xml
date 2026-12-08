@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Anti-aesthetic</title>
+    <subTitle>essays on postmodern culture</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Foster, Hal.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">wau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Port Townsend, Wash</placeTerm>
+    </place>
+    <agent>
+      <namePart>Bay Press</namePart>
+    </agent>
+    <dateIssued>1983</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xvi, 159 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Hal Foster.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Modernism (Aesthetics)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Civilization, Modern</topic>
+    <temporal>1950-</temporal>
+  </subject>
+  <classification authority="lcc">BH301.M54 A57 1983</classification>
+  <classification authority="ddc" edition="19">909.82</classification>
+  <identifier type="isbn">094192002X :</identifier>
+  <identifier type="isbn">0941920011 (pbk.) :</identifier>
+  <identifier type="isbn">9780941920018</identifier>
+  <identifier type="lccn">83070650</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830526</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607155012.5</recordChangeDate>
+    <recordIdentifier>3770765</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

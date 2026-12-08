@@ -1,0 +1,481 @@
+[
+ {
+  "id": "balzac-unknown-masterpiece",
+  "year": 1831,
+  "isbn": "9780940322745",
+  "lccn": "2001000399",
+  "citation": "Balzac, H. de (2001) *The Unknown Masterpiece and Gambara*. Translated by R. Howard. New York: New York Review Books.",
+  "desc": "A short story about an old painter who has spent years on one canvas that no one is allowed to see. When two younger artists finally look, they find a tangle of lines.",
+  "why": "A parable of obsession and the gap between idea and image. Cezanne and Picasso are among the artists said to have admired it.",
+  "note": "#TODO - year is the original French publication (Open Library lists the work, not this edition); give the first English translation date if you prefer. This edition also includes Gambara"
+ },
+ {
+  "id": "pressfield-war-of-art",
+  "creator": "Steven Pressfield",
+  "year": 2002,
+  "isbn": "9781590710036",
+  "lccn": "2002102091",
+  "citation": "Pressfield, S. (2002) *The War of Art: Winning the Inner Creative Battle*. New York: Rugged Land.",
+  "desc": "A short, blunt book about 'Resistance', the force that keeps us from starting creative work. Pressfield gives it a name and tells you to turn up and work anyway.",
+  "why": "A popular self-help text among writers and artists. It is useful as a prompt for practice, though its tone is more pep talk than theory."
+ },
+ {
+  "id": "fisher-weird-and-the-eerie",
+  "creator": "Mark Fisher",
+  "year": 2016,
+  "isbn": "9781910924389",
+  "lccn": "2017380831",
+  "citation": "Fisher, M. (2016) *The Weird and the Eerie*. London: Repeater Books.",
+  "desc": "An essay on two moods in fiction and film. The weird is something that does not belong here; the eerie is a sense that something is present or absent where it should not be.",
+  "why": "Gives artists a precise vocabulary for atmosphere and unease. It is widely cited in writing about landscape, film and installation."
+ },
+ {
+  "id": "moss-work-of-art",
+  "creator": "Adam Moss",
+  "year": 2024,
+  "isbn": "9780593297599",
+  "lccn": "2023038446",
+  "citation": "Moss, A. (2024) *The Work of Art: How Something Comes from Nothing*. New York: Penguin Press.",
+  "desc": "A former magazine editor talks to artists, writers and musicians about how their works came to be. It is full of drafts, sketches and false starts.",
+  "why": "Shows the messy middle of making, which finished work hides. Good reading for students who think good artists get it right first time."
+ },
+ {
+  "id": "steyerl-wretched-of-the-screen",
+  "creator": "Hito Steyerl",
+  "year": 2012,
+  "isbn": "9781934105825",
+  "citation": "Steyerl, H. (2012) *The Wretched of the Screen*. Sternberg Press.",
+  "desc": "Essays by the artist and writer on images in the age of the internet, from poor images to the politics of video and screens. They are sharp and often funny.",
+  "why": "A key source on how images circulate and degrade online. Frequently cited in writing on digital culture and art.",
+  "note": "#TODO - Open Library record only (no LC record); confirm place of publication (Sternberg Press, Berlin) and the date"
+ },
+ {
+  "id": "cocker-yes-and-the-no",
+  "title": "The Yes of the No",
+  "creator": "Emma Cocker",
+  "year": 2016,
+  "isbn": "9781899926022",
+  "citation": "Cocker, E. (2016) *The Yes of the No*.",
+  "desc": "A book by the artist and writer Emma Cocker on refusal and resistance as creative acts. It looks at saying no as a way of making something new.",
+  "why": "Useful for thinking about refusal in art and practice. It suits writers and artists who work with process.",
+  "note": "#TODO - title corrected from 'The Yes and the No'; Open Library has only a bare record (no publisher, place or pages). Find the publisher and place"
+ },
+ {
+  "id": "chicago-through-the-flower",
+  "creator": "Judy Chicago",
+  "year": 1975,
+  "isbn": "9780385097826",
+  "lccn": "74012680",
+  "citation": "Chicago, J. (1975) *Through the Flower: My Struggle as a Woman Artist*. Garden City, NY: Doubleday.",
+  "desc": "Judy Chicago's memoir of becoming an artist and of the barriers she met as a woman. It covers her early work, her teaching and the beginnings of the feminist art programme.",
+  "why": "A first-hand account of the feminist art movement of the 1970s. It also shows how a teacher built a new way of teaching art."
+ },
+ {
+  "id": "cumming-thunderclap",
+  "creator": "Laura Cumming",
+  "year": 2023,
+  "isbn": "9781982181741",
+  "lccn": "2024401508",
+  "citation": "Cumming, L. (2023) *Thunderclap: A Memoir of Art and Life and Sudden Death*. New York: Scribner.",
+  "desc": "A memoir by the art critic that follows a Dutch painting, Fabritius's *The Goldfinch*, and the explosion that destroyed Delft in 1654. It is also about her own family and a loss in her childhood.",
+  "why": "A moving example of writing about art and life together. It shows how one painting can open up a whole world."
+ },
+ {
+  "id": "groom-time",
+  "creator": "Amelia Groom (ed.)",
+  "year": 2013,
+  "desc": "A volume in the Whitechapel Documents of Contemporary Art series on how artists and writers have thought about time. It gathers texts on duration, memory and the pace of modern life.",
+  "why": "A handy single source for the many ways time has been used in art. Good for teaching and for finding further reading.",
+  "note": "#TODO - no ISBN, publisher or place confirmed: Open Library has a work record only, and nothing in LC. Find a catalogue record for the edition"
+ },
+ {
+  "id": "tarkovsky-time-within-time",
+  "title": "Time Within Time: The Diaries 1970-1986",
+  "creator": "Andrei Tarkovsky",
+  "year": 1993,
+  "isbn": "9780860914075",
+  "lccn": "93235741",
+  "citation": "Tarkovsky, A. (1993) *Time Within Time: The Diaries, 1970-1986*. London: Verso.",
+  "desc": "The film-maker's diaries from the years of his best-known films, kept in Russia and in exile. They record shooting, quarrels with officials and his thoughts on art.",
+  "why": "A candid look at a serious artist at work under pressure. It shows how faith and craft shape a director's choices.",
+  "note": "#TODO - LC also lists a 1991 Seagull Books edition (LCCN 91908426); year may be 1991"
+ },
+ {
+  "id": "weintraub-to-life-eco-art-in-pursuit",
+  "creator": "Linda Weintraub",
+  "year": 2012,
+  "isbn": "9780520273627",
+  "lccn": "2012941645",
+  "citation": "Weintraub, L. (2012) *To Life! Eco Art in Pursuit of a Sustainable Planet*. Berkeley, CA: University of California Press.",
+  "desc": "A survey of eco art from the 1970s on, arranged by theme and filled with examples. It covers work that reuses, restores and responds to the environment.",
+  "why": "A wide, readable guide to ecological art. Helpful for building a reading list on art and the environment."
+ },
+ {
+  "id": "flusser-towards-a-philosophy-of-photography",
+  "creator": "Vilém Flusser",
+  "year": 2000,
+  "isbn": "9781861890764",
+  "citation": "Flusser, V. (2000) *Towards a Philosophy of Photography*. London: Reaktion Books.",
+  "desc": "A short philosophical text on the camera as an apparatus that has its own programme. Flusser argues that photographers are really playing inside the machine's rules.",
+  "why": "A central text in photography theory. Useful for thinking about automation and the limits of choice.",
+  "note": "#TODO - Open Library record only (no LC record); year is the first English edition. Check the publisher and date"
+ },
+ {
+  "id": "mercer-travel-and-see",
+  "creator": "Kobena Mercer",
+  "year": 2016,
+  "isbn": "9780822360803",
+  "lccn": "2015029323",
+  "citation": "Mercer, K. (2016) *Travel and See: Black Diaspora Art Practices since the 1980s*. Durham, NC: Duke University Press.",
+  "desc": "Essays by the critic on Black artists working across the diaspora since the 1980s. They look at identity, globalisation and how art travels.",
+  "why": "A leading voice on Black British and diasporic art. A good source for broadening a reading list."
+ },
+ {
+  "id": "miller-tropic-of-cancer",
+  "creator": "Henry Miller",
+  "year": 1934,
+  "isbn": "9780394604350",
+  "lccn": "82042868",
+  "citation": "Miller, H. (1983) *Tropic of Cancer*. New York: Modern Library.",
+  "desc": "A semi-autobiographical novel about an American writer living on little money in Paris in the early 1930s. It is frank, comic and loose in form.",
+  "why": "A touchstone for bohemian writing about art and life. It is often named by artists who see the book as a model of free-form diary writing."
+ },
+ {
+  "id": "haden-guest-true-colors",
+  "creator": "Anthony Haden-Guest",
+  "year": 1996,
+  "isbn": "9780871136602",
+  "lccn": "96028423",
+  "citation": "Haden-Guest, A. (1996) *True Colors: The Real Life of the Art World*. New York: Atlantic Monthly Press.",
+  "desc": "A gossipy history of the New York art world from the 1960s to the 1990s, by a journalist who was there. It covers dealers, artists and the money.",
+  "why": "A lively account of how the art market and fame took shape in New York. Treat it as colour rather than as a scholarly history."
+ },
+ {
+  "id": "clark-tulsa",
+  "creator": "Larry Clark",
+  "year": 1971,
+  "isbn": "9780802137487",
+  "lccn": "00030881",
+  "citation": "Clark, L. (2000) *Tulsa*. New York: Grove Press.",
+  "desc": "A photobook of young people in Tulsa, Oklahoma, taking drugs, having sex and carrying guns, made by someone who was one of them. It is frank and uncomfortable.",
+  "why": "A landmark of the confessional, insider style in photography. It is also a standing example of the ethics debate around making work about your own circle.",
+  "note": "#TODO - year is from an LC record dated 1971 (LCCN 84165867); the cited Grove Press 2000 edition is a reissue"
+ },
+ {
+  "id": "truitt-turn",
+  "creator": "Anne Truitt",
+  "year": 1986,
+  "isbn": "9780670811755",
+  "lccn": "85041099",
+  "citation": "Truitt, A. (1986) *Turn: The Journal of an Artist*. New York: Viking.",
+  "desc": "The third of Truitt's published journals, written as she taught, made sculpture and raised a family. It reflects on work, time and money.",
+  "why": "An honest look at the daily life of a working artist. Often recommended to those who need to see how the ordinary parts of a studio life fit together."
+ },
+ {
+  "id": "berger-understanding-a-photograph",
+  "creator": "John Berger (ed. Geoff Dyer)",
+  "year": 2013,
+  "isbn": "9781597112567",
+  "lccn": "2013034465",
+  "citation": "Berger, J. (2013) *Understanding a Photograph*. Edited by G. Dyer. New York: Aperture.",
+  "desc": "A collection of Berger's writing on photography, chosen and introduced by Geoff Dyer. It looks at individual photographers and at the meaning of the photograph.",
+  "why": "A compact way into Berger's thinking on images. It shows how a critic can write about pictures with warmth and politics."
+ },
+ {
+  "id": "mcluhan-understanding-media",
+  "creator": "Marshall McLuhan",
+  "year": 1964,
+  "isbn": "9780262631594",
+  "lccn": "94027722",
+  "citation": "McLuhan, M. (1994) *Understanding Media: The Extensions of Man*. Cambridge, MA: MIT Press.",
+  "desc": "McLuhan's best-known book, arguing that the form of a medium shapes us more than its content. It covers the press, radio, television, money and more.",
+  "why": "The source of 'the medium is the message'. Still a starting point for thinking about technology and perception."
+ },
+ {
+  "id": "neve-unquiet-landscape",
+  "creator": "Christopher Neve",
+  "year": 1990,
+  "isbn": "9780571152919",
+  "lccn": "91142597",
+  "citation": "Neve, C. (1990) *Unquiet Landscape: Places and Ideas in Twentieth-Century English Painting*. London: Faber and Faber.",
+  "desc": "A study of English landscape painters of the twentieth century, with attention to the places they worked in. It links the paintings to ideas about England.",
+  "why": "Good for anyone interested in British landscape and place. It writes about painting from the maker's point of view."
+ },
+ {
+  "id": "naifeh-van-gogh-the-life",
+  "creator": "Steven Naifeh and Gregory White Smith",
+  "year": 2011,
+  "isbn": "9780375507489",
+  "lccn": "2010053005",
+  "citation": "Naifeh, S. and Smith, G.W. (2011) *Van Gogh: The Life*. New York: Random House.",
+  "desc": "A very long biography of Van Gogh, drawing on letters and new research. It follows his family, work and illness in detail.",
+  "why": "A full life of the artist that rewards patient readers. It is often discussed for its argument about his death."
+ },
+ {
+  "id": "grau-virtual-art",
+  "creator": "Oliver Grau",
+  "year": 2003,
+  "isbn": "9780262072410",
+  "lccn": "2002067829",
+  "citation": "Grau, O. (2003) *Virtual Art: From Illusion to Immersion*. Cambridge, MA: MIT Press.",
+  "desc": "A history of immersive images, from Roman wall paintings and panoramas to virtual reality. Grau shows that the wish to step inside a picture is old.",
+  "why": "Puts virtual reality and immersive art into a long history. A helpful corrective to the idea that new media have no past."
+ },
+ {
+  "id": "vitamin-3d",
+  "creator": "Phaidon",
+  "year": 2009,
+  "isbn": "9780714849744",
+  "lccn": "2010280837",
+  "citation": "Phaidon Press (2009) *Vitamin 3-D: New Perspectives in Sculpture and Installation*. London: Phaidon.",
+  "desc": "A survey of contemporary sculpture and installation, with 332 artists chosen by an international panel. Each gets a page with images and text.",
+  "why": "A quick way to see who is working in three dimensions. Useful as a visual reference for teaching."
+ },
+ {
+  "id": "vitamin-v",
+  "creator": "Phaidon",
+  "year": 2025,
+  "isbn": "9781838668730",
+  "citation": "Phaidon Editors (2025) *Vitamin V: Video and the Moving Image in Contemporary Art*. London: Phaidon Press.",
+  "desc": "A survey of artists working in video and moving image, nominated by a panel of curators and critics. It includes an essay by Erika Balsom.",
+  "why": "A broad overview of current video art. Good for finding names to research.",
+  "note": "#TODO - Google Books record only (no LC or Open Library record); confirm the publication date, ISBN and place"
+ },
+ {
+  "id": "euba-vulnerario",
+  "creator": "Jon Mikel Euba",
+  "year": 2021,
+  "isbn": "9788412322439",
+  "lccn": "2021458235",
+  "citation": "Euba, J.M. (2021) *Vulnerario*. Bilbao: Caniche.",
+  "desc": "A Spanish-language book by the artist on art, philosophy and creation. It is organised as a collection of fragments.",
+  "why": "A reminder that useful art writing is not only in English. Worth knowing for those who read Spanish.",
+  "note": "#TODO - Spanish-language edition only; check whether an English edition exists"
+ },
+ {
+  "id": "obrist-ways-of-curating",
+  "creator": "Hans Ulrich Obrist",
+  "year": 2014,
+  "isbn": "9781846144011",
+  "lccn": "2013481662",
+  "citation": "Obrist, H.U. (2014) *Ways of Curating*. London: Allen Lane.",
+  "desc": "The curator's account of how he learned his trade, from first shows in his kitchen to big international exhibitions. It is built from conversations and memories.",
+  "why": "A readable look at curating as a way of working. Useful for anyone who organises shows or projects."
+ },
+ {
+  "id": "mcnee-we-need-your-art",
+  "creator": "Amie McNee",
+  "year": 2025,
+  "isbn": "9780593833001",
+  "lccn": "2024035235",
+  "citation": "McNee, A. (2025) *We Need Your Art: Stop Messing Around and Make Something*. New York: Penguin Life.",
+  "desc": "A pep talk for creative people, with a two-week plan to build a habit. It deals with perfectionism, impostor feelings and the inner critic.",
+  "why": "Aimed at beginners who need encouragement. Useful as a gentle start to a daily practice.",
+  "note": "#TODO - no Open Library record found for this ISBN, so no Open Library link"
+ },
+ {
+  "id": "scott-wendy",
+  "title": "Wendy",
+  "creator": "Walter Scott",
+  "year": 2021,
+  "isbn": "9781770464841",
+  "lccn": "2026335149",
+  "citation": "Scott, W. (2021) *Wendy*. Montréal: Drawn and Quarterly.",
+  "desc": "A graphic novel satire of the art world, following a hapless young artist through a residency and a scandal. It is deadpan and very funny.",
+  "why": "A good-humoured view of art-world habits and artspeak. Shows how comics can poke fun at the scene.",
+  "note": "#TODO - creator corrected from 'Walter K. Scott' to 'Walter Scott' (LC); Open Library lists the author as 'Sir Walter Scott', which is a catalogue error"
+ },
+ {
+  "id": "gompertz-what-are-you-looking-at-150",
+  "creator": "Will Gompertz",
+  "year": 2012,
+  "isbn": "9780525952671",
+  "lccn": "2012027995",
+  "citation": "Gompertz, W. (2012) *What Are You Looking At? The Surprising, Shocking, and Sometimes Strange Story of 150 Years of Modern Art*. New York: Dutton.",
+  "desc": "A chatty history of modern art from Impressionism to the present. It tells the story through movements, artists and anecdotes.",
+  "why": "A friendly overview for beginners. A good first book for those who feel put off by art-speak."
+ },
+ {
+  "id": "trend-what-art-can-tell-us-about-love",
+  "creator": "Nick Trend",
+  "year": 2025,
+  "desc": "A guide to love as a theme in art, with more than 70 works. It covers passion, loss and friendship through paintings, drawings and sculpture.",
+  "why": "A gentle, illustrated way into art and feeling. Useful for those who want a theme to follow.",
+  "note": "#TODO - the only record found is a Google Books/Play (ebook) one, ISBN 9781399620970 (Hachette UK, 2025); find the print edition's ISBN, publisher and place"
+ },
+ {
+  "id": "eno-what-art-does",
+  "creator": "Brian Eno and Bette Adriaanse",
+  "desc": "A short, illustrated book on why we make and need art. Eno and Adriaanse describe art as something that everyone does and that shapes communities.",
+  "why": "Offers a friendly, non-specialist idea of what art is for. Useful for starting a discussion in class.",
+  "note": "#TODO - creator corrected from 'Bette A.'; only a Google Books record (ISBN 9780571395521, Faber, dated 2027, so probably a new edition); find the first edition's ISBN, year, publisher and place"
+ },
+ {
+  "id": "dissanayake-what-is-art-for",
+  "creator": "Ellen Dissanayake",
+  "year": 1988,
+  "isbn": "9780295966120",
+  "lccn": "87031648",
+  "citation": "Dissanayake, E. (1988) *What Is Art For?* Seattle: University of Washington Press.",
+  "desc": "An argument that making art is a basic human behaviour with evolutionary roots. Dissanayake calls it 'making special' and links it to ritual and bonding.",
+  "why": "A different angle from art history: art as something people do. Useful for discussing why art matters at all."
+ },
+ {
+  "id": "tolstoy-what-is-art",
+  "creator": "Leo Tolstoy",
+  "year": 1898,
+  "isbn": "9780140446425",
+  "lccn": "96171654",
+  "citation": "Tolstoy, L. (1995) *What Is Art?* London: Penguin.",
+  "desc": "Tolstoy's late essay arguing that art should pass on feeling and serve ordinary people. By that test he dismisses much of the art he once admired.",
+  "why": "A strong, provocative statement about art's purpose. Still a good starting point for debating elitism in art.",
+  "note": "#TODO - year is the first English edition (LC, 1898); name the translator of the Penguin 1995 edition"
+ },
+ {
+  "id": "aranda-what-is-contemporary-art",
+  "creator": "Julieta Aranda, Brian Kuan Wood and Anton Vidokle (eds)",
+  "year": 2010,
+  "isbn": "9781934105108",
+  "citation": "Aranda, J., Wood, B.K. and Vidokle, A. (eds) (2010) *What Is Contemporary Art?* Sternberg Press.",
+  "desc": "A collection of essays from e-flux journal asking what 'contemporary' means. Authors include artists, critics and philosophers.",
+  "why": "A wide-ranging set of short, sharp pieces on the idea of the contemporary. A good companion to Terry Smith's book of the same name.",
+  "note": "#TODO - Open Library record only (no LC record); confirm place of publication (Sternberg Press, Berlin) and that the ISBN is print"
+ },
+ {
+  "id": "smith-what-is-contemporary-art",
+  "creator": "Terry Smith",
+  "year": 2009,
+  "isbn": "9780226764306",
+  "lccn": "2009013809",
+  "citation": "Smith, T. (2009) *What Is Contemporary Art?* Chicago: University of Chicago Press.",
+  "desc": "An art historian's account of what makes art contemporary, with three strands: remodernist, retro-sensationalist and the art of the contemporary world. He covers the globalised art world and its shifts.",
+  "why": "One of the best-known attempts to define the field. It is a standard reference for students."
+ },
+ {
+  "id": "agamben-what-is-the-contemporary",
+  "creator": "Giorgio Agamben",
+  "year": 2009,
+  "isbn": "9780804762298",
+  "lccn": "2008043113",
+  "citation": "Agamben, G. (2009) 'What is the contemporary?', in *\"What Is an Apparatus?\" and Other Essays*. Stanford, CA: Stanford University Press.",
+  "desc": "A short essay on what it means to be contemporary: to be tied to your own time while holding it at a distance. It is published with other essays on the theme of the apparatus.",
+  "why": "An often-cited philosophical definition of 'contemporary'. It supports many arguments about contemporary art.",
+  "note": "#TODO - this is an essay in a collection; the ISBN is for the collection. Confirm the translators for the citation"
+ },
+ {
+  "id": "kraus-where-art-belongs",
+  "creator": "Chris Kraus",
+  "year": 2011,
+  "isbn": "9781584350989",
+  "lccn": "2011283545",
+  "citation": "Kraus, C. (2011) *Where Art Belongs*. Los Angeles, CA: Semiotext(e).",
+  "desc": "Four essays by the writer on art that uses lived time as its material. They move from New York and Berlin to Los Angeles and Mexicali.",
+  "why": "A sharp, personal take on art and the world outside the gallery. Good for readers of her fiction who want to see how she writes about art."
+ },
+ {
+  "id": "abbing-why-are-artists-poor-the-exceptional",
+  "creator": "Hans Abbing",
+  "year": 2002,
+  "isbn": "9789053565650",
+  "lccn": "2003403782",
+  "citation": "Abbing, H. (2002) *Why Are Artists Poor? The Exceptional Economy of the Arts*. Amsterdam: Amsterdam University Press.",
+  "desc": "An economist-artist asks why so many artists earn so little. He argues that the art world runs on gifts, status and myth as much as on money.",
+  "why": "Useful for discussing money, myth and the art world's habits. It gives hard evidence behind what many artists feel."
+ },
+ {
+  "id": "barrett-why-is-that-art",
+  "creator": "Terry Barrett",
+  "year": 2008,
+  "isbn": "9780190268848",
+  "lccn": "2016051899",
+  "citation": "Barrett, T. (2017) *Why Is That Art? Aesthetics and Criticism of Contemporary Art*. New York: Oxford University Press.",
+  "desc": "A textbook on how to think about contemporary art, with chapters on definitions, interpretation and judgement. It uses lots of examples.",
+  "why": "A clear classroom guide to the main questions. Helpful for teaching how to talk about work.",
+  "note": "#TODO - year from LC's 2008 edition; the cited 2017 Oxford edition is later (LC, 2016051899). Confirm the edition number"
+ },
+ {
+  "id": "adams-why-people-photograph",
+  "creator": "Robert Adams",
+  "year": 1994,
+  "isbn": "9780893815974",
+  "lccn": "94076843",
+  "citation": "Adams, R. (1994) *Why People Photograph: Selected Essays and Reviews*. New York: Aperture.",
+  "desc": "Essays and reviews by the photographer on photographers, landscape and the point of making pictures. They are short and carefully put.",
+  "why": "A thoughtful voice on why photography matters. A good model of plain, honest writing about the medium."
+ },
+ {
+  "id": "hodge-why-your-five-year-old-could-not-have-done-that",
+  "creator": "Susie Hodge",
+  "year": 2012,
+  "isbn": "9783791347356",
+  "lccn": "2012940064",
+  "citation": "Hodge, S. (2012) *Why Your Five-Year-Old Could Not Have Done That: Modern Art Explained*. New York: Prestel.",
+  "desc": "A guide to modern art that answers the common complaint that anyone could do it. Hodge explains the thinking and skill behind famous works.",
+  "why": "A handy resource for anyone who has to defend modern art to a sceptic. It is friendly and clear."
+ },
+ {
+  "id": "clement-widow-basquiat",
+  "creator": "Jennifer Clement",
+  "year": 2000,
+  "isbn": "9780553419917",
+  "lccn": "2014014500",
+  "citation": "Clement, J. (2014) *Widow Basquiat: A Love Story*. New York: Broadway Books.",
+  "desc": "A fictionalised account of Jean-Michel Basquiat's relationship with Suzanne Mallouk, written as a prose poem. It is based on interviews with her.",
+  "why": "Shows the artist's life from a partner's side. Often read as a corrective to the usual stories of male genius.",
+  "note": "#TODO - year from LC's 2000 UK edition (LCCN 00456289); cited edition is the 2014 US one"
+ },
+ {
+  "id": "prideaux-wild-thing",
+  "creator": "Sue Prideaux",
+  "year": 2024,
+  "isbn": "9781324020424",
+  "lccn": "2025410723",
+  "citation": "Prideaux, S. (2024) *Wild Thing: A Life of Paul Gauguin*. New York: W.W. Norton.",
+  "desc": "A biography of Gauguin that argues his bad reputation is partly undeserved. It follows him from Paris to Tahiti and sets his work in its colonial setting.",
+  "why": "A recent reappraisal of a controversial painter. Useful for debates about the artist and the work."
+ },
+ {
+  "id": "stella-working-space",
+  "creator": "Frank Stella",
+  "year": 1986,
+  "isbn": "9780674959606",
+  "lccn": "85046053",
+  "citation": "Stella, F. (1986) *Working Space*. Cambridge, MA: Harvard University Press.",
+  "desc": "The Charles Eliot Norton lectures by the painter. He argues that abstract art needs to recover the spatial energy of Caravaggio and Rubens.",
+  "why": "An artist's own claim about where painting went wrong and what it needs. Useful for those teaching painting."
+ },
+ {
+  "id": "martin-writings",
+  "title": "Writings / Schriften",
+  "creator": "Agnes Martin (ed. Dieter Schwarz)",
+  "year": 1992,
+  "lccn": "92213978",
+  "citation": "Martin, A. (1992) *Writings*. Edited by D. Schwarz. Winterthur: Kunstmuseum Winterthur/Edition Cantz.",
+  "desc": "A collection of Agnes Martin's short texts and talks on art, beauty and the mind. They are brief and aphoristic.",
+  "why": "Gives a way into Martin's thinking on perfection and inspiration. Useful for anyone who admires her paintings.",
+  "note": "#TODO - LC record has no ISBN, so no shop links; Open Library has no record. Check for the exact title (bilingual?) and an ISBN"
+ },
+ {
+  "id": "fox-world-according-to-colour",
+  "creator": "James Fox",
+  "year": 2021,
+  "desc": "A cultural history of colour, told through ten colours from black and white to blue and gold. Fox follows how each was made, used and understood.",
+  "why": "A lively, readable account of how colour has shaped art and ideas. Handy for anyone teaching colour.",
+  "note": "#TODO - Google Books and Open Library give an ISBN (9780141976662, Penguin, 2021) that may be an ebook, and there is no LC record; find the print edition's ISBN, publisher and place before adding shop links"
+ },
+ {
+  "id": "lozano-private-notebooks",
+  "title": "Private Book 1",
+  "creator": "Lee Lozano",
+  "year": 2016,
+  "isbn": "9781949172072",
+  "aliases": [
+   "Private Notebooks",
+   "Lee Lozano: Private Book"
+  ],
+  "citation": "Lozano, L. (2019) *Private Book 1*. 2nd edn. New York: Karma.",
+  "desc": "A facsimile of one of Lee Lozano's pocket notebooks, reproduced at its original small size with a spiral binding. It is the first volume of Karma's series of 11 facsimiles of her Private Book project.",
+  "why": "Lets you read an artist's working notes as she wrote them, not as an edited text. Lozano's notebooks are a key source on conceptual art and on her own life and art.",
+  "note": "#TODO - ISBN and 2019 date confirmed on Open Library only (no LC record); first edition (2016, out of print) from Karma's page, though other sellers say 2017. Reddit comment said 'Private Notebooks', so this is a best match: check it wasn't a later volume\n#TODO - part of Karma's series of 11 Private Book volumes (Private Book 1 to 11, 2016 onwards; Book 11 listed as forthcoming); consider a series entry. Source: https://bookstore.karmakarma.org/publication/lee-lozano-private-book-i/"
+ }
+]

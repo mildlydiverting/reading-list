@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Contact</title>
+    <subTitle>art and the pull of print</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Roberts, Jennifer L.,</namePart>
+    <namePart type="date">1969-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Princeton ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Princeton University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">Oxford :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Princeton University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>ix, 220 pages : illustrations (some color) ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A leading art historian presents a new grammar for understanding the meaning and significance of print: In process and technique, printmaking is an art of physical contact. From woodcut and engraving to lithography and screenprinting, every print is the record of a contact event: the transfer of an image between surfaces, under pressure, followed by release. Contact reveals how the physical properties of print have their own poetics and politics and provides a new framework for understanding the intelligence and continuing relevance of printmaking today. The seemingly simple physics of printmaking brings with it an array of metamorphoses that give expression to many of the social and conceptual concerns at the heart of modern and contemporary art. Exploring transformations such as reversal, separation, and interference, Jennifer Roberts explores these dynamics in the work of Christiane Baumgartner, David Hammons, Edgar Heap of Birds, Jasper Johns, Corita Kent, Glenn Ligon, Julie Mehretu, Robert Rauschenberg, and many other leading artists who work at the edge of the medium and beyond. Focusing on the material and spatial transformations of the printmaking process rather than its reproducibility, this beautifully illustrated book explores the connections between print, painting, and sculpture, but also between the fine arts, industrial arts, decorative arts, and domestic arts. Throughout, Roberts asks what artists are learning from print, and what we, in turn, can learn from them.</abstract>
+  <tableOfContents type="Contents">1. Pressure -- 2. Reversal -- 3. Separation -- 4. Strain -- 5. Interference -- 6. Alienation.</tableOfContents>
+  <note type="statement of responsibility">Jennifer L. Roberts.</note>
+  <note type="bibliography">Includes bibliographical references (pages 200-208) and index.</note>
+  <subject authority="lcsh">
+    <topic>Prints</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Estampe</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="aat">
+    <topic>printmaking</topic>
+  </subject>
+  <classification authority="lcc">NE850 .R56 2024</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>A.W. Mellon lectures in the fine arts</title>
+      <partNumber>2021</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Bollingen series</title>
+      <partNumber>70</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0691255857</identifier>
+  <identifier type="isbn">9780691255859</identifier>
+  <identifier type="lccn">2023948741</identifier>
+  <identifier type="oclc">1381203525</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">231019</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607123540.1</recordChangeDate>
+    <recordIdentifier>23356110</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Bird by bird</title>
+    <subTitle>some instructions on writing and life</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lamott, Anne.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Anchor Books</namePart>
+    </agent>
+    <dateIssued>1995</dateIssued>
+    <edition>1st Anchor Books ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxxi, 239 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Anne Lamott.</note>
+  <note>Originally published: New York : Pantheon Books, 1994.</note>
+  <subject authority="lcsh">
+    <topic>Authorship</topic>
+    <genre>Handbooks, manuals, etc</genre>
+  </subject>
+  <classification authority="lcc">PN147 .L315 1995</classification>
+  <classification authority="ddc" edition="20">808/.02</classification>
+  <identifier type="isbn">0385480016</identifier>
+  <identifier type="isbn">9780385480017</identifier>
+  <identifier type="lccn">95010225</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/random057/95010225.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/random044/95010225.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950222</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606172707.2</recordChangeDate>
+    <recordIdentifier>1142406</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

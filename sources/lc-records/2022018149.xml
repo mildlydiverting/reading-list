@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Conservation of time-based media art</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Engel, Deena,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Phillips, Joanna</namePart>
+    <namePart type="termsOfAddress">(Art restorer),</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge/Taylor &amp; Francis Group,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxiv, 554 pages : illustrations (some color) ; 26 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Conservation of Time-based Media Art is the first book to take stock of the current practices and conceptual frameworks that define the emerging field of time-based media conservation, which focuses on contemporary artworks that contain video, audio, film, slides or software components. Written and compiled by a diverse group of time-based media practitioners around the world, including conservators, curators, registrars and technicians among others, this volume offers a comprehensive survey of specialized practices that have developed around the collection, preservation and display of time-based media art. Divided into 23 chapters with contributions from 36 authors and 85 additional voices, the narrative of this book provides both an overview and detailed guidance on critical topics, including the acquisition, examination, documentation and installation of time-based media art; cross-medium and medium-specific treatment approaches and methods; the registration, storage, and management of digital and physical artwork components; collection surveys and project advocacy; lab infrastructures, staffing and the institutional implementation of time-based media conservation. Conservation of Time-based Media Art serves as a critical resource for conservation students and for a diverse professional audience who engage with time-based media art, including conservation practitioners and other collection caretakers, curators, art historians, collectors, gallerists, artists, scholars and academics"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Caring for time-based media art -- Building a workplace -- Cross-medium practices in time-based media conservation -- Medium-specific practices in time-based media conservation.</tableOfContents>
+  <note type="statement of responsibility">edited by Deena Engel and Joanna Phillips.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>New media art</topic>
+    <topic>Conservation and restoration</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Time-based art</topic>
+    <topic>Conservation and restoration</topic>
+  </subject>
+  <classification authority="lcc">NX456.5.N49 C665 2023</classification>
+  <classification authority="ddc" edition="23/eng/20220810">709.04/07</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Conservation of time-based media art</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Abingdon, Oxon : Routledge, 2023</publisher>
+    </originInfo>
+    <identifier type="isbn">9781003034865</identifier>
+    <identifier type="local">(DLC) 2022018150</identifier>
+  </relatedItem>
+  <identifier type="isbn">9780367460426</identifier>
+  <identifier type="isbn">9781032343785</identifier>
+  <identifier invalid="yes" type="isbn">9781003034865</identifier>
+  <identifier type="lccn">2022018149</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220421</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607113200.3</recordChangeDate>
+    <recordIdentifier>22516925</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

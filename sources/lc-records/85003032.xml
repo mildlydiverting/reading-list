@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Family of man</title>
+    <subTitle>the 30th anniversary edition of the classic book of photography</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Steichen, Edward,</namePart>
+    <namePart type="date">1879-1973</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Museum of Modern Art (New York, N.Y.)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1983</dateIssued>
+    <copyrightDate encoding="marc">1955</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Museum</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by Simon &amp; Schuster</namePart>
+    </agent>
+    <dateIssued>1983, c1955</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>192 p. : chiefly ill. ; 28 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">created by Edward Steichen for the Museum of Modern Art, New York ; prologue by Carl Sandburg.</note>
+  <subject authority="lcsh">
+    <topic>Photography, Artistic</topic>
+    <topic>Exhibitions</topic>
+  </subject>
+  <classification authority="lcc">TR646.U6 N48147 1983</classification>
+  <classification authority="ddc" edition="19">779/.2/07401471</classification>
+  <identifier type="isbn">0870703412 (pbk.) :</identifier>
+  <identifier type="isbn">0870703420</identifier>
+  <identifier type="isbn">0671554115</identifier>
+  <identifier type="isbn">0671554123</identifier>
+  <identifier type="isbn">9780870703416</identifier>
+  <identifier type="isbn">9780870703423</identifier>
+  <identifier type="isbn">9780671554118</identifier>
+  <identifier type="isbn">9780671554125</identifier>
+  <identifier type="lccn">85003032</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">850205</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607172453.4</recordChangeDate>
+    <recordIdentifier>4749813</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

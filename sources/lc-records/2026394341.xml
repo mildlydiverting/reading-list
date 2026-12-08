@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>art book</title>
+  </titleInfo>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="aat">encyclopedias.</genre>
+  <genre authority="fast">Encyclopedias</genre>
+  <genre authority="fast">History</genre>
+  <genre authority="fast">Illustrated works</genre>
+  <genre authority="fast">Pictures</genre>
+  <genre authority="lcgft">Encyclopedias.</genre>
+  <genre authority="rvmgf">Encyclopédies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2026</dateIssued>
+    <copyrightDate encoding="marc">2020</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2026.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>591 pages : illustrations, photographs ; 27 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The book instills the joy of art appreciation. It features more than 600 artists from medieval times to modern day. Each is represented by a key work and an informative, explanatory text on the piece and its creator"-- Amazon.com.</abstract>
+  <note>Third edition (revised, expanded and updated) published 2020, reprinted 2021,2022,2024 (twice); reprinted in this mini format 2026"-- Colophon</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art</topic>
+    <topic>Histoire</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art</topic>
+    <genre>Ouvrages illustrés</genre>
+  </subject>
+  <subject authority="aat">
+    <topic>art history</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Art</topic>
+  </subject>
+  <classification authority="ddc" edition="23">709</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Phaidon Minis</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781837291489</identifier>
+  <identifier type="isbn">1837291489</identifier>
+  <identifier type="lccn">2026394341</identifier>
+  <identifier type="oclc">1564117969</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">IG#</recordContentSource>
+    <recordCreationDate encoding="marc">251212</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260921141217.0</recordChangeDate>
+    <recordIdentifier>in00024900595</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Filterworld</title>
+    <subTitle>how algorithms flattened culture</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Chayka, Kyle,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>284 pages : illustrations  ; 25 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"From New Yorker staff writer and author of The Longing for Less Kyle Chayka comes a timely history and investigation of a world ruled by algorithms, which determine the shape of culture itself. From coffee shops to rental apartments to social media posts the world round, a sleek and deceptively simple aesthetic has come to predominate. It's in the neon signs and exposed brick of an Internet cafe in Nairobi or the skeletal, modern furniture of an Airbnb in Portland. These designs are easy to identify, but even more crucially, they photograph well. In their simplicity and studied airiness, these images fit seamlessly into the Instagram grid. But this aesthetic is only one small aspect of a broader program of curation that is determined by the algorithm-a network of mathematically determined choices that ramify into the development of city grids and music playlists alike. To have our tastes, behaviors, and emotions governed by computers, does nothing short of call the very notion of free will into question. Over the last decade, Kyle Chayka has studied the homogeneity of this curation of reality. Working as a contributor for The New Yorker, The New York Times Magazine, and The New Republic, he has traveled to Berlin, Reykjavik, and Los Angeles tracing the algorithm's lineage. In Filterworld, Chayka lucidly examines how this deeply filtered aesthetic-spanning digital and physical spaces-creates an uncanny blend of work, home, and social life. As the algorithm determines our choices, other important questions arise: What happens when shareability supersedes messiness, innovation, and creativity-the very nature of being human? What does the notion of choice mean when the available options have been so carefully arranged for us? Filterworld offers a way out. Kyle Chayka shows us how to disconnect from the tyranny of the algorithms that continue to override our sensibilities, and inform even our most intimate, real-world interactions. Most importantly, he shows us how to reclaim our individual freedom"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Kyle Chayka.</note>
+  <subject authority="lcsh">
+    <topic>Culture</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Culture</topic>
+    <topic>Mathematical models</topic>
+  </subject>
+  <classification authority="lcc">HM621 .C488 2024</classification>
+  <classification authority="ddc" edition="23/eng/20231011">306</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Filterworld</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Doubleday, 2024</publisher>
+      <edition>First edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780385548298</identifier>
+    <identifier type="local">(DLC) 2023020398</identifier>
+    <name>
+      <namePart>Chayka, Kyle.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780385548281</identifier>
+  <identifier invalid="yes" type="isbn">9780385548298</identifier>
+  <identifier type="lccn">2023020397</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230925</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607123343.7</recordChangeDate>
+    <recordIdentifier>23327647</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

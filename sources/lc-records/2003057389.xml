@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>creative habit</title>
+    <subTitle>learn it and use it for life : a practical guide</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tharp, Twyla.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Reiter, Mark.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc" point="start" qualifier="questionable">2003</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Simon &amp; Schuster</namePart>
+    </agent>
+    <dateIssued>c2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>vii, 243 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Twyla Tharp, with Mark Reiter.</note>
+  <subject authority="lcsh">
+    <topic>Creative ability</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Creative thinking</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Creation (Literary, artistic, etc.)</topic>
+  </subject>
+  <classification authority="lcc">BF408 .T415 2003</classification>
+  <classification authority="ddc" edition="22">153.3/5</classification>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/simon053/2003057389.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon041/2003057389.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0631/2003057389-t.html</url>
+  </location>
+  <location>
+    <url displayLabel="Sample text">http://www.loc.gov/catdir/enhancements/fy0641/2003057389-s.html</url>
+  </location>
+  <identifier type="isbn">0743235266</identifier>
+  <identifier type="isbn">9780743235266</identifier>
+  <identifier type="lccn">2003057389</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/simon053/2003057389.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/simon041/2003057389.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030701</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201728.7</recordChangeDate>
+    <recordIdentifier>13258455</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

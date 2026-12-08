@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Digital storytelling</title>
+    <subTitle>a creator's guide to interactive entertainment</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Miller, Carolyn Handler,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">flu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>4th edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Boca Raton :</placeTerm>
+    </place>
+    <agent>
+      <namePart>CRC Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="rdamedia" type="media">computer</form>
+    <form authority="rdacarrier" type="carrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Digital Storytelling shows you how to create immersive, interactive narratives across a multitude of platforms, devices, and media. From age-old storytelling techniques to cutting-edge development processes, this book covers creating stories for all forms of New Media, including transmedia storytelling, video games, mobile apps, and more"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Carolyn Handler Miller.</note>
+  <note>Includes index.</note>
+  <note>Description based on print version record and CIP data provided by publisher.</note>
+  <subject authority="lcsh">
+    <topic>Interactive multimedia</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Storytelling</topic>
+    <topic>Data processing</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Digital storytelling</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / Digital</topic>
+  </subject>
+  <classification authority="lcc">QA76.76.I59</classification>
+  <classification authority="ddc" edition="23">006.7</classification>
+  <relatedItem displayLabel="Print version:" otherType="Print version:" type="otherFormat">
+    <titleInfo>
+      <title>Digital storytelling</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Boca Raton : CRC Press, 2019</publisher>
+      <edition>4th edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781138341586</identifier>
+    <identifier type="local">(DLC) 2019025193</identifier>
+    <name>
+      <namePart>Miller, Carolyn Handler.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780429801839</identifier>
+  <identifier type="isbn">9780429440045</identifier>
+  <identifier invalid="yes" type="isbn">9781138341586</identifier>
+  <identifier invalid="yes" type="isbn">9781138341609</identifier>
+  <identifier type="lccn">2019025194</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190701</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607094204.9</recordChangeDate>
+    <recordIdentifier>21074969</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

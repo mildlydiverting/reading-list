@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Everything is relevant</title>
+    <subTitle>writings on art and life, 1991-2018</subTitle>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Works. Selections</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Lum, Ken,</namePart>
+    <namePart type="date">1956-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">quc</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First English edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Montreal :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Concordia University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xlvi, 290 pages : illustrations (some color)  ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Everything is Relevant: Writings on Art and Life, 1991-2018 brings together texts by Canadian artist Ken Lum. They include a letter to an editor, diary entries, articles, catalogue essays, curatorial statements, and more. Along the way, the reader learns about late modern, postmodern, and contemporary art practices, as well as debates around issues like race, class, and monumentality. Penetrating, insightful, and often moving, Lum's writings are essential for understanding his practice, which has been prescient of developments within contemporary art, as well as the international art world over the last three decades."-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Ken Lum.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note type="additional physical form">Issued also in electronic format.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-cn---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lum, Ken,</namePart>
+      <namePart type="date">1956-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>Canada</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>Canada</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Canadian</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <classification authority="lcc">N6549.L86 A4 2020</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Text/context : writings by Canadian artists</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781988111001</identifier>
+  <identifier invalid="yes" type="isbn">9781988111025</identifier>
+  <identifier type="lccn">2020416047</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NLC</recordContentSource>
+    <recordCreationDate encoding="marc">200807</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607102648.2</recordChangeDate>
+    <recordIdentifier>21656445</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

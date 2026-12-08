@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Shooting for change</title>
+    <subTitle>Korean photography after the war</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lee, Jung Joon,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ncu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Durham :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Duke University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xx, 279 pages, 16 unnumbered pages of plates : illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Shooting for Change examines postwar Korean photography and the discursive ways in which photography makes meaning and engages with memory in Korea and the Korean diaspora. Jung Joon Lee considers the role of photography-especially "national" photography-in shaping post-memory of historical events, representing the ideal national family, and motivating social movements. The book is organized thematically, following photographic practices from vernacular and art to documentary and archival, while treating the formative periods in nation-building and transnational militarization as both backdrop and cultivator for photographic works. Lee draws on photography of militarized sex work, political protest in the military era, war orphans, and mass protests. Shooting for Change is ultimately driven by a desire for an epistemologically decolonizing approach to Korean photography"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">War and the image of an orphan nation -- The place of women in family photography -- Shooting social movements -- The photo public in the Kwangjang -- The DMZ, camptowns, and the theater of repetition -- Listening to camptown photographs.</tableOfContents>
+  <note type="statement of responsibility">Jung Joon Lee.</note>
+  <note type="bibliography">Includes bibliographical references (pages 245-263) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-ko---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <geographic>Korea (South)</geographic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Political aspects</topic>
+    <geographic>Korea (South)</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Social aspects</topic>
+    <geographic>Korea (South)</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Korean War, 1950-1953</topic>
+    <topic>Photography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Korean diaspora in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Postcolonialism and the arts</topic>
+    <geographic>Korea (South)</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Nationalism in art</topic>
+  </subject>
+  <classification authority="lcc">TR106.5 .L44 2024</classification>
+  <classification authority="ddc" edition="23/eng/20231212">770.9519509/045</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Shooting for change</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Durham : Duke University Press, 2024</publisher>
+    </originInfo>
+    <identifier type="isbn">9781478059202</identifier>
+    <identifier type="local">(DLC)  2023040695</identifier>
+    <name>
+      <namePart>Lee, Jung Joon.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781478019923</identifier>
+  <identifier type="isbn">9781478025993</identifier>
+  <identifier invalid="yes" type="isbn">9781478059202</identifier>
+  <identifier type="lccn">2023040694</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NcD/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230911</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607123251.9</recordChangeDate>
+    <recordIdentifier>23313454</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

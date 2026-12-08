@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>language of new media</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Manovich, Lev.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Cambridge, Mass</placeTerm>
+    </place>
+    <agent>
+      <namePart>MIT Press</namePart>
+    </agent>
+    <dateIssued>2002</dateIssued>
+    <edition>1st MIT Press pbk. ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxxix, 354 p. : ill. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Lev Manovich.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Mass media</topic>
+    <topic>Technological innovations</topic>
+  </subject>
+  <classification authority="lcc">P96.T42 M35 2002</classification>
+  <classification authority="ddc" edition="21">302.2</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Leonardo (Series) (Cambridge, Mass.)</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0262133741</identifier>
+  <identifier type="isbn">9780262133746</identifier>
+  <identifier type="lccn">00057882</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">000626</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182649.4</recordChangeDate>
+    <recordIdentifier>12080635</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

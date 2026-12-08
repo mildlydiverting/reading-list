@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Ordinary enlightenment</title>
+    <subTitle>a translation of Vimalakīrti Nirdeśa Sūtra</subTitle>
+  </titleInfo>
+  <titleInfo type="uniform">
+    <title>Tripiṭaka</title>
+    <partName>Sūtrapiṭaka. Vimalakīrtinirdeśa. English</partName>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Lu, Kʻuan Yü,</namePart>
+    <namePart type="date">1898-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Shambhala</namePart>
+    </agent>
+    <dateIssued>2002</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxii, 157 p. cm. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">translated and edited by Charles Luk (Lu Kʻuan Yü) ; foreword by Taizan Maezsumi Roshi.</note>
+  <classification authority="lcc">BQ2212.E5 L83 2002</classification>
+  <classification authority="ddc" edition="21">294.3/85</classification>
+  <identifier type="isbn">1570629714</identifier>
+  <identifier type="isbn">9781570629716</identifier>
+  <identifier type="lccn">2002075845</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0661/2002075845-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0661/2002075845-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">020614</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606193413.7</recordChangeDate>
+    <recordIdentifier>12817591</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

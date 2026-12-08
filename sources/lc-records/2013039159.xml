@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Undermining</title>
+    <subTitle>a wild ride through land use, politics, and art in the changing West</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lippard, Lucy R.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The New Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2013.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>vii, 200 pages : illustrations ; 20 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Award-winning author, curator, and activist Lucy R. Lippard is one of America's most influential writers on contemporary art, a pioneer in the fields of cultural geography, conceptualism, and feminist art. Hailed for "the breadth of her reading and the comprehensiveness with which she considers the things that define place" (The New York Times), Lippard now turns her keen eye to the politics of land use and art in an evolving New West.  Working from her own lived experience in a New Mexico village and inspired by gravel pits in the landscape, Lippard weaves a number of fascinating themes--among them fracking, mining, land art, adobe buildings, ruins, Indian land rights, the Old West, tourism, photography, and water--into a tapestry that illuminates the relationship between culture and the land. From threatened Native American sacred sites to the history of uranium mining, she offers a skeptical examination of the "subterranean economy."  Featuring more than two hundred gorgeous color images, Undermining is a must-read for anyone eager to explore a new way of understanding the relationship between art and place in a rapidly shifting society.  "-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Lucy R. Lippard.</note>
+  <note type="bibliography">Includes bibliographical references (pages 196-200).</note>
+  <subject>
+    <geographicCode authority="marcgac">n-usp--</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art and society</topic>
+    <geographic>West (U.S.)</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Land use</topic>
+    <topic>Social aspects</topic>
+    <geographic>West (U.S.)</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Nature</topic>
+    <topic>Effect of human beings on</topic>
+    <geographic>West (U.S.)</geographic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / Criticism &amp; Theory</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / Subjects &amp; Themes / Landscapes</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / Conceptual</topic>
+  </subject>
+  <classification authority="lcc">N72.S6 L55 2013</classification>
+  <classification authority="ddc" edition="23">701/.030978</classification>
+  <classification authority="bisacsh">ART009000 ART050020 ART008000</classification>
+  <identifier type="isbn">9781595586193</identifier>
+  <identifier invalid="yes" type="isbn">9781595589330 (e-book)</identifier>
+  <identifier type="lccn">2013039159</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">131029</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607055114.8</recordChangeDate>
+    <recordIdentifier>17921165</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

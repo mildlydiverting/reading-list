@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Why people photograph</title>
+    <subTitle>selected essays and reviews</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Adams, Robert,</namePart>
+    <namePart type="date">1937-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1994</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Aperture</namePart>
+    </agent>
+    <dateIssued>c1994</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>186 p. : ill. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Robert Adams.</note>
+  <subject authority="lcsh">
+    <topic>Photography, Artistic</topic>
+  </subject>
+  <classification authority="lcc">TR642 .A274 1994</classification>
+  <classification authority="ddc" edition="20">770</classification>
+  <identifier type="isbn">0893815977 (hardcover) :</identifier>
+  <identifier type="isbn">0893816035</identifier>
+  <identifier type="isbn">9780893815974</identifier>
+  <identifier type="isbn">9780893816032</identifier>
+  <identifier type="lccn">94076843</identifier>
+  <identifier type="oclc">31404331</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/hol055/94076843.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">NBPu</recordContentSource>
+    <recordCreationDate encoding="marc">940722</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607165443.1</recordChangeDate>
+    <recordIdentifier>4436513</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

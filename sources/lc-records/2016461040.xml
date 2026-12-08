@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Management of art galleries</title>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Management von Kunstgalerien. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Resch, Magnus,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <copyrightDate encoding="marc">2016</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>Second edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>151 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"What makes an art gallery successful? How do galleries get their marketing right? Which customer group is the most attractive? In a unique research undertaking, Magnus Resch carefully analyzes the inner life of art galleries. Examples and case studies from leading galleries around the world give an insight into the art scene. The author's broad experience as a former gallery owner and founder of the world's leading art collector database Larry's List, together with his PhD on the art market, lend the volume persuasive power and authenticity."--Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Management-don't be afraid -- Number crunching -- My research approach -- A new business model -- Conclusion.</tableOfContents>
+  <note type="statement of responsibility">Magnus Resch.</note>
+  <note type="language">Translated from the German.</note>
+  <subject authority="lcsh">
+    <topic>Art galleries, Commercial</topic>
+    <topic>Management</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00815650">
+    <topic>Art museums</topic>
+    <topic>Management</topic>
+  </subject>
+  <classification authority="lcc">N470 .R4713 2016</classification>
+  <classification authority="ddc" edition="23">708.0068</classification>
+  <identifier type="isbn">9780714873268</identifier>
+  <identifier type="isbn">0714873268</identifier>
+  <identifier type="lccn">2016461040</identifier>
+  <identifier type="oclc">961181550</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">LUNQA</recordContentSource>
+    <recordCreationDate encoding="marc">170113</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073816.5</recordChangeDate>
+    <recordIdentifier>19450815</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

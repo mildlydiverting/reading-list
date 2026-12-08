@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Marisol</title>
+    <subTitle>a retrospective</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Chaffee, Cathleen,</namePart>
+    <namePart type="date">1977-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Brodbeck, Anna Katherine,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Brodsky, Estrellita,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Da Corte, Alex,</namePart>
+    <namePart type="date">1980-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Desmarais, Mary-Dailey,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hong, Jessica,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Solomons, Delia,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Vázquez, Julia M.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hose, Jason,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Sirén, Janne,</namePart>
+    <namePart type="date">1970-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Buffalo :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Buffalo AKG Art Museum in association with DelMonico Books - D.A.P.,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Marisol remains perhaps the most intriguing and least understood artist associated with Pop art-one whose celebrity nearly overshadowed her formidable accomplishments. This catalogue, the most comprehensive on Marisol's work ever assembled, accompanies a major traveling retrospective organized by the Buffalo AKG Art Museum that reckons with the entirety of her pioneering, multifaceted, nearly sixty-year career, illuminating the potency and contemporary relevance of her vast practice. Assessments by leading scholars that affirm Marisol's radical legacy for the twenty-first century include essays by exhibition organizer Cathleen Chaffee, Anna Katherine Brodbeck, Estrellita Brodsky, Alex Da Corte, Mary-Dailey Desmarais, Jessica Hong, Delia Solomons, and Julia Vázquez, and contributions by Jason Hose. These exciting examinations of and reflections on the long arc of Marisol's career are presented alongside full-color reproductions of the works featured in the retrospective, a robust bibliography, an exhibition history, and an illustrated chronology"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Cathleen Chaffee, Anna Katherine Brodbeck, Estrellita Brodsky, Alex Da Corte, Mary-Dailey Desmarais, Jessica Hong, Delia Solomons, Julia M. Vázquez, Jason Hose, Janne Sirén.</note>
+  <identifier type="isbn">9781636811017</identifier>
+  <identifier type="lccn">2023935986</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">230405</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607121241.0</recordChangeDate>
+    <recordIdentifier>23052034</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

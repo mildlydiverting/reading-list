@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>How to collect art</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Resch, Magnus,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>231 pages : illustrations ; 21 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction: motivations and strategies for collecting -- Investing in art: why most art is not a good investment -- Navigating the art market: data, players, power structures -- Collectors: learning from other collectors -- Artists: selecting artists to collect -- Galleries: finding a partner you can trust -- Art fairs: buying at art fairs without getting overwhelmed -- Auction houses: getting the best deals without overpaying -- Art advisors: working with advisors -- NFTs: an introduction and overview.</tableOfContents>
+  <note type="statement of responsibility">Magnus Resch.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Collectors and collecting</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art</topic>
+    <topic>Collectionneurs et collections</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Art</topic>
+    <topic>Collectors and collecting</topic>
+  </subject>
+  <classification authority="lcc">N5200 .R47 2024</classification>
+  <identifier type="isbn">9781838666255</identifier>
+  <identifier type="isbn">1838666257</identifier>
+  <identifier type="lccn">2023282131</identifier>
+  <identifier type="oclc">1422879867</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">XQM</recordContentSource>
+    <recordCreationDate encoding="marc">240411</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125727.6</recordChangeDate>
+    <recordIdentifier>23637463</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

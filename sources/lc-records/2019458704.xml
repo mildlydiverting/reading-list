@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Artists' letters</title>
+    <subTitle>Leonardo da Vinci to David Hockney</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Bird, Michael,</namePart>
+    <namePart type="date">1958-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026141">Personal correspondence.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <copyrightDate encoding="marc">2019</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London, United Kingdom :</placeTerm>
+    </place>
+    <agent>
+      <namePart>White Lion Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>223 pages : illustrations (color) ; 24 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Michael Bird.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <genre>Correspondence</genre>
+  </subject>
+  <classification authority="lcc">NX90 .A7138 2019</classification>
+  <classification authority="udc">7.071(044) ART</classification>
+  <classification authority="ddc" edition="23">709.2/2</classification>
+  <identifier type="isbn">9780711241282</identifier>
+  <identifier type="isbn">0711241287</identifier>
+  <identifier type="lccn">2019458704</identifier>
+  <identifier type="oclc">1112378348</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">190626</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607100909.2</recordChangeDate>
+    <recordIdentifier>21412335</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

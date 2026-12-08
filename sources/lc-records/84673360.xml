@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Impro</title>
+    <subTitle>improvisation and the theatre</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Johnstone, Keith.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Eyre Methuen</namePart>
+    </agent>
+    <dateIssued>1981</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>208 p. ; 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Keith Johnstone ; with an introduction by Irving Wardle.</note>
+  <subject authority="lcsh">
+    <topic>Improvisation (Acting)</topic>
+  </subject>
+  <classification authority="lcc">PN2071.I5 J63x 1981</classification>
+  <identifier type="isbn">041346430X :</identifier>
+  <identifier type="lccn">84673360</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">MH</recordContentSource>
+    <recordCreationDate encoding="marc">840914</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607155312.2</recordChangeDate>
+    <recordIdentifier>3802430</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

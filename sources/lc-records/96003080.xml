@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Duchamp</title>
+    <subTitle>a biography</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tomkins, Calvin,</namePart>
+    <namePart type="date">1925-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>H. Holt</namePart>
+    </agent>
+    <dateIssued>1996</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>550 p. : ill., map ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Calvin Tomkins.</note>
+  <note>"A John Macrae book."</note>
+  <note type="bibliography">Includes bibliographical references (p. [511]-522) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-fr---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Duchamp, Marcel,</namePart>
+      <namePart type="date">1887-1968</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>France</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <classification authority="lcc">N6853.D8 T58 1996</classification>
+  <classification authority="ddc" edition="20">709/.2</classification>
+  <identifier type="isbn">0805008233</identifier>
+  <identifier type="isbn">9780805008234</identifier>
+  <identifier type="lccn">96003080</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">960501</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607161209.9</recordChangeDate>
+    <recordIdentifier>3996284</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

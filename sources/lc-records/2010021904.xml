@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Art of the deal</title>
+    <subTitle>contemporary art in a global financial market</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Contemporary art in a global financial market</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Horowitz, Noah,</namePart>
+    <namePart type="date">1979-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2011</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Princeton, N.J</placeTerm>
+    </place>
+    <agent>
+      <namePart>Princeton University Press</namePart>
+    </agent>
+    <dateIssued>c2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxii, 361 p. : ill. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Noah Horowitz.</note>
+  <note type="bibliography">Includes bibliographical references (p. [331]-347)and index.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Marketing</topic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Marketing</topic>
+    <topic>History</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Economic aspects</topic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Economic aspects</topic>
+    <topic>History</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art as an investment</topic>
+  </subject>
+  <classification authority="lcc">N8600 .H67 2011</classification>
+  <classification authority="ddc" edition="22">382/.457</classification>
+  <identifier type="isbn">9780691148328</identifier>
+  <identifier type="isbn">0691148325</identifier>
+  <identifier type="lccn">2010021904</identifier>
+  <identifier type="oclc">587249138</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100525</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607035057.5</recordChangeDate>
+    <recordIdentifier>16251821</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

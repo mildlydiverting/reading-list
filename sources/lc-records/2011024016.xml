@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Now dig this!</title>
+    <subTitle>art &amp; Black Los Angeles, 1960-1980</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Art &amp; Black Los Angeles, 1960-1980</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Jones, Kellie,</namePart>
+    <namePart type="date">1959-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Carby, Hazel V.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Getty Foundation.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Hammer Museum.</namePart>
+  </name>
+  <name type="conference">
+    <namePart>Pacific Standard Time (Exhibition)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">cau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Los Angeles</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Munich</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hammer Museum</namePart>
+    </agent>
+    <agent>
+      <namePart>University of California</namePart>
+    </agent>
+    <agent>
+      <namePart>DelMonico Books/Prestel</namePart>
+    </agent>
+    <dateIssued>2011</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>351 p. ; 27 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Foreword / Ann Philbin -- Acknowledgments / Kellie Jones -- Now dig this! : an introduction / Kellie Jones -- The art of creative survival / Daniel Widener -- Defending Black imagination : the "L.A. Rebellion" school of Black filmmakers / Jacqueline Stewart -- Black art in L.A. : photographs by Robert A. Nakamura / Karin Higa -- Find the cave, hold the torch : making art shows since Walter Popps / Franklin Sirmans -- Los Angeles snapshots / Roberto Tejada -- Rebellion and its aftermath : assemblage and film in L.A. and London / Naima J. Keith -- Figuring the future in Los(t) Angeles / Hazel V. Carby -- Frontrunners : Melvin Edwards ; William Pajaud ; Betye Saar ; Charles White ; Friends: Mark di Suvero, Ron Miyashiro, Tyrus Wong -- Assembling : Daniel LaRue Johnson ; John Outterbridge ; Noah Purifoy ; John T. Riddle Jr. ; Betye Saar ; Friends: Sheila Levrant de Bretteville, Virginia Jaramillo, Gordon Wagner, Andrew Zermeño/Mechicano Art Center -- Artists/gallerists : Alonzo Davis ; Dale Brockman Davis ; Suzanne Jackson ; Samella Lewis ; Friends: Sister Karen Boccalero/Self Help Graphics, Marie Johnson Calloway, Elizabeth Leigh-Taylor -- Post/minimalism and performance : Fred Eversley ; David Hammons ; Maren Hassinger ; Ulysses Jenkins ; Senga Nengudi ; Friends: John Altoon, Houston Conwill, Charles Gaines, Joe Overstreet, Raymond Saunders -- Epilogue: A suitcase : George Clack ; Dan Concholar ; Ruth G. Waddy -- Selected chronology, 1960-80 / Jennifer Vanore.</tableOfContents>
+  <note type="statement of responsibility">Kellie Jones ; with contributions by Hazel V. Carby ... [et al.].</note>
+  <note>"Published with the assistance of The Getty Foundation."</note>
+  <note>"Published on the occasion of an exhibition held at the Hammer Museum, Los Angeles, Oct. 2, 2011-Jan. 8, 2012."</note>
+  <note>"This exhibition is a part of Pacific Standard Time.--P. [7]."</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-ca</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>African American art</topic>
+    <geographic>California</geographic>
+    <geographic>Los Angeles</geographic>
+    <temporal>20th century</temporal>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">N6538.N5 J666 2011</classification>
+  <classification authority="ddc" edition="23">700.89/960730979494</classification>
+  <identifier type="isbn">9783791351360</identifier>
+  <identifier type="isbn">3791351362</identifier>
+  <identifier type="lccn">2011024016</identifier>
+  <identifier type="oclc">729342146</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1215/2011024016-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">110606</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607043102.5</recordChangeDate>
+    <recordIdentifier>16811887</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

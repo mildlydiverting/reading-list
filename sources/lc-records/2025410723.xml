@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Wild thing</title>
+    <subTitle>a life of Paul Gauguin</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Life of Paul Gauguin</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Prideaux, Sue,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="Library of Congress Subject Headings">Biography.</genre>
+  <genre authority="Medical Subject Headings">Biography</genre>
+  <genre authority="lcgft">Biographies.</genre>
+  <genre authority="rvmgf">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <copyrightDate encoding="marc">2024</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First American edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>W.W. Norton &amp; Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2024.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xiv, 401 pages : illustrations (chiefly color) ; 25 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Paul Gauguin's legend as a transgressive genius arises as much from his biography as his aesthetically daring Polynesian paintings. Gauguin is chiefly known for his pictures that eschewed convention, to celebrate the beauty of an indigenous people and their culture. In this gorgeously illustrated, myth-busting work, Sue Prideaux reveals that while Gauguin was a complicated man, his scandalous reputation is largely undeserved. Self-taught, Gauguin became a towering artist in his brief life, not just in painting but in ceramics and graphics. He fled the bustle of Paris for the beauty of Tahiti, where he lived simply and worked consistently to expose the tragic results of French Colonialism. Gauguin fought for the rights of Indigenous people, exposing French injustices and corruption in the local newspaper and acting as advocate for the Tahitian people in the French colonial courts. His unconventional career and bold, breathtaking art influenced not only Vincent van Gogh, but Matisse and Picasso"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">List of illustrations -- Preface -- Revolutionary Road -- 'I am a savage from Peru' -- The outsider -- Becoming -- Impressionism and bourgeois bliss -- Lost -- Evolution of a dream -- 'I've never painted so clearly' -- Vincent. "my God, what a day!!' -- The march of science -- A throw of the dice -- Poisoned paradise -- Tehamana -- 'I hate nullity, the halfway' -- Pent up  in Paris -- Return to Tahiti -- Reinventions -- Koké -- The barefoot lawyer -- Acknowledgements -- Selected bibliography -- Notes -- Permissions credits -- Index.</tableOfContents>
+  <note type="statement of responsibility">Sue Prideaux.</note>
+  <note>"First published in Great Britain by Faber &amp; Faber Limited in 2024."--Title page verso.</note>
+  <note type="bibliography">Includes bibliographical references (pages 367-386) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-fr---</geographicCode>
+    <geographicCode authority="marcgac">pofp---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Gauguin, Paul,</namePart>
+      <namePart type="date">1848-1903</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painters</topic>
+    <geographic>France</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painting, French</topic>
+    <temporal>19th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Post-impressionism (Art)</topic>
+    <geographic>France</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Primitivism in art</topic>
+    <geographic>France</geographic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Peintres</topic>
+    <geographic>France</geographic>
+    <genre>Biographies</genre>
+  </subject>
+  <subject authority="rvm">
+    <topic>Peinture française</topic>
+    <temporal>19e siècle</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Postimpressionnisme (Art)</topic>
+    <geographic>France</geographic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>BIOGRAPHY &amp; AUTOBIOGRAPHY / Artists, Architects, Photographers</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / European</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / Movements / Modernism</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>HISTORY / Europe / France</topic>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Tahiti (French Polynesia : Island)</geographic>
+    <topic>In art</topic>
+  </subject>
+  <classification authority="ddc" edition="23/eng/20250429">759.4 B</classification>
+  <identifier type="isbn">9781324020424</identifier>
+  <identifier type="isbn">1324020423</identifier>
+  <identifier type="lccn">2025410723</identifier>
+  <identifier type="oclc">1517843028</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BRL</recordContentSource>
+    <recordCreationDate encoding="marc">250430</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260127165354.3</recordChangeDate>
+    <recordIdentifier>in00024322294</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

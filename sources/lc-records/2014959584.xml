@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Hold still</title>
+    <subTitle>a memoir with photographs</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Mann, Sally,</namePart>
+    <namePart type="date">1951-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Autobiographies.</genre>
+  <genre authority="fast">Biography.</genre>
+  <genre authority="lcgft">Autobiographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <copyrightDate encoding="marc">2015</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Little, Brown and Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xiv, 482 pages : illustrations (some color), portraits, facsimiles ; 25 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Photographer Sally Mann's preoccupation with family, race, mortality, and the storied landscape of the American South are revealed as almost genetically predetermined, written into her DNA by the family history that precedes her. Sorting through boxes of family papers and yellowed photographs she finds more than she bargained for: "deceit and scandal, alcohol, domestic abuse, car crashes, bogeymen, clandestine affairs, dearly loved and disputed family land ... racial complications, vast sums of money made and lost, the return of the prodigal son, and maybe even bloody murder."</abstract>
+  <abstract type="Summary">"In this riveting memoir, a unique interplay of narrative and image, Mann's abiding concerns - family, race, mortality, and the storied landscape of the American South - are revealed as almost genetically predetermined, written into her DNA by a colorful cast of characters who came before her."--Front dust jacket flap.</abstract>
+  <tableOfContents type="Contents">Prologue: The Meuse -- Part I. Family ties: the importance of place. The sight of my eye ; All the pretty horses ; The bending arc ; The family of Mann ; The remove ; Our farm, and the photographs I took there ; Hold still ; Ubi amor, ibi oculus est -- Part II. My mother: memory of a memory past. A sentimental Welshman ; Uncle Skip and the little dears ; The southern landscape -- Part III. Gee-Gee: the matter of race. The many questions ; Hamoo ; Smothers ; The kid on the road ; Who wants to talk about slavery? -- Part IV. My father: against the current of desire. The munger system ; Leaving Dallas ; Mr. Death and his blue-eyed boy ; World traveler, interesting gent ; The cradle and the grave ; Bearing witness ; The sublime end ; The x above my head -- Postscript: Exhibit A, Exhibit B.</tableOfContents>
+  <note type="statement of responsibility">Sally Mann.</note>
+  <note type="bibliography">Includes bibliographical references (page 478).</note>
+  <note>National Book Award finalist, Nonfiction, 2015.</note>
+  <note>Andrew Carnegie Medal for Excellence in Nonfiction winner, 2016.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Mann, Sally,</namePart>
+      <namePart type="date">1951-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Mann, Sally,</namePart>
+      <namePart type="date">1951-</namePart>
+    </name>
+    <topic>Family</topic>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Mann, Sally,</namePart>
+      <namePart type="date">1951-</namePart>
+    </name>
+  </subject>
+  <subject authority="gnd">
+    <name type="personal">
+      <namePart>Mann, Sally</namePart>
+      <namePart type="date">1951-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women photographers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photographers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography, Artistic</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Portrait photography</topic>
+  </subject>
+  <subject>
+    <topic>Women photographers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01728849">
+    <topic>Families</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01061605">
+    <topic>Photographers</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01061964">
+    <topic>Photography, Artistic</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01072259">
+    <topic>Portrait photography</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01178288">
+    <topic>Women photographers</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Women photographers</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject authority="sao">
+    <topic>Kvinnliga fotografer</topic>
+  </subject>
+  <subject authority="sao">
+    <topic>Fotografer</topic>
+  </subject>
+  <subject authority="sao">
+    <topic>Fotokonstnärer</topic>
+  </subject>
+  <subject authority="sao">
+    <topic>Familjer</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204155">
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">TR140.M345 A3 2015</classification>
+  <classification authority="ddc" edition="23">770.92</classification>
+  <identifier type="isbn">9780316247764</identifier>
+  <identifier type="isbn">0316247766</identifier>
+  <identifier type="lccn">2014959584</identifier>
+  <identifier type="oclc">890625865</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">141217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607062547.7</recordChangeDate>
+    <recordIdentifier>18408940</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Free play</title>
+    <subTitle>improvisation in life and art</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Nachmanovitch, Stephen.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1990</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>G.P. Putnam's Sons</namePart>
+    </agent>
+    <dateIssued>©1990</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>ix, 208 pages : illustrations ; 21 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Prologue: A new flute -- Introduction -- The sources. Inspiration and time's flow ; The vehicle ; The stream ; The muse ; Mind at play ; Disappearing -- The work. Sex and violins ; Practice ; The power of limits ; The power of mistakes ; Playing together ; Form unfolding -- Obstacles and openings. Childhood's end ; Vicious circles ; The judging spectre ; Surrender ; Patience ; Ripening -- The fruits. Eros and creation ; Quality ; Art for life's sake ; Heartbreakthrough.</tableOfContents>
+  <note type="statement of responsibility">Stephen Nachmanovitch.</note>
+  <note>"A Jeremy P. Tarcher/Putnam book."</note>
+  <note type="bibliography">Includes bibliographical references (pages 203-206).</note>
+  <subject authority="lcsh">
+    <topic>Creation (Literary, artistic, etc.)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Improvisation (Music)</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Improvisation (Musique)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00882393">
+    <topic>Creation (Literary, artistic, etc.)</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00968306">
+    <topic>Improvisation (Music)</topic>
+  </subject>
+  <subject authority="nli">
+    <topic>Creation (Literary, artistic, etc.)</topic>
+    <topic>Improvisation</topic>
+  </subject>
+  <subject authority="nli">
+    <topic>Improvisation in art</topic>
+  </subject>
+  <subject authority="nli">
+    <topic>Improvisation (Acting)</topic>
+  </subject>
+  <subject authority="nli">
+    <topic>Improvisation in dance</topic>
+  </subject>
+  <subject authority="nli">
+    <topic>Improvisation (Music)</topic>
+  </subject>
+  <classification authority="ddc">701.1</classification>
+  <identifier type="isbn">0874776317</identifier>
+  <identifier type="isbn">9780874776317</identifier>
+  <identifier type="isbn">0874775787</identifier>
+  <identifier type="isbn">9780874775785</identifier>
+  <identifier type="lccn">89049303</identifier>
+  <identifier type="oclc">32323059</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DUQ</recordContentSource>
+    <recordCreationDate encoding="marc">891121</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607164556.6</recordChangeDate>
+    <recordIdentifier>4346664</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

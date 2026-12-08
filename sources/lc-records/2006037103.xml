@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Catching the big fish</title>
+    <subTitle>meditation, consciousness, and creativity</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Lynch, David,</namePart>
+    <namePart type="date">1946-2025</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">filmography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2006</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Jeremy P. Tarcher/Penguin</namePart>
+    </agent>
+    <dateIssued>c2006</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>117, [2] p. ; 19 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">Filmmaker David Lynch provides a window into his methods as an artist, his personal methods of capturing and working with ideas, and the immense creative benefits he has experienced from the practice of meditation.--From publisher description.</abstract>
+  <tableOfContents type="Contents">The first dive -- Suffocating rubber clown suit -- Starting out -- The art life -- A garden at night -- Curtains up -- Cinema -- Interpretation -- The circle -- Ideas -- Desire -- Consciousness -- Translating the idea -- Los Angeles -- Eraserhead -- The pace of life -- Yogis -- Bob's big boy -- The angriest dog in the world -- Music -- Intuition -- The unified field -- The fourth state -- Getting there -- Modern science and ancient science -- Anywhere, anytime -- Identity -- Final cut -- Therapy -- Dreams -- Angelo Badalamenti -- Sound -- Casting -- Rehearsal -- Fear -- All together now -- Twin Peaks -- The continuing story -- The red room -- Ask the idea -- Test audience -- Generalizations -- Darkness -- Suffering -- Light of the self -- A tower of gold -- Religion -- Drugs -- Turn on the light -- Industrial symphony no. 1 -- Lost highway -- Restrictions -- Mulholland Drive -- The box and the key -- A sense of place -- Beauty -- Texture -- Working with wood -- Having a setup -- Fire -- Light on film -- The straight story -- Heroes of film -- Fellini -- Kubrick -- Inland empire -- The name -- A new way to work -- Director's commentary -- The death of film -- DV for young filmmakers -- DV quality -- Future of cinema -- Common sense -- Advice -- Sleep -- Keep at it -- Success and failure -- Gone fishing, again -- Compassion -- Consciousness-based education -- Real peace -- In closing.</tableOfContents>
+  <note type="statement of responsibility">David Lynch.</note>
+  <note>Filmography: p. [179].</note>
+  <subject authority="lcsh">
+    <topic>Transcendental Meditation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Creation (Literary, artistic, etc.)</topic>
+  </subject>
+  <classification authority="lcc">BF637.T68 L96 2006</classification>
+  <classification authority="ddc" edition="22">158.1/25</classification>
+  <identifier type="isbn">9781585425402</identifier>
+  <identifier type="isbn">1585425400</identifier>
+  <identifier type="lccn">2006037103</identifier>
+  <identifier type="oclc">76261826</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0729/2006037103-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0729/2006037103-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">061106</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607014917.0</recordChangeDate>
+    <recordIdentifier>14624894</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

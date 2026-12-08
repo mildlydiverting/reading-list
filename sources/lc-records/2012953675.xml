@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Interaction of color</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Albers, Josef,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <copyrightDate encoding="marc">2013</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>50th anniversary edition ; 4th edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New Haven [Connecticut] :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yale University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2013]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xi, 193 pages : illustrations (chiefly color) ; 24 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Color recollection : visual memory -- Color reading and contexture -- Why color paper : instead of pigment and paint -- A color has many faces : the relativity of color -- Lighter and/or darker : light intensity, lightness ; Gradation studies : new presentations ; Color intensity : brightness -- 1 color appears as 2 : looking like the reversed grounds -- 2 different colors look alike : subtraction of color -- Why color deception? : after-image, simultaneous contrast -- Color mixture in paper : illusion of transparence -- Factual mixtures : additive and subtractive -- Transparence and space-illusion ; Color boundaries and plastic action -- Optical mixture : after-image revised -- The Bezold Effect -- Color intervals and transformation -- The middle mixture again : intersecting colors -- Color juxtaposition : harmony : quantity -- Film color and volume color : 2 natural effects -- Free studies : a challenge to imagination ; Stripes : restricted juxtaposition ; Fall leaf studies : an American discovery -- The Masters : color instrumentation -- The Weber-Fechner Law : the measure in mixture -- From color temperature to humidity in color -- Vibrating boundaries : enforced contours -- Equal light intensity : vanishing boundaries -- Color theories : color systems -- On teaching color : some color terms ; Explanation of color terms ; Variants versus variety -- In lieu of a bibliography : my first collaborators.</tableOfContents>
+  <note type="statement of responsibility">Josef Albers.</note>
+  <note>Original edition: 1963.</note>
+  <subject authority="lcsh">
+    <topic>Color</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Color</topic>
+    <topic>Study and teaching</topic>
+  </subject>
+  <classification authority="lcc">ND1489 .A4 2013</classification>
+  <classification authority="ddc" edition="23">701.85</classification>
+  <identifier type="isbn">9780300179354</identifier>
+  <identifier type="isbn">0300179359</identifier>
+  <identifier type="lccn">2012953675</identifier>
+  <identifier type="oclc">840431606</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1506/2012953675-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1506/2012953675-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">121109</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607052229.2</recordChangeDate>
+    <recordIdentifier>17524911</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

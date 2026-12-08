@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Feint of heart</title>
+    <subTitle>art writings, 1982-2002</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary" valueURI="http://id.loc.gov/authorities/names/n81140678">
+    <namePart>Hickey, Dave,</namePart>
+    <namePart type="date">1940-2021</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/aut</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Earnest, Jarrett</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">http://id.loc.gov/vocabulary/relators/edt</roleTerm>
+    </role>
+    <nameIdentifier>http://id.loc.gov/rwo/agents/no2015092395</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent" valueURI="http://id.loc.gov/vocabulary/contentTypes/txt">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2024</dateIssued>
+    <issuance>monographic</issuance>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>David Zwirner Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2024]</dateIssued>
+    <issuance>single unit</issuance>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">text</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>407 pages illustrations 21 cm</extent>
+  </physicalDescription>
+  <physicalDescription>
+    <form type="Illustrative content">illustrations</form>
+  </physicalDescription>
+  <abstract type="Summary">"From the legendary and iconoclastic critic Dave Hickey, a collection of twenty of his most emblematic essays on art The late Dave Hickey was a singular voice on art, music, democracy, and culture. Known for his radical criticism, he united different worlds through a range of literary styles and techniques to ultimately explore what it means to be human. Complementing his iconic collections Air Guitar and The Invisible Dragon, Feint of Heart unites twenty of Hickey's characteristically astute essays on art from over twenty years, most of which were originally published in exhibition catalogues that are long out of print. The result is a volume that shows the writer at his most creative and incisive in an ever-relevant exploration of beauty and value. Compiled and with an introduction by the writer and critic Jarrett Earnest, this latest book is ideal for cult followers and new readers of Hickey, for artists and art critics, and for thinkers across all disciplines. Including essays on Terry Allen, Karen Carson, Sarah Charlesworth, Vija Celmins, Vernon Fisher, Robert Gober, Ann Hamilton, Luis Jiménez, Hung Lui, Josiah McElheny, Elizabeth Peyton, Lari Pittman, David Reed, Bridget Riley, Norman Rockwell, Ed Ruscha, Steve Schapiro, Richard Serra, and Andy Warhol, as well as Hickey's 2002 text "Buying the World," an incisive and ever-relevant exploration of beauty and value"-- Provided by publisher.</abstract>
+  <tableOfContents type="Partial contents">Available light -- The self-reliant seductress visits the museum -- Buying the world.</tableOfContents>
+  <note type="statement of responsibility">Dave Hickey ; edited and with an introduction by Jarrett Earnest.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="lcsh" xlink:href="http://id.loc.gov/authorities/subjects/sh85007461">
+    <topic>Art</topic>
+  </subject>
+  <classification authority="lcc">N7445.2 .H53 2024</classification>
+  <classification authority="ddc" edition="23/eng/20250326">700</classification>
+  <identifier type="isbn">9781644231272</identifier>
+  <identifier type="lccn">2024004920</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">240222</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607125313.2</recordChangeDate>
+    <recordIdentifier>23577622</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

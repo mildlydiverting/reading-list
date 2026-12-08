@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Laws guide to nature drawing and journaling</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Nature drawing and journaling</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Laws, John Muir.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <copyrightDate encoding="marc">2016</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Berkeley, California :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Heyday,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>vi, 303 pages : illustrations (some color) ; 28 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Observation and intentional curiosity -- Projects that focus awareness -- Methods of deepening inquiry -- Visual thinking and displaying information -- Your journaling kit and materials -- Nature drawing -- Media-specific techniques -- How to draw animals -- How to draw wildflowers -- How to draw trees, near and far -- How to draw landscapes.</tableOfContents>
+  <note type="statement of responsibility">written and illustrated by John Muir Laws ; in joyful, inspired collaboration with Emilie Lygren.</note>
+  <note type="bibliography">Includes bibliographical references (pages 300-302).</note>
+  <subject authority="lcsh">
+    <topic>Nature study</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Diaries</topic>
+    <topic>Authorship</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Natural history illustration</topic>
+    <topic>Technique</topic>
+  </subject>
+  <classification authority="lcc">QH51 .L376 2016</classification>
+  <classification authority="ddc" edition="23">508</classification>
+  <identifier type="isbn">9781597143158</identifier>
+  <identifier type="isbn">1597143154</identifier>
+  <identifier type="lccn">2015017506</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">150805</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607064842.1</recordChangeDate>
+    <recordIdentifier>18731036</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

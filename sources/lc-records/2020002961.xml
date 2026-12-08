@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>death of the artist</title>
+    <subTitle>how creators are struggling to survive in the age of billionaires and big tech</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Deresiewicz, William,</namePart>
+    <namePart type="date">1964-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Henry Holt and Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>x, 355 pages ; 25 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Over the last twenty years, art has become more accessible than ever before. A painter can post their latest creation on Instagram and wait as the likes pile up; a budding filmmaker can shoot a clip on their iPhone, then upload it to YouTube for thousands to view. The digital landscape has fundamentally altered what it means to be creative, as well as how consumers interact with artistic production both economically and curatorially. William Deresiewicz, a leading critic of contemporary culture in America, argues that we are in the midst of an epochal transformation within art. Whereas the nineteenth century considered artists to be craftsmen and the twentieth century treated them as professionals, artists today are uniquely dependent upon themselves. The internet, along with decreases in art funding and the growing prevalence of gig economies, has forced artists to become responsible for every aspect of their work, from conception to promotion, from sales to legacy. In The Death of the Artist, Deresiewicz profiles those struggling to make a living through the arts, from the twenty-something college novelist with a multi-hyphenated job title to the midlife painter who must utilize social media to stay relevant. Deresiewicz shows what the birth of the "creative entrepreneur" signifies about our evolving society at large and what might be done to keep artists thriving, because we need them"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">William Deresiewicz.</note>
+  <note type="bibliography">Includes bibliographical references (pages 338-340) and index.</note>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <topic>Economic conditions</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arts</topic>
+    <topic>Economic aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Creation (Literary, artistic, etc.)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Entrepreneurship</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art and business</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art and the Internet</topic>
+  </subject>
+  <classification authority="lcc">N8353 .D47 2020</classification>
+  <classification authority="ddc" edition="23">700.1/03</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Death of the artist</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Henry Holt and Company, 2020</publisher>
+      <edition>First edition</edition>
+    </originInfo>
+    <identifier type="isbn">9781250125521</identifier>
+    <identifier type="local">(DLC) 2020002962</identifier>
+    <name>
+      <namePart>Deresiewicz, William, 1964-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781250125514</identifier>
+  <identifier invalid="yes" type="isbn">9781250125521</identifier>
+  <identifier type="lccn">2020002961</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200211</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101009.0</recordChangeDate>
+    <recordIdentifier>21427099</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

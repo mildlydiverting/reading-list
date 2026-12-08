@@ -1,0 +1,671 @@
+[
+{
+"id": "kandinsky-concerning-the-spiritual-in-art",
+"title": "Concerning the Spiritual in Art",
+"creator": "Wassily Kandinsky",
+"year": 1911,
+"isbn": "9780241384800",
+"lccn": "2025398735",
+"citation": "Kandinsky, W. (2024) *Concerning the Spiritual in Art (with a Focus on Painting) and the Question of Form*. London: Penguin Books.",
+"note": "#TODO - publication date: LC says 2024, Google Books says May 2025",
+"desc": "Kandinsky's short treatise argues that painting should express an inner, spiritual necessity rather than copy the visible world. He compares colour and form to music, and sets out what particular colours and shapes do to a viewer.",
+"why": "One of the founding texts of abstract art, written as Kandinsky was moving into abstraction himself. It is still a starting point for thinking about colour, feeling and non-representational painting."
+},
+{
+"id": "bourriaud-postproduction",
+"title": "Postproduction: Culture as Screenplay: How Art Reprograms the World",
+"creator": "Nicolas Bourriaud",
+"year": 2002,
+"isbn": "9780974568898",
+"citation": "Bourriaud, N. (2005) *Postproduction: Culture as Screenplay: How Art Reprograms the World*. New York: Lukas & Sternberg.",
+"desc": "A short essay on artists since the 1990s who work with things that already exist: films, products, archives, other artworks. Bourriaud likens them to DJs and programmers, remixing culture rather than making from nothing.",
+"why": "A follow-up to Relational Aesthetics that gave a name to appropriation and remix as a way of working. Useful for thinking about sampling, reuse and authorship in contemporary practice."
+},
+{
+"id": "bourriaud-relational-aesthetics",
+"title": "Relational Aesthetics",
+"creator": "Nicolas Bourriaud",
+"year": 1998,
+"isbn": "9782840660606",
+"citation": "Bourriaud, N. (2002) *Relational Aesthetics*. Translated by S. Pleasance and F. Woods. Dijon: Les Presses du réel.",
+"desc": "Essays by the French curator on 1990s artists such as Rirkrit Tiravanija and Liam Gillick, whose work is a meal, a meeting or a shared space. Bourriaud argues that their real material is human relations.",
+"why": "Coined the term 'relational aesthetics' and shaped how participatory art was discussed for two decades. Claire Bishop's critique of it is the usual companion reading."
+},
+{
+"id": "deleuze-thousand-plateaus",
+"title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+"creator": "Gilles Deleuze and Félix Guattari",
+"year": 1980,
+"isbn": "9780816614028",
+"lccn": "87018623",
+"aliases": [
+"A Thousand Plateaus",
+"Rhizome"
+],
+"citation": "Deleuze, G. and Guattari, F. (1987) *A Thousand Plateaus: Capitalism and Schizophrenia*. Translated by B. Massumi. Minneapolis: University of Minnesota Press.",
+"desc": "A large, non-linear work of philosophy built from 'plateaus' that can be read in any order. It introduces ideas such as the rhizome, nomadic thought and assemblage, ranging across music, geology, language and painting.",
+"why": "Hugely influential in art schools and theory since the 1990s. Its vocabulary of rhizomes, territories and becoming runs through writing on installation, networks and process-based art."
+},
+{
+"id": "haring-keith-haring-journals",
+"title": "Keith Haring Journals",
+"creator": "Keith Haring",
+"year": 1996,
+"isbn": "9780143105978",
+"citation": "Haring, K. (2010) *Keith Haring Journals*. New York: Penguin Books.",
+"desc": "Haring's own journals from 1977 to 1989. They record his ideas about drawing and public art, the New York club and street scene, and living with AIDS.",
+"why": "A rare first-hand record of an artist's thinking as it happens, and of 1980s downtown New York. Often recommended for its candour and its belief in art for everyone."
+},
+{
+"id": "warhol-andy-warhol-diaries",
+"title": "The Andy Warhol Diaries",
+"creator": "Andy Warhol (ed. Pat Hackett)",
+"year": 1989,
+"isbn": "9781455561452",
+"lccn": "2017304498",
+"citation": "Warhol, A. (2014) *The Andy Warhol Diaries*. Edited by P. Hackett. New York: Twelve.",
+"desc": "Daily entries that Warhol phoned through to Pat Hackett from 1976 until shortly before his death in 1987. They log parties, gossip, money, deals and the people around him.",
+"why": "An unfiltered view of the art world, celebrity and the market in the 1970s and 1980s. Readers often dip in rather than read straight through."
+},
+{
+"id": "bourriaud-radicant",
+"title": "The Radicant",
+"creator": "Nicolas Bourriaud",
+"year": 2009,
+"isbn": "9781933128429",
+"citation": "Bourriaud, N. (2009) *The Radicant*. New York: Lukas & Sternberg.",
+"desc": "Bourriaud proposes the 'radicant', a plant that puts down roots as it moves, as a model for artists in a globalised world. He sets this against both rooted identity and placeless postmodernism.",
+"why": "Part of his argument for an 'altermodern', developed alongside the 2009 Tate Triennial he curated. A key text on migration, translation and global art."
+},
+{
+"id": "albers-interaction-of-color",
+"title": "Interaction of Color",
+"creator": "Josef Albers",
+"year": 1963,
+"isbn": "9780300179354",
+"lccn": "2012953675",
+"citation": "Albers, J. (2013) *Interaction of Color*. 50th anniversary edn. New Haven: Yale University Press.",
+"desc": "Albers' course in colour, built from exercises with coloured paper. It shows how colours change one another: how one colour can look like two, or two like one.",
+"why": "The classic studio text on colour, taught for decades in art and design schools. It trains the eye by practice rather than theory."
+},
+{
+"id": "gabriel-ninth-street-women",
+"title": "Ninth Street Women: Lee Krasner, Elaine de Kooning, Grace Hartigan, Joan Mitchell, and Helen Frankenthaler",
+"creator": "Mary Gabriel",
+"year": 2018,
+"isbn": "9780316226189",
+"lccn": "2017962712",
+"aliases": [
+"Ninth Street Women",
+"9th street women"
+],
+"citation": "Gabriel, M. (2018) *Ninth Street Women: Lee Krasner, Elaine de Kooning, Grace Hartigan, Joan Mitchell, and Helen Frankenthaler*. New York: Little, Brown and Company.",
+"desc": "A group biography of five women painters at the centre of Abstract Expressionism in New York. It follows their lives, friendships and work from the 1930s to the 1950s and beyond.",
+"why": "Restores women to a story usually told through Pollock and de Kooning. Long but readable, and full of the texture of the New York art scene."
+},
+{
+"id": "batchelor-chromophobia",
+"title": "Chromophobia",
+"creator": "David Batchelor",
+"year": 2000,
+"isbn": "9781861890740",
+"citation": "Batchelor, D. (2000) *Chromophobia*. London: Reaktion Books.",
+"desc": "A short essay on the West's suspicion of colour, which it has treated as superficial, feminine, foreign or childish. Batchelor traces this through philosophy, literature, film and art.",
+"why": "A lively, readable account of why colour has been sidelined in art and design. Painters often say it changed how they use colour."
+},
+{
+"id": "lum-everything-is-relevant",
+"creator": "Ken Lum",
+"year": 2020,
+"isbn": "9781988111001",
+"lccn": "2020416047",
+"citation": "Lum, K. (2020) *Everything Is Relevant: Writings on Art and Life, 1991–2018*. Montreal: Concordia University Press.",
+"desc": "Essays, letters, diary entries and curatorial texts by the Canadian artist. They cover his own work, public art, race and class, and the global art world.",
+"why": "An artist's view of how contemporary art is thought through, not just made. Recommended for the thinking behind projects rather than technique."
+},
+{
+"id": "kleiner-gardners-art-through-the-ages",
+"title": "Gardner's Art Through the Ages: A Global History",
+"creator": "Fred S. Kleiner",
+"year": 1926,
+"isbn": "9781337630702",
+"lccn": "2018948547",
+"citation": "Kleiner, F.S. (2020) *Gardner's Art Through the Ages: A Global History*. 16th edn. Boston, MA: Cengage Learning.",
+"desc": "A large illustrated survey of world art from prehistory to the present, first written by Helen Gardner in 1926 and revised many times since.",
+"why": "One of the standard undergraduate textbooks. Good for broad context and images, though light on recent art."
+},
+{
+"id": "saltz-how-to-be-an-artist",
+"creator": "Jerry Saltz",
+"year": 2020,
+"isbn": "9781781578001",
+"citation": "Saltz, J. (2020) *How to Be an Artist*. London: Ilex Press.",
+"desc": "Short rules and exercises from the New York magazine critic, expanded from his popular article. They cover starting out, getting unstuck, dealing with rejection and finishing work.",
+"why": "A practical, encouraging book that many artists keep by the studio. Aimed at keeping you making rather than explaining theory."
+},
+{
+"id": "guston-i-paint-what-i-want-to",
+"title": "I Paint What I Want to See",
+"creator": "Philip Guston",
+"year": 2022,
+"isbn": "9780241525715",
+"citation": "Guston, P. (2022) *I Paint What I Want to See*. London: Penguin Books.",
+"desc": "A selection of Guston's talks, interviews and writings, published in Penguin Modern Classics. He speaks frankly about doubt, the studio and his turn from abstraction to figuration.",
+"why": "Guston is one of the most quoted painters on the act of painting. A short, cheap way into his thinking."
+},
+{
+"id": "hertz-jack-goldstein-and-the-calarts-mafia",
+"creator": "Richard Hertz",
+"year": 2003,
+"isbn": "9780964016545",
+"lccn": "2003100930",
+"citation": "Hertz, R. (2003) *Jack Goldstein and the CalArts Mafia*. Ojai, CA: Minneola Press.",
+"desc": "An oral history built around the artist Jack Goldstein, told in his words and those of friends and peers from CalArts. It follows the rise of the 'Pictures' generation in New York and Goldstein's later decline.",
+"why": "A frank, gossipy insider account of how careers were made in 1970s and 1980s art. Readers often say they couldn't put it down."
+},
+{
+"id": "thompson-living-as-form",
+"creator": "Nato Thompson (ed.)",
+"year": 2012,
+"isbn": "9780262017343",
+"lccn": "2011941569",
+"citation": "Thompson, N. (ed.) (2012) *Living as Form: Socially Engaged Art from 1991–2011*. New York: Creative Time; Cambridge, MA: MIT Press.",
+"desc": "The book of a Creative Time exhibition, with essays and over 100 socially engaged projects from around the world. Each project is documented with colour images.",
+"why": "A wide-ranging survey of social practice, useful as a source of examples. Often read alongside Bishop and Kester."
+},
+{
+"id": "storr-philip-guston-a-life-spent-painting",
+"creator": "Robert Storr",
+"year": 2020,
+"isbn": "9781786274168",
+"citation": "Storr, R. (2020) *Philip Guston: A Life Spent Painting*. London: Laurence King.",
+"desc": "A large illustrated study of Guston's whole career, from his murals of the 1930s through abstraction to the late cartoon-like figures. Storr knew Guston and writes as both critic and admirer.",
+"why": "The fullest single-volume account of Guston in pictures. Readers call it beautiful and essential for painters."
+},
+{
+"id": "perry-playing-to-the-gallery",
+"creator": "Grayson Perry",
+"year": 2014,
+"isbn": "9780141979625",
+"citation": "Perry, G. (2014) *Playing to the Gallery: Helping Contemporary Art in Its Struggle to Be Understood*. London: Penguin Books.",
+"desc": "Based on Perry's 2013 Reith Lectures, this short illustrated book asks what makes art good, who decides, and whether art can still shock.",
+"why": "An accessible, funny way into the contemporary art world for newcomers. Written by an artist from the inside."
+},
+{
+"id": "baudrillard-simulacra-and-simulation",
+"creator": "Jean Baudrillard",
+"year": 1981,
+"isbn": "9780472065219",
+"lccn": "94038393",
+"citation": "Baudrillard, J. (1994) *Simulacra and Simulation*. Translated by S.F. Glaser. Ann Arbor: University of Michigan Press.",
+"desc": "Baudrillard argues that images and signs no longer refer to a reality but to other signs, producing a 'hyperreal' world. Examples range from Disneyland to news media.",
+"why": "A standard text on images, media and reality in postmodern theory. Often cited in discussions of digital and virtual art."
+},
+{
+"id": "velthuis-talking-prices",
+"creator": "Olav Velthuis",
+"year": 2005,
+"isbn": "9780691121666",
+"lccn": "2004051062",
+"citation": "Velthuis, O. (2005) *Talking Prices: Symbolic Meanings of Prices on the Market for Contemporary Art*. Princeton: Princeton University Press.",
+"desc": "A sociologist's study of how galleries in New York and Amsterdam set prices. Velthuis shows that prices send messages about status and careers, not just value.",
+"why": "A key study of how the primary art market actually works. Useful for artists and anyone going into gallery work."
+},
+{
+"id": "rubin-creative-act",
+"creator": "Rick Rubin",
+"year": 2023,
+"isbn": "9781838858643",
+"citation": "Rubin, R. (2023) *The Creative Act: A Way of Being*. Edinburgh: Canongate.",
+"desc": "Short reflections by the music producer on creativity as a way of paying attention. Drawing on Zen ideas, he writes about noticing, letting go and trusting the work.",
+"why": "Not about art theory, but widely read by artists for encouragement. More about mindset than method."
+},
+{
+"id": "hickey-invisible-dragon",
+"title": "The Invisible Dragon: Essays on Beauty",
+"creator": "Dave Hickey",
+"year": 1993,
+"isbn": "9780226333182",
+"lccn": "2008041463",
+"citation": "Hickey, D. (2009) *The Invisible Dragon: Essays on Beauty*. Revised and expanded edn. Chicago: University of Chicago Press.",
+"desc": "Four essays arguing that beauty, long dismissed by critics and institutions, is what gives art its power to persuade. Hickey writes about Mapplethorpe, Warhol and Caravaggio.",
+"why": "A provocative and influential defence of beauty in 1990s art debates. Short and sharply written."
+},
+{
+"id": "cotton-photograph-as-contemporary-art",
+"creator": "Charlotte Cotton",
+"year": 2004,
+"isbn": "9780500204481",
+"lccn": "2019940742",
+"citation": "Cotton, C. (2020) *The Photograph as Contemporary Art*. London: Thames & Hudson.",
+"desc": "A survey of art photography since the 1990s, organised by approach: staged pictures, intimate life, deadpan, found images and more. This fully revised edition adds a newer generation of photographers.",
+"why": "The standard introduction to photography as contemporary art. Good for seeing how photography moved beyond documentary."
+},
+{
+"id": "hessel-story-of-art-without-men",
+"creator": "Katy Hessel",
+"year": 2022,
+"isbn": "9781529151145",
+"lccn": "2023282250",
+"citation": "Hessel, K. (2022) *The Story of Art Without Men*. London: Hutchinson Heinemann.",
+"desc": "A history of Western art told entirely through women artists, from the Renaissance to now. It is written for general readers and well illustrated.",
+"why": "Fills a gap left by standard surveys such as Gombrich. Waterstones Book of the Year 2022."
+},
+{
+"id": "chipp-theories-of-modern-art",
+"title": "Theories of Modern Art: A Source Book by Artists and Critics",
+"creator": "Herschel B. Chipp",
+"year": 1968,
+"isbn": "9780520052567",
+"lccn": "68012038",
+"citation": "Chipp, H.B. (1968) *Theories of Modern Art: A Source Book by Artists and Critics*. Berkeley: University of California Press.",
+"desc": "An anthology of letters, manifestos and statements by artists and critics from Post-Impressionism to the 1960s. Each section has a short introduction.",
+"why": "A long-standing primary source for modern art in the makers' own words. Still useful next to newer anthologies such as Art in Theory."
+},
+{
+"id": "danto-after-the-end-of-art",
+"title": "After the End of Art: Contemporary Art and the Pale of History",
+"creator": "Arthur C. Danto",
+"year": 1997,
+"isbn": "9780691163895",
+"lccn": "2014943658",
+"citation": "Danto, A.C. (2014) *After the End of Art: Contemporary Art and the Pale of History*. Princeton: Princeton University Press.",
+"desc": "Based on Danto's 1995 Mellon Lectures. He argues that art's grand narrative ended in the 1960s, after which anything could be art and philosophy had to explain why.",
+"why": "A key philosophical account of what makes art contemporary. Much debated, and a good entry to Danto's thinking."
+},
+{
+"id": "ranciere-aisthesis",
+"creator": "Jacques Rancière",
+"year": 2011,
+"isbn": "9781781680896",
+"lccn": "2013004995",
+"citation": "Rancière, J. (2013) *Aisthesis: Scenes from the Aesthetic Regime of Art*. Translated by Z. Paul. London: Verso.",
+"desc": "Fourteen short 'scenes' from 1764 to 1941, each built around one text or event, from Winckelmann on a statue to Agee and Evans's sharecroppers. Together they trace how art came to be defined in the modern era.",
+"why": "An approachable way into Rancière's ideas about art and politics. Each chapter can be read on its own."
+},
+{
+"id": "whitfield-all-that-glitters",
+"title": "All That Glitters: A Story of Friendship, Fraud and Fine Art",
+"creator": "Orlando Whitfield",
+"year": 2024,
+"isbn": "9781782839583",
+"citation": "Whitfield, O. (2024) *All That Glitters: A Story of Friendship, Fraud and Fine Art*. London: Profile Books.",
+"desc": "A memoir of the author's friendship with the art dealer Inigo Philbrick, who was later convicted of a large art fraud. It moves from student dealing in London to the top of the market.",
+"why": "A vivid insider account of speculation and greed in the contemporary art market. Readable as both memoir and cautionary tale."
+},
+{
+"id": "bayles-art-and-fear",
+"title": "Art & Fear: Observations on the Perils (and Rewards) of Artmaking",
+"creator": "David Bayles and Ted Orland",
+"year": 1993,
+"isbn": "9781800815988",
+"lccn": "93027573",
+"aliases": [
+"Art and Fear",
+"Art & Fear"
+],
+"citation": "Bayles, D. and Orland, T. (2024) *Art and Fear: Observations on the Perils (and Rewards) of Artmaking*. London: Souvenir Press.",
+"desc": "A short book by two artists on why people stop making art, and how to keep going. It deals with doubt, perfectionism and the gap between intention and result.",
+"why": "A widely loved book for artists at any level. Practical and reassuring rather than theoretical."
+},
+{
+"id": "reinhardt-art-as-art",
+"title": "Art-as-Art: The Selected Writings of Ad Reinhardt",
+"creator": "Ad Reinhardt (ed. Barbara Rose)",
+"year": 1975,
+"isbn": "9780520076709",
+"lccn": "91012000",
+"citation": "Reinhardt, A. (1991) *Art-as-Art: The Selected Writings of Ad Reinhardt*. Edited by B. Rose. Berkeley: University of California Press.",
+"desc": "Writings by the painter of the black paintings, including his dogmatic rules for 'art-as-art' and his satirical comments on the art world.",
+"why": "Sharp, funny artist's writing that shaped Minimalism and conceptual art. A model of an artist writing about their own position."
+},
+{
+"id": "dewey-art-as-experience",
+"creator": "John Dewey",
+"year": 1934,
+"isbn": "9780399531972",
+"lccn": "34027080",
+"citation": "Dewey, J. (2005) *Art as Experience*. New York: TarcherPerigee.",
+"desc": "The philosopher's account of art as a heightened form of ordinary experience, rather than something kept apart in museums. It grew from lectures at Harvard in 1931.",
+"why": "A foundational text in pragmatist aesthetics. It underpins later ideas about participation, process and art education."
+},
+{
+"id": "crawford-atlas-of-ai",
+"title": "Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence",
+"creator": "Kate Crawford",
+"year": 2021,
+"isbn": "9780300209570",
+"lccn": "2020947842",
+"citation": "Crawford, K. (2021) *Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence*. New Haven: Yale University Press.",
+"desc": "Crawford traces the material side of artificial intelligence: the minerals, energy, low-paid labour and data it depends on.",
+"why": "A clear account of the hidden labour and extraction behind digital technology. Useful for artists working on tech, labour and environment."
+},
+{
+"id": "kunzru-blue-ruin",
+"creator": "Hari Kunzru",
+"year": 2024,
+"isbn": "9781398528925",
+"citation": "Kunzru, H. (2024) *Blue Ruin*. London: Scribner.",
+"desc": "A novel about Jay, a once-promising artist from the London scene of the 1990s, now delivering groceries in upstate New York during the pandemic. He meets his former lover and his old friend, now art-world successes.",
+"why": "Readers call it one of the most accurate fictional portraits of the art world. It explores art, money and complicity."
+},
+{
+"id": "levin-code-as-creative-medium",
+"title": "Code as Creative Medium: A Handbook for Computational Art and Design",
+"creator": "Golan Levin and Tega Brain",
+"year": 2021,
+"isbn": "9780262542043",
+"lccn": "2020022997",
+"citation": "Levin, G. and Brain, T. (2021) *Code as Creative Medium: A Handbook for Computational Art and Design*. Cambridge, MA: MIT Press.",
+"desc": "A teaching handbook of over a hundred assignments for creative coding, with examples by artists for each. It covers drawing, generative form, interaction, data and more.",
+"why": "The best collection of prompts for teaching art with code, and many translate to other media."
+},
+{
+"id": "smith-contemporary-art-world-currents",
+"creator": "Terry Smith",
+"year": 2011,
+"isbn": "9781856697163",
+"citation": "Smith, T. (2011) *Contemporary Art: World Currents*. London: Laurence King.",
+"desc": "A survey of art since the 1980s organised by region and current rather than by Western movements. Smith covers Europe and the US alongside Asia, Africa, Latin America and the Pacific.",
+"why": "One of the first global surveys of contemporary art. Good for breaking out of a New York and London story."
+},
+{
+"id": "truitt-daybook",
+"creator": "Anne Truitt",
+"year": 1982,
+"isbn": "9781476740980",
+"lccn": "2014415351",
+"citation": "Truitt, A. (2013) *Daybook: The Journal of an Artist*. New York: Scribner.",
+"desc": "The sculptor's journal, begun in 1974 after retrospectives of her work. She writes about making work, money, motherhood and the self-doubt of an artist's life.",
+"why": "A classic of artists' writing, valued for its honesty. Often recommended to artists juggling work and family."
+},
+{
+"id": "dali-diary-of-a-genius",
+"title": "Diary of a Genius",
+"creator": "Salvador Dalí",
+"year": 1964,
+"isbn": "9781871592269",
+"lccn": "95185436",
+"aliases": [
+"Diary of Genius"
+],
+"citation": "Dalí, S. (1994) *Diary of a Genius*. London: Creation Books.",
+"desc": "Dalí's diary of the years 1952 to 1963, covering his work, his marriage to Gala and his public persona. It is the second part of his autobiographical writing.",
+"why": "A self-mythologising but revealing record of a Surrealist's mind. Read for its showmanship as much as its content."
+},
+{
+"id": "judd-donald-judd-writings",
+"title": "Donald Judd Writings",
+"creator": "Donald Judd (ed. Flavin Judd and Caitlin Murray)",
+"year": 2016,
+"isbn": "9781941701355",
+"aliases": [
+"Specific Objects"
+],
+"citation": "Judd, D. (2016) *Donald Judd Writings*. Edited by F. Judd and C. Murray. New York: Judd Foundation and David Zwirner Books.",
+"note": "#TODO - check publisher statement and edition",
+"desc": "A large collection of Judd's essays, reviews, notes and letters across his career, including the essay 'Specific Objects' and his writing on architecture and politics.",
+"why": "Judd was one of the most outspoken artist-writers. Essential for understanding Minimalism in its makers' terms."
+},
+{
+"id": "van-winkel-during-the-exhibition",
+"creator": "Camiel van Winkel",
+"year": 2012,
+"isbn": "9789078088561",
+"lccn": "2015425052",
+"citation": "van Winkel, C. (2012) *During the Exhibition the Gallery Will Be Closed: Contemporary Art and the Paradoxes of Conceptualism*. Amsterdam: Valiz.",
+"desc": "Essays arguing that today's art is 'post-conceptual': shaped by conditions conceptual artists named around 1965 to 1975, such as information, professionalism and design.",
+"why": "A readable account of how conceptual art still frames artistic careers and institutions."
+},
+{
+"id": "behrman-duveen",
+"creator": "S. N. Behrman",
+"year": 1952,
+"isbn": "9781907970573",
+"citation": "Behrman, S.N. (2014) *Duveen*. London: Daunt Books.",
+"desc": "A witty biography of Joseph Duveen, the dealer who sold Old Masters from European aristocrats to American millionaires. It began as a series in The New Yorker.",
+"why": "A classic on how the art trade works, and on the dealer as showman. Its business model is still recognisable."
+},
+{
+"id": "russell-glitch-feminism",
+"title": "Glitch Feminism: A Manifesto",
+"creator": "Legacy Russell",
+"year": 2020,
+"isbn": "9781786632661",
+"lccn": "2021289506",
+"citation": "Russell, L. (2020) *Glitch Feminism: A Manifesto*. London: Verso.",
+"desc": "A manifesto that treats the digital 'glitch' as a way to refuse fixed categories of gender and body. Russell draws on memoir, theory and artists who work online.",
+"why": "A key recent text on gender, race and digital art. Short, energetic and political."
+},
+{
+"id": "judah-how-not-to-exclude-artist-mothers",
+"creator": "Hettie Judah",
+"year": 2022,
+"isbn": "9781848226128",
+"citation": "Judah, H. (2022) *How Not to Exclude Artist Mothers (and Other Parents)*. London: Lund Humphries.",
+"desc": "A short book in the Hot Topics in the Art World series. Judah sets out how residencies, prizes, galleries and art schools shut out artists with children, and what they could change.",
+"why": "Practical and campaigning, based on research with artists. Useful for artists and for anyone running art programmes."
+},
+{
+"id": "bishop-how-we-look-at-art-and",
+"title": "Disordered Attention: How We See Art and Performance Today",
+"creator": "Claire Bishop",
+"year": 2024,
+"isbn": "9781804292884",
+"lccn": "2024000521",
+"aliases": [
+"Disordered Attention",
+"How We Look at Art and Performance Today"
+],
+"citation": "Bishop, C. (2024) *Disordered Attention: How We See Art and Performance Today*. London: Verso.",
+"desc": "Four essays on how digital technology has changed the way audiences pay attention. Bishop covers research-based art, performance in museums, interventions and returns to modernism.",
+"why": "A readable, current account of performance and spectatorship by the author of Artificial Hells."
+},
+{
+"id": "bishop-installation-art",
+"creator": "Claire Bishop",
+"year": 2005,
+"isbn": "9781854375186",
+"citation": "Bishop, C. (2005) *Installation Art: A Critical History*. London: Tate Publishing.",
+"desc": "A short history of installation art organised by the kind of experience it gives the viewer: dream-like, heightened perception, mimetic engulfment and activated spectatorship.",
+"why": "A clear, well-illustrated introduction to installation and how it positions the viewer."
+},
+{
+"id": "sylvester-interviews-with-francis-bacon",
+"creator": "David Sylvester",
+"year": 1975,
+"isbn": "9780500292532",
+"lccn": "2016933413",
+"aliases": [
+"The Brutality of Fact"
+],
+"citation": "Sylvester, D. (2016) *Interviews with Francis Bacon*. London: Thames & Hudson.",
+"desc": "Nine conversations between the critic and Francis Bacon from 1962 to 1986, on chance, accident, photography and painting the figure.",
+"why": "One of the best-known artist interviews, often recommended to painters for its insight into process."
+},
+{
+"id": "smith-just-kids",
+"creator": "Patti Smith",
+"year": 2010,
+"isbn": "9780747568766",
+"citation": "Smith, P. (2012) *Just Kids*. London: Bloomsbury.",
+"desc": "Patti Smith's memoir of her relationship with the photographer Robert Mapplethorpe in late-1960s and 1970s New York, from poverty to the Chelsea Hotel.",
+"why": "A moving account of two young artists making themselves. Won the US National Book Award for non-fiction in 2010."
+},
+{
+"id": "broodthaers-industrial-poems",
+"creator": "Marcel Broodthaers",
+"year": 2021,
+"isbn": "9783775751322",
+"citation": "Broodthaers, M. (2021) *Marcel Broodthaers: Industrial Poems: The Complete Catalogue of the Plaques 1968–1972*. Berlin: Hatje Cantz.",
+"note": "#TODO - add editors and place of publication",
+"desc": "The first complete catalogue of Broodthaers's vacuum-formed plastic plaques, which mix words, images and signs like rebuses. It adds his writings and open letters and essays on the works.",
+"why": "A thorough record of a key body of work by the poet turned conceptual artist."
+},
+{
+"id": "whitten-notes-from-the-woodshed",
+"title": "Jack Whitten: Notes from the Woodshed",
+"creator": "Jack Whitten",
+"year": 2018,
+"isbn": "9783906915173",
+"lccn": "2018028344",
+"citation": "Whitten, J. (2018) *Jack Whitten: Notes from the Woodshed*. New York: Hauser & Wirth Publishers.",
+"desc": "Studio notes and writings kept by the painter across his long career, recording experiments, ideas and reflections.",
+"why": "An inside view of an inventive abstract painter's process and thinking, and of a Black artist's career in America."
+},
+{
+"id": "hughes-nothing-if-not-critical",
+"title": "Nothing If Not Critical: Selected Essays on Art and Artists",
+"creator": "Robert Hughes",
+"year": 1987,
+"isbn": "9780394580265",
+"lccn": "89043384",
+"citation": "Hughes, R. (1990) *Nothing If Not Critical: Selected Essays on Art and Artists*. New York: Knopf.",
+"desc": "Reviews and essays by the Time magazine critic, from Old Masters to the 1980s art boom. They include his attacks on the market and on artists he found overrated.",
+"why": "Hughes is one of the most quotable art critics. Readers disagree with him but enjoy the writing."
+},
+{
+"id": "krauss-passages-in-modern-sculpture",
+"creator": "Rosalind Krauss",
+"year": 1977,
+"isbn": "9780262610339",
+"lccn": "80020453",
+"citation": "Krauss, R.E. (1981) *Passages in Modern Sculpture*. Cambridge, MA: MIT Press.",
+"desc": "A history of sculpture from Rodin to the 1970s that focuses on time, movement and the viewer's experience rather than form alone.",
+"why": "A key art-historical account of modern sculpture, leading into Minimalism and land art."
+},
+{
+"id": "mccarthy-head-space",
+"title": "Paul McCarthy: Head Space, Drawings 1963–2019",
+"creator": "Aram Moshayedi and Cornelia H. Butler (eds)",
+"year": 2020,
+"isbn": "9783791359465",
+"lccn": "2019916122",
+"citation": "Moshayedi, A. and Butler, C.H. (eds) (2020) *Paul McCarthy: Head Space, Drawings 1963–2019*. Los Angeles: Hammer Museum; Munich: DelMonico Books/Prestel.",
+"desc": "The catalogue of a survey of McCarthy's drawings at the Hammer Museum, covering nearly sixty years of works on paper. It shows how the drawings relate to his performances and sculpture.",
+"why": "A rare look at the drawing behind a performance and installation artist's practice."
+},
+{
+"id": "smithson-collected-writings",
+"title": "Robert Smithson: The Collected Writings",
+"creator": "Robert Smithson (ed. Jack Flam)",
+"year": 1996,
+"isbn": "9780520203853",
+"lccn": "95034773",
+"citation": "Smithson, R. (1996) *Robert Smithson: The Collected Writings*. Edited by J. Flam. Berkeley: University of California Press.",
+"desc": "All of Smithson's published essays, plus interviews and unpublished texts, including 'A Tour of the Monuments of Passaic' and his writing on the Spiral Jetty.",
+"why": "Smithson is one of the most influential artist-writers. Essential for land art, entropy and site."
+},
+{
+"id": "winkleman-selling-contemporary-art",
+"title": "Selling Contemporary Art: How to Navigate the Evolving Market",
+"creator": "Edward Winkleman",
+"year": 2015,
+"isbn": "9781621534730",
+"citation": "Winkleman, E. (2015) *Selling Contemporary Art: How to Navigate the Evolving Market*. New York: Allworth Press.",
+"desc": "A New York dealer's guide to the art market after 2008: fairs, mega-galleries, online sales and new ways of dealing. It includes contracts and interviews with people in the trade.",
+"why": "Practical and current-ish for anyone working in or with galleries."
+},
+{
+"id": "kleon-steal-like-an-artist",
+"title": "Steal Like an Artist: 10 Things Nobody Told You About Being Creative",
+"creator": "Austin Kleon",
+"year": 2012,
+"isbn": "9780761169253",
+"lccn": "2012001196",
+"citation": "Kleon, A. (2012) *Steal Like an Artist: 10 Things Nobody Told You About Being Creative*. New York: Workman.",
+"desc": "A short, illustrated book of advice for creative people: copy your heroes, make the work you want to see, keep a routine.",
+"why": "Popular for getting started and getting past perfectionism. Light reading rather than theory."
+},
+{
+"id": "phaidon-art-book",
+"creator": "Phaidon",
+"year": 1994,
+"isbn": "9781837291489",
+"lccn": "2026394341",
+"citation": "Phaidon (2026) *The Art Book*. London: Phaidon Press.",
+"desc": "An A to Z of over 600 artists from the Middle Ages to now, each represented by one image and a short text.",
+"why": "A quick, visual reference for broad coverage. Mostly Western painting."
+},
+{
+"id": "graw-love-of-painting",
+"creator": "Isabelle Graw",
+"year": 2018,
+"isbn": "9783956792519",
+"lccn": "2018383630",
+"citation": "Graw, I. (2018) *The Love of Painting: Genealogy of a Success Medium*. Berlin: Sternberg Press.",
+"desc": "Graw argues that painting's value comes from the way it seems to carry the life of its maker. She analyses Manet, Broodthaers, Kippenberger and others and includes conversations with artists.",
+"why": "A serious recent theory of painting by a critic who likes painting. Readers find it more engaging than most theory."
+},
+{
+"id": "kester-one-and-the-many",
+"creator": "Grant Kester",
+"year": 2011,
+"isbn": "9780822349877",
+"lccn": "2011006447",
+"citation": "Kester, G.H. (2011) *The One and the Many: Contemporary Collaborative Art in a Global Context*. Durham, NC: Duke University Press.",
+"desc": "A study of collaborative art projects in several parts of the world. Kester argues that their value lies in the dialogue and process, not in a finished object.",
+"why": "A key text in social practice debates, often set against Claire Bishop's view."
+},
+{
+"id": "dyer-ongoing-moment",
+"title": "The Ongoing Moment: A Book About Photographs",
+"creator": "Geoff Dyer",
+"year": 2005,
+"isbn": "9780857863386",
+"citation": "Dyer, G. (2012) *The Ongoing Moment: A Book About Photographs*. Edinburgh: Canongate.",
+"desc": "Dyer looks at how great photographers, from Stieglitz and Walker Evans to Arbus and Eggleston, photographed the same things: benches, hats, hands, roads.",
+"why": "A playful, personal way into reading photographs and the history of the medium."
+},
+{
+"id": "decarava-sweet-flypaper-of-life",
+"creator": "Roy DeCarava and Langston Hughes",
+"year": 1955,
+"isbn": "9780999843826",
+"lccn": "2018287180",
+"citation": "DeCarava, R. and Hughes, L. (2018) *The Sweet Flypaper of Life*. New York: First Print Press.",
+"desc": "DeCarava's photographs of family life in Harlem, set beside a story by Langston Hughes told through an older woman's voice.",
+"why": "A landmark photobook and an early tender portrayal of Black life in the US. Reissued in 2018."
+},
+{
+"id": "graham-two-way-mirror-power",
+"creator": "Dan Graham (ed. Alexander Alberro)",
+"year": 1999,
+"isbn": "9780262571302",
+"lccn": "99025413",
+"citation": "Graham, D. (1999) *Two-Way Mirror Power: Selected Writings by Dan Graham on His Art*. Edited by A. Alberro. Cambridge, MA: MIT Press.",
+"desc": "Graham's writings on his own work, from magazine pieces to pavilions, covering perception, architecture, video and the suburbs.",
+"why": "A key collection by an artist who wrote as much as he made. Useful for installation, architecture and video."
+},
+{
+"id": "lippard-undermining",
+"creator": "Lucy R. Lippard",
+"year": 2013,
+"isbn": "9781595586193",
+"lccn": "2013039159",
+"citation": "Lippard, L.R. (2013) *Undermining: A Wild Ride Through Land Use, Politics, and Art in the Changing West*. New York: The New Press.",
+"desc": "Starting from gravel pits near her New Mexico home, Lippard writes about mining, fracking, land art, tourism and Native land rights in the American West. It has over 200 colour images.",
+"why": "Links land art and place to politics and economics. By one of the most influential writers on conceptual and feminist art."
+},
+{
+"id": "abramovic-walk-through-walls",
+"title": "Walk Through Walls: A Memoir",
+"creator": "Marina Abramović",
+"year": 2016,
+"isbn": "9780241974513",
+"citation": "Abramović, M. (2016) *Walk Through Walls: A Memoir*. London: Penguin.",
+"desc": "The performance artist's memoir, from her childhood in Tito's Yugoslavia to her major museum shows. A large part covers her twelve-year partnership with Ulay.",
+"why": "A first-hand account of the history of performance art and its costs to the body."
+},
+{
+"id": "elkins-what-painting-is",
+"title": "What Painting Is: How to Think About Oil Painting, Using the Language of Alchemy",
+"creator": "James Elkins",
+"year": 1999,
+"isbn": "9781138319882",
+"lccn": "2019028076",
+"citation": "Elkins, J. (2019) *What Painting Is: How to Think About Oil Painting, Using the Language of Alchemy*. 2nd edn. New York: Routledge.",
+"desc": "Elkins, a painter turned art historian, uses alchemy to describe what happens in the studio: the smell, the mess and the struggle with materials.",
+"why": "A rare book about painting as physical substance. Read by painters and historians alike."
+}
+]

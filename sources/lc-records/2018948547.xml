@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Gardner's art through the ages</title>
+    <subTitle>a global history</subTitle>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Art through the ages</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Gardner, Helen,</namePart>
+    <namePart type="date">1878-1946</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Kleiner, Fred S.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Textbooks.</genre>
+  <genre authority="fast">History.</genre>
+  <genre authority="lcgft">Textbooks.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Sixteenth edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Boston, MA :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cengage Learning,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxix, 1235 pages : illustrations (some color), color maps, portraits ; 30 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Experience the wonders of human creativity in GARDNER'S ART THROUGH THE AGES: A GLOBAL HISTORY, 16th Edition! A grand tour of the world's most celebrated works from the Stone Age to the modern era, this introductory text has been a classroom favorite for 85 years. Every chapter includes rich and compelling discussions of pivotal art works, periods and geographies in art history, as well as new artists and art forms. Of course, the bold illustrations on the pages look almost as good as the real thing, especially when you use the unique Scale feature to imagine a work's stature from the artist's point of view. And to keep your course success in focus, the text offers Quick Review Captions and Big Picture Overviews, as well as an optional ebook that enables you to zoom in on fine details of paintings, sculptures, and priceless art forms of all kinds."--Amazon.com</abstract>
+  <tableOfContents type="Contents">What is art history? -- Art in the Stone Age -- Ancient Mesopotamia and Persia -- Egypt from Narmer to Cleopatra -- The prehistoric Aegean -- Ancient Greece -- The Etruscans -- The Roman Empire -- Late antiquity -- Byzantium -- The Islamic world -- Early Medieval Europe -- Romanesque Europe -- Gothic Europe north of the Alps -- Late Medieval Italy -- South and Southeast Asia before 1200 -- China and Korea to 1279 -- Japan before 1333 -- Native American cultures before 1300 -- Africa before 1800 -- Late Medieval and early Renaissance Northern Europe -- The Renaissance in Quattrocento Italy  --  Renaissance and mannerism in Cinquecento Italy -- High Renaissance and mannerism in Northern Europe and Spain -- The baroque in Italy and Spain -- The baroque in Northern Europe -- Rococo to neoclassicism: the 18th century in Europe and America -- Romanticism, realism, photography: Europe and America, 1800 to 1870 -- Impressionism, post-impressionism, symbolism: Europe and America, 1870-1900 -- Modernism in Europe, 1900 to 1945 -- Modernism in the United States and Mexico, 1900 to 1945 -- Modernism and postmodernism in Europe and America, 1945 to 1980 -- Contemporary art worldwide -- South and Southeast Asia, 1200 to 1980 -- China and Korea, 1279 to 1980 -- Japan, 1333 to 1980 -- Native American cultures, 1300 to 1980 -- Oceania before 1980 -- Africa, 1800 to 1980.</tableOfContents>
+  <note type="statement of responsibility">Fred S. Kleiner</note>
+  <note type="bibliography">Includes bibliographical references (pages 1177-1201) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>History</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00815177">
+    <topic>Art</topic>
+  </subject>
+  <classification authority="lcc">N5300 .G25 2020</classification>
+  <classification authority="ddc" edition="23">709</classification>
+  <identifier type="isbn">9781337630702</identifier>
+  <identifier type="isbn">1337630705</identifier>
+  <identifier type="isbn">9781337630702</identifier>
+  <identifier type="isbn">9781337696722</identifier>
+  <identifier type="isbn">1337696722</identifier>
+  <identifier type="isbn">9781337696678</identifier>
+  <identifier type="isbn">1337696676</identifier>
+  <identifier type="lccn">2018948547</identifier>
+  <identifier type="oclc">1081190650</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">ORK</recordContentSource>
+    <recordCreationDate encoding="marc">180618</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090515.2</recordChangeDate>
+    <recordIdentifier>20547121</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

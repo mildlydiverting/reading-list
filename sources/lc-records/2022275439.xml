@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Agnes Martin</title>
+    <subTitle>painting, writings, remembrances</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Glimcher, Arnold B.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2012</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>281 pages : illustrations (some color) ; 29 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">The only complete career retrospective of this visionary painter - a classic, now available again in a handsome new binding. Agnes Martin's career spanned over seven decades. Though a major influence on Minimalist painters, Martin saw her own work more closely related to Abstract Expressionism, her paintings being meditations on innocence, beauty, happiness and love.' This much-anticipated reissue of Arne Glimcher's highly-acclaimed book presents 130 of Martin's paintings and drawings alongside her previously unpublished writings and lecture notes. Glimcher's illuminating introduction, his personal memories of visits to Martin at her studio, and their correspondence throughout her career, reveal many insights into the artist's life and work.</abstract>
+  <tableOfContents type="Contents">Agnes Martin -- Works 1956-67 -- Works 1971-89 -- Works 1991-2004 -- Works on paper.</tableOfContents>
+  <note type="statement of responsibility">by Arne Glimcher.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Martin, Agnes,</namePart>
+      <namePart type="date">1912-2004</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Martin, Agnes,</namePart>
+      <namePart type="date">1912-2004</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painting, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Peinture</topic>
+    <temporal>20e siècle</temporal>
+  </subject>
+  <classification authority="lcc">N6537.M38 A4 2021</classification>
+  <classification authority="ddc" edition="23">709.2</classification>
+  <identifier type="isbn">1838663096</identifier>
+  <identifier type="isbn">9781838663094</identifier>
+  <identifier type="lccn">2022275439</identifier>
+  <identifier type="oclc">1251766471</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">220706</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114551.8</recordChangeDate>
+    <recordIdentifier>22682921</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

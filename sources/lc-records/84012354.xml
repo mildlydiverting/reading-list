@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Art and culture</title>
+    <subTitle>critical essays</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Greenberg, Clement,</namePart>
+    <namePart type="date">1909-1994</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1984</dateIssued>
+    <copyrightDate encoding="marc">1961</copyrightDate>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Beacon Press</namePart>
+    </agent>
+    <dateIssued>[1984?], c1961</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>x, 278 p. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Clement Greenberg.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Arts, Modern</topic>
+    <temporal>19th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arts, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">NX454 .G73 1984</classification>
+  <classification authority="ddc" edition="19">700/.9/04</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Beacon paperback</title>
+      <partNumber>212</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0807066818 (pbk.) :</identifier>
+  <identifier type="isbn">9780807066812</identifier>
+  <identifier type="lccn">84012354</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/hm031/84012354.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">840612</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607011828.0</recordChangeDate>
+    <recordIdentifier>1424169</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

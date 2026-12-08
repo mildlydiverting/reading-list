@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>Andy Warhol diaries</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Warhol, Andy,</namePart>
+    <namePart type="date">1928-1987</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hackett, Pat,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Biography.</genre>
+  <genre authority="fast">Diaries.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <copyrightDate encoding="marc">1989</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First Twelve edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Twelve,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxi, 841 pages, 32 unnumbered pages of plates : illustrations ; 25 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Spanning the mid-1970s until just a few days before his death in 1987, THE ANDY WARHOL DIARIES is a compendium of the more than twenty thousand pages of the artist's diary that he dictated daily to Pat Hackett. In it, Warhol gives us the ultimate backstage pass to practically everything that went on in the world-both high and low.</abstract>
+  <note type="statement of responsibility">edited by Pat Hackett.</note>
+  <note>Includes index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Warhol, Andy,</namePart>
+      <namePart type="date">1928-1987</namePart>
+    </name>
+    <genre>Diaries</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Warhol, Andy,</namePart>
+      <namePart type="date">1928-1987</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>United States</geographic>
+    <genre>Diaries</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>United States</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00817559">
+    <topic>Artists</topic>
+  </subject>
+  <subject>
+    <geographic>United States</geographic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204155">
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">N6537.W28 A2 2014</classification>
+  <classification authority="ddc" edition="23">700/.92 B</classification>
+  <identifier type="isbn">9781455561452</identifier>
+  <identifier type="isbn">1455561452</identifier>
+  <identifier type="lccn">2017304498</identifier>
+  <identifier type="oclc">881024850</identifier>
+  <identifier type="stock number">Grand Central Pub, C/O Little Brown &amp; Co Order Dept Three Center Plaza, Boston, MA, USA, 02108-2003</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">180515</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090141.7</recordChangeDate>
+    <recordIdentifier>20496784</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

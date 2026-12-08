@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Species of spaces and other pieces</title>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Works. Selections. English. 1997</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Perec, Georges,</namePart>
+    <namePart type="date">1936-1982</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Sturrock, John.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London, England</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York, N.Y., USA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Penguin Books</namePart>
+    </agent>
+    <dateIssued>1997</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xv, 288 p. ; 20 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Georges Perec ; edited and translated by John Sturrock.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Perec, Georges,</namePart>
+      <namePart type="date">1936-1982</namePart>
+    </name>
+    <topic>Translations into English</topic>
+  </subject>
+  <classification authority="lcc">PQ2676.E67 A6 1997</classification>
+  <classification authority="ddc" edition="21">848/.91409</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Penguin twentieth-century classics</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0140189866</identifier>
+  <identifier type="isbn">9780140189865</identifier>
+  <identifier type="lccn">98165819</identifier>
+  <identifier type="oclc">39188628</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">MBU</recordContentSource>
+    <recordCreationDate encoding="marc">980630</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101544.7</recordChangeDate>
+    <recordIdentifier>2150558</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

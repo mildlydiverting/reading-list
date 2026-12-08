@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Robert Smithson, the collected writings</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Collected writings</title>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Works. Selections</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Smithson, Robert.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Flam, Jack D.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1996</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Berkeley</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of California Press</namePart>
+    </agent>
+    <dateIssued>c1996</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxviii, 389 p. : ill., maps ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Jack Flam.</note>
+  <note>Rev. ed. of: The writings of Robert Smithson. New York : New York University Press, 1979.</note>
+  <note type="bibliography">"Bibliography of writings by Robert Smithson": p. 384-386.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+  </subject>
+  <classification authority="lcc">N7445.2.S62 A35 1996</classification>
+  <classification authority="ddc" edition="20">700</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Documents of 20th century art</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0520203852</identifier>
+  <identifier type="isbn">9780520203853</identifier>
+  <identifier type="lccn">95034773</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/bios/ucal051/95034773.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/description/ucal041/95034773.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">950710</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607165618.5</recordChangeDate>
+    <recordIdentifier>4452760</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

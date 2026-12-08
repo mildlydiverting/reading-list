@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>What art is</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Danto, Arthur C.,</namePart>
+    <namePart type="date">1924-2013</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New Haven :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yale University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2013]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xii, 174 pages ; 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Arthur C. Danto.</note>
+  <note type="bibliography">Includes bibliographical references (pages 157-159) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <classification authority="lcc">N66 .D26 2013</classification>
+  <classification authority="ddc" edition="23">700.1</classification>
+  <identifier type="isbn">9780300174878</identifier>
+  <identifier type="lccn">2012031606</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120807</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051454.1</recordChangeDate>
+    <recordIdentifier>17421406</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

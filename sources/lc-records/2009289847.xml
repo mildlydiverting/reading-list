@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">A  </nonSort>
+    <title>world history of art</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Honour, Hugh.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Fleming, John,</namePart>
+    <namePart type="date">1919-2001</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Upper Saddle River [N.J.]</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prentice Hall</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+    <edition>Rev. 7th ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xii, 984 p. : ill. (some col.), col. maps ; 30 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Hugh Honour &amp; John Fleming.</note>
+  <note type="bibliography">Includes bibliographical references (p. 950-959) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">N5300 .H683 2010</classification>
+  <classification authority="ddc" edition="22">709</classification>
+  <identifier type="isbn">9780205645435</identifier>
+  <identifier type="lccn">2009289847</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">091120</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607033240.5</recordChangeDate>
+    <recordIdentifier>15991374</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

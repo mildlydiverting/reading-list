@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Chokepoint capitalism</title>
+    <subTitle>how big tech and big content captured creative labor markets and how we'll win them back</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Giblin, Rebecca,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Doctorow, Cory,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Boston :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Beacon Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>303 pages ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"People are feeling squeezed because of chokepoint capitalism: exploitative businesses creating barriers to competition that let them take over markets and extract an unfair share of value. This book teaches how to spot those chokepoints, and what we can do to blow them up"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Rebecca Giblin and Cory Doctorow.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Cultural industries</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Capitalism</topic>
+    <topic>Moral and ethical aspects</topic>
+  </subject>
+  <classification authority="lcc">HD9999.C9472 G53 2022</classification>
+  <classification authority="ddc" edition="23/eng/20220316">338.4/77</classification>
+  <identifier type="isbn">9780807007068</identifier>
+  <identifier invalid="yes" type="isbn">9780807007075</identifier>
+  <identifier type="lccn">2022013001</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220316</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112812.3</recordChangeDate>
+    <recordIdentifier>22468653</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

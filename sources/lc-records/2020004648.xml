@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Index cards</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Davey, Moyra,</namePart>
+    <namePart type="date">1958-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>New Directions Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2020]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>217 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In these essays, the acclaimed artist, photographer, writer, and filmmaker Moyra Davey often begins with a daily encounter-with a photograph, a memory, or a passage from a book-and links that subject to others, drawing fascinating and unlikely connections, until you can almost feel the texture of her thinking. While thinking and writing, she weaves together disparate writers and artists-Mary Wollstonecraft, Jean Genet, Virginia Woolf, Janet Malcolm, Chantal Akerman, and Roland Barthes, among many others-in a way that is both elliptical and direct, clearheaded and personal, prismatic and self-examining, layering narratives to reveal the thorny but nourishing relationship between art and life"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Moyra Davey ; edited b Nicolas Linnert.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Davey, Moyra,</namePart>
+      <namePart type="date">1958-</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">TR140.D364 A5 2020</classification>
+  <classification authority="ddc" edition="23">770</classification>
+  <identifier type="isbn">9780811229517</identifier>
+  <identifier invalid="yes" type="isbn">9780811229524</identifier>
+  <identifier type="lccn">2020004648</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">200214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607101032.0</recordChangeDate>
+    <recordIdentifier>21432469</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Lateness and longing</title>
+    <subTitle>on the afterlife of photography</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Baker, George (George Thomas),</namePart>
+    <namePart type="date">1970-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ilu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Chicago :</placeTerm>
+    </place>
+    <agent>
+      <namePart>The University of Chicago Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xiii, 432 pages : illustrations ; 27 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Lateness and Longing explores the ongoing nostalgia and cultural longing for traditional photography--the kind that captures a fleeting moment in somebody's life in emulsion and lives on long after that person is gone. With digital innovations, many scholars are apt to declare traditional photography "dead," not just in terms of the documentary and emotional functions it has served but in its materiality as well. But the analog has never gone away, Baker argues, rooted as it is in our understanding of time, history, home, mortality. This book examines the renewed curiosity about the material photograph through the work of four contemporary artists, all women: Tacita Dean, Moyra Davey, Zoe Leonard, and Sharon Lockhart. Baker draws on their practices to build a meditation on photography and its kin as aesthetic instruments for reflection, loss, nostalgia, desire, history, and "lateness.""-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Introduction: Lateness and longing -- You see I am here after all: Zoe Leonard -- Film and other fatigues I: Tacita Dean -- Film and other fatigues II: Tacita Dean -- The photographic echo: Sharon Lockhart -- The absent photograph: Moyra Davey -- Afterword: late criticism.</tableOfContents>
+  <note type="statement of responsibility">George Baker.</note>
+  <note type="bibliography">Includes bibliographical references (pages 387-424) and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Leonard, Zoe</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Dean, Tacita,</namePart>
+      <namePart type="date">1965-</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Lockhart, Sharon,</namePart>
+      <namePart type="date">1964-</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Davey, Moyra</namePart>
+    </name>
+    <topic>Criticism and interpretation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography, Artistic</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Time and photography</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photographs</topic>
+    <topic>Psychological aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cinematography and photography</topic>
+  </subject>
+  <classification authority="lcc">TR642 .B336 2023</classification>
+  <classification authority="ddc" edition="23/eng/20220329">777</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Abakanowicz arts and culture collection</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780226035116</identifier>
+  <identifier invalid="yes" type="isbn">9780226821382</identifier>
+  <identifier type="lccn">2022006313</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">ICU/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220214</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607112439.4</recordChangeDate>
+    <recordIdentifier>22422278</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>See what you're missing</title>
+    <subTitle>new ways of looking at the world through art</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>See what you are missing</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gompertz, Will,</namePart>
+    <namePart type="date">1965-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39PBJqqmVggFX9FCQvmMJqPcP</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">History</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <copyrightDate encoding="marc">2023</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>First Pegasus Books cloth edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Pegasus Books, Ltd,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>342 pages, 24 unnumbered pages of plates ; color illustrations ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Artists are expert lookers: they have learned to pay attention. The rest of us spend most of our time on auto-pilot, rushing from place to place, our overfamiliarity blinding us to the marvellous, life-affirming phenomena of our world. But that doesn't have to be the case.  In his inimitable engaging style, Will Gompertz takes us into the minds of artists--from contemporary stars to old masters, the well-known to the lesser-so, and from around the world--to show us how to look and experience the world with their heightened awareness.  In See What You're Missing we learn, for example, how Guo Xi can help us to see beauty, how David Hockney helps us to see colour, and how Frida Kahlo can help us see pain. In doing so we come to know the exhilarating feeling of being truly alive. See What You're Missing is at once entertaining and enlightening art history while delivering empowering new insights to its reader."--Amazon.com.</abstract>
+  <tableOfContents type="Contents">David Hockney: seeing nature -- John Constable: seeing clouds -- Frida Kahlo: seeing through pain -- Wassily Kandinsky: seeing music -- Yayoi Kusama: seeing as therapy -- Jean-Michel Basquiat: seeing for real -- Rembrandt: seeing yourself -- Christo and Jeanne-Claude: seeing spectacularly -- Kara Walker: seeing ambiguity -- Fra Angelico: seeing an alternative reality -- El Anatsui: seeing with your mind -- Edward Hopper: seeing isolation -- Artemisia Gentileschi: seeing dramatically -- Agnes Martin: seeing feelings -- Jennifer Packer: seeing what's not there -- James Turrell: seeing light -- Alice Neel: seeing souls -- Paul Cézanne: seeing with both eyes -- Tracey Emin: seeing intimately -- Cy Twombly: seeing cycles -- Lynette Yiadom-Boakye: seeing strangers -- Isamu Noguchi: seeing space -- Xochipala Sculpture: seeing us -- Paula Rego: seeing fantastically -- Jean-Baptiste-Siméon Chardin: seeing everyday life -- Hilma af Klint: seeing the invisible -- Eva Hesse: seeing absurdity -- Georgia O'Keeffe: seeing shapes -- Guo Xi: seeing harmony -- Peter Paul Rubens: seeing politically -- Jean Dubuffet: seeing beauty in ugliness.</tableOfContents>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">Will Gompertz.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art appreciation</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art</topic>
+    <topic>Histoire</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art</topic>
+    <topic>Appréciation</topic>
+  </subject>
+  <subject authority="aat">
+    <topic>art history</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / History / Contemporary (1945-)</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / Individual Artists</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Art</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Art appreciation</topic>
+  </subject>
+  <classification authority="lcc">N7430.5 .G66 2023</classification>
+  <classification authority="ddc" edition="23">701/.18</classification>
+  <classification authority="ddc" edition="23">701/.15</classification>
+  <identifier type="isbn">1639361731</identifier>
+  <identifier type="isbn">9781639361731</identifier>
+  <identifier type="lccn">2024442574</identifier>
+  <identifier type="oclc">1281588591</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">240822</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131155.6</recordChangeDate>
+    <recordIdentifier>23834707</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

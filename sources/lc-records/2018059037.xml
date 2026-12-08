@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>art of voice</title>
+    <subTitle>poetic principles and practice</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hoagland, Tony,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Cosgrove, Kay,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>W. W. Norton &amp; Company,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2019]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>viii, 168 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"An award-winning poet and teacher demystifies poetry's most elusive element. In this accessible and distilled craft guide, acclaimed poet Tony Hoagland approaches poetry through the frame of poetic voice, that mysterious connective element that binds the speaker and reader together. A poem strong in the dimension of voice is an animate thing of shifting balances, tones, and temperatures, by turns confiding, vulgar, bossy, or cunning--but above all, alive. The twelve short chapters of The Art of Voice explore ways to create a distinctive poetic voice, including vernacular, authoritative statement, material imagination, speech register, tone- shifting, and using secondary voices as an enriching source of texture. A comprehensive appendix contains thirty stimulating models and exercises that will help poets cultivate their craft. Mining his personal experience as a poet and analyzing a wide range of examples from Catullus to Marie Howe, Hoagland provides a lively introduction to contemporary poetry and an invaluable guide for any practicing writer"-- Provided by publisher.</abstract>
+  <tableOfContents type="Contents">Showing the mind in motion -- The sound of intimacy -- The warmth of worldliness -- The material-verbal imagination -- The tribal bond of the vernacular -- Whose voice is it? -- Voice as speech registers -- Imported voices -- Voices borrowed from the environment -- "Say it. say it".</tableOfContents>
+  <note type="statement of responsibility">Tony Hoagland ; with Kay Cosgrove.</note>
+  <note type="bibliography">Includes bibliographical references (pages 165-168) and index.</note>
+  <subject authority="lcsh">
+    <topic>Poetics</topic>
+  </subject>
+  <classification authority="lcc">PN1042 .H543 2019</classification>
+  <classification authority="ddc" edition="23">808.1</classification>
+  <identifier type="isbn">9781324002680</identifier>
+  <identifier type="lccn">2018059037</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">LBSOR/DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190111</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607092351.5</recordChangeDate>
+    <recordIdentifier>20817937</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

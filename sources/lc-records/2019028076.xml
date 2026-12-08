@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>What painting is</title>
+    <subTitle>how to think about oil painting, using the language of alchemy</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Elkins, James,</namePart>
+    <namePart type="date">1955-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Second edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>pages cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In this classic text, James Elkins communicates the experience of painting beyond the traditional vocabulary of art history. Alchemy provides a magical language to explore what it is a painter really does in the studio--the smells, the mess, the struggle to control the uncontrollable, the special knowledge only painters hold of how colors will mix, and how they will look. Written from the perspective of a painter-turned-art historian, this anniversary edition includes a new introduction and preface by Elkins in which he further reflects on the experience of painting and its role in the study of art today"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">James Elkins.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Painting</topic>
+  </subject>
+  <classification authority="lcc">ND1135 .E44 2019</classification>
+  <classification authority="ddc" edition="23">750.1/8</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>What painting is</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Routledge, 2019</publisher>
+      <edition>Second edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9780429453700</identifier>
+    <identifier type="local">(DLC) 2019028077</identifier>
+    <name>
+      <namePart>Elkins, James, 1955-</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781138319882</identifier>
+  <identifier type="isbn">9781138319899</identifier>
+  <identifier invalid="yes" type="isbn">9780429453700</identifier>
+  <identifier type="lccn">2019028076</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">190702</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607093956.8</recordChangeDate>
+    <recordIdentifier>21050548</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

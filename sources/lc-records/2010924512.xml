@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Color and light</title>
+    <subTitle>a guide for the realist painter</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Gurney, James,</namePart>
+    <namePart type="date">1958-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mou</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2010</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Kansas City, Mo</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <agent>
+      <namePart>Andrews McMeel</namePart>
+    </agent>
+    <agent>
+      <namePart>Simon &amp; Schuster [distributor]</namePart>
+    </agent>
+    <dateIssued>c2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>222 p. : ill. (chiefly col.) ; 27 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Tradition -- Sources of light -- Light and form -- Elements of color -- Paint and pigments -- Color relationships -- Premixing -- Visual perception -- Surfaces and effects -- Atmospheric effects -- Light's changing show -- Resources.</tableOfContents>
+  <note type="statement of responsibility">James Gurney.</note>
+  <note type="bibliography">Includes bibliographical references (p. 220-221) and index.</note>
+  <subject authority="lcsh">
+    <topic>Painting</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Color in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Light art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Realism in art</topic>
+  </subject>
+  <classification authority="lcc">ND1500 .G86 2010</classification>
+  <classification authority="ddc" edition="22">752</classification>
+  <identifier type="isbn">9780740797712</identifier>
+  <identifier type="isbn">0740797719</identifier>
+  <identifier type="lccn">2010924512</identifier>
+  <identifier type="oclc">555648023</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1013/2010924512-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1013/2010924512-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UKM</recordContentSource>
+    <recordCreationDate encoding="marc">100310</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607034233.5</recordChangeDate>
+    <recordIdentifier>16129064</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

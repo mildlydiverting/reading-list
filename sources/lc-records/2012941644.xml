@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>art of modern China</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Andrews, Julia Frances.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Shen, Kuiyi,</namePart>
+    <namePart type="date">1954-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2012</dateIssued>
+    <copyrightDate encoding="marc">2012</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Berkeley :</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of California Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2012]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <internetMediaType>application/pdf</internetMediaType>
+    <extent>xv, 364 pages : illustrations (some color), map ; 28 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In the early twenty-first century, China occupies a place on center stage in the international art world. But what does it mean to be a Chinese artist in the modern age? This comprehensive study of modern Chinese art history traces its evolution chronologically and thematically from the age of Imperialism to the present day. Julia Andrews and Kuiyi Shen pay particular attention to the dynamic tension between modernity and tradition, as well as the interplay of global cosmopolitanism and cultural nationalism."--Back cover.</abstract>
+  <tableOfContents type="Contents">Chinese art in the Age of Imperialism : the Opium War to the Treaty of Shimonoseki, 1842-1895 -- Art in the creation of a new nation : the overthrow of the Qing and the Early Republic, 1895-1920 -- Art in the new culture of the 1920s -- Modern art in the 1930s -- The Golden Age of Guohua in the 1930s -- Art in wartime, 1937-1949 -- Western-style art under Mao, 1949-1966 -- Ink painting, Lianhuanhua, and woodcuts under Mao, 1949-1966 -- Art of the Great Proletarian Cultural Revolution, 1966-1976 -- Art after Mao, 1976-1989 -- Alternative Chinas : Hong Kong and Taiwan -- No U-turn : Chinese art after 1989 -- The new millennium, and the Chinese century? -- Glossary and list of characters -- Major events in modern Chinese art.</tableOfContents>
+  <note type="statement of responsibility">Julia F. Andrews and Kuiyi Shen.</note>
+  <note type="bibliography">Includes bibliographical references (pages 345-353) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">a-cc---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Chinese</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">N7345 .A527 2012</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://swbplus.bsz-bw.de/bsz367990717inh.htm</url>
+  </location>
+  <identifier type="isbn">9780520238145</identifier>
+  <identifier type="isbn">0520238141</identifier>
+  <identifier type="isbn">9780520271067</identifier>
+  <identifier type="isbn">0520271068</identifier>
+  <identifier type="lccn">2012941644</identifier>
+  <identifier type="oclc">797328725</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">ERASA</recordContentSource>
+    <recordCreationDate encoding="marc">120611</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607050903.0</recordChangeDate>
+    <recordIdentifier>17342316</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

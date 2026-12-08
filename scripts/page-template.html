@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reddit art reading list</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a quiet working list, plain and readable.
+   IDEA: a library card index, one entry per work.
+   PICTURE: the list itself, each score as a large number beside a cover or icon.
+   COLOUR and TYPE: mildlydiverting.com system: Karla, white or #171a1e, ink, Venetian red for links and big numbers.
+   LAYOUT: flush left, one column of entries, cover and score in a narrow left column. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#171a1e);--ink:light-dark(#000000,#e9ebee);--muted:light-dark(#54524f,#a9adb3);
+--soft:light-dark(#f4f4f4,#22262b);--rule:light-dark(#c8c7c4,#3a3f46);--link:light-dark(#bd463b,#e36460);--linkh:light-dark(#862f27,#f08a85);
+--tint:light-dark(#f7e9e7,#3a2523)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Karla",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}a:hover{color:var(--linkh)}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+h1,h2,h3{font-weight:700;line-height:1.12;letter-spacing:-.015em;margin:0}
+svg.i{width:1em;height:1em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:1040px;padding:clamp(24px,4vw,56px) max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+header h1{font-size:clamp(32px,5vw,42px);margin-bottom:12px;text-wrap:balance}
+header p{max-width:66ch;margin:0 0 8px;color:var(--muted)}
+</style>
+<header>
+  <h1>Art reading list from Reddit</h1>
+  <p id="intro">Books, writers, artists, films and links recommended in r/ContemporaryArt threads and other reading lists. Score is the number of recommendations plus the replies agreeing with them, counted in Reddit threads only.</p>
+  <p>Entries with full details have covers, descriptions, citations and shop links. Links marked * are affiliate links: I may earn a small commission if you buy through them.</p>
+</header>
+
+<style>
+.cats{display:flex;gap:0;margin:32px 0 16px;border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none}
+.cats button{flex:none;white-space:nowrap;font:inherit;font-weight:700;font-size:16px;color:var(--muted);background:none;border:0;border-bottom:3px solid transparent;min-height:44px;padding:8px 14px 6px;cursor:pointer}
+.cats button:first-child{padding-left:0}
+.cats button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--link)}
+.cats button span{font-weight:400;font-size:14px;margin-left:4px}
+.controls{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:end;margin:0 0 8px}
+.field{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+.field input,.field select{font:inherit;font-size:16px;color:var(--ink);background:var(--soft);border:1px solid var(--rule);border-radius:0;min-height:44px;padding:8px 10px}
+.field input{width:min(320px,80vw)}
+.check{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--link)}
+.count{font-size:14px;color:var(--muted);margin:0 0 24px;display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+</style>
+<div class="cats" id="cats" aria-label="Category"></div>
+<div class="controls">
+  <label class="field">Search
+    <input id="q" type="search" placeholder="Title, person, subject or list" autocomplete="off">
+  </label>
+  <label class="field">Type
+    <select id="type"><option value="">All types</option></select>
+  </label>
+  <label class="field">Source
+    <select id="src"><option value="">All sources</option></select>
+  </label>
+  <label class="check"><input id="detail" type="checkbox"> Only entries with full details</label>
+</div>
+<p class="count" id="count" aria-live="polite"></p>
+
+<style>
+.list{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:96px minmax(0,1fr);gap:24px;padding:28px 0;border-top:1px solid var(--rule);scroll-margin-top:16px}
+.side{display:flex;flex-direction:column;gap:14px}
+.side img{width:96px;height:auto;background:var(--soft)}
+.ph{width:96px;aspect-ratio:2/3;display:grid;place-items:center;background:var(--soft);color:var(--muted);font-size:32px}
+.ph.sq{aspect-ratio:1}
+.score{font-size:42px;font-weight:700;line-height:1;color:var(--link)}
+.score small{display:block;font-size:13px;font-weight:400;color:var(--muted);margin-top:6px;line-height:1.3}
+.item h2{font-size:22px;margin-bottom:6px;text-wrap:balance}
+.meta{font-size:14px;color:var(--muted);margin:0 0 14px}
+.meta b{display:block;font-size:15px;color:var(--ink)}
+.meta .cit{display:block;margin-top:2px}
+.body{max-width:68ch}
+.body p{margin:0 0 10px}
+.part{font-size:15px;margin:-4px 0 12px}
+.members{margin:0 0 12px;padding-left:20px;font-size:15px}
+</style>
+<style>
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 16px}
+.btn{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:15px;line-height:1.2;color:var(--link);text-decoration:none;min-height:40px;padding:8px 12px;border:1px solid var(--rule)}
+.btn:hover{background:var(--tint);color:var(--linkh)}
+.btn svg{font-size:14px}
+.subjects{background:var(--soft);padding:12px 14px 10px;margin:0 0 16px}
+.subjects h3{font-size:13px;font-weight:400;color:var(--muted);margin:0 0 8px;letter-spacing:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;padding:3px 9px;border:1px solid var(--rule);background:var(--bg);color:var(--ink)}
+</style>
+<style>
+details.recs{border-top:1px solid var(--rule);margin-top:4px}
+details.recs summary{list-style:none;display:flex;gap:10px;align-items:baseline;justify-content:space-between;cursor:pointer;min-height:44px;padding:12px 0 8px;font-size:15px;color:var(--muted)}
+details.recs summary::-webkit-details-marker{display:none}
+details.recs summary b{font-weight:500;color:var(--ink)}
+details.recs summary .more{flex:none;display:inline-flex;gap:4px;align-items:center;color:var(--link);font-weight:700;white-space:nowrap}
+details.recs summary .more svg{transition:transform .15s}
+details.recs[open] summary .more svg{transform:rotate(180deg)}
+details.recs ul{margin:4px 0 0;padding:0;list-style:none}
+details.recs li{font-size:15px;margin:0 0 12px;padding-left:14px;border-left:2px solid var(--rule)}
+details.recs .who{font-size:14px;color:var(--muted)}
+.more-row{padding:24px 0;border-top:1px solid var(--rule)}
+.more-row button,.focus button{font:inherit;font-weight:700;color:var(--link);background:none;border:1px solid var(--rule);min-height:44px;padding:8px 16px;cursor:pointer}
+.more-row button:hover,.focus button:hover{background:var(--tint)}
+.focus{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 16px}
+.empty{padding:28px 0;color:var(--muted)}
+@media(max-width:600px){.item{grid-template-columns:72px minmax(0,1fr);gap:16px}.side img,.ph{width:72px}.ph{font-size:26px}.score{font-size:32px}details.recs summary{flex-direction:column;gap:2px}}
+</style>
+<div class="focus" id="focus" hidden></div>
+<ol class="list" id="list"></ol>
+<p class="empty" id="empty" hidden>Nothing matches. Try a shorter search or another category.</p>
+<div class="more-row" id="more" hidden><button type="button" id="moreBtn"></button></div>
+
+</div>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ital=s=>esc(s).replace(/\*(.+?)\*/g,'<em>$1</em>');
+const plural=(n,w,p)=>`${n} ${n===1?w:(p||w+'s')}`;
+const $=id=>document.getElementById(id);
+// Lucide icons (lucide.dev), inline on currentColor
+const P={
+ book:'<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/>',
+ article:'<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/>',
+ series:'<path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/>',
+ film:'<rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/>',
+ podcast:'<path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/>',
+ movement:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+ artist:'<circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/>',
+ writer:'<path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/>',
+ website:'<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
+ organisation:'<path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 20 7H4z"/>',
+ out:'<path d="M7 7h10v10"/><path d="M7 17 17 7"/>',
+ down:'<path d="m6 9 6 6 6-6"/>'
+};
+const icon=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${P[k]||P.website}</svg>`;
+const CATS=['Read','Watch & listen','People','Resources'];
+const STEP=40;
+let data=[],venues=[],byId={},cat='',shown=STEP;
+
+const person=(n,pf='')=>n==='OP (in question)'?'the person asking':n==='[deleted]'?'a deleted account':pf==='reddit'?'u/'+n:pf==='instagram'?'@'+n:n;
+const people=w=>[...new Set(w.recs.flatMap(r=>(r.who?[r.who,...r.also]:[r.thread]).map(n=>r.who?person(n,r.platform):n)))];
+const listNames=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+const summary=w=>{
+  const ps=people(w);
+  const named=ps.length>3?[...ps.slice(0,3),plural(ps.length-3,'other')]:ps;
+  return `<span>${w.recs.some(r=>r.who)?'Mentioned by':'Listed in'} <b>${esc(listNames(named))}</b></span><span class="more">See ${w.recs.length===1?'the mention':'all '+w.recs.length+' mentions'} ${icon('down')}</span>`;
+};
+
+const card=w=>{
+  const life=w.born?(w.died?`${w.born}–${w.died}`:`born ${w.born}`):'';
+  const who=[w.creator,w.year,w.nationality,life,w.type].filter(Boolean).map(esc).join(' · ');
+  const counts=`${plural(w.mentions,'mention')} · ${plural(w.agree,'agreement')} · ${plural(w.lists,'list')}`;
+  let body='';
+  if(w.series.length) body+=`<p class="part">Part of ${w.series.map(s=>`<a href="#${esc(s.id)}">${esc(s.title)}</a>`).join(', ')}</p>`;
+  if(w.desc) body+=`<p>${ital(w.desc)}</p>`;
+  if(w.why) body+=`<p>${ital(w.why)}</p>`;
+  if(w.members.length) body+=`<p class="part">On this list from the series:</p><ul class="members">${w.members.map(m=>`<li><a href="#${esc(m.id)}">${esc(m.title)}</a></li>`).join('')}</ul>`;
+  const doi=w.doi&&(w.doi.startsWith('http')?w.doi:'https://doi.org/'+w.doi);
+  const links=[[w.bookshop,'Bookshop.org*'],[w.amazon,'Amazon UK*'],[w.ol,'Open Library'],[doi,'DOI'],[w.wikipedia,'Wikipedia'],[w.url,'Website']].filter(l=>l[0]);
+  if(links.length) body+=`<div class="btns">${links.map(([h,t])=>`<a class="btn" href="${esc(h)}">${esc(t)} ${icon('out')}</a>`).join('')}</div>`;
+  const tags=[...new Set([...(w.topics||[]),...(w.lcsh||[]).map(x=>x.replace(/ -- /g,' – ')),...(w.bisac||[])])];
+  if(tags.length) body+=`<div class="subjects"><h3>Subjects</h3><div class="tags">${tags.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div>`;
+  const recs=w.recs.map(r=>`<li>${esc(r.ctx||'Listed.')}<br><span class="who">${r.who?esc(person(r.who,r.platform))+(r.also.length?` (also ${esc(r.also.map(n=>person(n,r.platform)).join(', '))})`:'')+' in ':''}<a href="${esc(r.url)}">${esc(r.thread)}</a>${r.section?`, under “${esc(r.section)}”`:''}, ${esc((r.date||'').slice(0,4))}${r.scored?'':' (not scored)'}</span></li>`).join('');
+  if(recs) body+=`<details class="recs"><summary>${summary(w)}</summary><ul>${recs}</ul></details>`;
+  const pic=w.img?`<img src="${esc(w.img)}" alt="${w.kind==='book'?'Cover of ':''}${esc(w.title)}" loading="lazy" width="96">`
+    :`<div class="ph${['book','article','series'].includes(w.kind)?'':' sq'}" title="${esc(w.type)}">${icon(w.kind)}</div>`;
+  return `<li class="item" id="${esc(w.id)}"><div class="side">${pic}<div class="score">${w.score||w.recs.some(r=>r.scored)?w.score:'–'}<small>${w.score||w.recs.some(r=>r.scored)?'score':'not scored'}</small></div></div><div class="body"><h2>${esc(w.title)}</h2><p class="meta">${who?`<b>${who}</b>`:''}${counts}${w.cit?`<span class="cit">${ital(w.cit)}</span>`:''}</p>${body}</div></li>`;
+};
+
+const focusId=()=>{const h=decodeURIComponent(location.hash.slice(1));return byId[h]?h:''};
+
+const render=()=>{
+  const f=focusId();
+  let rows;
+  if(f){
+    const w=byId[f];
+    const ids=[f,...w.members.map(m=>m.id),...w.series.map(s=>s.id)];
+    rows=ids.map(i=>byId[i]).filter(Boolean);
+    $('focus').hidden=false;
+    $('focus').innerHTML=`<span>Showing <b>${esc(w.title)}</b>${rows.length>1?' and related entries':''}.</span><button type="button" id="all">Show the whole list</button>`;
+    $('all').onclick=()=>{history.replaceState(null,'',location.pathname+location.search);render()};
+  }else{
+    $('focus').hidden=true;
+    const q=$('q').value.trim().toLowerCase(), t=$('type').value, d=$('detail').checked, src=$('src').value;
+    rows=data.filter(w=>(!cat||w.cat===cat)&&(!t||w.type===t)&&(!src||w.venues.includes(src))&&(!d||w.desc)&&(!q||w._s.includes(q)));
+  }
+  $('count').textContent=f?'':`${plural(rows.length,'entry','entries')}${cat?' in '+cat:''} of ${data.length}`;
+  $('empty').hidden=rows.length>0;
+  const vis=f?rows:rows.slice(0,shown);
+  $('list').innerHTML=vis.map(card).join('');
+  const left=rows.length-vis.length;
+  $('more').hidden=left<=0;
+  if(left>0) $('moreBtn').textContent=`Show ${Math.min(STEP,left)} more of ${left}`;
+};
+
+const setCat=c=>{
+  cat=c;shown=STEP;
+  for(const b of $('cats').children) b.setAttribute('aria-pressed',b.dataset.c===c);
+  const types=[...new Set(data.filter(w=>!c||w.cat===c).map(w=>w.type))].sort();
+  const cur=$('type').value;
+  $('type').innerHTML='<option value="">All types</option>'+types.map(t=>`<option${t===cur?' selected':''}>${esc(t)}</option>`).join('');
+  render();
+};
+
+fetch('data.json').then(r=>r.json()).then(j=>{
+  venues=j.venues||[];
+  data=(j.works||j).map(w=>({...w,series:w.series||[],members:w.members||[],venues:w.venues||[],_s:[w.title,w.creator,w.type,...(w.bisac||[]),...(w.lcsh||[]),...(w.topics||[]),w.desc,...(w.series||[]).map(s=>s.title),...w.recs.flatMap(r=>[r.ctx,r.who,...r.also,r.thread])].join(' ').toLowerCase()}));
+  for(const w of data) byId[w.id]=w;
+  const nl=new Set(data.flatMap(w=>w.recs.map(r=>r.url))).size;
+  const sv=venues.filter(v=>v.scored).map(v=>v.name);
+  $('intro').textContent=`Books, writers, artists, films and links recommended in ${nl} threads and reading lists from ${plural(venues.length,'source')}. Score is the number of recommendations plus the replies agreeing with them${sv.length?', counted in '+listNames(sv)+' only':''}.`;
+  const cnt=id=>data.filter(w=>w.venues.includes(id)).length;
+  $('src').innerHTML='<option value="">All sources</option>'+venues.map(v=>`<option value="${esc(v.id)}">${esc(v.name)} (${cnt(v.id)})</option>`).join('');
+  const n=c=>data.filter(w=>!c||w.cat===c).length;
+  $('cats').innerHTML=['',...CATS].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="false">${esc(c||'All')}<span>${n(c)}</span></button>`).join('');
+  setCat('');
+  if(focusId()) $(focusId())?.scrollIntoView();
+}).catch(()=>{$('count').textContent='The list could not be loaded.'});
+
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(b){if(focusId())history.replaceState(null,'',location.pathname+location.search);setCat(b.dataset.c)}});
+$('q').addEventListener('input',()=>{shown=STEP;render()});
+$('type').addEventListener('change',()=>{shown=STEP;render()});
+$('src').addEventListener('change',()=>{shown=STEP;render()});
+$('detail').addEventListener('change',()=>{shown=STEP;render()});
+$('moreBtn').addEventListener('click',()=>{shown+=STEP;render()});
+window.addEventListener('hashchange',()=>{render();const f=focusId();if(f)$(f)?.scrollIntoView()});
+}
+</script>
+</body>
+</html>

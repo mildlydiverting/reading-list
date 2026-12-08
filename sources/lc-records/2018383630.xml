@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>love of painting</title>
+    <subTitle>genealogy of a success medium</subTitle>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Liebe zur Malerei. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Graw, Isabelle,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Dunphy, Niamh,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Berlin :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sternberg Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>363 pages : illustrations (chiefly color) ; 21 cm</extent>
+  </physicalDescription>
+  <abstract>Painting seems to have lost its dominant position in the field of the arts. However, looking more closely at exhibited photographs, assemblages, installations, or performances, it is evident how the rhetorics of painting still remain omnipresent. Following the tradition of classical theories of painting based on exchanges with artists, Isabelle Graw's The Love of Painting considers the art form not as something fixed, but as a visual and discursive material formation with the potential to fascinate owing to its ability to produce the fantasy of liveliness. Thus, painting is not restricted to the limits of its own frame, but possesses a specific potential that is located in its material and physical signs. Its value is grounded in its capacity to both reveal and mystify its conditions of production. Alongside in-depth analyses of the work of artists like Édouard Manet, Jutta Koether, Martin Kippenberger, Jana Euler, and Marcel Broodthaers, the book includes conversations with artists in which Graw's insights are further discussed and put to the test.</abstract>
+  <tableOfContents type="Contents">Introduction -- Painting's intensified externalization and intellectual prestige -- For connoisseurs only : painting specialists and their subject matter -- The knowledge of painting : notes on thinking and subject-like pictures -- The outside is the inside : on Édouard Manet at the Musée d'Orsay, Paris -- Painting in a different light : a conversation with Jutta Koether about Joan Mitchell -- Anti-subjective procedures and self-active paintings -- The force of the impersonal brush : reflections on Frank Stella's early work -- Painting as "Object-tableau" : Ellsworth Kelly at Haus der Kunst, Munich -- The gray haze of subjectivity : on Gerhard Richter at the Neue Nationalgalerie, Berlin -- Unreconciled: De-skilling versus Re-skilling : a conversation with Charline von Heyl -- Painting against painting -- Painted critique of painting : from anti-essentialism to the myth of self-activity in the 1960s and 1980s (Immendorff, Polke, Koether, Oehlen, Kippenberger) -- "Hi, here I am, that must be enough" : the persona and the product in Martin Kippenberger's work -- Painting as a cover story : a conversation with Merlin Carpenter -- Painting without painting -- The absent painter : six theses on the reflection on value and painting in the work of Marcel Broodthaers -- Painting without a painter : a conversation with Wade Guyton -- Human figures with a painterly appeal : on anthropomorphism, mannequins, and painting in the work of Isa Genzken and Rachel Harrison -- Beyond network painting -- Frozen references to life in Avery Singer's paintings -- The curse of the network : a conversation with myself about Jana Euler's paintings -- Follow me: painting in the age of social media : a conversation with Alex Israel -- The value of painting -- The economy of painting : reflections on the particular value form of the painted canvas -- Questions of value : a conversation between Kerstin Stakemeier and Isabelle Graw -- Acknowledgments -- Author biography -- Bibliographic note -- Image credits.</tableOfContents>
+  <note type="statement of responsibility">Isabelle Graw ; editor, Niamh Dunphy.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Painting</topic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">ND50 .G76 2018</classification>
+  <classification authority="ddc">111.85</classification>
+  <identifier type="isbn">9783956792519</identifier>
+  <identifier type="isbn">3956792513</identifier>
+  <identifier type="lccn">2018383630</identifier>
+  <identifier type="oclc">1031436526</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">OHX</recordContentSource>
+    <recordCreationDate encoding="marc">180420</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090014.6</recordChangeDate>
+    <recordIdentifier>20473518</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

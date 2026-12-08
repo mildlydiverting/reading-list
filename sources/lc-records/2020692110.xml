@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Makers, crafters, educators</title>
+    <subTitle>working for cultural change</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Garber, Elizabeth,</namePart>
+    <namePart type="date">1951-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Hochtritt, Lisa,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Sharma, Manisha,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2017026140">Case studies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge, Taylor &amp; Francis Group,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marccategory">electronic resource</form>
+    <form authority="marcsmd">remote</form>
+    <form authority="rdamedia" type="media">computer</form>
+    <form authority="rdacarrier" type="carrier">online resource</form>
+    <extent>1 online resource</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction : mMakers, crafters, educators : working for cultural change / Elizabeth Garber, Lisa Hochtritt, and Manisha Sharma -- The joy of tinkering / Anne Thwaits -- The sewing rebellion / Lisa Vinebaum -- Tinkering with change : a makerspace at a university art museum / Chelsea Farrar -- Material inquiry : digital materials, people, and the relationships between them / Marta Cabral and Sean Justice -- Pedagogy of the hack : El Rancho Electrónico and the culture of surveillance / León de la Rosa-Carrillo in conversation with Estrella Soria, Gato Viejo, Hacklib, and Jorge David García (AKA Sísifo Pedroza) -- Makerspaces in a university art and design context : resourcing the adult imagination / Alexandra Byrne, Jim Ward, and Kim Snepvangers -- DIY in art education and art teacher training in Turkey / Vedat ¿zsoy -- Maker ed : shifting vision, culture, and systems / Stephanie Chang -- Empty bowls, full minds : connecting classroom learning to empirical experiences / Jill Menaugh -- Jugaad in innovative making and crafting in India : examining the work of Sanjeev Shankar / Asavari Thatte -- What spinning teaches me / Daniel T. Barney -- Do-it-yourself movement : a perspective from a Brazilian craft context / Leda Guimarães -- Does outreach equal equity? : thoughts on the impact and challenges of off-site community programs and the struggle to use the arts in achieving social justice / Sarah B. McCann -- Contradiction and answering back : Trickster in the makerspace for people with disabilities / John Ploof -- Beyond the manifestos : equity and learning in makerspaces / Grace Wingo and Kimberly M. Sheridan -- ArtMakerSpace as tactical pedagogy : meaningful making in a studio art context / Steve Ciampaglia and Kerry Richardson -- Future fiber feminism and change through craft / Courtney Lee Weida -- Cave of secrets / Liz Collins -- Thinking in water : the process of collaborative craft as social practice / Christen Sperry-Garcia, Felix Rodriguez, Xalli Zúñiga and B. Stephen Carpenter, II -- Two queeracademics walk Into a makerspace : hacking patriarchy and knowledge / Rebecka A. Black and Anna Ramsey -- Xerocraft : makerspaces, democracy, anarchism, and education / Lino Garibaldi -- DouglaPrieta : sewing together the borderlands, sowing interdependence / Dwight Metzger and Kelly Watters -- Patterns of repair : sewing with court-involved teens / Alexandra Lakind -- Embroidered narratives : threads of the selfie / R. Darden Bradshaw -- The Innovation Institute : making progress / David Gran -- The crafts in interdisciplinary curriculum in school / Seija Karppinen -- A letter to my son / Shana Pearlmutter -- Mongolian artists and craft / Uranchimeg Tsultemin -- Queering craft : Nick Cave / James H. Sanders III --</tableOfContents>
+  <tableOfContents type="Contents">Mawadisidiwag miinawaa Wiidanokiindiwag = They visit and work together / Dylan AT Miner -- Feminist visual tactics / Ellen Lesperance -- Maker culture in Nepal : making vs. making / Supriya Manandhar -- Sacred makers / Damara Jacobs-Morris --  The (re)making of culture : annotations of practices in secondary school art in Singapore / Bee Kim Koh -- Local roots : bridging southern craft and museum audiences through materials and engagement / Carissa DiCindio -- Peruvian artists-crafters-makers / Amanda Alexander -- Crafts as sanctuary for Korean immigrants / Ryan Shin -- Crafting content for innovative learning in design education / Ramneek Kaur Majithia -- Sustainable craft practices and space-making in tech design contexts / Smriti Saraswat -- From a lost paradise to an elusive utopia : crafts and sustainability / Nicholas Houghton -- If Fab Lab is the answer, what is the question? : maker culture as a method for a sustainable future / Mira Kallio-Tavin -- The walls tell the story : making as collective force in the evolution of an Earth home community / Cala Coats -- Principles of sustainable creativity : how to make a lifelong creative practice (that you actually enjoy) / Scott Pinkmountain -- Engaging with grassroots artisans / Anna Waldman-Brown -- Creating a wood carving tradition in Malawi / Emma Kelley Bussard and Ann E. McCleary -- Taxi fabric : we the living / Jatin Kampani -- Creating and managing a community education space forarts and crafts in Oaxaca, Mexico / Soledad Zamora -- Developing a collective learning arts space : implications for art educators in diverse settings / Natasha S. Reid -- Spotlight on Creative Scotland and Dundee Visual Arts and Craft Makers award scheme / Sandra Wilson -- Social utopia : craft and progress / Mary Callahan Baumstark -- Skilled knowledge and craft education / Rachel Mason -- Error against the machine : the human case for leisurely imperfection / Lobregat Balaguer -- On being inconsequential : making, craft, and liquid leisure / Sarah R. Davies.</tableOfContents>
+  <note type="statement of responsibility">edited by Elizabeth Garber, Lisa Hochtritt, and Manisha Sharma.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <note>Description based on print version record.</note>
+  <subject authority="lcsh">
+    <topic>Maker movement in education</topic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Makerspaces</topic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arts and crafts movement</topic>
+    <genre>Case studies</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Social change</topic>
+    <genre>Case studies</genre>
+  </subject>
+  <classification authority="lcc">LB1029.M35</classification>
+  <classification authority="ddc" edition="23">371.39</classification>
+  <relatedItem displayLabel="Print version:" otherType="Print version:" type="otherFormat">
+    <titleInfo>
+      <title>Makers, crafters, educators</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York, NY : Routledge, 2019</publisher>
+    </originInfo>
+    <identifier type="isbn">9781138896192 (hbk)</identifier>
+    <identifier type="local">(DLC)  2018017024</identifier>
+  </relatedItem>
+  <identifier type="isbn">9781315179254</identifier>
+  <identifier type="isbn">9781351715799</identifier>
+  <identifier invalid="yes" type="isbn">9781138896192</identifier>
+  <identifier invalid="yes" type="isbn">9781138896222</identifier>
+  <identifier type="lccn">2020692110</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">180608</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607102442.5</recordChangeDate>
+    <recordIdentifier>21630804</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

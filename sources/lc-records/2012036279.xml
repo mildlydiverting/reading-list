@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Daily rituals</title>
+    <subTitle>how artists work</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Currey, Mason.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Currey, Mason.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026201">Trivia and miscellanea.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2013</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Alfred A. Knopf,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2013.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xviii, 278 pages : illustrations ; 20 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"How artists work, how they ritualize their days with the comforting (mundane) details of their lives: their daily routines, fears, dreams, naps, eating habits, and other prescribed, finely calibrated "subtle maneuvers" that help them use time, summon up willpower, exercise self-discipline and keep themselves afloat with optimism.  Artists considering how they work--in letters, diaries, interviews, beguilingly compiled and edited by Mason Currey. Portraits that inspire, amuse, and delight and that reveal the profound fusion of discipline and dissipation through which the artistic temperament is allowed to evolve, recharge, emerge.  From Beethoven and Kafka to George Sand, Picasso, Woody Allen and Agatha Christie; from Leo Tolstoy and Henry James to Charles Dickens and John Updike, here are writers, composers, painters, choreographers, playwrights, philosophers, caricaturists, comedians, poets, sculptors, and scientists on how they create (and avoid creating) their creations.  A Sampling of Daily Rituals  Charles Dickens Dickens's eldest son recalled that, "no city clerk was ever more methodical or orderly than he; no humdrum, monotonous, conventional task could ever have been discharged with more punctuality or with more business-like regularity than he gave to the work of his imagination and fancy." Dickens rose at 7:00, had breakfast at 8:00, and was in his study by 9:00. He stayed there until 2:00, taking a brief break for lunch with his family, during which he often seemed to be in a trance, eating mechanically and barely speaking a word before hurrying back to his desk. On an ordinary day he could complete about two thousand words, but during a flight of imagination he sometimes managed twice that amount.  Maya Angelou I keep a hotel room in which I do my work--a tiny, mean room with just a bed and, sometimes, if I can find it, a face basin. I keep a dictionary, a Bible, a deck of cards, and a bottle of sherry in the room...  "-- Provided by publisher.</abstract>
+  <abstract type="Summary">"How artists work, how they ritualize their days with the comforting (mundane) details of their lives: their daily routines, fears, dreams, naps, eating habits, and other prescribed, finely calibrated "subtle maneuvers""-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Mason Currey.</note>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <topic>Psychology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Work ethic</topic>
+    <genre>Miscellanea</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>REFERENCE / Curiosities &amp; Wonders</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>HISTORY / Essays</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>LITERARY COLLECTIONS / General</topic>
+  </subject>
+  <classification authority="lcc">NX165 .C87 2013</classification>
+  <classification authority="ddc" edition="23">700.92/2</classification>
+  <classification authority="bisacsh">REF007000 HIS049000 LCO000000</classification>
+  <identifier type="isbn">9780307273604</identifier>
+  <identifier type="lccn">2012036279</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">120914</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607051752.9</recordChangeDate>
+    <recordIdentifier>17462972</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

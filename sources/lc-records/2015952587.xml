@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Eva Hesse</title>
+    <subTitle>diaries</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Diaries</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Hesse, Eva,</namePart>
+    <namePart type="date">1936-1970</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Rosen, Barry,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Bloomberg, Tamara,</namePart>
+    <role>
+      <roleTerm type="text">contributor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Diaries.</genre>
+  <genre authority="lcgft">Diaries.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <copyrightDate encoding="marc">2016</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New Haven :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Hauser &amp; Wirth in association with Yale University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>899 pages : illustrations, portrait ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Eva Hesse (1936-1970) is known for her sculptures that made innovative use of industrial and everyday materials. Her diaries and journals, which she kept for the entirety of her life, convey her anxieties, her feelings about family and friends, her quest to be an artist, and the complexities of living in the world. Hesse's biography is well known: her family fled Nazi Germany, her mother committed suicide when Hesse was ten years old, her marriage ended in divorce, and she died at the age of thirty-four from a brain tumor. The diaries featured in this publication begin in 1955 and describe Hesse's time at Yale University, followed by a sojourn in Germany with her husband, Tom Doyle, and her return to New York and a circle of friends that included Sol LeWitt, Mel Bochner, Lucy Lippard, Robert Mangold and Sylvia Plimack Mangold, Robert Ryman, Mike Todd, and Paul Thek. Poignant, personal, and full of emotion, these diaries convey Hesse's struggle with the quotidian while striving to become an artist.</abstract>
+  <note type="statement of responsibility">Eva Hesse ; edited by Barry Rosen, with the assistance of Tamara Bloomberg.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Hesse, Eva,</namePart>
+      <namePart type="date">1936-1970</namePart>
+    </name>
+    <genre>Diaries</genre>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Hesse, Eva,</namePart>
+      <namePart type="date">1936-1970</namePart>
+    </name>
+  </subject>
+  <subject authority="gnd">
+    <name type="personal">
+      <namePart>Hesse, Eva</namePart>
+      <namePart type="date">1936-1970</namePart>
+    </name>
+  </subject>
+  <subject authority="fast">
+    <temporal>1900-1999</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists</topic>
+    <geographic>United States</geographic>
+    <genre>Diaries</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00817559">
+    <topic>Artists</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01204155">
+    <geographic>United States</geographic>
+  </subject>
+  <classification authority="lcc">N6537.H4 A2 2016</classification>
+  <identifier type="isbn">9780300185508</identifier>
+  <identifier type="isbn">0300185502</identifier>
+  <identifier type="lccn">2015952587</identifier>
+  <identifier type="oclc">948262496</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NLE</recordContentSource>
+    <recordCreationDate encoding="marc">150918</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607065319.5</recordChangeDate>
+    <recordIdentifier>18801233</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

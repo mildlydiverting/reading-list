@@ -1,0 +1,443 @@
+[
+{
+"id": "eagleton-literary-theory",
+"title": "Literary Theory: An Introduction",
+"creator": "Terry Eagleton",
+"year": 1983,
+"isbn": "9780816654475",
+"lccn": "2008006964",
+"citation": "Eagleton, T. (2008) *Literary Theory: An Introduction*. Minneapolis: University of Minnesota Press.",
+"desc": "A lively tour of modern literary theory, from formalism and structuralism to psychoanalysis and post-structuralism, arguing that all criticism is political.",
+"why": "The theory that shaped art criticism came largely through literature departments; this is the clearest way in. A commenter recommends it for getting art to talk beyond itself.",
+"note": "#TODO - UK edition (Blackwell / Wiley-Blackwell) not found in the catalogues; US edition cited"
+},
+{
+"id": "vasari-lives-of-the-artists",
+"title": "The Lives of the Artists",
+"creator": "Giorgio Vasari",
+"year": 1550,
+"isbn": "9780192834102",
+"lccn": "98195471",
+"citation": "Vasari, G. (1998) *The Lives of the Artists*. Translated by J.C. Bondanella and P. Bondanella. Oxford: Oxford University Press.",
+"desc": "Vasari's biographies of Italian artists from Cimabue to Michelangelo, in a one-volume selection.",
+"why": "The founding book of art history, and the source of many of the stories still told about Renaissance artists."
+},
+{
+"id": "obrist-lives-of-the-artists-lives-of",
+"title": "Lives of the Artists, Lives of the Architects",
+"creator": "Hans Ulrich Obrist",
+"year": 2015,
+"isbn": "9780141976648",
+"citation": "Obrist, H.U. (2015) *Lives of the Artists, Lives of the Architects*. London: Penguin.",
+"desc": "Long conversations with nineteen artists and architects, including David Hockney, Louise Bourgeois, Gerhard Richter, Marina Abramović and Rem Koolhaas.",
+"why": "A modern answer to Vasari: artists telling their own lives and methods. Suggested as a companion to Berger's writing on artists."
+},
+{
+"id": "louden-living-and-sustaining-a-creative-life",
+"title": "Living and Sustaining a Creative Life: Essays by 40 Working Artists",
+"creator": "Sharon Louden (ed.)",
+"year": 2013,
+"isbn": "9781783200122",
+"citation": "Louden, S. (ed.) (2013) *Living and Sustaining a Creative Life: Essays by 40 Working Artists*. Bristol: Intellect.",
+"desc": "Forty working artists describe how they actually keep going: day jobs, teaching, family, money and studio time.",
+"why": "An honest counterweight to the idea that success means gallery representation. One commenter says it helped her make sense of her own life."
+},
+{
+"id": "eggleston-los-alamos",
+"title": "Los Alamos",
+"creator": "William Eggleston",
+"year": 2003,
+"isbn": "9783908247692",
+"citation": "Eggleston, W. (2003) *Los Alamos*. Edited by T. Weski. Zurich: Scalo.",
+"desc": "Colour photographs Eggleston made on road trips across the American South and West in the 1960s and 1970s, unseen until this book.",
+"why": "An early, raw look at the colour photography that changed the medium. A commenter calls it a must-have.",
+"note": "#TODO - place (Zurich) is Scalo's home city, not from the record; check against a catalogue"
+},
+{
+"id": "bryan-wilson-louise-nevelsons-sculpture",
+"title": "Louise Nevelson's Sculpture: Drag, Color, Join, Face",
+"creator": "Julia Bryan-Wilson",
+"year": 2023,
+"isbn": "9780300236705",
+"lccn": "2022944406",
+"citation": "Bryan-Wilson, J. (2023) *Louise Nevelson's Sculpture: Drag, Color, Join, Face*. New Haven: Yale University Press.",
+"desc": "A study of Nevelson's assemblages of found wood, read through four ideas: drag, colour, joining and the face she presented to the world.",
+"why": "A fresh, queer and feminist reading of an artist often reduced to her persona."
+},
+{
+"id": "muir-lucky-kunst",
+"title": "Lucky Kunst: The Rise and Fall of Young British Art",
+"creator": "Gregor Muir",
+"year": 2009,
+"isbn": "9781845133900",
+"lccn": "2009396254",
+"citation": "Muir, G. (2009) *Lucky Kunst: The Rise and Fall of Young British Art*. London: Aurum.",
+"desc": "A curator who was there tells the story of the YBAs, from Goldsmiths and *Freeze* to Sensation and the Turner Prize.",
+"why": "An entertaining insider's view of the most famous British art scene of recent times."
+},
+{
+"id": "ghirri-complete-essays-19731991",
+"title": "The Complete Essays 1973–1991",
+"creator": "Luigi Ghirri",
+"year": 2016,
+"isbn": "9781910164143",
+"lccn": "2016387849",
+"aliases": [
+"Luigi Ghirri: The Complete Essays 1973–1991"
+],
+"citation": "Ghirri, L. (2016) *The Complete Essays 1973–1991*. Translated by B. Bazalgette and M. Shore. London: MACK.",
+"desc": "All of the Italian photographer's essays, on landscape, colour, looking and the ordinary places he photographed.",
+"why": "Among the best writing by a photographer about photography; quiet, thoughtful and useful to any artist."
+},
+{
+"id": "garber-makers-crafters-educators",
+"title": "Makers, Crafters, Educators: Working for Cultural Change",
+"creator": "Elizabeth Garber, Lisa Hochtritt and Manisha Sharma (eds)",
+"year": 2018,
+"lccn": "2020692110",
+"citation": "Garber, E., Hochtritt, L. and Sharma, M. (eds) (2018) *Makers, Crafters, Educators: Working for Cultural Change*. New York: Routledge.",
+"desc": "Short case studies of craft, making and maker spaces used for social change, in schools, communities and activism.",
+"why": "Treats craft as a response to mass consumption and a tool for teaching. A commenter's most re-read book of 2019.",
+"note": "#TODO - catalogues give only ebook ISBNs (9781315179254, 9781351715799); find the print ISBN"
+},
+{
+"id": "resch-management-of-art-galleries",
+"title": "Management of Art Galleries",
+"creator": "Magnus Resch",
+"year": 2016,
+"isbn": "9780714873268",
+"lccn": "2016461040",
+"citation": "Resch, M. (2016) *Management of Art Galleries*. London: Phaidon.",
+"desc": "A study of how commercial galleries make and lose money, based on surveys and case studies of galleries around the world.",
+"why": "Hard data on the gallery business, useful for artists and gallerists alike."
+},
+{
+"id": "west-mapping-the-intelligence-of-artistic-work",
+"title": "Mapping the Intelligence of Artistic Work: An Explorative Guide to Making, Thinking and Writing",
+"creator": "Anne West",
+"year": 2011,
+"isbn": "9780983472506",
+"citation": "West, A. (2011) *Mapping the Intelligence of Artistic Work: An Explorative Guide to Making, Thinking and Writing*. Edited by K. Weslien. Moth Press.",
+"desc": "A workbook of writing exercises and prompts that help artists map their ideas and find connections in their work.",
+"why": "A practical tool for artists who find it hard to write or talk about what they make.",
+"note": "#TODO - place of publication for Moth Press not in the record"
+},
+{
+"id": "marisol-a-retrospective",
+"title": "Marisol: A Retrospective",
+"creator": "Cathleen Chaffee (ed.)",
+"year": 2023,
+"isbn": "9781636811017",
+"lccn": "2023935986",
+"citation": "Chaffee, C. et al. (2023) *Marisol: A Retrospective*. Buffalo: Buffalo AKG Art Museum.",
+"desc": "The catalogue of a touring retrospective of Marisol, the Venezuelan-American sculptor associated with Pop art.",
+"why": "The fullest account of an artist whose fame in the 1960s overshadowed how inventive her work was."
+},
+{
+"id": "borchert-masterpieces-in-detail",
+"title": "Masterpieces in Detail: Early Netherlandish Art from van Eyck to Bosch",
+"creator": "Till-Holger Borchert",
+"year": 2014,
+"isbn": "9783791381091",
+"lccn": "2014498308",
+"citation": "Borchert, T.-H. (2014) *Masterpieces in Detail: Early Netherlandish Art from van Eyck to Bosch*. Munich: Prestel.",
+"desc": "Large close-up reproductions of Flemish and Netherlandish paintings, with short texts on what each detail shows.",
+"why": "All about looking: a book to pore over for hours, as one commenter did."
+},
+{
+"id": "delanda-materialist-phenomenology",
+"title": "Materialist Phenomenology: A Philosophy of Perception",
+"creator": "Manuel DeLanda",
+"year": 2021,
+"isbn": "9781350263956",
+"citation": "DeLanda, M. (2021) *Materialist Phenomenology: A Philosophy of Perception*. London: Bloomsbury Academic.",
+"desc": "DeLanda combines biology, neuroscience and philosophy to explain how we see, bringing phenomenology and materialism together.",
+"why": "Demanding but clear thinking on matter, perception and form, useful for artists interested in new materialism.",
+"note": "#TODO - Google Books ISBN may be an ebook; check for the print ISBN"
+},
+{
+"id": "flam-matisse-on-art",
+"title": "Matisse on Art",
+"creator": "Henri Matisse (ed. Jack Flam)",
+"year": 1973,
+"isbn": "9780520200371",
+"lccn": "95007226",
+"citation": "Matisse, H. (1995) *Matisse on Art*. Edited by J. Flam. Rev. edn. Berkeley: University of California Press.",
+"desc": "Matisse's writings and interviews about his work, including 'Notes of a Painter', edited with commentary by Jack Flam.",
+"why": "One of the best collections of a painter thinking aloud about colour, drawing and expression."
+},
+{
+"id": "de-zengotita-mediated",
+"title": "Mediated: How the Media Shape Your World",
+"creator": "Thomas de Zengotita",
+"year": 2005,
+"isbn": "9780747570868",
+"citation": "de Zengotita, T. (2007) *Mediated: How the Media Shape Your World*. London: Bloomsbury.",
+"desc": "A satirical essay on life saturated by media, where everything is performed for an audience and we are all flattered into the centre of attention.",
+"why": "Sharp on celebrity, representation and self-presentation, themes much art of the 2000s takes up."
+},
+{
+"id": "goodman-meet-me-in-the-bathroom",
+"title": "Meet Me in the Bathroom: Rebirth and Rock and Roll in New York City 2001–2011",
+"creator": "Lizzy Goodman",
+"year": 2017,
+"isbn": "9780571337996",
+"citation": "Goodman, L. (2017) *Meet Me in the Bathroom: Rebirth and Rock and Roll in New York City 2001–2011*. London: Faber & Faber.",
+"desc": "An oral history of New York's early-2000s music scene, from The Strokes and Yeah Yeah Yeahs to LCD Soundsystem.",
+"why": "Background on the downtown culture that also shaped artists of the time, such as Dash Snow."
+},
+{
+"id": "heller-merz-to-emigre-and-beyond",
+"title": "Merz to Emigre and Beyond: Avant-Garde Magazine Design of the Twentieth Century",
+"creator": "Steven Heller",
+"year": 2003,
+"isbn": "9780714839271",
+"lccn": "2004271055",
+"citation": "Heller, S. (2003) *Merz to Emigre and Beyond: Avant-Garde Magazine Design of the Twentieth Century*. London: Phaidon.",
+"desc": "A richly illustrated history of avant-garde and underground magazines, from Dada and the Bauhaus to punk zines and *Emigre*.",
+"why": "Shows how artists used magazines as a medium in their own right."
+},
+{
+"id": "strickland-minimalism",
+"title": "Minimalism: Origins",
+"creator": "Edward Strickland",
+"year": 1993,
+"isbn": "9780253213884",
+"lccn": "93018396",
+"citation": "Strickland, E. (2000) *Minimalism: Origins*. Bloomington: Indiana University Press.",
+"desc": "A history of how Minimalism emerged in post-war America across painting, sculpture and music.",
+"why": "Unusual in treating minimal art and minimal music together; the original poster found it exactly what they needed."
+},
+{
+"id": "wilson-mining-the-museum",
+"title": "Mining the Museum: An Installation",
+"creator": "Fred Wilson",
+"year": 1994,
+"isbn": "9781565841086",
+"lccn": "93083615",
+"citation": "Wilson, F. (1994) *Mining the Museum: An Installation*. Edited by L.G. Corrin. Baltimore: The Contemporary.",
+"desc": "The book of Fred Wilson's 1992 installation at the Maryland Historical Society, where he rearranged the collection to expose the history of slavery it hid.",
+"why": "A landmark of institutional critique and of artists working with museum collections."
+},
+{
+"id": "herbert-modern-artists-on-art",
+"title": "Modern Artists on Art",
+"creator": "Robert L. Herbert (ed.)",
+"year": 1964,
+"isbn": "9780486411910",
+"lccn": "00043166",
+"citation": "Herbert, R.L. (ed.) (2000) *Modern Artists on Art*. Mineola, NY: Dover.",
+"desc": "A small, cheap collection of essays and manifestos by modern artists, explaining their own movements and aims.",
+"why": "Cheap and delightful: artists explaining modernism in their own words."
+},
+{
+"id": "eshun-more-brilliant-than-the-sun",
+"title": "More Brilliant than the Sun: Adventures in Sonic Fiction",
+"creator": "Kodwo Eshun",
+"year": 1998,
+"isbn": "9780704380257",
+"lccn": "98164279",
+"citation": "Eshun, K. (1998) *More Brilliant than the Sun: Adventures in Sonic Fiction*. London: Quartet Books.",
+"desc": "An exhilarating, theory-heavy book on Black electronic music and jazz, read as a kind of science fiction.",
+"why": "A founding text of Afrofuturism, much read by artists. Copies are expensive, so a commenter suggests borrowing one.",
+"note": "#TODO - check for a current reprint to link instead of the 1998 edition"
+},
+{
+"id": "coagula-most-art-sucks",
+"title": "Most Art Sucks: Five Years of Coagula",
+"creator": "Coagula Art Journal",
+"year": 1998,
+"isbn": "9781889195162",
+"citation": "*Most Art Sucks: Five Years of Coagula* (1998). Santa Monica: Smart Art Press.",
+"desc": "A best-of collection from *Coagula*, the irreverent Los Angeles art paper: gossip, exposés, interviews and satire of the art world.",
+"why": "A mocking, zine-style counterpoint to serious art criticism.",
+"note": "#TODO - editors: Google Books names Tom Patchett, Open Library Walter Robinson and Tom Patchett; the thread credits Mat Gleason. Place (Santa Monica) not in the record"
+},
+{
+"id": "moshfegh-my-year-of-rest-and-relaxation",
+"title": "My Year of Rest and Relaxation",
+"creator": "Ottessa Moshfegh",
+"year": 2018,
+"isbn": "9781784707422",
+"citation": "Moshfegh, O. (2019) *My Year of Rest and Relaxation*. London: Vintage.",
+"desc": "A novel about a young New Yorker who tries to sleep for a year on prescription drugs. She has just lost her job at a trendy Chelsea gallery.",
+"why": "Its satire of the 2000s gallery world and a spoiled young artist rings true to many readers in the art world."
+},
+{
+"id": "barthes-mythologies",
+"title": "Mythologies",
+"creator": "Roland Barthes",
+"year": 1957,
+"isbn": "9780099972204",
+"citation": "Barthes, R. (1993) *Mythologies*. Translated by A. Lavers. London: Vintage.",
+"desc": "Short essays on wrestling, soap powder, striptease, steak and chips and other bits of everyday French culture, showing how they carry hidden meanings.",
+"why": "The classic introduction to reading images and objects as signs, still a staple of art and design courses."
+},
+{
+"id": "perl-new-art-city",
+"title": "New Art City: Manhattan at Mid-Century",
+"creator": "Jed Perl",
+"year": 2005,
+"isbn": "9781400041312",
+"lccn": "2004048846",
+"citation": "Perl, J. (2005) *New Art City: Manhattan at Mid-Century*. New York: Knopf.",
+"desc": "A big, generous history of New York art in the 1940s and 1950s, from the Abstract Expressionists to the artists who worked alongside them.",
+"why": "Gives a full picture of a scene usually told through a few big names; the original poster found it exactly what they wanted."
+},
+{
+"id": "mayer-night-studio",
+"title": "Night Studio: A Memoir of Philip Guston",
+"creator": "Musa Mayer",
+"year": 1988,
+"isbn": "9783906915753",
+"lccn": "2022948686",
+"citation": "Mayer, M. (2023) *Night Studio: A Memoir of Philip Guston*. Cologne: Hauser & Wirth Publishers.",
+"desc": "Philip Guston's daughter writes about growing up with him and about his turn from abstraction to his late cartoon-like figures.",
+"why": "An intimate, moving account of a painter's life and of the cost of a radical change of direction."
+},
+{
+"id": "molesworth-noah-davis",
+"title": "Noah Davis",
+"creator": "Helen Molesworth (ed.)",
+"year": 2020,
+"isbn": "9781644230374",
+"citation": "Molesworth, H. (ed.) (2020) *Noah Davis*. New York: David Zwirner Books.",
+"desc": "A monograph on the painter Noah Davis, who died aged 32, told through his paintings and interviews with friends and collaborators.",
+"why": "Davis's dreamlike scenes of Black life have influenced much recent figurative painting; this is the key book on him."
+},
+{
+"id": "leonardo-notebooks",
+"title": "The Notebooks of Leonardo da Vinci",
+"creator": "Leonardo da Vinci",
+"year": 1998,
+"isbn": "9780192838971",
+"lccn": "99186641",
+"aliases": [
+"Notebooks"
+],
+"citation": "Leonardo da Vinci (1998) *The Notebooks of Leonardo da Vinci*. Edited by I.A. Richter. Oxford: Oxford University Press.",
+"desc": "A selection from Leonardo's notebooks: notes on painting, light, anatomy, nature and machines.",
+"why": "A window onto an artist's curiosity; the commenter recommends compiled and translated editions as good reading.",
+"note": "#TODO - many selections exist; Richter's Oxford World's Classics edition chosen. Year is this edition's"
+},
+{
+"id": "now-dig-this",
+"title": "Now Dig This! Art and Black Los Angeles, 1960–1980",
+"creator": "Kellie Jones (ed.)",
+"year": 2011,
+"isbn": "9783791351360",
+"lccn": "2011024016",
+"citation": "Jones, K. (ed.) (2011) *Now Dig This! Art and Black Los Angeles, 1960–1980*. Los Angeles: Hammer Museum.",
+"desc": "The catalogue of a landmark exhibition of African American artists in Los Angeles, including David Hammons, Betye Saar and Senga Nengudi.",
+"why": "Rewrote the history of American art after 1960 by putting a neglected scene on record."
+},
+{
+"id": "longobardi-ocean-gleaning",
+"title": "Ocean Gleaning",
+"creator": "Pam Longobardi",
+"year": 2022,
+"isbn": "9781734831283",
+"citation": "Longobardi, P. (2022) *Ocean Gleaning*. Fall Line Press.",
+"desc": "A survey of Longobardi's 'Drifters Project', artworks made from plastic collected from beaches around the world.",
+"why": "An example of art, activism and science working together on the climate and ocean crisis.",
+"note": "#TODO - place of publication for Fall Line Press not in the record"
+},
+{
+"id": "nelson-on-freedom",
+"title": "On Freedom: Four Songs of Care and Constraint",
+"creator": "Maggie Nelson",
+"year": 2021,
+"isbn": "9781644450628",
+"lccn": "2020951351",
+"citation": "Nelson, M. (2022) *On Freedom: Four Songs of Care and Constraint*. Minneapolis: Graywolf Press.",
+"desc": "Four long essays on freedom in art, sex, drugs and climate, and how freedom and care for others fit together.",
+"why": "The art chapter tackles recent arguments about offensive art and censorship, useful for understanding the current culture."
+},
+{
+"id": "brodsky-on-grief-and-reason",
+"title": "On Grief and Reason: Essays",
+"creator": "Joseph Brodsky",
+"year": 1995,
+"isbn": "9780374234157",
+"lccn": "94010872",
+"citation": "Brodsky, J. (1995) *On Grief and Reason: Essays*. New York: Farrar, Straus and Giroux.",
+"desc": "Essays written after Brodsky's Nobel Prize, on poets such as Frost and Hardy, on exile, on Venice and on why art matters.",
+"why": "Thinks about creativity and the value of art through poetry; a commenter gives it an A+.",
+"note": "#TODO - UK edition (Penguin Modern Classics, 2011) not found with an ISBN"
+},
+{
+"id": "nerdrum-on-kitsch",
+"title": "On Kitsch",
+"creator": "Odd Nerdrum",
+"year": 2001,
+"isbn": "9788299797832",
+"citation": "Nerdrum, O. (2014) *On Kitsch*. NPress.",
+"desc": "The Norwegian painter's defence of 'kitsch': skilled, emotional, figurative painting outside the art world's idea of progress.",
+"why": "A key text for the contemporary realist and atelier movements; one commenter warns of a cultish following around it.",
+"note": "#TODO - place of publication for NPress not in the record; first English edition 2001 (Open Library) has no ISBN found"
+},
+{
+"id": "campany-on-photographs",
+"title": "On Photographs",
+"creator": "David Campany",
+"year": 2020,
+"isbn": "9780262044240",
+"lccn": "2019955427",
+"citation": "Campany, D. (2020) *On Photographs*. Cambridge, MA: MIT Press.",
+"desc": "Campany chooses 125 photographs, famous and obscure, and writes a short page on each.",
+"why": "A model of how to look at and write about a single photograph."
+},
+{
+"id": "hirst-on-the-way-to-work",
+"title": "On the Way to Work",
+"creator": "Damien Hirst and Gordon Burn",
+"year": 2001,
+"isbn": "9780571202577",
+"citation": "Hirst, D. and Burn, G. (2001) *On the Way to Work*. London: Faber.",
+"desc": "A decade of frank conversations between Hirst and the writer Gordon Burn about art, money, fame, drink and death.",
+"why": "The fullest portrait of Hirst at the height of the YBA years, in his own words."
+},
+{
+"id": "eco-on-ugliness",
+"title": "On Ugliness",
+"creator": "Umberto Eco",
+"year": 2007,
+"isbn": "9780847829866",
+"lccn": "2007930249",
+"citation": "Eco, U. (2007) *On Ugliness*. Translated by A. McEwen. New York: Rizzoli.",
+"desc": "A richly illustrated history of how ugliness, the monstrous and the grotesque have been shown and thought about since ancient times.",
+"why": "The companion to Eco's *History of Beauty*; difficult and sometimes brutal, but fascinating."
+},
+{
+"id": "only-the-young-experimental-art-in-korea",
+"title": "Only the Young: Experimental Art in Korea, 1960s–1970s",
+"creator": "Kyung An and Kang Soojung (eds)",
+"year": 2023,
+"isbn": "9780892075614",
+"lccn": "2023029091",
+"citation": "An, K. and Kang, S. (eds) (2023) *Only the Young: Experimental Art in Korea, 1960s–1970s*. New York: Guggenheim Museum.",
+"desc": "The catalogue of the first North American exhibition of Korea's 'Experimental art', with essays and translated manifestos.",
+"why": "Opens up a little-known avant-garde of performance, installation and video made under an authoritarian state."
+},
+{
+"id": "parikka-operational-images",
+"title": "Operational Images: From the Visual to the Invisual",
+"creator": "Jussi Parikka",
+"year": 2023,
+"isbn": "9781517912109",
+"lccn": "2022052936",
+"citation": "Parikka, J. (2023) *Operational Images: From the Visual to the Invisual*. Minneapolis: University of Minnesota Press.",
+"desc": "A study of images made by and for machines, such as those used in surveillance, mapping and AI, building on Harun Farocki's idea of 'operational images'.",
+"why": "Key reading on machine vision for artists and photographers."
+},
+{
+"id": "gainza-optic-nerve",
+"title": "Optic Nerve",
+"creator": "María Gainza",
+"year": 2014,
+"isbn": "9781787300279",
+"citation": "Gainza, M. (2019) *Optic Nerve*. Translated by T. Bunstead. London: Harvill Secker.",
+"desc": "Linked stories in which a woman in Buenos Aires tells her life through the paintings she loves, from El Greco to Rothko.",
+"why": "A mix of essay, memoir and fiction that shows how looking at art can shape a life."
+}
+]
