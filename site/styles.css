@@ -51,7 +51,8 @@ header p { max-width: var(--intro-measure); margin: 0 0 var(--space-2); color: v
 .copy { position: relative; display: inline-flex; align-items: center; justify-content: center; vertical-align: -3px; margin-left: var(--space-1); padding: 2px; font-size: var(--size-ui); color: var(--muted); background: none; border: 0; border-radius: var(--radius); cursor: pointer; }
 .copy::before { content: ""; position: absolute; inset: calc(-1 * var(--space-3)); }   /* bigger tap area, same look */
 .copy:hover, .copy.done { color: var(--link); }
-.body { max-width: var(--measure); }
+/* Running text keeps a readable line length; the subjects box and mentions run the full width, like the rules. */
+.body h2, .body p, .members { max-width: var(--measure); }
 .body p { margin: 0 0 var(--space-3); }
 .part { font-size: var(--size-ui); margin: calc(-1 * var(--space-1)) 0 var(--space-3); }
 .members { margin: 0 0 var(--space-3); padding-left: var(--space-6); font-size: var(--size-ui); }

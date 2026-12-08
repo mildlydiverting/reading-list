@@ -31,18 +31,18 @@
 
   /* ---- Type ---- */
   --font-body: "Karla", system-ui, sans-serif;
-  --weight-body: 400;        /* design system says 330 for body: to settle */
+  --weight-body: 300;        /* design system says 330 for body: to settle */
   --weight-medium: 500;
   --weight-bold: 700;
   --leading-body: 1.55;
   --leading-heading: 1.12;
   --leading-tight: 1;
-  --tracking-heading: -0.015em;
+  --tracking-heading: -0.012em;
   --tracking-eyebrow: 0.08em;
 
   --size-h1: clamp(32px, 5vw, 42px);  /* h1, fluid */
   --size-h4: 20px;                    /* entry titles */
-  --size-tab: 20px;                   /* category tabs (design system h4) */
+  --size-tab: 26px;                   /* category tabs (design system h4) */
   --size-body: 16px;
   --size-ui: 15px;                    /* LOCAL: buttons, mentions, secondary text */
   --size-meta: 14px;                  /* LOCAL: meta lines, counts */
