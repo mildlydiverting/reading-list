@@ -1,51 +1,69 @@
 topic_id,label,facet,broader,scope_note,aat,lcsh,wikidata,status
-photography,Photography,subject,,,300054225,sh85101206,Q11633,draft
-painting,Painting,subject,,,300054216,sh85096661,Q11629,draft
-drawing,Drawing,subject,,,300033973,sh85039408,Q93184,draft
-sculpture,Sculpture,subject,,,300264383,sh85119004,Q11634,draft
-installation-art,Installation art,subject,,,300047896,,Q212431,draft
-printmaking,Printmaking and prints,subject,,,300131119,,Q271588,draft
-graphic-design,Graphic design,subject,,,300054181,,Q185925,draft
-illustration,Illustration,subject,,,300015578,,Q178659,draft
-performance-art,Performance art,subject,,,300121445,sh85099809,Q213156,draft
-video-art,Video art,subject,,,,sh85143195,Q682010,draft
-art-and-technology,Art and technology,subject,,"Art that uses, or is about, technology and machines. No single equivalent in AAT, LCSH or Wikidata.",,,,draft
-new-media-art,New media art,subject,art-and-technology,,300386814,,Q378604,draft
-digital-art,Digital art,subject,new-media-art,,300386810,sh85029482,Q860372,draft
-internet-art,Internet art,subject,new-media-art,,300419940,,Q1569950,draft
-electronic-art,Electronic art,subject,new-media-art,,300387714,,Q5358332,draft
-interactive-and-immersive-art,Interactive and immersive art,subject,new-media-art,,300266754,sh00000460,Q2394336,draft
-virtual-reality,Virtual and augmented reality,subject,new-media-art,,300238469,sh92000880,Q170519,draft
-artificial-intelligence,Artificial intelligence,subject,art-and-technology,,300251574,sh85008180,Q11660,draft
-minimalism,Minimalism,subject,,,300065758,,Q6865348,draft
-social-practice,Social practice,subject,,"Socially engaged art: art made with and among people. Ids are for participatory art, the closest match.",300417632,,Q13581293,draft
-relational-art,Relational art,subject,social-practice,,300391190,sh2004000675,Q2566149,draft
-afrofuturism,Afrofuturism,subject,,,,sh2018002914,Q3362516,draft
-environment-and-ecology,Environment and ecology,subject,,,300249275,,Q21036728,draft
-labour,Labour and work,subject,,,300263340,sh90004091,Q268378,draft
-time,Time,subject,,"No single equivalent in AAT, LCSH or Wikidata.",,,,draft
-materials-and-process,Materials and process,subject,,"How artists work with materials and make things. No single equivalent in AAT, LCSH or Wikidata.",,,,draft
-motherhood,Motherhood,subject,,,,sh85087522,Q1956046,draft
-art-market,Art market,subject,,,300055675,sh2007101418,Q1239532,draft
-art-world,Art world,subject,,"How the art world works: its people, gossip and politics.",,,Q2493043,draft
-museums-and-galleries,Museums and galleries,subject,,,300312281,sh85088723,Q33506,draft
-korean-art,Korean art,subject,,,,sh85007749,Q929402,draft
-african-american-art,African American art,subject,,,,sh85001790,Q4689680,draft
-art-since-2000,Art since 2000,subject,,"What has happened in art in the last twenty years or so. Ids are for contemporary art, a broader term.",300264737,,Q186030,draft
-culture-and-society,Culture and society,subject,,"Books that help you understand the culture art is made in. Ids are for culture, a broader term.",300055768,sh85034755,Q11042,draft
-feminist,Feminist,lens,,,300055786,sh85047741,Q7252,draft
-race,Race,lens,,,300256475,sh85110232,Q3254959,draft
-black-studies,Black studies,lens,race,,,sh85001992,Q383968,draft
-criticism,Criticism,form,,,300168233,sh85007989,Q1143847,draft
-theory,Theory and aesthetics,form,,Art theory and philosophy of art.,300054280,sh85001441,Q35986,draft
-survey,Surveys and histories,form,,,300054233,sh85007488,Q50637,draft
-artists-writings,Artists' writings,form,,"Artists writing about their own work: essays, letters, diaries. No equivalent found in Wikidata.",,,,draft
-biography,Biography,form,,,,sh85014152,Q36279,draft
-fiction,Fiction,form,,,300202580,,Q8261,draft
-essays,Essays,form,,,300026291,sh85044914,Q35760,draft
-periodicals,Magazines and journals,form,,,300026657,sh85099890,Q1002697,draft
-audiobook,Audiobooks,form,,,300266747,sh93004333,Q106833,draft
-introduction,Introductions,use,,For someone new to contemporary art.,,,,draft
-art-education,Art school and self-education,use,,"Preparing for, or standing in for, art school.",300174155,sh85007505,Q1757598,draft
-studio-practice,Studio practice,use,,Books to feed an artist's own work.,,,,draft
-professional-practice,Careers and professional practice,use,,Working as an artist or in the art world.,,,,draft
+photography,Photography,subject,,,300054225,sh85101206,Q11633,agreed
+painting,Painting,subject,,,300054216,sh85096661,Q11629,agreed
+drawing,Drawing,subject,,,300033973,sh85039408,Q93184,agreed
+sculpture,Sculpture,subject,,,300264383,sh85119004,Q11634,agreed
+installation-art,Installation art,subject,,,300047896,,Q212431,agreed
+printmaking,Printmaking and prints,subject,,,300131119,,Q271588,agreed
+graphic-design,Graphic design,subject,,,300054181,,Q185925,agreed
+illustration,Illustration,subject,,,300015578,,Q178659,agreed
+performance-art,Performance art,subject,,,300121445,sh85099809,Q213156,agreed
+video-art,Video art,subject,moving-image,,,sh85143195,Q682010,agreed
+art-and-technology,Art and technology,subject,,"Art that uses, or is about, technology and machines. No single equivalent in AAT, LCSH or Wikidata.",,,,agreed
+new-media-art,New media art,subject,art-and-technology,,300386814,,Q378604,agreed
+digital-art,Digital art,subject,new-media-art,,300386810,sh85029482,Q860372,agreed
+internet-art,Internet art,subject,new-media-art,,300419940,,Q1569950,agreed
+electronic-art,Electronic art,subject,new-media-art,,300387714,,Q5358332,agreed
+interactive-and-immersive-art,Interactive and immersive art,subject,new-media-art,,300266754,sh00000460,Q2394336,agreed
+virtual-reality,Virtual and augmented reality,subject,new-media-art,,300238469,sh92000880,Q170519,agreed
+artificial-intelligence,Artificial intelligence,subject,art-and-technology,,300251574,sh85008180,Q11660,agreed
+minimalism,Minimalism,subject,,,300065758,,Q6865348,agreed
+social-practice,Social practice,subject,,"Socially engaged art: art made with and among people. Ids are for participatory art, the closest match.",300417632,,Q13581293,agreed
+relational-art,Relational art,subject,social-practice,,300391190,sh2004000675,Q2566149,agreed
+afrofuturism,Afrofuturism,subject,,,,sh2018002914,Q3362516,agreed
+environment-and-ecology,Environment and ecology,subject,,,300249275,,Q21036728,agreed
+labour,Labour and work,subject,,,300263340,sh90004091,Q268378,agreed
+time,Time,subject,,"No single equivalent in AAT, LCSH or Wikidata.",,,,agreed
+materials-and-process,Materials and process,subject,,"How artists work with materials and make things. No single equivalent in AAT, LCSH or Wikidata.",,,,agreed
+motherhood,Motherhood,subject,,,,sh85087522,Q1956046,agreed
+art-market,Art market,subject,,,300055675,sh2007101418,Q1239532,agreed
+art-world,Art world,subject,,"How the art world works: its people, gossip and politics.",,,Q2493043,agreed
+museums-and-galleries,Museums and galleries,subject,,,300312281,sh85088723,Q33506,agreed
+korean-art,Korean art,subject,,,,sh85007749,Q929402,agreed
+african-american-art,African American art,subject,african-and-diaspora-art,,,sh85001790,Q4689680,agreed
+art-since-2000,Art since 2000,subject,,"What has happened in art in the last twenty years or so. Ids are for contemporary art, a broader term.",300264737,,Q186030,agreed
+culture-and-society,Culture and society,subject,,"Books that help you understand the culture art is made in. Ids are for culture, a broader term.",300055768,sh85034755,Q11042,agreed
+feminist,Feminist,lens,,,300055786,sh85047741,Q7252,agreed
+race,Race,lens,,,300256475,sh85110232,Q3254959,agreed
+black-studies,Black studies,lens,race,,,sh85001992,Q383968,agreed
+criticism,Criticism,form,,,300168233,sh85007989,Q1143847,agreed
+theory,Theory and aesthetics,form,,Art theory and philosophy of art.,300054280,sh85001441,Q35986,agreed
+survey,Surveys and histories,form,,,300054233,sh85007488,Q50637,agreed
+artists-writings,Artists' writings,form,,"Artists writing about their own work: essays, letters, diaries. No equivalent found in Wikidata.",,,,agreed
+biography,Biography,form,,,,sh85014152,Q36279,agreed
+fiction,Fiction,form,,,300202580,,Q8261,agreed
+essays,Essays,form,,,300026291,sh85044914,Q35760,agreed
+periodicals,Magazines and journals,form,,,300026657,sh85099890,Q1002697,agreed
+audiobook,Audiobooks,form,,,300266747,sh93004333,Q106833,agreed
+introduction,Introductions,use,,For someone new to contemporary art.,,,,agreed
+art-education,Art school and self-education,use,,"Preparing for, or standing in for, art school.",300174155,sh85007505,Q1757598,agreed
+studio-practice,Studio practice,use,,Books to feed an artist's own work.,,,,agreed
+professional-practice,Careers and professional practice,use,,Working as an artist or in the art world.,,,,agreed
+craft,Craft,subject,,"Making by hand as a practice and field: studio craft, craftivism, the politics of the handmade.",300054704,,Q2207288,agreed
+textiles,Textiles,subject,craft,"Textile and fibre art: weaving, quilting, knitting, embroidery. Wikidata id is for textile art; the AAT id is for textiles as material.",300231565,,Q10988986,agreed
+colour,Colour,subject,,,300056130,sh85028700,Q1075,agreed
+conceptual-art,Conceptual art,subject,,,300264827,sh85029624,Q203209,agreed
+global-art,Global art,subject,,"Art and art worlds beyond Europe and North America, and the globalised art world since 1989. Split out asian-art if enough works gather.",,,Q107667824,agreed
+african-and-diaspora-art,African and diaspora art,subject,,"Art by artists of Africa and the African diaspora. Ids are for African art; see also African diaspora (LCSH sh91005631, Wikidata Q385967).",,sh85007528,Q386302,agreed
+black-british-art,Black British art,subject,african-and-diaspora-art,"Art by Black British artists. No direct equivalent in AAT, LCSH or Wikidata (Black Britons is Q3244280).",,,,agreed
+comics,Comics and graphic novels,subject,,,300015635,sh85028863,Q1004,agreed
+moving-image,Moving image,subject,,"Artists' film and moving image, including video art. No single equivalent in AAT, LCSH or Wikidata.",,,,agreed
+curating,Curating,subject,,,300054277,sh2012000150,Q63386008,agreed
+anatomy,Anatomy,subject,,Anatomy for artists. Ids are for human anatomy.,,sh85004839,Q3999,agreed
+philosophy,Philosophy,subject,,"Philosophy in general, as distinct from art theory (theory).",300054279,sh85100849,Q5891,agreed
+spirituality,Spirituality,subject,,,,sh85126779,Q168796,agreed
+queer,Queer and LGBTQIA+,lens,,,,,Q51415,agreed
+documentary,Documentary,form,,"Documentary film, TV and video. Ids are for documentary film.",300375156,sh85088115,Q93204,agreed
+interviews,Interviews and talks,form,,"Interviews, conversations, lectures and talks, in print or recorded.",300255438,sh85067568,Q178651,agreed
+poetry,Poetry,form,,,300055931,sh85103704,Q482,agreed
+creativity,Creativity,use,,"The creative process, habits and getting unstuck. Not self-help as such.",300056113,sh85033833,Q170658,agreed

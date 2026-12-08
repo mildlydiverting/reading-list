@@ -131,4 +131,18 @@ $('list').addEventListener('click',async e=>{
   }catch(err){btn.setAttribute('aria-label','Could not copy');}
 });
 window.addEventListener('hashchange',()=>{render();const f=focusId();if(f)$(f)?.scrollIntoView()});
+
+// Theme switcher: 'auto' follows the device; light or dark is remembered in this browser.
+const showTheme=()=>{
+  const cur=document.documentElement.dataset.theme||'auto';
+  for(const b of $('theme').children) b.setAttribute('aria-pressed',b.dataset.set===cur);
+};
+$('theme').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  const t=b.dataset.set, root=document.documentElement;
+  if(t==='auto') delete root.dataset.theme; else root.dataset.theme=t;
+  try{t==='auto'?localStorage.removeItem('theme'):localStorage.setItem('theme',t)}catch(e){}
+  showTheme();
+});
+showTheme();
 }

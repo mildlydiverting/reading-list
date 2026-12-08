@@ -13,6 +13,13 @@ svg.i { width: 1em; height: 1em; flex: none; fill: none; stroke: currentColor; s
 .wrap { max-width: var(--page-max); margin-inline: auto; padding: var(--page-pad-y) var(--page-pad-x); }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 
+/* ---- Theme switcher ---- */
+.theme { position: absolute; top: var(--space-2); right: var(--space-2); display: flex; }
+.theme button { display: grid; place-items: center; width: var(--tap); height: var(--tap); padding: 0; font-size: var(--size-h4); color: var(--muted); background: none; border: 0; border-bottom: var(--tab-underline) solid transparent; cursor: pointer; }
+.theme button:hover { color: var(--link-hover); background: var(--hover-tint); }
+.theme button[aria-pressed=true] { color: var(--ink); border-bottom-color: var(--link); }
+.wrap { padding-top: max(var(--page-pad-y), calc(var(--tap) + var(--space-4))); }   /* keeps the heading clear of the switcher */
+
 /* ---- Header ---- */
 header h1 { font-size: var(--size-h1); margin-bottom: var(--space-3); text-wrap: balance; }
 header p { max-width: var(--intro-measure); margin: 0 0 var(--space-2); color: var(--muted); }

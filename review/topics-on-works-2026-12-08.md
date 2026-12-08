@@ -1,0 +1,1095 @@
+---
+status: proposed
+date: 2026-12-08
+---
+
+# Topics on works: proposals
+
+A first pass at topics for every work, drafted by Claude from each work's description, Library of Congress subjects and the lists it appears in. Nothing is applied yet.
+
+## How to review
+
+1. Each line is one work, then `::`, then its topics.
+2. Delete topics that don't fit. Add any from the key below, separated by commas.
+3. Nothing after `::` means no topics.
+4. Tell Claude when you're done. `scripts/apply-topics.py` copies them into each work's `topics`.
+
+Aim: two or three topics each. Form topics (criticism, theory…) apply mostly to books and articles. Artists' memoirs, letters and diaries are `artists-writings`; `biography` is a life written by someone else.
+
+## Topics key
+
+- **Subject:** `photography`, `painting`, `drawing`, `sculpture`, `installation-art`, `printmaking`, `graphic-design`, `illustration`, `performance-art`, `video-art` (in moving-image), `art-and-technology`, `new-media-art` (in art-and-technology), `digital-art` (in new-media-art), `internet-art` (in new-media-art), `electronic-art` (in new-media-art), `interactive-and-immersive-art` (in new-media-art), `virtual-reality` (in new-media-art), `artificial-intelligence` (in art-and-technology), `minimalism`, `social-practice`, `relational-art` (in social-practice), `afrofuturism`, `environment-and-ecology`, `labour`, `time`, `materials-and-process`, `motherhood`, `art-market`, `art-world`, `museums-and-galleries`, `korean-art`, `african-american-art` (in african-and-diaspora-art), `art-since-2000`, `culture-and-society`, `craft`, `textiles` (in craft), `colour`, `conceptual-art`, `global-art`, `african-and-diaspora-art`, `black-british-art` (in african-and-diaspora-art), `comics`, `moving-image`, `curating`, `anatomy`, `philosophy`, `spirituality`
+- **Lens:** `feminist`, `race`, `black-studies` (in race), `queer`
+- **Form:** `criticism`, `theory`, `survey`, `artists-writings`, `biography`, `fiction`, `essays`, `periodicals`, `audiobook`, `documentary`, `interviews`, `poetry`
+- **Use:** `introduction`, `art-education`, `studio-practice`, `professional-practice`, `creativity`
+
+## Added after first review (8 Dec)
+
+18 new topics, from Kim's answers to the gaps list: `craft`, `textiles` (in craft), `colour`, `conceptual-art`, `global-art`, `african-and-diaspora-art`, `black-british-art` (in african-and-diaspora-art), `comics`, `moving-image`, `curating`, `anatomy`, `philosophy`, `spirituality`, `queer`, `documentary`, `interviews`, `poetry`, `creativity`. `african-american-art` now sits in `african-and-diaspora-art`, and `video-art` in `moving-image`.
+
+231 works were re-tagged with them. Where a new topic replaced a stand-in, the old one was removed: for example `materials-and-process` became `craft` or `textiles`, `studio-practice` became `creativity` for the self-help books, and `artists-writings` became `interviews`.
+
+Still to think about: `asian-art`, if enough works gather under `global-art`.
+
+## Read (594)
+
+### Essay or article
+
+- [[spirovski-baby-shaped-hole|'A baby-shaped hole': when creativity clashes with the call of motherhood]] (Loribelle Spirovski) :: motherhood
+- [[gomez-pena-declaration-of-poetic-disobedience|A Declaration of Poetic Disobedience from the New Border]] (Guillermo Gómez-Peña) :: performance-art, artists-writings
+- [[burbridge-after-photography-as-contemporary-art|After Photography as Contemporary Art]] (Ben Burbridge) :: photography, essays, art-since-2000
+- [[somaini-algorithmic-images|Algorithmic Images: Artificial Intelligence and Visual Culture]] (Antonio Somaini) :: artificial-intelligence, theory, essays
+- [[meow-wolf-beginners-guide-to-installation-art|Approachable Art: A Beginner's Guide to Installation Art]] (Meow Wolf) :: installation-art, interactive-and-immersive-art, introduction
+- [[kelley-artist-critic|Artist/Critic]] (Mike Kelley) :: artists-writings, criticism, essays
+- [[greenberg-avant-garde-and-kitsch|Avant-Garde and Kitsch]] (Clement Greenberg) :: criticism, essays
+- [[boyle-family-beyond-image|Beyond Image]] (Boyle Family) :: artists-writings
+- [[projective-consciousness-model-virtual-humans|Combining the Projective Consciousness Model and Virtual Humans for Immersive Psychological Research: A Proof-of-concept Simulating a ToM Assessment]] (David Rudrauf et al.) :: virtual-reality, artificial-intelligence
+- [[steinberg-contemporary-art-and-the-plight|Contemporary Art and the Plight of Its Public]] (Leo Steinberg) :: criticism, essays
+- [[puccio-creative-process-chapter|Creative process chapter (draft)]] (Gerard Puccio & Susan Keller-Mathers) :: creativity
+- [[ukeles-manifesto-for-maintenance-art-1969|Manifesto for Maintenance Art 1969!]] (Mierle Laderman Ukeles) :: labour, artists-writings, feminist, conceptual-art
+- [[steyerl-mean-images|Mean Images]] (Hito Steyerl) :: artificial-intelligence, essays
+- [[willems-mo-willems-interview|Mo Willems interview (Slate)]] (Mo Willems) :: illustration, interviews
+- [[sontag-on-style|On Style]] (Susan Sontag) :: criticism, essays
+- [[bruno-ramble-city|Ramble City: Postmodernism and Blade Runner]] (Giuliana Bruno) :: theory, essays, moving-image
+- [[lewis-relational-art|Relational Art]] (Ben Lewis) :: relational-art, criticism
+- [[krauss-essay-on-richard-serra|Richard Serra: Sculpture]] (Rosalind E. Krauss) :: sculpture, criticism
+- [[krauss-sculpture-in-the-expanded-field|Sculpture in the Expanded Field]] (Rosalind Krauss) :: sculpture, installation-art, criticism, essays
+- [[fischli-stop-painting|Stop Painting]] (Peter Fischli) :: painting, artists-writings, essays
+- [[troemel-accidental-audience|The Accidental Audience]] (Brad Troemel) :: internet-art, artists-writings, essays
+- [[rosenberg-american-action-painters|The American Action Painters]] (Harold Rosenberg) :: painting, criticism, essays
+- [[art-basel-ubs-art-market-report|The Art Basel and UBS Art Market Report]] (Art Basel and UBS) :: art-market
+- [[barthes-death-of-the-author|The Death of the Author]] (Roland Barthes) :: theory, essays
+- [[crimp-end-of-painting|The End of Painting]] (Douglas Crimp) :: painting, criticism, essays
+- [[syms-mundane-afrofuturist-manifesto|The Mundane Afrofuturist Manifesto]] (Martine Syms) :: afrofuturism, artists-writings
+- [[kissick-rise-of-bad-figurative-painting|The Rise of Bad Figurative Painting]] (Dean Kissick) :: painting, criticism, art-since-2000, essays
+- [[weitz-role-of-theory-in-aesthetics|The Role of Theory in Aesthetics]] (Morris Weitz) :: theory, essays
+- [[benjamin-work-of-art-in-the-age|The Work of Art in the Age of Mechanical Reproduction]] (Walter Benjamin) :: theory, essays, photography
+- [[greenberg-towards-a-newer-laocoon|Towards a Newer Laocoon]] (Clement Greenberg) :: criticism, painting, essays
+- [[stiles-uncorrupted-joy|Uncorrupted Joy: International Art Actions]] (Kristine Stiles) :: performance-art, essays
+- [[e-flux-what-is-contemporary-art-issue|What Is Contemporary Art? (e-flux journal issue 11)]] (e-flux journal) :: art-since-2000, theory, periodicals
+- [[nochlin-why-have-there-been-no|Why Have There Been No Great Women Artists?]] (Linda Nochlin) :: feminist, essays, criticism
+- [[short-worldbuilding-in-immersive-theatre|Worldbuilding in Immersive Theatre]] (Emily Short) :: interactive-and-immersive-art, performance-art
+
+### Book
+
+- [[danchev-100-artists-manifestos|100 Artists' Manifestos: From the Futurists to the Stuckists]] (Alex Danchev (ed.)) :: artists-writings
+- [[beers-100-painters-of-tomorrow|100 Painters of Tomorrow]] (Kurt Beers) :: painting, art-since-2000
+- [[ai-weiwei-1000-years-of-joys-and-sorrows|1000 Years of Joys and Sorrows: A Memoir]] (Ai Weiwei) :: artists-writings, global-art
+- [[thornton-2014-33-artists-in-3-acts|33 Artists in 3 Acts]] (Sarah Thornton) :: art-world, art-since-2000, audiobook
+- [[dali-50-secrets-of-magic-craftsmanship|50 Secrets of Magic Craftsmanship]] (Salvador Dalí) :: painting, artists-writings, studio-practice
+- [[levy-book-about-ray|A Book About Ray]] (Ellen Levy) :: biography, criticism
+- [[solnit-field-guide-to-getting-lost|A Field Guide to Getting Lost]] (Rebecca Solnit) :: essays
+- [[yourgrau-man-jumps-out-of-an-airplane|A Man Jumps Out of an Airplane]] (Barry Yourgrau) :: fiction
+- [[barnet-short-guide-to-writing-about|A Short Guide to Writing About Art]] (Sylvan Barnet) :: criticism, art-education
+- [[deleuze-thousand-plateaus|A Thousand Plateaus: Capitalism and Schizophrenia]] (Gilles Deleuze and Félix Guattari) :: theory
+- [[honour-world-history-of-art|A World History of Art]] (Hugh Honour and John Fleming) :: survey, global-art
+- [[israel-year-in-the-art-world|A Year in the Art World: An Insider's View]] (Matthew Israel) :: art-world, professional-practice, introduction
+- [[eno-year-with-swollen-appendices|A Year with Swollen Appendices]] (Brian Eno) :: artists-writings, studio-practice
+- [[adorno-aesthetic-theory|Aesthetic Theory]] (Theodor W. Adorno) :: theory
+- [[dillon-affinities|Affinities: On Art and Fascination]] (Brian Dillon) :: criticism, essays
+- [[danto-after-the-end-of-art|After the End of Art: Contemporary Art and the Pale of History]] (Arthur C. Danto) :: theory
+- [[sontag-1966-against-interpretation|Against Interpretation]] (Susan Sontag) :: criticism, essays
+- [[glimcher-agnes-martin|Agnes Martin: Paintings, Writings, Remembrances]] (Arne Glimcher) :: painting, artists-writings
+- [[zylinska-ai-art|AI Art: Machine Visions and Warped Dreams]] (Joanna Zylinska) :: artificial-intelligence, theory
+- [[weiwei-ai-weiweis-blog|Ai Weiwei's Blog: Writings, Interviews, and Digital Rants, 2006–2009]] (Ai Weiwei (ed. Lee Ambrozy)) :: artists-writings, internet-art, global-art
+- [[hickey-1997-air-guitar|Air Guitar: Essays on Art & Democracy]] (Dave Hickey) :: criticism, essays, culture-and-society
+- [[ranciere-aisthesis|Aisthesis: Scenes from the Aesthetic Regime of Art]] (Jacques Rancière) :: theory
+- [[giacometti-alberto-giacometti-writings|Alberto Giacometti: Works, Writings, Interviews]] (Ángel González) :: artists-writings, sculpture, interviews
+- [[whitfield-all-that-glitters|All That Glitters: A Story of Friendship, Fraud and Fine Art]] (Orlando Whitfield) :: art-market, art-world
+- [[berman-all-that-is-solid-melts-into-air|All That Is Solid Melts into Air: The Experience of Modernity]] (Marshall Berman) :: theory, culture-and-society
+- [[bourriaud-altermodern|Altermodern: Tate Triennial 2009]] (Nicolas Bourriaud (ed.)) :: art-since-2000, theory, curating
+- [[wyeth-andrew-wyeth-autobiography|Andrew Wyeth: Autobiography]] (Andrew Wyeth) :: artists-writings, painting
+- [[danto-andy-warhol|Andy Warhol]] (Arthur C. Danto) :: biography
+- [[ponce-de-leon-another-aesthetics-is-possible|Another Aesthetics Is Possible: Arts of Rebellion in the Fourth World War]] (Jennifer Ponce de León) :: social-practice, theory, global-art
+- [[burtynsky-anthropocene|Anthropocene]] (Edward Burtynsky, Jennifer Baichwal and Nicholas de Pencier) :: photography, environment-and-ecology
+- [[antinomies-of-art-and-culture|Antinomies of Art and Culture: Modernity, Postmodernity, Contemporaneity]] (Terry Smith, Okwui Enwezor and Nancy Condee (eds)) :: theory, art-since-2000, global-art
+- [[karpowicz-thin-places|Anubis: Thin Places 3]] (Joanna Karpowicz) :: painting
+- [[osborne-anywhere-or-not-at-all|Anywhere or Not at All: Philosophy of Contemporary Art]] (Peter Osborne) :: theory, art-since-2000, conceptual-art
+- [[mcevilley-art-and-discontent|Art & Discontent: Theory at the Millennium]] (Thomas McEvilley) :: criticism, theory
+- [[bayles-art-and-fear|Art & Fear: Observations on the Perils (and Rewards) of Artmaking]] (David Bayles and Ted Orland) :: studio-practice, creativity
+- [[fowkes-art-and-climate-change|Art and Climate Change]] (Maja Fowkes and Reuben Fowkes) :: environment-and-ecology, survey, art-since-2000
+- [[greenberg-art-and-culture|Art and Culture: Critical Essays]] (Clement Greenberg) :: criticism, painting, essays
+- [[dissanayake-art-and-intimacy|Art and Intimacy: How the Arts Began]] (Ellen Dissanayake) :: theory, motherhood
+- [[gerlis-art-as-an-investment|Art as an Investment? A Survey of Comparative Assets]] (Melanie Gerlis) :: art-market
+- [[dewey-art-as-experience|Art as Experience]] (John Dewey) :: theory
+- [[de-botton-art-as-therapy|Art as Therapy]] (Alain de Botton and John Armstrong) :: introduction
+- [[davis-2022-art-in-the-after-culture|Art in the After-Culture: Capitalist Crisis and Cultural Strategy]] (Ben Davis) :: criticism, art-since-2000, artificial-intelligence, art-market
+- [[harrison-1992-art-in-theory-19002000|Art in Theory 1900–2000: An Anthology of Changing Ideas]] (Charles Harrison & Paul Wood (eds)) :: theory, artists-writings, art-education
+- [[saltz-art-is-life|Art Is Life: Icons and Iconoclasts, Visionaries and Vigilantes, and Flashes of Hope in the Night]] (Jerry Saltz) :: criticism, essays, art-since-2000
+- [[elkin-art-monsters|Art Monsters: Unruly Bodies in Feminist Art]] (Lauren Elkin) :: feminist, criticism
+- [[eimert-art-of-the-20th-century|Art of the 20th Century]] (Dorothea Eimert) :: survey
+- [[horowitz-art-of-the-deal|Art of the Deal: Contemporary Art in a Global Financial Market]] (Noah Horowitz) :: art-market, art-since-2000
+- [[hooks-art-on-my-mind|Art on My Mind: Visual Politics]] (bell hooks) :: black-studies, feminist, criticism, african-american-art
+- [[foster-2004-art-since-1900|Art Since 1900: Modernism, Antimodernism, Postmodernism]] (Hal Foster, Rosalind Krauss, Yve-Alain Bois, Benjamin Buchloh (& David Joselit)) :: survey, art-since-2000, theory
+- [[taylor-art-today|Art Today]] (Brandon Taylor) :: survey, art-since-2000, introduction
+- [[praznik-art-work|Art Work: Invisible Labour and the Legacy of Yugoslav Socialism]] (Katja Praznik) :: labour, professional-practice
+- [[siegel-art-works|Art Works: Money]] (Katy Siegel and Paul Mattick) :: art-market
+- [[taylor-art-an-enemy-of-the-people|Art, an Enemy of the People]] (Roger L. Taylor) :: theory, culture-and-society
+- [[reinhardt-art-as-art|Art-as-Art: The Selected Writings of Ad Reinhardt]] (Ad Reinhardt (ed. Barbara Rose)) :: artists-writings, painting, minimalism
+- [[bhandari-2009-art-work|Art/Work]] (Heather Darcy Bhandari & Jonathan Melber) :: professional-practice, art-market
+- [[aira-artforum|Artforum]] (César Aira) :: fiction, art-world
+- [[bishop-2012-artificial-hells|Artificial Hells: Participatory Art and the Politics of Spectatorship]] (Claire Bishop) :: social-practice, criticism, survey
+- [[andrews-artists-kitchen|Artist's Kitchen]] (Sybil Andrews) :: drawing, studio-practice
+- [[bird-artists-letters|Artists' Letters: Leonardo da Vinci to David Hockney]] (Michael Bird) :: artists-writings
+- [[tsing-arts-of-living-on-a-damaged|Arts of Living on a Damaged Planet: Ghosts and Monsters of the Anthropocene]] (Anna Lowenhaupt Tsing, Heather Anne Swanson, Elaine Gan and Nils Bubandt (eds)) :: environment-and-ecology, essays
+- [[johnson-at-work|At Work: The Art of California Labor]] (Mark Dean Johnson (ed.)) :: labour
+- [[crawford-atlas-of-ai|Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence]] (Kate Crawford) :: artificial-intelligence, labour, environment-and-ecology, audiobook
+- [[wren-authenticity-is-a-feeling|Authenticity Is a Feeling: My Life in PME-ART]] (Jacob Wren) :: performance-art, artists-writings
+- [[carson-autobiography-of-red|Autobiography of Red: A Novel in Verse]] (Anne Carson) :: poetry, queer
+- [[andel-avant-garde-page-design-19001950|Avant-Garde Page Design 1900–1950]] (Jaroslav Anděl) :: graphic-design, survey
+- [[fischl-bad-boy|Bad Boy: My Life On and Off the Canvas]] (Eric Fischl and Michael Stone) :: painting, artists-writings, art-world
+- [[schoonmaker-barkley-l-hendricks|Barkley L. Hendricks: Birth of the Cool]] (Trevor Schoonmaker (ed.)) :: painting, african-american-art
+- [[cohen-beautiful-losers|Beautiful Losers]] (Leonard Cohen) :: fiction
+- [[adams-beauty-in-photography|Beauty in Photography: Essays in Defense of Traditional Values]] (Robert Adams) :: photography, essays, artists-writings
+- [[marioni-beer-art-and-philosophy|Beer, Art, and Philosophy: A Memoir]] (Tom Marioni) :: artists-writings, social-practice, conceptual-art
+- [[morris-believing-is-seeing|Believing Is Seeing: Observations on the Mysteries of Photography]] (Errol Morris) :: photography, essays
+- [[gilbert-big-magic|Big Magic: Creative Living Beyond Fear]] (Elizabeth Gilbert) :: creativity
+- [[bill-traylor-monograph|Bill Traylor, 1854-1949: Deep Blues]] (Bill Traylor) :: drawing, african-american-art
+- [[lamott-bird-by-bird|Bird by Bird: Some Instructions on Writing and Life]] (Anne Lamott) :: creativity
+- [[butler-portraits|Bisa Butler: Portraits]] (Erica Warren (ed.)) :: african-american-art, textiles
+- [[brown-black-utopias|Black Utopias: Speculative Life and the Music of Other Worlds]] (Jayna Brown) :: afrofuturism, black-studies
+- [[collings-blimey|Blimey!: From Bohemia to Britpop]] (Matthew Collings) :: art-world, introduction
+- [[humphrey-blind-handshake|Blind Handshake]] (David Humphrey) :: criticism, artists-writings, art-world
+- [[kunzru-blue-ruin|Blue Ruin]] (Hari Kunzru) :: fiction, art-world
+- [[nelson-bluets|Bluets]] (Maggie Nelson) :: essays, colour, poetry
+- [[shnayerson-2019-boom|Boom: Mad Money, Mega Dealers, and the Rise of Contemporary Art]] (Michael Shnayerson) :: art-market, art-world, audiobook
+- [[anzaldua-borderlands-la-frontera|Borderlands/La Frontera: The New Mestiza]] (Gloria Anzaldúa) :: race, feminist, queer, poetry
+- [[king-brunelleschis-dome|Brunelleschi's Dome: The Story of the Great Cathedral in Florence]] (Ross King) :: biography
+- [[ware-building-stories|Building Stories]] (Chris Ware) :: fiction, comics, graphic-design
+- [[freeland-but-is-it-art|But Is It Art? An Introduction to Art Theory]] (Cynthia Freeland) :: theory, introduction
+- [[federici-caliban-and-the-witch|Caliban and the Witch: Women, the Body and Primitive Accumulation]] (Silvia Federici) :: feminist, labour
+- [[barthes-1980-camera-lucida|Camera Lucida]] (Roland Barthes) :: photography, theory
+- [[marx-capital|Capital: A Critique of Political Economy]] (Karl Marx) :: theory, labour
+- [[fisher-capitalist-realism|Capitalist Realism: Is There No Alternative?]] (Mark Fisher) :: theory, culture-and-society
+- [[pater-2021-caps-lock|CAPS LOCK]] (Ruben Pater) :: graphic-design, labour, culture-and-society
+- [[lynch-catching-the-big-fish|Catching the Big Fish: Meditation, Consciousness, and Creativity]] (David Lynch) :: creativity, spirituality
+- [[rivkin-chalk|Chalk: The Art and Erasure of Cy Twombly]] (Joshua Rivkin) :: biography, painting
+- [[grosz-chaos-territory-art|Chaos, Territory, Art: Deleuze and the Framing of the Earth]] (Elizabeth Grosz) :: theory
+- [[giblin-chokepoint-capitalism|Chokepoint Capitalism]] (Rebecca Giblin and Cory Doctorow) :: labour, art-and-technology, audiobook
+- [[batchelor-chromophobia|Chromophobia]] (David Batchelor) :: theory, essays, colour
+- [[deleuze-cinema-2|Cinema 2: The Time-Image]] (Gilles Deleuze) :: theory, time, moving-image
+- [[rankine-citizen|Citizen: An American Lyric]] (Claudia Rankine) :: race, black-studies, poetry
+- [[levin-code-as-creative-medium|Code as Creative Medium: A Handbook for Computational Art and Design]] (Golan Levin and Tega Brain) :: digital-art, art-education, studio-practice
+- [[taylor-collage|Collage: The Making of Modern Art]] (Brandon Taylor) :: survey, illustration
+- [[guston-collected-writings|Collected Writings, Lectures, and Conversations]] (Philip Guston (ed. Clark Coolidge)) :: artists-writings, painting, interviews
+- [[gurney-color-and-light|Color and Light: A Guide for the Realist Painter]] (James Gurney) :: painting, illustration, studio-practice, colour
+- [[finlay-colour|Colour: Travels Through the Paintbox]] (Victoria Finlay) :: materials-and-process, painting, audiobook, colour
+- [[debord-comments-on-the-society-of-the-spectacle|Comments on the Society of the Spectacle]] (Guy Debord) :: theory, culture-and-society
+- [[dow-composition|Composition: A Series of Exercises in Art Structure for the Use of Students and Teachers]] (Arthur Wesley Dow) :: art-education, studio-practice, printmaking
+- [[kandinsky-concerning-the-spiritual-in-art|Concerning the Spiritual in Art]] (Wassily Kandinsky) :: artists-writings, painting, theory, spirituality
+- [[engel-conservation-of-time-based-media-art|Conservation of Time-Based Media Art]] (Deena Engel and Joanna Phillips (eds)) :: video-art, new-media-art, museums-and-galleries, moving-image
+- [[roberts-contact|Contact: Art and the Pull of Print]] (Jennifer L. Roberts) :: printmaking, criticism
+- [[dumbadze-contemporary-art-1989|Contemporary Art: 1989 to the Present]] (Alexander Dumbadze and Suzanne Hudson (eds)) :: art-since-2000, introduction, essays
+- [[smith-contemporary-art-world-currents|Contemporary Art: World Currents]] (Terry Smith) :: art-since-2000, survey, global-art
+- [[rorty-contingency-irony-and-solidarity|Contingency, Irony, and Solidarity]] (Richard Rorty) :: philosophy
+- [[for-dummies-business|Creating a Business Plan For Dummies]] (V. Curtis) :: professional-practice
+- [[stewart-creative-practices-for-visual-artists|Creative Practices for Visual Artists: Time, Space, Process]] (Kenneth Steinbach) :: studio-practice
+- [[lefebvre-critique-of-everyday-life|Critique of Everyday Life]] (Henri Lefebvre) :: theory, culture-and-society
+- [[oconnor-culture-is-not-an-industry|Culture Is Not an Industry: Reclaiming Art and Culture for the Common Good]] (Justin O'Connor) :: culture-and-society, labour
+- [[dixon-cybernetic-existentialism|Cybernetic-Existentialism: Freedom, Systems, and Being-for-Others in Contemporary Art and Performance]] (Steve Dixon) :: art-and-technology, performance-art, theory
+- [[cezanne-drawing|Cézanne Drawing]] (Jodi Hauptman and Samantha Friedman (eds)) :: drawing
+- [[currey-daily-rituals|Daily Rituals: How Artists Work]] (Mason Currey) :: studio-practice, creativity
+- [[dana-schutz-jupiters-lottery|Dana Schutz: Jupiter's Lottery]] (Dana Schutz) :: painting, sculpture
+- [[danielle-mckinney-beyond-the-brushstroke|Danielle Mckinney: Beyond the Brushstroke]] (Danielle Mckinney) :: painting, african-american-art
+- [[dansaekhwa-kukje|Dansaekhwa]] (Yongwoo Lee) :: korean-art, painting
+- [[adam-dark-side-of-the-boom|Dark Side of the Boom: The Excesses of the Art Market in the 21st Century]] (Georgina Adam) :: art-market, art-world, art-since-2000
+- [[filipovic-text-on-david-hammons-blizzard-ball|David Hammons: Bliz-aard Ball Sale]] (Elena Filipovic) :: performance-art, african-american-art, criticism
+- [[hockney-david-hockney-autobiography|David Hockney by David Hockney]] (David Hockney) :: artists-writings, painting
+- [[truitt-daybook|Daybook: The Journal of an Artist]] (Anne Truitt) :: artists-writings, sculpture, motherhood
+- [[de-visser-de-tweede-helft|De tweede helft: beeldende kunst na 1945]] (Ad de Visser) :: survey
+- [[roberts-evolution-of-mimi|Deborah Roberts: The Evolution of Mimi]] (Deborah Roberts) :: african-american-art
+- [[heller-design-career|Design Career: Practical Knowledge for Beginning Illustrators and Graphic Designers]] (Steven Heller and Lita Talarico) :: professional-practice, graphic-design, illustration
+- [[hatton-design|Design: An Exposition of the Principles and Practice of the Making of Patterns]] (Richard G. Hatton) :: graphic-design, art-education, craft
+- [[cabanne-1967-dialogues-with-marcel-duchamp|Dialogues with Marcel Duchamp]] (Pierre Cabanne) :: interviews, conceptual-art, introduction
+- [[dali-diary-of-a-genius|Diary of a Genius]] (Salvador Dalí) :: artists-writings
+- [[palahniuk-diary|Diary: A Novel]] (Chuck Palahniuk) :: fiction, painting
+- [[calvino-difficult-loves|Difficult Loves]] (Italo Calvino) :: fiction
+- [[paul-digital-art|Digital Art]] (Christiane Paul) :: digital-art, survey, introduction
+- [[troika-digital-by-design|Digital by Design: Crafting Technology for Products and Environments]] (Conny Freyer, Sebastien Noel and Eva Rucki (Troika)) :: electronic-art, graphic-design, art-and-technology
+- [[miller-digital-storytelling|Digital Storytelling: A Creator's Guide to Interactive Entertainment]] (Carolyn Handler Miller) :: interactive-and-immersive-art, virtual-reality
+- [[bishop-how-we-look-at-art-and|Disordered Attention: How We See Art and Performance Today]] (Claire Bishop) :: performance-art, criticism, art-since-2000
+- [[judd-donald-judd-writings|Donald Judd Writings]] (Donald Judd (ed. Flavin Judd and Caitlin Murray)) :: artists-writings, minimalism, sculpture
+- [[stanchfield-drawn-to-life|Drawn to Life: 20 Golden Years of Disney Master Classes, Volume 1]] (Walt Stanchfield (ed. Don Hahn)) :: drawing, illustration, art-education
+- [[tomkins-duchamp|Duchamp: A Biography]] (Calvin Tomkins) :: biography, conceptual-art
+- [[van-winkel-during-the-exhibition|During the Exhibition the Gallery Will Be Closed: Contemporary Art and the Paradoxes of Conceptualism]] (Camiel van Winkel) :: theory, art-since-2000, conceptual-art
+- [[steyerl-2017-duty-free-art|Duty Free Art: Art in the Age of Planetary Civil War]] (Hito Steyerl) :: theory, art-since-2000, art-and-technology
+- [[behrman-duveen|Duveen]] (S. N. Behrman) :: art-market, biography
+- [[gadanho-eco-visionaries|Eco-Visionaries: Art, Architecture, and New Media after the Anthropocene]] (Pedro Gadanho (ed.)) :: environment-and-ecology, new-media-art, museums-and-galleries
+- [[forty-egon-schiele|Egon Schiele]] (Sandra Forty) :: drawing, painting, biography
+- [[bestue-el-sentido-de-la-escultura|El sentido de la escultura]] (David Bestué) :: sculpture, artists-writings
+- [[chan-emerging-ecologies|Emerging Ecologies: Architecture and the Rise of Environmentalism]] (Carson Chan and Matthew Wagstaffe) :: environment-and-ecology
+- [[hesse-diaries|Eva Hesse: Diaries]] (Eva Hesse) :: artists-writings, sculpture, feminist
+- [[lum-everything-is-relevant|Everything Is Relevant: Writings on Art and Life, 1991–2018]] (Ken Lum) :: artists-writings, race
+- [[foster-exit-interview|Exit Interview]] (Benjamin H. D. Buchloh and Hal Foster) :: criticism, interviews
+- [[clark-farewell-to-an-idea|Farewell to an Idea: Episodes from a History of Modernism]] (T. J. Clark) :: criticism, painting
+- [[sillman-faux-pas|Faux Pas: Selected Writings and Drawings]] (Amy Sillman) :: artists-writings, painting
+- [[rainer-feelings-are-facts|Feelings Are Facts: A Life]] (Yvonne Rainer) :: performance-art, artists-writings
+- [[hickey-feint-of-heart|Feint of Heart: Art Writings, 1982–2002]] (Dave Hickey) :: criticism, essays
+- [[hatton-figure-drawing-and-composition|Figure Drawing and Composition]] (Richard G. Hatton) :: drawing, art-education
+- [[chayka-2024-filterworld|Filterworld: How Algorithms Flattened Culture]] (Kyle Chayka) :: art-and-technology, culture-and-society, audiobook
+- [[carse-finite-and-infinite-games|Finite and Infinite Games]] (James P. Carse) :: philosophy
+- [[dewdney-2021-forget-photography|Forget Photography]] (Andrew Dewdney) :: photography, theory, art-and-technology
+- [[lethaby-form-in-civilization|Form in Civilization: Collected Papers on Art & Labour]] (W. R. Lethaby) :: labour, essays, craft
+- [[collier-form-space-and-vision|Form, Space, and Vision: An Introduction to Drawing and Design]] (Graham Collier) :: drawing, art-education, studio-practice
+- [[buchloh-formalism-and-historicity|Formalism and Historicity]] (Benjamin H. D. Buchloh) :: criticism
+- [[deleuze-francis-bacon|Francis Bacon: The Logic of Sensation]] (Gilles Deleuze) :: painting, theory
+- [[nachmanovitch-free-play|Free Play: Improvisation in Life and Art]] (Stephen Nachmanovitch) :: creativity
+- [[weber-freedom-of-the-presses|Freedom of the Presses: Artists' Books in the Twenty-First Century]] (Marshall Weber (ed.)) :: printmaking, graphic-design, art-since-2000
+- [[wolfe-1981-from-bauhaus-to-our-house|From Bauhaus to Our House]] (Tom Wolfe) :: criticism, essays
+- [[laing-funny-weather|Funny Weather: Art in an Emergency]] (Olivia Laing) :: criticism, essays
+- [[kleiner-gardners-art-through-the-ages|Gardner's Art Through the Ages: A Global History]] (Fred S. Kleiner) :: survey, global-art
+- [[okeeffe-georgia-okeeffe|Georgia O'Keeffe]] :: artists-writings, painting
+- [[buchloh-gerhard-richter|Gerhard Richter: Painting After the Subject of History]] (Benjamin H. D. Buchloh) :: painting, criticism
+- [[gillen-german-art|German Art: From Beckmann to Richter: Images of a Divided Country]] (Eckhart Gillen (ed.)) :: survey, painting
+- [[bosker-2024-get-the-picture|Get the Picture]] (Bianca Bosker) :: art-world, art-market, audiobook
+- [[guibert-ghost-image|Ghost Image]] (Hervé Guibert) :: photography, essays
+- [[feldman-give-my-regards-to-eighth-street|Give My Regards to Eighth Street]] (Morton Feldman) :: artists-writings
+- [[russell-glitch-feminism|Glitch Feminism: A Manifesto]] (Legacy Russell) :: feminist, race, digital-art, theory, queer
+- [[dolphin-dore-master-of-imagination|Gustave Doré (1832-1883): Master of Imagination]] (Philippe Kaenel et al.) :: illustration, printmaking
+- [[adler-hanne-darboven|Hanne Darboven: Cultural History 1880–1983]] (Dan Adler) :: installation-art, time, criticism, conceptual-art
+- [[glimcher-happenings|Happenings: New York, 1958–1963]] (Mildred Glimcher) :: performance-art, survey
+- [[szeemann-selected-writings|Harald Szeemann: Selected Writings]] (Harald Szeemann) :: curating
+- [[stallabrass-high-art-lite|High Art Lite: The Rise and Fall of Young British Art]] (Julian Stallabrass) :: art-world, criticism
+- [[hokusai-manga|Hokusai Manga]] (Katsushika Hokusai) :: drawing, illustration
+- [[hokusai-great-picture-book-of-everything|Hokusai: The Great Picture Book of Everything]] (Timothy Clark) :: drawing, illustration
+- [[mann-2015-hold-still|Hold Still: A Memoir with Photographs]] (Sally Mann) :: photography, artists-writings, motherhood
+- [[dissanayake-homo-aestheticus|Homo Aestheticus: Where Art Comes From and Why]] (Ellen Dissanayake) :: theory
+- [[schjeldahl-2019-hot-cold-heavy-light|Hot, Cold, Heavy, Light]] (Peter Schjeldahl) :: criticism, essays, introduction
+- [[desouza-how-art-can-be-thought|How Art Can Be Thought: A Handbook for Change]] (Allan deSouza) :: art-education, studio-practice, criticism
+- [[guilbaut-how-new-york-stole-the-idea|How New York Stole the Idea of Modern Art: Abstract Expressionism, Freedom, and the Cold War]] (Serge Guilbaut) :: painting, art-world
+- [[judah-how-not-to-exclude-artist-mothers|How Not to Exclude Artist Mothers (and Other Parents)]] (Hettie Judah) :: motherhood, professional-practice, art-world
+- [[heti-how-should-a-person-be|How Should a Person Be?]] (Sheila Heti) :: fiction, studio-practice
+- [[saltz-how-to-be-an-artist|How to Be an Artist]] (Jerry Saltz) :: studio-practice, professional-practice
+- [[resch-how-to-collect-art|How to Collect Art]] (Magnus Resch) :: art-market
+- [[loveless-how-to-make-art-at-the-end-of-the-world|How to Make Art at the End of the World: A Manifesto for Research-Creation]] (Natalie Loveless) :: art-education, theory
+- [[winkleman-how-to-start-and-run-a-commercial-art-gallery|How to Start and Run a Commercial Art Gallery]] (Edward Winkleman and Patton Hindle) :: art-market, museums-and-galleries, professional-practice
+- [[hodge-how-to-survive-modern-art|How to Survive Modern Art]] (Susie Hodge) :: introduction
+- [[williams-how-to-write-about-contemporary|How to Write About Contemporary Art]] (Gilda Williams) :: criticism, professional-practice
+- [[rauschenberg-i-dont-think-about-being-great|I Don't Think About Being Great: Selected Writings]] (Robert Rauschenberg) :: artists-writings
+- [[guston-i-paint-what-i-want-to|I Paint What I Want to See]] (Philip Guston) :: artists-writings, painting, introduction, interviews
+- [[polsky-i-sold-andy-warhol-too-soon|I Sold Andy Warhol (Too Soon)]] (Richard Polsky) :: art-market
+- [[mcgough-ive-seen-the-future-and-im|I've Seen the Future and I'm Not Going: The Art Scene and Downtown New York in the 1980s]] (Peter McGough) :: artists-writings, art-world, queer
+- [[clark-if-these-apples-should-fall|If These Apples Should Fall: Cézanne and the Present]] (T. J. Clark) :: painting, criticism
+- [[barthes-image-music-text|Image-Music-Text]] (Roland Barthes) :: theory, photography, essays
+- [[gurney-imaginative-realism|Imaginative Realism: How to Paint What Doesn't Exist]] (James Gurney) :: painting, illustration, studio-practice
+- [[bazin-impressionist-paintings-in-the-louvre|Impressionist Paintings in the Louvre]] (Germain Bazin) :: painting, introduction
+- [[johnstone-impro|Impro: Improvisation and the Theatre]] (Keith Johnstone) :: performance-art, studio-practice, creativity
+- [[weathersby-in-open-contempt|In Open Contempt: Confronting White Supremacy in Art and Public Space]] (Irvin Weathersby Jr.) :: race, museums-and-galleries, culture-and-society
+- [[tanizaki-in-praise-of-shadows|In Praise of Shadows]] (Jun'ichirō Tanizaki) :: essays
+- [[groys-in-the-flow|In the Flow]] (Boris Groys) :: theory, digital-art, museums-and-galleries
+- [[wojnarowicz-david-wojnarowicz-diaries|In the Shadow of the American Dream: The Diaries of David Wojnarowicz]] (David Wojnarowicz (ed. Amy Scholder)) :: artists-writings, queer
+- [[davey-index-cards|Index Cards]] (Moyra Davey) :: photography, artists-writings, essays
+- [[kusama-infinity-net|Infinity Net: The Autobiography of Yayoi Kusama]] (Yayoi Kusama) :: artists-writings
+- [[bishop-installation-art|Installation Art: A Critical History]] (Claire Bishop) :: installation-art, survey, theory
+- [[albers-interaction-of-color|Interaction of Color]] (Josef Albers) :: studio-practice, art-education, artists-writings, colour
+- [[storr-interviews-on-art|Interviews on Art]] (Robert Storr) :: interviews
+- [[sylvester-interviews-with-francis-bacon|Interviews with Francis Bacon]] (David Sylvester) :: painting, interviews
+- [[flusser-into-the-universe-of-technical-images|Into the Universe of Technical Images]] (Vilém Flusser) :: theory, photography, art-and-technology
+- [[calvino-invisible-cities|Invisible Cities]] (Italo Calvino) :: fiction
+- [[collings-it-hurts|It Hurts: New York Art from Warhol to Now]] (Matthew Collings) :: art-world, criticism
+- [[ithell-colquhoun-biography|Ithell Colquhoun: Genius of the Fern Loved Gully]] (Amy Hale) :: biography, painting, spirituality
+- [[hertz-jack-goldstein-and-the-calarts-mafia|Jack Goldstein and the CalArts Mafia]] (Richard Hertz) :: art-world, art-education, interviews
+- [[whitten-notes-from-the-woodshed|Jack Whitten: Notes from the Woodshed]] (Jack Whitten) :: artists-writings, painting, african-american-art, materials-and-process
+- [[jack-whitten-the-messenger|Jack Whitten: The Messenger]] (Michelle Kuo et al.) :: painting, african-american-art, materials-and-process
+- [[stein-jacques-louis-david-radical-draftsman|Jacques Louis David: Radical Draftsman]] (Perrin Stein) :: drawing, painting
+- [[janson-1962-jansons-history-of-art|Janson's History of Art]] (H. W. Janson) :: survey
+- [[campany-jeff-wall|Jeff Wall: Picture for Women]] (David Campany) :: photography, criticism
+- [[finch-jim-henson-the-works|Jim Henson: The Works: The Art, the Magic, the Imagination]] (Christopher Finch) :: biography
+- [[obrist-john-baldessari|John Baldessari]] (Hans Ulrich Obrist) :: interviews, conceptual-art, art-education
+- [[berger-selected-writings|John Berger: Selected Essays]] (John Berger) :: criticism, essays
+- [[casteel-within-reach|Jordan Casteel: Within Reach]] (Jordan Casteel) :: african-american-art, painting
+- [[smith-just-kids|Just Kids]] (Patti Smith) :: biography, photography
+- [[de-duve-kant-after-duchamp|Kant after Duchamp]] (Thierry de Duve) :: theory, conceptual-art
+- [[haring-keith-haring-journals|Keith Haring Journals]] (Keith Haring) :: artists-writings, queer
+- [[gruen-keith-haring|Keith Haring: The Authorized Biography]] (John Gruen) :: biography
+- [[tate-kerry-james-marshall|Kerry James Marshall]] (Charles Gaines, Greg Tate and Laurence Rassel) :: painting, african-american-art
+- [[molesworth-kerry-james-marshall|Kerry James Marshall: Mastry]] (Helen Molesworth et al.) :: painting, african-american-art
+- [[kerry-james-marshall-the-histories|Kerry James Marshall: The Histories]] (Kerry James Marshall) :: painting, african-american-art
+- [[catel-kiki-de-montparnasse|Kiki de Montparnasse]] (Catel and José-Louis Bocquet) :: biography, comics
+- [[kippenberger-artist-and-his-families|Kippenberger: The Artist and His Families]] (Susanne Kippenberger) :: biography
+- [[kulka-kitsch-and-art|Kitsch and Art]] (Tomáš Kulka) :: theory
+- [[baker-lateness-and-longing|Lateness and Longing: On the Afterlife of Photography]] (George Baker) :: photography, criticism, art-since-2000
+- [[sloan-2015-launching-your-art-career|Launching Your Art Career]] (Alix Sloan) :: professional-practice
+- [[goldberg-laurie-anderson|Laurie Anderson]] (RoseLee Goldberg) :: performance-art
+- [[downey-lets-move-the-needle|Let's Move the Needle: An Activism Handbook for Artists, Crafters, Creatives, and Makers]] (Shannon Downey) :: social-practice, craft, textiles
+- [[rilke-letters-on-cezanne|Letters on Cézanne]] (Rainer Maria Rilke) :: painting, essays
+- [[tegmark-life-3-0|Life 3.0: Being Human in the Age of Artificial Intelligence]] (Max Tegmark) :: artificial-intelligence
+- [[crane-line-and-form|Line and Form]] (Walter Crane) :: drawing, illustration, art-education
+- [[campt-2017-listening-to-images|Listening to Images]] (Tina M. Campt) :: photography, black-studies, feminist, theory
+- [[eagleton-literary-theory|Literary Theory: An Introduction]] (Terry Eagleton) :: theory, introduction
+- [[obrist-lives-of-the-artists-lives-of|Lives of the Artists, Lives of the Architects]] (Hans Ulrich Obrist) :: interviews
+- [[louden-living-and-sustaining-a-creative-life|Living and Sustaining a Creative Life: Essays by 40 Working Artists]] (Sharon Louden (ed.)) :: professional-practice, labour, artists-writings
+- [[thompson-living-as-form|Living as Form: Socially Engaged Art from 1991–2011]] (Nato Thompson (ed.)) :: social-practice, survey
+- [[eggleston-los-alamos|Los Alamos]] (William Eggleston) :: photography
+- [[bryan-wilson-louise-nevelsons-sculpture|Louise Nevelson's Sculpture: Drag, Color, Join, Face]] (Julia Bryan-Wilson) :: sculpture, feminist, criticism, queer
+- [[muir-lucky-kunst|Lucky Kunst: The Rise and Fall of Young British Art]] (Gregor Muir) :: art-world
+- [[garber-makers-crafters-educators|Makers, Crafters, Educators: Working for Cultural Change]] (Elizabeth Garber, Lisa Hochtritt and Manisha Sharma (eds)) :: craft, art-education, social-practice
+- [[resch-management-of-art-galleries|Management of Art Galleries]] (Magnus Resch) :: art-market, museums-and-galleries, professional-practice
+- [[west-mapping-the-intelligence-of-artistic-work|Mapping the Intelligence of Artistic Work: An Explorative Guide to Making, Thinking and Writing]] (Anne West) :: studio-practice
+- [[broodthaers-industrial-poems|Marcel Broodthaers: Industrial Poems: The Complete Catalogue of the Plaques 1968–1972]] (Marcel Broodthaers) :: artists-writings, conceptual-art
+- [[marisol-a-retrospective|Marisol: A Retrospective]] (Cathleen Chaffee (ed.)) :: sculpture
+- [[vancouver-art-gallery-mashup|MashUp: The Birth of Modern Culture]] (Vancouver Art Gallery) :: museums-and-galleries, survey
+- [[borchert-masterpieces-in-detail|Masterpieces in Detail: Early Netherlandish Art from van Eyck to Bosch]] (Till-Holger Borchert) :: painting
+- [[delanda-materialist-phenomenology|Materialist Phenomenology: A Philosophy of Perception]] (Manuel DeLanda) :: theory, materials-and-process
+- [[flam-matisse-on-art|Matisse on Art]] (Henri Matisse (ed. Jack Flam)) :: artists-writings, painting
+- [[de-zengotita-mediated|Mediated: How the Media Shape Your World]] (Thomas de Zengotita) :: culture-and-society, essays
+- [[goodman-meet-me-in-the-bathroom|Meet Me in the Bathroom: Rebirth and Rock and Roll in New York City 2001–2011]] (Lizzy Goodman) :: culture-and-society
+- [[heller-merz-to-emigre-and-beyond|Merz to Emigre and Beyond: Avant-Garde Magazine Design of the Twentieth Century]] (Steven Heller) :: graphic-design, periodicals
+- [[kelley-catholic-tastes|Mike Kelley: Catholic Tastes]] (Mike Kelley) :: installation-art, sculpture
+- [[strickland-minimalism|Minimalism: Origins]] (Edward Strickland) :: minimalism
+- [[wilson-mining-the-museum|Mining the Museum: An Installation]] (Fred Wilson) :: installation-art, museums-and-galleries, race, african-american-art
+- [[herbert-modern-artists-on-art|Modern Artists on Art]] (Robert L. Herbert (ed.)) :: artists-writings
+- [[eshun-more-brilliant-than-the-sun|More Brilliant than the Sun: Adventures in Sonic Fiction]] (Kodwo Eshun) :: afrofuturism, black-studies
+- [[coagula-most-art-sucks|Most Art Sucks: Five Years of Coagula]] (Coagula Art Journal) :: art-world, criticism, periodicals
+- [[cellini-1728-my-life|My Life (Autobiography)]] (Benvenuto Cellini) :: artists-writings, sculpture
+- [[moshfegh-my-year-of-rest-and-relaxation|My Year of Rest and Relaxation]] (Ottessa Moshfegh) :: fiction, art-world
+- [[barthes-mythologies|Mythologies]] (Roland Barthes) :: theory, culture-and-society, essays
+- [[perl-new-art-city|New Art City: Manhattan at Mid-Century]] (Jed Perl) :: painting, art-world, survey
+- [[mayer-night-studio|Night Studio: A Memoir of Philip Guston]] (Musa Mayer) :: biography, painting
+- [[abney-royal-flush|Nina Chanel Abney: Royal Flush]] (Nina Chanel Abney) :: african-american-art, painting
+- [[gabriel-ninth-street-women|Ninth Street Women: Lee Krasner, Elaine de Kooning, Grace Hartigan, Joan Mitchell, and Helen Frankenthaler]] (Mary Gabriel) :: painting, feminist, biography, audiobook
+- [[molesworth-noah-davis|Noah Davis]] (Helen Molesworth (ed.)) :: painting, african-american-art
+- [[hughes-nothing-if-not-critical|Nothing If Not Critical: Selected Essays on Art and Artists]] (Robert Hughes) :: criticism, essays
+- [[now-dig-this|Now Dig This! Art and Black Los Angeles, 1960–1980]] (Kellie Jones (ed.)) :: african-american-art, museums-and-galleries
+- [[forge-observation-notation|Observation/Notation: Selected Writings of Andrew Forge 1955-2002]] (Andrew Forge) :: painting, essays, artists-writings
+- [[longobardi-ocean-gleaning|Ocean Gleaning]] (Pam Longobardi) :: environment-and-ecology, sculpture
+- [[martinez-celaya-art-and-mindfulness|On Art and Mindfulness: Notes from the Anderson Ranch]] (Enrique Martínez Celaya) :: studio-practice, artists-writings, spirituality
+- [[aira-contemporary-art|On Contemporary Art]] (César Aira) :: essays
+- [[nelson-on-freedom|On Freedom: Four Songs of Care and Constraint]] (Maggie Nelson) :: essays, culture-and-society
+- [[brodsky-on-grief-and-reason|On Grief and Reason: Essays]] (Joseph Brodsky) :: essays
+- [[nerdrum-on-kitsch|On Kitsch]] (Odd Nerdrum) :: painting, artists-writings
+- [[fortnum-on-not-knowing|On Not Knowing: How Artists Think]] (Rebecca Fortnum and Elizabeth Fisher (eds)) :: studio-practice, essays, creativity
+- [[campany-on-photographs|On Photographs]] (David Campany) :: photography, introduction
+- [[sontag-1977-on-photography|On Photography]] (Susan Sontag) :: photography, theory, essays
+- [[hirst-on-the-way-to-work|On the Way to Work]] (Damien Hirst and Gordon Burn) :: interviews, art-world
+- [[eco-on-ugliness|On Ugliness]] (Umberto Eco) :: theory, survey
+- [[albers-on-weaving|On Weaving]] (Anni Albers) :: textiles, craft, artists-writings
+- [[only-the-young-experimental-art-in-korea|Only the Young: Experimental Art in Korea, 1960s–1970s]] (Kyung An and Kang Soojung (eds)) :: korean-art, performance-art, museums-and-galleries
+- [[parikka-operational-images|Operational Images: From the Visual to the Invisual]] (Jussi Parikka) :: photography, art-and-technology, artificial-intelligence, theory
+- [[gainza-optic-nerve|Optic Nerve]] (María Gainza) :: fiction, painting
+- [[vimalakirti-sutra|Ordinary Enlightenment: A Translation of the Vimalakirti Nirdesa Sutra]] (Charles Luk (trans.)) :: spirituality, philosophy
+- [[azerrad-our-band-could-be-your-life|Our Band Could Be Your Life: Scenes from the American Rock Underground 1981-1991]] (Michael Azerrad) :: culture-and-society
+- [[wilk-oval|Oval: A Novel]] (Elvia Wilk) :: fiction, art-world
+- [[moore-overlooking-the-visual|Overlooking the Visual: Demystifying the Art of Design]] (Kathryn Moore) :: art-education, theory
+- [[krauss-passages-in-modern-sculpture|Passages in Modern Sculpture]] (Rosalind Krauss) :: sculpture, survey
+- [[mccarthy-head-space|Paul McCarthy: Head Space, Drawings 1963–2019]] (Aram Moshayedi and Cornelia H. Butler (eds)) :: drawing, performance-art
+- [[paul-thek-the-diver|Paul Thek: Diver, a Retrospective]] (Elisabeth Sussman and Lynn Zelevansky (eds)) :: sculpture, installation-art
+- [[hickey-perfect-wave|Perfect Wave: More Essays on Art and Democracy]] (Dave Hickey) :: criticism, essays
+- [[storr-philip-guston-a-life-spent-painting|Philip Guston: A Life Spent Painting]] (Robert Storr) :: painting
+- [[hershberger-photographic-theory|Photographic Theory: An Historical Anthology]] (Andrew E. Hershberger (ed.)) :: photography, theory
+- [[burbridge-2020-photography-after-capitalism|Photography After Capitalism]] (Ben Burbridge) :: photography, art-and-technology, labour
+- [[sekula-photography-against-the-grain|Photography Against the Grain: Essays and Photo Works, 1973-1983]] (Allan Sekula) :: photography, theory, essays
+- [[campany-photography-and-cinema|Photography and Cinema]] (David Campany) :: photography, moving-image
+- [[heiferman-photography-changes-everything|Photography Changes Everything]] (Marvin Heiferman (ed.)) :: photography, culture-and-society, essays
+- [[cotton-photography-is-magic|Photography Is Magic]] (Charlotte Cotton) :: photography, art-since-2000
+- [[dvorak-photography-off-the-scale|Photography Off the Scale: Technologies and Theories of the Mass Image]] (Tomáš Dvořák and Jussi Parikka (eds)) :: photography, art-and-technology, theory
+- [[elkins-photography-theory|Photography Theory]] (James Elkins (ed.)) :: photography, theory
+- [[van-gelder-photography-theory-in-historical-perspective|Photography Theory in Historical Perspective: Case Studies from Contemporary Art]] (Hilde Van Gelder and Helen Westgeest) :: photography, theory
+- [[wells-photography|Photography: A Critical Introduction]] (Liz Wells (ed.)) :: photography, introduction, theory
+- [[marien-photography|Photography: A Cultural History]] (Mary Warner Marien) :: photography, survey
+- [[bate-photography|Photography: The Key Concepts]] (David Bate) :: photography, introduction
+- [[bang-how-pictures-work|Picture This: How Pictures Work]] (Molly Bang) :: illustration, art-education, introduction
+- [[varnedoe-pictures-of-nothing|Pictures of Nothing: Abstract Art Since Pollock]] (Kirk Varnedoe) :: painting, survey
+- [[steele-pink|Pink: The History of a Punk, Pretty, Powerful Color]] (Valerie Steele (ed.)) :: colour
+- [[hickey-pirates-and-farmers|Pirates and Farmers]] (Dave Hickey) :: criticism, essays, art-world
+- [[perry-playing-to-the-gallery|Playing to the Gallery]] (Grayson Perry) :: art-world, introduction
+- [[nauman-please-pay-attention-please|Please Pay Attention Please: Bruce Nauman's Words, Writings and Interviews]] (Bruce Nauman; edited by Janet Kraynak) :: artists-writings, interviews
+- [[mcclatchy-poets-on-painters|Poets on Painters: Essays on the Art of Painting by Twentieth-Century Poets]] (J. D. McClatchy (ed.)) :: painting, essays, poetry
+- [[white-pube-poor-artists|Poor Artists]] (The White Pube) :: labour, art-world, professional-practice
+- [[berger-portraits|Portraits: John Berger on Artists]] (John Berger) :: criticism, essays
+- [[brodskaia-post-impressionism|Post-Impressionism]] (Nathalia Brodskaïa) :: painting, survey, introduction
+- [[jameson-postmodernism|Postmodernism, or, The Cultural Logic of Late Capitalism]] (Fredric Jameson) :: theory, culture-and-society
+- [[bourriaud-postproduction|Postproduction: Culture as Screenplay: How Art Reprograms the World]] (Nicolas Bourriaud) :: theory, art-since-2000, essays
+- [[kristeva-powers-of-horror|Powers of Horror: An Essay on Abjection]] (Julia Kristeva) :: theory
+- [[verhagen-practice|Practice]] (Marcus Boon and Gabriel Levine (eds)) :: studio-practice, artists-writings
+- [[press-play|Pressplay: Contemporary Artists in Conversation]] (Phaidon) :: interviews, art-since-2000
+- [[lozano-private-notebooks|Private Book 1]] (Lee Lozano) :: artists-writings, conceptual-art
+- [[himes-publish-your-photography-book|Publish Your Photography Book: Revised and Updated]] (Darius D. Himes and Mary Virginia Swanson) :: photography, professional-practice
+- [[rockhill-radical-history-and-the-politics-of-art|Radical History and the Politics of Art]] (Gabriel Rockhill) :: theory
+- [[goldberg-raised-by-wolves|Raised by Wolves]] (Jim Goldberg) :: photography
+- [[rashid-johnson-a-poem-for-deep-thinkers|Rashid Johnson: A Poem for Deep Thinkers]] (Naomi Beckwith, Andrea Karnes and others) :: african-american-art, materials-and-process
+- [[goins-real-artists-dont-starve|Real Artists Don't Starve: Timeless Strategies for Thriving in the New Creative Age]] (Jeff Goins) :: professional-practice, art-market
+- [[martel-reclaiming-art-in-the-age|Reclaiming Art in the Age of Artifice: A Treatise, Critique, and Call to Action]] (J. F. Martel) :: theory
+- [[sontag-regarding-the-pain-of-others|Regarding the Pain of Others]] (Susan Sontag) :: photography, essays
+- [[bourriaud-relational-aesthetics|Relational Aesthetics]] (Nicolas Bourriaud) :: relational-art, theory, essays
+- [[van-de-wetering-rembrandt|Rembrandt: The Painter at Work]] (Ernst van de Wetering) :: painting, materials-and-process
+- [[lessig-remix|Remix: Making Art and Commerce Thrive in the Hybrid Economy]] (Lawrence Lessig) :: culture-and-society, art-and-technology
+- [[prince-american-prayer|Richard Prince: American Prayer]] (Richard Prince) :: artists-writings
+- [[smithson-collected-writings|Robert Smithson: The Collected Writings]] (Robert Smithson (ed. Jack Flam)) :: artists-writings, environment-and-ecology, sculpture
+- [[decarava-light-break|Roy DeCarava: Light Break]] (Roy DeCarava) :: photography, african-american-art
+- [[henkel-scrap|Scrap: A Novel]] (Calla Henkel) :: fiction, art-world
+- [[tarkovsky-1986-sculpting-in-time|Sculpting in Time]] (Andrei Tarkovsky) :: time, artists-writings, moving-image
+- [[collins-sculpture-today|Sculpture Today]] (Judith Collins) :: sculpture, survey
+- [[sculpture|Sculpture: From Antiquity to the Present Day]] (Georges Duby and Jean-Luc Daval) :: sculpture, survey
+- [[gompertz-see-what-youre-missing|See What You're Missing: New Ways of Looking at the World Through Art]] (Will Gompertz) :: introduction
+- [[dyer-see-saw|See/Saw: Looking at Photographs: Essays 2010-2020]] (Geoff Dyer) :: photography, criticism, essays
+- [[weschler-1982-seeing-is-forgetting-the-name-of|Seeing Is Forgetting the Name of the Thing One Sees]] (Lawrence Weschler (on Robert Irwin)) :: biography, installation-art, studio-practice
+- [[saltz-seeing-out-loud|Seeing Out Loud: The Voice Art Columns, Fall 1998-Winter 2003]] (Jerry Saltz) :: criticism, essays
+- [[thompson-seeing-power|Seeing Power: Art and Activism in the Twenty-First Century]] (Nato Thompson) :: social-practice
+- [[memory-sega-mega-drive-genesis|Sega Mega Drive/Genesis: Ultimate Works]] (Keith Stuart (Read-Only Memory)) :: illustration, graphic-design, electronic-art
+- [[delacroix-letters|Selected Letters, 1813–1863]] (Eugène Delacroix) :: artists-writings, painting
+- [[paul-self-portrait|Self-Portrait]] (Celia Paul) :: artists-writings, painting, motherhood
+- [[beckmann-letters|Self-Portrait in Words: Collected Writings and Statements, 1903-1950]] (Max Beckmann) :: artists-writings, painting
+- [[winkleman-selling-contemporary-art|Selling Contemporary Art: How to Navigate the Evolving Market]] (Edward Winkleman) :: art-market, professional-practice
+- [[thornton-2008-seven-days-in-the-art-world|Seven Days in the Art World]] (Sarah Thornton) :: art-world, art-market, introduction, audiobook
+- [[paglia-sexual-personae|Sexual Personae]] (Camille Paglia) :: theory, survey
+- [[lee-2024-shooting-for-change|Shooting for Change: Korean Photography after the War]] (Jung Joon Lee) :: photography, korean-art
+- [[baudrillard-simulacra-and-simulation|Simulacra and Simulation]] (Jean Baudrillard) :: theory, culture-and-society
+- [[barthelme-sixty-stories|Sixty Stories]] (Donald Barthelme) :: fiction
+- [[paterson-sloppy-craft|Sloppy Craft: Postdisciplinarity and the Crafts]] (Elaine Cheasley Paterson and Susan Surette (eds)) :: craft, art-education, essays
+- [[knausgaard-so-much-longing|So Much Longing in So Little Space: The Art of Edvard Munch]] (Karl Ove Knausgård) :: painting, essays
+- [[liese-social-medium|Social Medium: Artists Writing, 2000-2015]] (Jennifer Liese (ed.)) :: artists-writings, art-since-2000
+- [[jackson-social-works|Social Works: Performing Art, Supporting Publics]] (Shannon Jackson) :: social-practice, performance-art, theory
+- [[sol-lewitt-writings|Sol LeWitt]] (Lucy R. Lippard, Rosalind E. Krauss, Mel Bochner et al.) :: artists-writings, minimalism, conceptual-art
+- [[perec-species-of-spaces-and-other|Species of Spaces and Other Pieces]] (Georges Perec) :: essays
+- [[kleon-steal-like-an-artist|Steal Like an Artist: 10 Things Nobody Told You About Being Creative]] (Austin Kleon) :: studio-practice, introduction, creativity
+- [[bataille-story-of-the-eye|Story of the Eye]] (Georges Bataille) :: fiction
+- [[emin-tracey-emins-writings|Strangeland]] (Tracey Emin) :: artists-writings
+- [[supervision-mit-press|Supervision: On Motherhood and Surveillance]] (Sophie Hamacher and Jessica Hankey (eds)) :: motherhood, photography
+- [[sontag-complete-rolling-stone-interview|Susan Sontag: The Complete Rolling Stone Interview]] (Susan Sontag and Jonathan Cott) :: criticism, interviews
+- [[barry-syllabus|Syllabus: Notes from an Accidental Professor]] (Lynda Barry) :: drawing, art-education, studio-practice, artists-writings, comics
+- [[bickers-talking-art-2|Talking Art 2: Art Monthly Interviews]] (Patricia Bickers (ed.)) :: interviews, studio-practice
+- [[velthuis-talking-prices|Talking Prices: Symbolic Meanings of Prices on the Market for Contemporary Art]] (Olav Velthuis) :: art-market, art-world
+- [[cerasi-2021-tate|Tate: Contemporary Art Decoded]] (Jessica Cerasi) :: introduction, art-since-2000
+- [[herbert-tell-them-i-said-no|Tell Them I Said No]] (Martin Herbert) :: art-world, criticism
+- [[stein-tender-buttons|Tender Buttons]] (Gertrude Stein) :: poetry
+- [[thompson-2008-12-million-stuffed-shark|The $12 Million Stuffed Shark]] (Don Thompson) :: art-market, art-world, audiobook
+- [[szreder-abc-of-the-projectariat|The ABC of the Projectariat: Living and Working in a Precarious Art World]] (Kuba Szreder) :: labour, professional-practice, art-world
+- [[danto-abuse-of-beauty|The Abuse of Beauty: Aesthetics and the Concept of Art]] (Arthur C. Danto) :: theory
+- [[virilio-aesthetics-of-disappearance|The Aesthetics of Disappearance]] (Paul Virilio) :: theory, art-and-technology
+- [[warhol-andy-warhol-diaries|The Andy Warhol Diaries]] (Andy Warhol (ed. Pat Hackett)) :: artists-writings, art-world
+- [[foster-anti-aesthetic|The Anti-Aesthetic: Essays on Postmodern Culture]] (Hal Foster (ed.)) :: theory, essays
+- [[phaidon-art-book|The Art Book]] (Phaidon) :: survey, introduction
+- [[phaidon-art-book-for-children|The Art Book for Children]] (Phaidon Editors) :: introduction, art-education
+- [[gerlis-art-fair-story|The Art Fair Story: A Rollercoaster Ride]] (Melanie Gerlis) :: art-market, art-world
+- [[nelson-2011-art-of-cruelty|The Art of Cruelty]] (Maggie Nelson) :: criticism, essays, theory
+- [[andrews-art-of-modern-china|The Art of Modern China]] (Julia F. Andrews and Kuiyi Shen) :: survey, global-art
+- [[eichenberg-art-of-the-print|The Art of the Print: Masterpieces, History, Techniques]] (Fritz Eichenberg) :: printmaking, survey
+- [[hoagland-art-of-voice|The Art of Voice: Poetic Principles and Practice]] (Tony Hoagland) :: poetry, creativity
+- [[henri-art-spirit|The Art Spirit]] (Robert Henri) :: painting, artists-writings, art-education
+- [[filipovic-artist-as-curator|The Artist as Curator: An Anthology]] (Elena Filipovic (ed.)) :: curating, professional-practice
+- [[mayer-artists-handbook|The Artist's Handbook of Materials and Techniques]] (Ralph Mayer) :: painting, materials-and-process, studio-practice
+- [[cameron-artists-way|The Artist's Way: A Spiritual Path to Higher Creativity]] (Julia Cameron) :: creativity
+- [[de-pury-auctioneer|The Auctioneer: Adventures in the Art Trade]] (Simon de Pury and William Stadiem) :: art-market, audiobook
+- [[israel-big-picture|The Big Picture: Contemporary Art in 10 Works by 10 Artists]] (Matthew Israel) :: introduction, art-since-2000
+- [[herge-broken-ear|The Broken Ear]] (Hergé) :: comics, fiction
+- [[kidd-cheese-monkeys|The Cheese Monkeys: A Novel in Two Semesters]] (Chip Kidd) :: fiction, graphic-design, art-education
+- [[bourgery-atlas-of-human-anatomy|The Complete Atlas of Human Anatomy and Surgery]] (Jean-Marc Bourgery) :: drawing, anatomy
+- [[ghirri-complete-essays-19731991|The Complete Essays 1973–1991]] (Luigi Ghirri) :: photography, artists-writings, essays
+- [[ross-complete-printmaker|The Complete Printmaker: Techniques, Traditions, Innovations]] (John Ross, Clare Romano and Tim Ross) :: printmaking, studio-practice
+- [[white-contemporaries|The Contemporaries: Travels in the 21st-Century Art World]] (Roger White) :: art-world, art-since-2000
+- [[buskirk-contingent-object-of-contemporary-art|The Contingent Object of Contemporary Art]] (Martha Buskirk) :: theory, installation-art, conceptual-art
+- [[may-courage-to-create|The Courage to Create]] (Rollo May) :: creativity
+- [[rubin-creative-act|The Creative Act: A Way of Being]] (Rick Rubin) :: creativity, spirituality
+- [[tharp-creative-habit|The Creative Habit: Learn It and Use It for Life]] (Twyla Tharp and Mark Reiter) :: creativity
+- [[rexer-fifteen-pictures-to-understand-photography|The Critical Eye: Fifteen Pictures to Understand Photography]] (Lyle Rexer) :: photography, introduction
+- [[deresiewicz-death-of-the-artist|The Death of the Artist: How Creators Are Struggling to Survive in the Age of Billionaires and Big Tech]] (William Deresiewicz) :: labour, professional-practice, art-and-technology
+- [[perry-descent-of-man|The Descent of Man]] (Grayson Perry) :: culture-and-society
+- [[diamond-sutra|The Diamond Sutra and the Sutra of Hui-Neng]] (Christmas Humphreys (foreword)) :: spirituality, philosophy
+- [[klee-letters|The Diaries of Paul Klee, 1898-1918]] (Paul Klee (ed. Felix Klee)) :: artists-writings
+- [[huxley-doors-of-perception|The Doors of Perception and Heaven and Hell]] (Aldous Huxley) :: spirituality
+- [[de-beauvoir-ethics-of-ambiguity|The Ethics of Ambiguity]] (Simone de Beauvoir) :: philosophy
+- [[cools-ethics-of-art|The Ethics of Art: Ecological Turns in the Performing Arts]] (Guy Cools and Pascal Gielen (eds)) :: performance-art, environment-and-ecology, essays
+- [[diaz-experimenters|The Experimenters: Chance and Design at Black Mountain College]] (Eva Díaz) :: art-education, studio-practice
+- [[steichen-family-of-man|The Family of Man]] (Edward Steichen) :: photography, museums-and-galleries
+- [[phaidon-fashion-book|The Fashion Book]] (Phaidon) :: survey
+- [[hoptman-forever-now|The Forever Now: Contemporary Painting in an Atemporal World]] (Laura Hoptman) :: painting, art-since-2000, museums-and-galleries
+- [[hyde-gift|The Gift: Creativity and the Artist in the Modern World]] (Lewis Hyde) :: theory, art-market, labour
+- [[belting-global-contemporary-and-the-rise|The Global Contemporary and the Rise of New Art Worlds]] (Hans Belting, Andrea Buddensieg and Peter Weibel (eds)) :: art-since-2000, art-world, theory, global-art
+- [[lerner-hatred-of-poetry|The Hatred of Poetry]] (Ben Lerner) :: essays, poetry
+- [[hall-hidden-dimension|The Hidden Dimension]] (Edward T. Hall) :: theory
+- [[eagleton-ideology-of-the-aesthetic|The Ideology of the Aesthetic]] (Terry Eagleton) :: theory
+- [[gallwey-inner-game-of-tennis|The Inner Game of Tennis]] (W. Timothy Gallwey) :: creativity
+- [[roberts-intangibilities-of-form|The Intangibilities of Form]] (John Roberts) :: labour, theory, materials-and-process, craft
+- [[shiner-invention-of-art|The Invention of Art: A Cultural History]] (Larry Shiner) :: theory, craft
+- [[hickey-invisible-dragon|The Invisible Dragon: Essays on Beauty]] (Dave Hickey) :: criticism, essays, theory
+- [[manovich-language-of-new-media|The Language of New Media]] (Lev Manovich) :: new-media-art, theory
+- [[kennedy-last-art-college|The Last Art College: Nova Scotia College of Art and Design, 1968–1978]] (Garry Neill Kennedy) :: art-education, conceptual-art
+- [[laws-guide-to-nature-drawing|The Laws Guide to Nature Drawing and Journaling]] (John Muir Laws) :: drawing, art-education, studio-practice
+- [[van-gogh-1914-letters-of-vincent-van-gogh|The Letters of Vincent van Gogh]] (Vincent van Gogh) :: artists-writings, painting
+- [[clarke-light-of-other-days|The Light of Other Days]] (Arthur C. Clarke and Stephen Baxter) :: fiction, art-and-technology
+- [[vasari-lives-of-the-artists|The Lives of the Artists]] (Giorgio Vasari) :: biography
+- [[graw-love-of-painting|The Love of Painting: Genealogy of a Success Medium]] (Isabelle Graw) :: painting, theory
+- [[hochschild-managed-heart|The Managed Heart]] (Arlie Russell Hochschild) :: labour
+- [[mcluhan-medium-is-the-massage|The Medium Is the Massage]] (Marshall McLuhan and Quentin Fiore) :: theory, graphic-design
+- [[dewdney-natural-history|The Natural History]] (Christopher Dewdney) :: poetry
+- [[nicolaides-natural-way-to-draw|The Natural Way to Draw: A Working Plan for Art Study]] (Kimon Nicolaides) :: drawing, art-education, studio-practice
+- [[shore-nature-of-photographs|The Nature of Photographs]] (Stephen Shore) :: photography, introduction
+- [[mondrian-collected-writings|The New Art—The New Life: The Collected Writings of Piet Mondrian]] (Piet Mondrian (ed. Harry Holtzman and Martin S. James)) :: artists-writings, painting
+- [[black-new-politics-of-the-handmade|The New Politics of the Handmade]] (Anthea Black and Nicole Burisch (eds)) :: craft, labour, essays
+- [[silliman-new-sentence|The New Sentence]] (Ron Silliman) :: essays, poetry
+- [[leonardo-notebooks|The Notebooks of Leonardo da Vinci]] (Leonardo da Vinci) :: artists-writings, drawing, anatomy
+- [[hudek-object|The Object (Documents of Contemporary Art)]] (Antony Hudek (ed.)) :: sculpture, theory, artists-writings
+- [[kester-one-and-the-many|The One and the Many: Contemporary Collaborative Art in a Global Context]] (Grant Kester) :: social-practice, theory
+- [[dyer-ongoing-moment|The Ongoing Moment: A Book About Photographs]] (Geoff Dyer) :: photography, criticism
+- [[campany-open-road|The Open Road: Photography & the American Road Trip]] (David Campany) :: photography
+- [[small-organic-line|The Organic Line: Toward a Topology of Modernism]] (Irene V. Small) :: drawing, theory
+- [[krauss-originality-of-the-avant-garde|The Originality of the Avant-Garde and Other Modernist Myths]] (Rosalind Krauss) :: criticism, theory, essays
+- [[wolfe-1975-painted-word|The Painted Word]] (Tom Wolfe) :: art-world, criticism, essays
+- [[warhol-1975-philosophy-of-andy-warhol|The Philosophy of Andy Warhol (From A to B and Back Again)]] (Andy Warhol) :: artists-writings, art-world
+- [[cotton-photograph-as-contemporary-art|The Photograph as Contemporary Art]] (Charlotte Cotton) :: photography, survey, art-since-2000
+- [[lister-photographic-image-in-digital-culture|The Photographic Image in Digital Culture]] (Martin Lister (ed.)) :: photography, digital-art, theory
+- [[phaidon-photography-book|The Photography Book]] (Phaidon) :: photography, survey
+- [[wilde-picture-of-dorian-gray|The Picture of Dorian Gray]] (Oscar Wilde) :: fiction, painting
+- [[frosh-poetics-of-digital-media|The Poetics of Digital Media]] (Paul Frosh) :: digital-art, photography, theory
+- [[bachelard-poetics-of-space|The Poetics of Space]] (Gaston Bachelard) :: theory
+- [[lyotard-postmodern-condition|The Postmodern Condition]] (Jean-François Lyotard) :: theory
+- [[de-certeau-practice-of-everyday-life|The Practice of Everyday Life]] (Michel de Certeau) :: theory, culture-and-society
+- [[halberstam-queer-art-of-failure|The Queer Art of Failure]] (Jack Halberstam) :: theory, audiobook, queer
+- [[bourriaud-radicant|The Radicant]] (Nicolas Bourriaud) :: theory, art-since-2000
+- [[foster-return-of-the-real|The Return of the Real]] (Hal Foster) :: theory, criticism
+- [[demos-routledge-companion-to-contemporary-art-visual|The Routledge Companion to Contemporary Art, Visual Culture, and Climate Change]] (T. J. Demos, Emily Eliza Scott and Subhankar Banerjee (eds)) :: environment-and-ecology, essays, art-since-2000
+- [[dali-secret-life-of-salvador-dali|The Secret Life of Salvador Dalí]] (Salvador Dalí) :: artists-writings
+- [[berger-shape-of-a-pocket|The Shape of a Pocket]] (John Berger) :: criticism, essays
+- [[shahn-shape-of-content|The Shape of Content]] (Ben Shahn) :: artists-writings, art-education
+- [[gnyp-shift|The Shift: Art and the Rise to Power of Contemporary Collectors]] (Marta Gnyp) :: art-market, art-world
+- [[hughes-1980-shock-of-the-new|The Shock of the New]] (Robert Hughes) :: survey, introduction
+- [[hodge-short-story-of-contemporary-art|The Short Story of Contemporary Art]] (Susie Hodge) :: introduction, art-since-2000
+- [[clark-sight-of-death|The Sight of Death]] (T. J. Clark) :: painting, criticism
+- [[peiffer-slip|The Slip]] (Prudence Peiffer) :: biography, art-world
+- [[jurgenson-social-photo|The Social Photo]] (Nathan Jurgenson) :: photography, art-and-technology, culture-and-society
+- [[debord-1967-society-of-the-spectacle|The Society of the Spectacle]] (Guy Debord) :: theory, culture-and-society
+- [[decarava-sound-i-saw|The Sound I Saw]] (Roy DeCarava) :: photography, african-american-art
+- [[abram-spell-of-the-sensuous|The Spell of the Sensuous]] (David Abram) :: environment-and-ecology, theory
+- [[danto-state-of-the-art|The State of the Art]] (Arthur C. Danto) :: criticism, essays
+- [[storr-status-game|The Status Game]] (Will Storr) :: culture-and-society
+- [[leski-storm-of-creativity|The Storm of Creativity]] (Kyna Leski) :: creativity
+- [[gombrich-1950-story-of-art|The Story of Art]] (E. H. Gombrich) :: survey, introduction
+- [[hessel-story-of-art-without-men|The Story of Art Without Men]] (Katy Hessel) :: feminist, survey, introduction, audiobook
+- [[cousins-story-of-film|The Story of Film]] (Mark Cousins) :: survey, moving-image
+- [[decarava-sweet-flypaper-of-life|The Sweet Flypaper of Life]] (Roy DeCarava and Langston Hughes) :: photography, african-american-art
+- [[plato-symposium|The Symposium]] (Plato (trans. Christopher Gill)) :: philosophy
+- [[pallasmaa-thinking-hand|The Thinking Hand: Existential and Embodied Wisdom in Architecture]] (Juhani Pallasmaa) :: drawing, materials-and-process, theory, craft
+- [[christle-the-trees-the-trees|The Trees The Trees]] (Heather Christle) :: poetry
+- [[balzac-unknown-masterpiece|The Unknown Masterpiece]] (Honoré de Balzac) :: fiction, painting
+- [[pressfield-war-of-art|The War of Art]] (Steven Pressfield) :: creativity
+- [[fisher-weird-and-the-eerie|The Weird and the Eerie]] (Mark Fisher) :: theory, essays
+- [[moss-work-of-art|The Work of Art: How Something Comes from Nothing]] (Adam Moss) :: studio-practice, materials-and-process, interviews
+- [[fox-world-according-to-colour|The World According to Colour: A Cultural History]] (James Fox) :: colour, survey
+- [[steyerl-wretched-of-the-screen|The Wretched of the Screen]] (Hito Steyerl) :: theory, digital-art, video-art
+- [[cocker-yes-and-the-no|The Yes of the No]] (Emma Cocker) :: theory, studio-practice, essays
+- [[stiles-1996-theories-and-documents-of-contemporary-art|Theories and Documents of Contemporary Art: A Sourcebook of Artists' Writings]] (Kristine Stiles & Peter Selz (eds)) :: artists-writings, theory
+- [[chipp-theories-of-modern-art|Theories of Modern Art: A Source Book by Artists and Critics]] (Herschel B. Chipp) :: artists-writings, theory, survey
+- [[chicago-through-the-flower|Through the Flower: My Struggle as a Woman Artist]] (Judy Chicago) :: feminist, artists-writings, art-education
+- [[cumming-thunderclap|Thunderclap]] (Laura Cumming) :: painting
+- [[groom-time|Time (Documents of Contemporary Art)]] (Amelia Groom (ed.)) :: time, artists-writings
+- [[tarkovsky-time-within-time|Time Within Time: The Diaries 1970-1986]] (Andrei Tarkovsky) :: artists-writings, moving-image
+- [[weintraub-to-life-eco-art-in-pursuit|To Life! Eco Art in Pursuit of a Sustainable Planet]] (Linda Weintraub) :: environment-and-ecology, survey
+- [[flusser-towards-a-philosophy-of-photography|Towards a Philosophy of Photography]] (Vilém Flusser) :: photography, theory
+- [[mercer-travel-and-see|Travel and See]] (Kobena Mercer) :: black-studies, criticism, race, african-and-diaspora-art, black-british-art
+- [[miller-tropic-of-cancer|Tropic of Cancer]] (Henry Miller) :: fiction
+- [[haden-guest-true-colors|True Colors: The Real Life of the Art World]] (Anthony Haden-Guest) :: art-world, art-market
+- [[clark-tulsa|Tulsa]] (Larry Clark) :: photography
+- [[truitt-turn|Turn: The Journal of an Artist]] (Anne Truitt) :: artists-writings, sculpture
+- [[graham-two-way-mirror-power|Two-Way Mirror Power: Selected Writings by Dan Graham on His Art]] (Dan Graham (ed. Alexander Alberro)) :: artists-writings, installation-art, video-art, conceptual-art
+- [[lippard-undermining|Undermining: A Wild Ride Through Land Use, Politics, and Art in the Changing West]] (Lucy R. Lippard) :: environment-and-ecology, criticism
+- [[berger-understanding-a-photograph|Understanding a Photograph]] (John Berger (ed. Geoff Dyer)) :: photography, criticism, essays
+- [[mccloud-understanding-comics|Understanding Comics: The Invisible Art]] (Scott McCloud) :: comics, theory
+- [[mcluhan-understanding-media|Understanding Media: The Extensions of Man]] (Marshall McLuhan) :: theory
+- [[neve-unquiet-landscape|Unquiet Landscape]] (Christopher Neve) :: painting
+- [[naifeh-van-gogh-the-life|Van Gogh: The Life]] (Steven Naifeh and Gregory White Smith) :: biography, painting
+- [[bennett-2010-vibrant-matter|Vibrant Matter]] (Jane Bennett) :: theory, environment-and-ecology, materials-and-process
+- [[grau-virtual-art|Virtual Art: From Illusion to Immersion]] (Oliver Grau) :: virtual-reality, interactive-and-immersive-art, survey
+- [[vitamin-3d|Vitamin 3D]] (Phaidon) :: sculpture, installation-art, art-since-2000, survey
+- [[vitamin-v|Vitamin V: Video and the Moving Image in Contemporary Art]] (Phaidon) :: video-art, art-since-2000, survey
+- [[euba-vulnerario|Vulnerario]] (Jon Mikel Euba) :: artists-writings
+- [[abramovic-walk-through-walls|Walk Through Walls: A Memoir]] (Marina Abramović) :: performance-art, artists-writings
+- [[obrist-ways-of-curating|Ways of Curating]] (Hans Ulrich Obrist) :: curating, professional-practice
+- [[ward-ways-of-looking|Ways of Looking: How to Experience Contemporary Art]] (Ossian Ward) :: introduction, art-since-2000
+- [[berger-1972-ways-of-seeing|Ways of Seeing]] (John Berger) :: theory, essays, introduction
+- [[mcnee-we-need-your-art|We Need Your Art]] (Amie McNee) :: creativity
+- [[yourgrau-wearing-dads-head|Wearing Dad's Head: Stories]] (Barry Yourgrau) :: fiction
+- [[scott-wendy|Wendy]] (Walter Scott) :: fiction, comics, art-world
+- [[gompertz-what-are-you-looking-at-150|What Are You Looking At? 150 Years of Modern Art in the Blink of an Eye]] (Will Gompertz) :: introduction, survey
+- [[trend-what-art-can-tell-us-about-love|What Art Can Tell Us About Love]] (Nick Trend) :: introduction
+- [[eno-what-art-does|What Art Does: An Unfinished Theory]] (Brian Eno and Bette Adriaanse) :: theory, introduction
+- [[danto-2013-what-art-is|What Art Is]] (Arthur C. Danto) :: theory, introduction
+- [[dissanayake-what-is-art-for|What Is Art For?]] (Ellen Dissanayake) :: theory
+- [[tolstoy-what-is-art|What Is Art?]] (Leo Tolstoy) :: theory
+- [[aranda-what-is-contemporary-art|What Is Contemporary Art?]] (Julieta Aranda, Brian Kuan Wood and Anton Vidokle (eds)) :: theory, essays, art-since-2000
+- [[smith-what-is-contemporary-art|What Is Contemporary Art?]] (Terry Smith) :: art-since-2000, theory, global-art
+- [[agamben-what-is-the-contemporary|What Is the Contemporary? (Qu'est-ce que le contemporain?)]] (Giorgio Agamben) :: theory, essays
+- [[elkins-what-painting-is|What Painting Is: How to Think About Oil Painting, Using the Language of Alchemy]] (James Elkins) :: painting, materials-and-process
+- [[lois-big-idea|What's the Big Idea? How to Win with Outrageous Ideas (That Sell!)]] (George Lois and Bill Pitts) :: graphic-design, professional-practice
+- [[kraus-where-art-belongs|Where Art Belongs]] (Chris Kraus) :: criticism, essays, art-since-2000
+- [[whos-afraid-of-contemporary-art|Who's Afraid of Contemporary Art?: An A to Z Guide to the Art World]] (Kyung An and Jessica Cerasi) :: art-world, introduction
+- [[abbing-why-are-artists-poor-the-exceptional|Why Are Artists Poor? The Exceptional Economy of the Arts]] (Hans Abbing) :: art-market, labour, professional-practice
+- [[barrett-why-is-that-art|Why Is That Art?]] (Terry Barrett) :: introduction, art-education, criticism
+- [[adams-why-people-photograph|Why People Photograph]] (Robert Adams) :: photography, essays, artists-writings
+- [[hodge-why-your-five-year-old-could-not-have-done-that|Why Your Five Year Old Could Not Have Done That]] (Susie Hodge) :: introduction
+- [[clement-widow-basquiat|Widow Basquiat]] (Jennifer Clement) :: biography, fiction
+- [[prideaux-wild-thing|Wild Thing: A Life of Paul Gauguin]] (Sue Prideaux) :: biography, painting
+- [[mccormack-women-in-the-picture|Women in the Picture: Women, Art and the Power of Looking]] (Catherine McCormack) :: feminist, criticism
+- [[stella-working-space|Working Space]] (Frank Stella) :: painting, artists-writings
+- [[marjorie-cameron-biography|Wormwood Star: The Magickal Life of Marjorie Cameron]] (Spencer Kansa) :: biography, spirituality
+- [[martin-writings|Writings / Schriften]] (Agnes Martin (ed. Dieter Schwarz)) :: artists-writings, painting
+- [[wyeth-at-kuerners|Wyeth at Kuerners]] (Andrew Wyeth) :: painting, drawing
+- [[green-you-are-an-artist|You Are an Artist: Assignments to Spark Creation]] (Sarah Urist Green) :: studio-practice, art-education, introduction, creativity
+- [[kholeif-you-are-here|You Are Here: Art After the Internet]] (Omar Kholeif (ed.)) :: internet-art, digital-art
+- [[leonard-you-see-i-am-here-after|You See I Am Here After All]] (Zoe Leonard) :: photography
+- [[magsamen-your-brain-on-art|Your Brain on Art: How the Arts Transform Us]] (Susan Magsamen and Ivy Ross) :: introduction, creativity
+
+### Book series
+
+- [[taschen-art-now|Art Now (series)]] (Taschen) :: art-since-2000, survey
+- [[whitechapel-documents-of-contemporary-art-series|Documents of Contemporary Art]] (Whitechapel Gallery and MIT Press) :: artists-writings, theory
+- [[afterall-one-work|One Work]] (Afterall Books) :: criticism
+- [[vitamin-series|Vitamin]] (Phaidon) :: art-since-2000, survey, introduction
+
+## Watch & listen (49)
+
+### Film, TV or video
+
+- [[fox-history-of-art-in-three-colours-film|A History of Art in Three Colours]] (James Fox) :: survey, introduction, colour, documentary
+- [[klayman-ai-weiwei-film|Ai Weiwei: Never Sorry]] (Alison Klayman) :: biography, global-art, documentary
+- [[art21-film|Art21 (PBS series)]] (Art21) :: studio-practice, art-since-2000, introduction, documentary
+- [[schnabel-basquiat-film|Basquiat]] (Julian Schnabel) :: biography, painting
+- [[rose-beautiful-losers-film|Beautiful Losers (film)]] (Aaron Rose & Joshua Leonard) :: art-world, documentary
+- [[ray-charles-ray-lectures-at-the-menil-film|Charles Ray lectures at the Menil (YouTube)]] (Charles Ray) :: sculpture, interviews
+- [[craft-in-america-film|Craft in America]] (PBS) :: craft, documentary, introduction
+- [[barney-cremaster-cycle-film|Cremaster Cycle]] (Matthew Barney) :: video-art, sculpture, moving-image
+- [[diop-dahomey-film|Dahomey]] (Mati Diop) :: museums-and-galleries, race, african-and-diaspora-art, documentary
+- [[banksy-exit-through-the-gift-shop-film|Exit Through the Gift Shop]] (Banksy) :: art-world, art-market, documentary
+- [[welles-f-for-fake-film|F for Fake]] (Orson Welles) :: art-market, art-world, moving-image, documentary
+- [[taymor-frida-film|Frida]] (Julie Taymor) :: biography, painting
+- [[belz-gerhard-richter-painting-film|Gerhard Richter Painting]] (Corinna Belz) :: painting, studio-practice, documentary
+- [[sasaki-herb-and-dorothy-film|Herb & Dorothy]] (Megumi Sasaki) :: art-market, introduction, documentary
+- [[daalder-here-is-always-somewhere-else-film|Here Is Always Somewhere Else]] (Rene Daalder) :: performance-art, biography, documentary
+- [[walter-how-to-draw-a-bunny-film|How to Draw a Bunny]] (John Walter) :: biography, documentary
+- [[lenz-kusama-film|Kusama: Infinity]] (Heather Lenz) :: biography, installation-art, documentary
+- [[almarcegui-lives-of-wastelands-film|Lara Almarcegui on the Lives of Wastelands]] (Lara Almarcegui) :: environment-and-ecology, labour
+- [[loren-munk-film|Loren Munk (James Kalm) YouTube channel]] (Loren Munk) :: painting, criticism
+- [[louisiana-channel-film|Louisiana Channel]] (Louisiana Museum) :: interviews, studio-practice
+- [[moma-youtube-film|MoMA YouTube channel]] (Museum of Modern Art) :: introduction, museums-and-galleries
+- [[kim-nam-june-paik-film|Nam June Paik: Moon Is the Oldest TV]] (Amanda Kim) :: video-art, electronic-art, biography, documentary
+- [[hustwit-objectified-film|Objectified]] (Gary Hustwit) :: graphic-design, documentary
+- [[de-antonio-painters-painting-film|Painters Painting]] (Emile de Antonio) :: painting, art-world, documentary
+- [[harris-pollock-film|Pollock]] (Ed Harris) :: painting, biography
+- [[romancing-the-stone-film|Romancing the Stone: The Golden Ages of British Sculpture]] (BBC (presented by Alastair Sooke)) :: sculpture, survey, documentary
+- [[beckett-sister-wendy-film|Sister Wendy (BBC series)]] (Sister Wendy Beckett) :: introduction, painting, documentary
+- [[thompson-socially-engaged-art-lecture-film|Socially Engaged Art Outside the Bounds of an Artistic Discipline]] (Nato Thompson) :: social-practice, interviews
+- [[formanek-standard-time-film|Standard Time]] (Mark Formanek) :: time, labour, performance-art, moving-image
+- [[cooper-hewitt-teeter-totter-wall-film|Teeter-Totter Wall installation video]] (Cooper Hewitt) :: interactive-and-immersive-art, installation-art
+- [[rossi-andy-warhol-diaries-film|The Andy Warhol Diaries (Netflix)]] (Andrew Rossi) :: biography, documentary
+- [[cave-of-apelles-film|The Cave of Apelles (YouTube)]] (Odd Nerdrum's school) :: painting, criticism
+- [[marclay-the-clock-film|The Clock]] (Christian Marclay) :: video-art, time, moving-image
+- [[schama-power-of-art-film|The Power of Art (BBC)]] (Simon Schama) :: introduction, painting, documentary
+- [[kahn-price-of-everything-film|The Price of Everything]] (Nathaniel Kahn) :: art-market, art-world, documentary
+- [[hughes-shock-of-the-new-film|The Shock of the New (TV series)]] (Robert Hughes) :: survey, introduction, documentary
+- [[collings-this-is-modern-art-film|This Is Modern Art]] (Matthew Collings) :: introduction, art-world, documentary
+- [[teller-tims-vermeer-film|Tim's Vermeer]] (Teller) :: painting, art-and-technology, documentary
+- [[timestamp-film|Timestamp]] (Timestamp (YouTube channel)) :: interviews, art-world
+- [[crump-troublemakers-film|Troublemakers: The Story of Land Art]] (James Crump) :: environment-and-ecology, sculpture, documentary
+- [[berger-ways-of-seeing-film|Ways of Seeing (BBC TV series)]] (John Berger) :: theory, introduction, documentary
+
+### Podcast
+
+- [[bad-at-sports-podcast|Bad at Sports]] :: art-world, studio-practice, interviews
+- [[david-zwirner-podcast|David Zwirner podcast (Dialogues)]] (David Zwirner) :: interviews, art-world
+- [[citarella-doomscroll-podcast|Doomscroll]] (Joshua Citarella) :: culture-and-society, criticism
+- [[new-models-podcast|NEW MODELS]] (New Models) :: culture-and-society, internet-art, criticism
+- [[on-being-ocean-vuong|Ocean Vuong on On Being]] (On Being with Krista Tippett) :: interviews, poetry
+- [[sound-and-vision-podcast|Sound & Vision]] (Brian Alfred) :: interviews, studio-practice
+- [[the-art-angle|The Art Angle (Artnet)]] (Artnet) :: art-market, art-world
+- [[the-undraped-artist|The Undraped Artist]] :: studio-practice
+
+## People (300)
+
+### Artist
+
+- [[aaron-douglas|Aaron Douglas]] :: african-american-art, painting, illustration
+- [[adrian-piper|Adrian Piper]] :: african-american-art, performance-art, race, theory, conceptual-art
+- [[agnes-martin|Agnes Martin]] :: painting, minimalism
+- [[albert-oehlen|Albert Oehlen]] :: painting
+- [[alberto-giacometti|Alberto Giacometti]] :: sculpture, drawing, painting
+- [[alejandro-jodorowsky|Alejandro Jodorowsky]] :: moving-image
+- [[alex-da-corte|Alex Da Corte]] :: installation-art, video-art, sculpture
+- [[alice-bucknell|Alice Bucknell]] :: digital-art, environment-and-ecology, video-art
+- [[alighiero-boetti|Alighiero Boetti]] :: materials-and-process, conceptual-art
+- [[amy-sherald|Amy Sherald]] :: african-american-art, painting
+- [[andrea-fraser|Andrea Fraser]] :: performance-art, museums-and-galleries, art-world
+- [[andres-serrano|Andres Serrano]] :: photography
+- [[andy-warhol|Andy Warhol]] :: painting, printmaking, video-art
+- [[anne-imhof|Anne Imhof]] :: performance-art
+- [[arthur-jafa|Arthur Jafa]] :: video-art, african-american-art, black-studies
+- [[artie-vierkant|Artie Vierkant]] :: internet-art, digital-art, sculpture
+- [[automato-farm|Automato.farm]] :: electronic-art, art-and-technology
+- [[barry-flanagan|Barry Flanagan]] :: sculpture
+- [[barry-mcgee|Barry McGee]] :: painting, installation-art
+- [[bill-viola|Bill Viola]] :: video-art, installation-art
+- [[brad-troemel|Brad Troemel]] :: internet-art, criticism, culture-and-society
+- [[braulio-amado|Braulio Amado]] :: graphic-design, illustration
+- [[brian-limmond|Brian Limmond]] :: moving-image
+- [[bruce-nauman|Bruce Nauman]] :: sculpture, video-art, performance-art, installation-art
+- [[bruno-gironcoli|Bruno Gironcoli]] :: sculpture, drawing
+- [[buzz-spector|Buzz Spector]] :: sculpture, installation-art
+- [[cameron-rowland|Cameron Rowland]] :: labour, race, installation-art
+- [[carrie-mae-weems|Carrie Mae Weems]] :: african-american-art, photography, feminist
+- [[cevdet-erek|Cevdet Erek]] :: installation-art
+- [[chakaia-booker|Chakaia Booker]] :: african-american-art, sculpture, materials-and-process
+- [[char-davies|Char Davies]] :: virtual-reality, interactive-and-immersive-art
+- [[charles-long|Charles Long]] :: sculpture, installation-art
+- [[chris-burden|Chris Burden]] :: performance-art, sculpture
+- [[christopher-wool|Christopher Wool]] :: painting
+- [[cildo-meireles|Cildo Meireles]] :: installation-art, sculpture, conceptual-art
+- [[cindy-sherman|Cindy Sherman]] :: photography, feminist
+- [[curtis-cuffie|Curtis Cuffie]] :: sculpture, african-american-art
+- [[cy-twombly|Cy Twombly]] :: painting, drawing
+- [[cyriak|Cyriak]] :: moving-image, digital-art
+- [[dan-peterman|Dan Peterman]] :: environment-and-ecology, installation-art, sculpture
+- [[dara-birnbaum|Dara Birnbaum]] :: video-art, feminist
+- [[david-hammons|David Hammons]] :: african-american-art, sculpture, performance-art
+- [[david-hockney|David Hockney]] :: painting, drawing, printmaking
+- [[david-lynch|David Lynch]] :: moving-image, painting
+- [[dawoud-bey|Dawoud Bey]] :: african-american-art, photography
+- [[deana-lawson|Deana Lawson]] :: african-american-art, photography
+- [[debris-facility|Debris Facility]] :: installation-art, performance-art, labour
+- [[diane-arbus|Diane Arbus (monograph)]] :: photography
+- [[dieter-roth|Dieter Roth]] :: printmaking, sculpture, materials-and-process
+- [[don-ritter|Don Ritter]] :: interactive-and-immersive-art, electronic-art
+- [[donald-judd|Donald Judd]] :: minimalism, sculpture
+- [[douglas-gordon|Douglas Gordon]] :: video-art, time
+- [[el-anatsui|El Anatsui]] :: sculpture, materials-and-process, environment-and-ecology, textiles, african-and-diaspora-art
+- [[elizabeth-peyton|Elizabeth Peyton]] :: painting, drawing
+- [[ellen-gallagher|Ellen Gallagher]] :: african-american-art, painting, race
+- [[ernesto-oroza|Ernesto Oroza]] :: art-and-technology, labour
+- [[eva-hesse|Eva Hesse]] :: sculpture, materials-and-process, minimalism
+- [[experimental-jetset|Experimental Jetset]] :: graphic-design
+- [[faith-ringgold|Faith Ringgold]] :: african-american-art, feminist, painting, textiles
+- [[felix-gonzalez-torres|Felix Gonzalez-Torres]] :: installation-art, sculpture, minimalism, queer
+- [[fischli-weiss|Fischli & Weiss]] :: sculpture, video-art
+- [[franz-west|Franz West]] :: sculpture, installation-art
+- [[fred-wilson|Fred Wilson]] :: african-american-art, installation-art, museums-and-galleries
+- [[felix-vallotton|Félix Vallotton]] :: printmaking, painting
+- [[georges-seurat|Georges Seurat]] :: drawing, painting
+- [[georgia-dickie|Georgia Dickie]] :: sculpture, materials-and-process
+- [[gerhard-richter|Gerhard Richter]] :: painting, photography
+- [[glenn-ligon|Glenn Ligon]] :: african-american-art, painting, race, queer
+- [[gordon-matta-clark|Gordon Matta-Clark]] :: sculpture, installation-art
+- [[gordon-parks|Gordon Parks]] :: african-american-art, photography
+- [[harun-farocki|Harun Farocki]] :: moving-image, labour, art-and-technology
+- [[heather-hart|Heather Hart]] :: african-american-art, installation-art, social-practice
+- [[henry-moore|Henry Moore]] :: sculpture, drawing
+- [[henry-taylor|Henry Taylor]] :: african-american-art, painting
+- [[hito-steyerl|Hito Steyerl]] :: video-art, theory, art-and-technology
+- [[isa-genzken|Isa Genzken]] :: sculpture, installation-art
+- [[jack-smith|Jack Smith]] :: performance-art, queer, moving-image
+- [[jack-whitten|Jack Whitten]] :: african-american-art, painting, materials-and-process
+- [[jacob-lawrence|Jacob Lawrence]] :: african-american-art, painting
+- [[jamal-cyrus|Jamal Cyrus]] :: african-american-art, sculpture
+- [[james-turrell|James Turrell]] :: installation-art, interactive-and-immersive-art
+- [[jannis-kounellis|Jannis Kounellis]] :: installation-art, sculpture, materials-and-process
+- [[jason-rhoades|Jason Rhoades]] :: installation-art
+- [[jean-michel-basquiat|Jean-Michel Basquiat]] :: african-american-art, painting, drawing
+- [[joan-mitchell|Joan Mitchell]] :: painting
+- [[joel-haver|Joel Haver]] :: moving-image
+- [[john-baldessari|John Baldessari]] :: photography, art-education, conceptual-art
+- [[john-latham|John Latham]] :: time, sculpture, conceptual-art
+- [[joseph-beuys|Joseph Beuys]] :: performance-art, sculpture, art-education
+- [[joshua-citarella|Joshua Citarella]] :: internet-art, culture-and-society
+- [[julian-abraham-togar|Julian Abraham Togar]] :: electronic-art, art-and-technology
+- [[juliana-huxtable|Juliana Huxtable]] :: performance-art, queer
+- [[julie-mehretu|Julie Mehretu]] :: painting, printmaking, drawing, african-and-diaspora-art
+- [[kara-walker|Kara Walker]] :: african-american-art, race, installation-art
+- [[karel-martens|Karel Martens]] :: graphic-design, printmaking
+- [[karl-nawrot|Karl Nawrot]] :: graphic-design, drawing
+- [[katsu|KATSU]] :: digital-art, art-and-technology
+- [[kehinde-wiley|Kehinde Wiley]] :: african-american-art, painting
+- [[kelly-jazvac|Kelly Jazvac]] :: environment-and-ecology, sculpture, materials-and-process
+- [[ken-price|Ken Price]] :: sculpture, drawing, craft
+- [[kerry-james-marshall|Kerry James Marshall]] :: african-american-art, painting
+- [[l-s-lowry|L. S. Lowry]] :: painting, labour
+- [[laurie-anderson|Laurie Anderson]] :: performance-art, electronic-art
+- [[lawrence-weiner|Lawrence Weiner]] :: sculpture, conceptual-art
+- [[leonardo-drew|Leonardo Drew]] :: african-american-art, sculpture, materials-and-process
+- [[lorna-simpson|Lorna Simpson]] :: african-american-art, photography, feminist
+- [[love-hulten|Love Hultén]] :: electronic-art
+- [[luc-tuymans|Luc Tuymans]] :: painting
+- [[lucian-freud|Lucian Freud]] :: painting, drawing
+- [[lucio-fontana|Lucio Fontana]] :: painting, sculpture
+- [[lygia-clark|Lygia Clark]] :: interactive-and-immersive-art, sculpture
+- [[lynette-yiadom-boakye|Lynette Yiadom-Boakye]] :: painting, african-and-diaspora-art, black-british-art
+- [[madeline-donahue|Madeline Donahue]] :: motherhood, painting
+- [[manfred-pernice|Manfred Pernice]] :: sculpture, installation-art
+- [[marcel-broodthaers|Marcel Broodthaers]] :: museums-and-galleries, installation-art, conceptual-art
+- [[maria-gaspar|Maria Gaspar]] :: social-practice, installation-art
+- [[marianna-simnett|Marianna Simnett]] :: video-art, installation-art
+- [[marina-abramovic|Marina Abramović]] :: performance-art
+- [[mark-bradford|Mark Bradford]] :: african-american-art, painting
+- [[mark-lombardi|Mark Lombardi]] :: drawing
+- [[martin-kippenberger|Martin Kippenberger]] :: painting, drawing
+- [[matt-mullican|Matt Mullican]] :: drawing, installation-art
+- [[matthew-barney|Matthew Barney]] :: video-art, sculpture, performance-art
+- [[maurizio-cattelan|Maurizio Cattelan]] :: sculpture, installation-art
+- [[mavis-pusey|Mavis Pusey]] :: painting, printmaking
+- [[maya-deren|Maya Deren]] :: moving-image, performance-art
+- [[mevis-and-van-deursen|Mevis & Van Deursen]] :: graphic-design
+- [[michael-armitage|Michael Armitage]] :: painting, african-and-diaspora-art, black-british-art
+- [[michael-deforge|Michael DeForge]] :: illustration, comics
+- [[michel-majerus|Michel Majerus]] :: painting, digital-art
+- [[mickalene-thomas|Mickalene Thomas]] :: african-american-art, painting, feminist
+- [[mierle-laderman-ukeles|Mierle Laderman Ukeles]] :: labour, performance-art, feminist, conceptual-art
+- [[mike-kelley|Mike Kelley]] :: installation-art, sculpture
+- [[mirko-borsche|Mirko Borsche]] :: graphic-design
+- [[mohit-bhoite|Mohit Bhoite]] :: electronic-art, sculpture
+- [[monica-heller|Mónica Heller]] :: video-art, digital-art
+- [[nam-june-paik|Nam June Paik]] :: video-art, electronic-art
+- [[nep-sidhu|Nep Sidhu]] :: textiles, sculpture
+- [[nick-cave|Nick Cave]] :: african-american-art, sculpture, performance-art
+- [[odd-nerdrum|Odd Nerdrum]] :: painting
+- [[odilon-redon|Odilon Redon]] :: drawing, printmaking
+- [[olafur-eliasson|Olafur Eliasson]] :: installation-art, interactive-and-immersive-art, environment-and-ecology
+- [[pablo-picasso|Pablo Picasso]] :: painting, drawing, printmaking
+- [[pat-ward-williams|Pat Ward Williams]] :: african-american-art, photography
+- [[paul-mccarthy|Paul McCarthy]] :: performance-art, sculpture
+- [[paul-thek|Paul Thek]] :: sculpture, installation-art, drawing
+- [[paula-wilson|Paula Wilson]] :: african-american-art, printmaking, painting
+- [[peter-doig|Peter Doig]] :: painting
+- [[peter-vogel|Peter Vogel]] :: electronic-art, sculpture
+- [[philip-guston|Philip Guston]] :: painting
+- [[piero-manzoni|Piero Manzoni]] :: sculpture, conceptual-art
+- [[pierre-huyghe|Pierre Huyghe]] :: video-art, installation-art, environment-and-ecology
+- [[pope-l|Pope.L]] :: african-american-art, performance-art
+- [[rachel-maclean|Rachel Maclean]] :: video-art
+- [[rafael-lozano-hemmer|Rafael Lozano-Hemmer]] :: interactive-and-immersive-art, electronic-art
+- [[random-international|Random International]] :: interactive-and-immersive-art, installation-art
+- [[rashid-johnson|Rashid Johnson]] :: african-american-art, materials-and-process
+- [[raymond-pettibon|Raymond Pettibon]] :: drawing
+- [[rebecca-horn|Rebecca Horn]] :: sculpture, performance-art
+- [[richard-prince|Richard Prince]] :: photography, painting
+- [[richard-serra|Richard Serra]] :: sculpture, drawing
+- [[robert-colescott|Robert Colescott]] :: african-american-art, painting
+- [[robert-gober|Robert Gober]] :: sculpture, installation-art
+- [[robert-irwin|Robert Irwin]] :: installation-art
+- [[robert-morris|Robert Morris]] :: minimalism, sculpture
+- [[robert-motherwell|Robert Motherwell]] :: painting, artists-writings
+- [[robert-rauschenberg|Robert Rauschenberg]] :: painting, printmaking
+- [[robert-zhao-renhui|Robert Zhao Renhui]] :: photography, environment-and-ecology
+- [[rodrigo-valenzuela|Rodrigo Valenzuela]] :: photography, labour
+- [[roman-muradov|Roman Muradov]] :: illustration, comics
+- [[ron-athey|Ron Athey]] :: performance-art, queer
+- [[ronald-rael|Ronald Rael]] :: interactive-and-immersive-art, installation-art
+- [[rosa-menkman|Rosa Menkman]] :: digital-art
+- [[rosemarie-trockel|Rosemarie Trockel]] :: textiles, feminist
+- [[roy-decarava|Roy DeCarava]] :: african-american-art, photography
+- [[samuel-levi-jones|Samuel Levi Jones]] :: african-american-art, painting
+- [[santiago-sierra|Santiago Sierra]] :: labour, performance-art
+- [[sigmar-polke|Sigmar Polke]] :: painting, photography
+- [[stan-brakhage|Stan Brakhage]] :: moving-image
+- [[stan-douglas|Stan Douglas]] :: photography, moving-image
+- [[stanley-whitney|Stanley Whitney]] :: painting
+- [[stephanie-syjuco|Stephanie Syjuco]] :: labour, photography, installation-art
+- [[takashi-murakami|Takashi Murakami]] :: painting, sculpture
+- [[tavares-strachan|Tavares Strachan]] :: installation-art, african-and-diaspora-art
+- [[teamlab|teamLab]] :: interactive-and-immersive-art, digital-art
+- [[tehching-hsieh|Tehching Hsieh]] :: performance-art, time
+- [[tenant-of-culture|Tenant of Culture]] :: sculpture, labour, environment-and-ecology, textiles
+- [[theaster-gates|Theaster Gates]] :: african-american-art, social-practice, installation-art
+- [[thomas-hirschhorn|Thomas Hirschhorn]] :: installation-art
+- [[titus-kaphar|Titus Kaphar]] :: african-american-art, painting
+- [[tolia-astakhishvili|Tolia Astakhishvili]] :: installation-art
+- [[tom-friedman|Tom Friedman]] :: sculpture
+- [[victoria-manganiello|Victoria Manganiello]] :: textiles, art-and-technology
+- [[vito-acconci|Vito Acconci]] :: performance-art, video-art
+- [[wael-shawky|Wael Shawky]] :: moving-image
+- [[wangechi-mutu|Wangechi Mutu]] :: painting, sculpture, feminist, african-and-diaspora-art
+- [[willem-de-kooning|Willem de Kooning]] :: painting, drawing
+- [[willie-cole|Willie Cole]] :: african-american-art, sculpture, printmaking
+- [[yayoi-kusama|Yayoi Kusama]] :: installation-art, interactive-and-immersive-art
+- [[yehwan-song|Yehwan Song]] :: internet-art
+
+### Movement or school
+
+- [[german-media-theory|German media theory]] :: theory, art-and-technology
+- [[speculative-realism|Speculative realism]] :: theory, philosophy
+
+### Writer or critic
+
+- [[alan-male|Alan Male]] :: illustration, art-education
+- [[alex-quicho|Alex Quicho]] :: art-and-technology, criticism, culture-and-society
+- [[allan-sekula|Allan Sekula]] :: photography, theory, labour
+- [[anne-sexton|Anne Sexton]] :: poetry
+- [[annet-dekker|Annet Dekker]] :: digital-art, internet-art, museums-and-galleries
+- [[aria-dean|Aria Dean]] :: digital-art, black-studies, criticism
+- [[arthur-danto|Arthur Danto]] :: theory, criticism
+- [[ben-davis|Ben Davis]] :: criticism, labour, art-market
+- [[ben-marcus|Ben Marcus]] :: fiction
+- [[boris-groys|Boris Groys]] :: theory, criticism
+- [[christopher-alexander|Christopher Alexander]] :: theory
+- [[chuck-palahniuk|Chuck Palahniuk]] :: fiction
+- [[cid-corman|Cid Corman]] :: poetry
+- [[claire-bishop|Claire Bishop]] :: criticism, social-practice, performance-art
+- [[clement-greenberg|Clement Greenberg]] :: criticism, painting
+- [[dan-graham|Dan Graham]] :: installation-art, video-art, criticism, conceptual-art
+- [[dave-hickey|Dave Hickey]] :: criticism, essays
+- [[david-banash|David Banash]] :: illustration, essays
+- [[david-campany|David Campany]] :: photography, criticism
+- [[david-markson|David Markson]] :: fiction
+- [[dean-kissick|Dean Kissick]] :: criticism, culture-and-society
+- [[deleuze-and-guattari|Deleuze & Guattari]] :: theory
+- [[donald-finkel|Donald Finkel]] :: poetry
+- [[donald-kuspit|Donald Kuspit]] :: criticism
+- [[donna-haraway|Donna Haraway]] :: theory, feminist, environment-and-ecology, art-and-technology
+- [[emily-segal|Emily Segal]] :: culture-and-society, criticism
+- [[fred-moten|Fred Moten]] :: black-studies, theory, performance-art
+- [[friedrich-kittler|Friedrich Kittler]] :: theory, art-and-technology
+- [[gaston-bachelard|Gaston Bachelard]] :: theory
+- [[germano-celant|Germano Celant]] :: criticism, curating
+- [[giorgio-agamben|Giorgio Agamben]] :: theory
+- [[graham-harman|Graham Harman (OOO, "The Third Table")]] :: theory, philosophy
+- [[grant-kester|Grant Kester]] :: social-practice, criticism
+- [[hal-foster|Hal Foster]] :: criticism, theory
+- [[hans-ulrich-obrist|Hans Ulrich Obrist]] :: curating, interviews
+- [[harald-szeemann|Harald Szeemann]] :: curating
+- [[harold-rosenberg|Harold Rosenberg]] :: criticism, painting
+- [[haruki-murakami|Haruki Murakami]] :: fiction
+- [[immanuel-kant|Immanuel Kant (aesthetics)]] :: theory, philosophy
+- [[jacques-ranciere|Jacques Rancière]] :: theory
+- [[jamila-woods|Jamila Woods]] :: poetry
+- [[jean-baudrillard|Jean Baudrillard]] :: theory
+- [[jerry-saltz|Jerry Saltz]] :: criticism
+- [[joanne-mcneil|Joanne McNeil]] :: internet-art, criticism
+- [[joe-r-lansdale|Joe R. Lansdale]] :: fiction
+- [[johann-joachim-winckelmann|Johann Joachim Winckelmann]] :: theory
+- [[jorge-luis-borges|Jorge Luis Borges]] :: fiction
+- [[josephine-bosma|Josephine Bosma]] :: internet-art, criticism
+- [[joshua-decter|Joshua Decter]] :: criticism, curating
+- [[jose-esteban-munoz|José Esteban Muñoz]] :: performance-art, theory, queer
+- [[julia-doxsee|Julia Doxsee]] :: poetry
+- [[karen-russell|Karen Russell]] :: fiction
+- [[karl-marx|Karl Marx]] :: theory, labour
+- [[lauren-groff|Lauren Groff]] :: fiction
+- [[lawrence-weschler|Lawrence Weschler]] :: essays, criticism
+- [[leo-steinberg|Leo Steinberg]] :: criticism
+- [[lewis-mumford|Lewis Mumford]] :: theory, art-and-technology
+- [[lucy-lippard|Lucy Lippard]] :: criticism, feminist, conceptual-art
+- [[magnus-resch|Magnus Resch]] :: art-market
+- [[marjorie-perloff|Marjorie Perloff]] :: criticism, poetry
+- [[mark-fisher|Mark Fisher]] :: theory, culture-and-society
+- [[marshall-mcluhan|Marshall McLuhan]] :: theory, art-and-technology
+- [[martha-rosler|Martha Rosler]] :: video-art, photography, feminist
+- [[matthew-fuller|Matthew Fuller]] :: theory, digital-art
+- [[michel-foucault|Michel Foucault]] :: theory
+- [[mircea-eliade|Mircea Eliade]] :: spirituality
+- [[nicolas-bourriaud|Nicolas Bourriaud]] :: relational-art, criticism, curating
+- [[nicole-cullen|Nicole Cullen]] :: fiction
+- [[okwui-enwezor|Okwui Enwezor]] :: african-and-diaspora-art, curating, criticism, black-studies
+- [[olga-goriunova|Olga Goriunova]] :: digital-art, theory
+- [[olia-lialina|Olia Lialina]] :: internet-art, criticism
+- [[olivia-laing|Olivia Laing]] :: criticism, essays
+- [[orit-gat|Orit Gat]] :: criticism, internet-art
+- [[oscar-wilde|Oscar Wilde (essays)]] :: essays, fiction
+- [[peggy-phelan|Peggy Phelan]] :: performance-art, feminist, theory
+- [[peter-kropotkin|Peter Kropotkin]] :: philosophy
+- [[philippe-faraut|Philippe Faraut]] :: sculpture, studio-practice
+- [[pierre-bourdieu|Pierre Bourdieu]] :: theory, culture-and-society
+- [[plato|Plato]] :: philosophy
+- [[t-j-demos|Radical Futurisms: Ecologies of Collapse, Chronopolitics, and Justice-to-Come]] :: environment-and-ecology, criticism
+- [[richard-hugo|Richard Hugo]] :: poetry
+- [[robert-hughes|Robert Hughes]] :: criticism
+- [[robert-putnam|Robert Putnam]] :: culture-and-society
+- [[roland-barthes|Roland Barthes]] :: theory
+- [[ron-smith-scroll-drawing|Ron Smith]] :: drawing
+- [[rosalind-krauss|Rosalind Krauss]] :: criticism, theory
+- [[sam-shepard|Sam Shepard]] :: fiction
+- [[sarah-thornton|Sarah Thornton]] :: art-world
+- [[shannon-jackson|Shannon Jackson]] :: social-practice, performance-art
+- [[shumon-basar|Shumon Basar]] :: culture-and-society, criticism
+- [[ted-chiang|Ted Chiang]] :: fiction
+- [[theodor-adorno|Theodor W. Adorno]] :: theory
+- [[travis-jeppesen|Travis Jeppesen]] :: criticism, fiction
+- [[victor-papanek|Victor Papanek]] :: environment-and-ecology
+- [[w-e-b-du-bois|W. E. B. Du Bois]] :: black-studies, theory
+- [[walter-benjamin|Walter Benjamin]] :: theory
+- [[edouard-glissant|Édouard Glissant]] :: theory, race
+- [[oscar-tusquets|Óscar Tusquets]] :: essays
+
+## Resources (82)
+
+### Organisation or archive
+
+- [[anna-leonowens-gallery|Anna Leonowens Gallery (NSCAD)]] :: museums-and-galleries, art-education
+- [[art-renewal-center|Art Renewal Center]] :: painting
+- [[artist-residency-in-motherhood|Artist Residency in Motherhood]] (Lenka Clayton) :: motherhood, professional-practice
+- [[artists-and-mothers|Artists and Mothers]] :: motherhood
+- [[asia-art-archive|Asia Art Archive]] :: museums-and-galleries, global-art
+- [[brooklyn-museum|Brooklyn Museum]] :: museums-and-galleries
+- [[deluge-books|Deluge Books]] (Emily Segal) :: culture-and-society
+- [[documenta|documenta]] :: museums-and-galleries, art-since-2000, global-art, curating
+- [[electronic-arts-intermix|Electronic Arts Intermix]] :: video-art, museums-and-galleries
+- [[flat-time-house|Flat Time House]] (flattimeho.org.uk) :: time, museums-and-galleries
+- [[fluxus|Fluxus]] :: performance-art, video-art
+- [[formist|Formist (publisher)]] :: graphic-design
+- [[gallery-ap-space|Gallery AP Space]] :: korean-art, museums-and-galleries
+- [[hauser-wirth-institute|Hauser & Wirth Institute]] :: museums-and-galleries
+- [[ifpda|International Fine Print Dealers Association]] (IFPDA) :: printmaking, art-market
+- [[mother-artists-making-art|Mother Artists Making Art]] :: motherhood
+- [[nyuad-art-gallery|NYU Abu Dhabi Art Gallery]] :: museums-and-galleries
+- [[rubell-museum|Rubell Museum (Rubell Family Collection)]] :: museums-and-galleries
+- [[situationist-international|Situationist International]] :: theory
+- [[mit-press|The MIT Press]] :: 
+- [[push-pin-studios|The Push Pin Graphic: A Quarter Century of Innovative Design and Illustration]] (Seymour Chwast) :: graphic-design, illustration
+- [[the-studio-museum-in-harlem|The Studio Museum in Harlem]] :: african-american-art, museums-and-galleries
+- [[tina-kim-gallery|Tina Kim Gallery]] :: korean-art, museums-and-galleries
+- [[verso-books|Verso Books]] :: 
+- [[video-data-bank|Video Data Bank]] :: video-art
+- [[vtape|Vtape]] (vtape.org) :: video-art
+
+### Website or resource
+
+- [[aaaarg|AAAARG]] (aaaaarg.fail) :: theory
+- [[afterall|Afterall]] :: periodicals, criticism
+- [[aiga-eye-on-design|AIGA Eye on Design]] (AIGA) :: graphic-design, periodicals
+- [[apartamento-magazine|Apartamento]] :: periodicals
+- [[aperture-magazine|Aperture]] (Aperture Foundation) :: photography, periodicals
+- [[are-na|Are.na]] (are.na) :: digital-art
+- [[art-in-america|Art in America]] :: periodicals, criticism
+- [[art-reboot|Art Reboot (Pavilion Gallery catalogue)]] (Pavilion Gallery) :: museums-and-galleries
+- [[art-school-google-drive-folder|Art School Google Drive folder (critical theory essays)]] :: theory, art-education
+- [[artasiapacific|ArtAsiaPacific]] :: periodicals, global-art
+- [[artforum|Artforum]] :: periodicals, criticism
+- [[artnews|ARTnews]] :: periodicals, art-market, art-world
+- [[artprof|ArtProf]] (ArtProf.org) :: art-education, studio-practice
+- [[artstor|Artstor]] (JSTOR) :: survey
+- [[bomb-magazine|BOMB Magazine]] (BOMB) :: periodicals, interviews
+- [[british-journal-of-photography|British Journal of Photography]] :: photography, periodicals
+- [[cai-best-books-for-self-taught-artists|CAI: Best Books for Self-Taught Artists]] (Contemporary Art Issue) :: art-education, introduction
+- [[contemporary-art-daily|Contemporary Art Daily]] :: art-since-2000
+- [[critical-ai|Critical AI (journal)]] (Rutgers / Duke University Press) :: artificial-intelligence, periodicals
+- [[e-flux-journal|e-flux journal]] (e-flux) :: periodicals, theory
+- [[femme-art-review|Femme Art Review]] :: periodicals, feminist, artists-writings, queer
+- [[flash-art|Flash Art]] :: periodicals
+- [[foam-talent|Foam Talent]] (Foam Fotografiemuseum Amsterdam) :: photography
+- [[frieze-magazine|Frieze]] :: periodicals, criticism
+- [[galleriesnow|Galleries Now]] (galleriesnow.net) :: museums-and-galleries
+- [[goodreads-list-top-artists-writings-diaries-and-autobiographies|Goodreads list: Top Artist's Writings, Diaries & Autobiographies]] (Goodreads) :: artists-writings
+- [[hyperallergic|Hyperallergic]] (hyperallergic.com) :: periodicals, criticism
+- [[juxtapoz|Juxtapoz]] :: periodicals, interviews
+- [[k-punk-blog|k-punk blog]] (Mark Fisher) :: theory, culture-and-society
+- [[kunstforum|Kunstforum International]] (Kunstforum) :: periodicals
+- [[leonardo|Leonardo (journal) archive]] (MIT Press) :: periodicals, art-and-technology
+- [[manhattan-art-review|Manhattan Art Review]] :: criticism, painting
+- [[midjourney|Midjourney]] :: artificial-intelligence
+- [[monoskop|Monoskop]] (monoskop.org) :: theory, digital-art
+- [[mousse-magazine|Mousse]] :: periodicals
+- [[net-art-anthology|Net Art Anthology]] (Rhizome) :: internet-art
+- [[neural-magazine|Neural magazine]] (neural.it) :: periodicals, electronic-art
+- [[october-journal|October]] (MIT Press) :: periodicals, theory, criticism
+- [[poetry-magazine|Poetry (magazine)]] (Poetry Foundation) :: periodicals, poetry
+- [[public-art-online-project-management|Project management for public art]] (Public Art Online) :: professional-practice, installation-art
+- [[radio-garden|Radio Garden]] (radio.garden) :: 
+- [[rhizome|Rhizome]] :: internet-art, digital-art
+- [[seesaw-app|SeeSaw]] :: museums-and-galleries
+- [[spike-magazine|Spike]] :: periodicals, criticism
+- [[stanford-encyclopedia-of-philosophy-art-conceptual-art-aesthetics|Stanford Encyclopedia of Philosophy: Art, Conceptual Art, Aesthetics]] (SEP) :: theory
+- [[tate-website|Tate website essays]] (Tate) :: introduction, museums-and-galleries
+- [[teju-coles-on-photography-column|Teju Cole's "On Photography" column (NYT Magazine)]] (Teju Cole) :: photography, criticism
+- [[the-art-newspaper|The Art Newspaper]] :: art-market, periodicals
+- [[the-baer-faxt|The Baer Faxt]] (Josh Baer) :: art-market
+- [[the-believer|The Believer]] :: periodicals, interviews
+- [[brooklyn-rail|The Brooklyn Rail]] :: periodicals, criticism
+- [[the-jogging|The Jogging]] (Brad Troemel and others) :: internet-art
+- [[the-white-pube|The White Pube]] (thewhitepube.co.uk) :: criticism
+- [[ubuweb-film|UbuWeb Film]] (ubuweb.com/film) :: video-art, moving-image
+- [[uv-production-house|UV Production House]] (Brad Troemel and Joshua Citarella) :: internet-art
+- [[wikiart|WikiArt]] (wikiart.org) :: survey

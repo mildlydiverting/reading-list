@@ -12,11 +12,18 @@ For whoever picks this up next (person or model). Read `README.md` for the routi
 | Works | 1,025 |
 | Enriched | All 556 books; all artists and writers (23 still have a `#TODO` for a fuller entry) |
 | To enrich | 163: websites 56, films 38, articles 32, organisations 25, podcasts 8, series 4 |
-| Topics | 50 drafted in `data/topics.csv`; 0 confirmed on works; 775 works have `topics_suggested` |
+| Topics | 68 agreed in `data/topics.csv` (18 added 8 Dec from Kim's answers to the gaps list); proposals for all 1,025 works in `review/topics-on-works-2026-12-08.md`, awaiting Kim's review; none applied yet |
 | Covers | 633 in `sources/covers/` |
 | LC records | 404 in `sources/lc-records/` |
 
 **The page is live at https://mildlydiverting.github.io/dt-readinglist/** and republishes itself on every push to `main` (GitHub Actions runs `build.py`). To check changes before pushing: `python3 scripts/build.py`, then `python3 -m http.server 8000 -d outputs/page` and open http://localhost:8000.
+
+## 2026-12-08 (evening, later): topics on works
+
+- 50 topics marked `agreed`. Proposals for all 1,025 works in `review/topics-on-works-2026-12-08.md` (status: proposed). Kim reviews; nothing applied yet.
+- Later the same evening: 18 more topics from Kim's answers (craft, textiles, colour, conceptual art, global art, African and diaspora art, Black British art, comics, moving image, curating, anatomy, philosophy, spirituality, queer, documentary, interviews, poetry, creativity), ids from Wikidata (AAT = P1014, LCSH = P244, checked against Photography). `african-american-art` now in `african-and-diaspora-art`; `video-art` in `moving-image`. 231 works re-tagged in the review file.
+- New `scripts/apply-topics.py` copies the reviewed topics into each work's `topics` field only. Checks every id against `topics.csv` and writes nothing if any is unknown.
+- Not logged in LOG.md: it had an uncommitted line (search change in `site/app.js`) from another session, so it was left alone. Add a LOG entry once that is committed.
 
 ## 2026-12-08 (late): page polish
 
@@ -139,7 +146,7 @@ Look each book up with the Books and citations MCP (LC record first: it gives IS
    - Batch 10 and 11 notes: titles corrected for 'The Organic Line' (now 'Toward a Topology of Modernism'), 'The Yes of the No' (was 'The Yes and the No'), 'Time Within Time', 'Wendy' (Walter Scott), 'Writings / Schriften' (Martin); creators corrected for Eno ('Bette Adriaanse'). Records with no usable ISBN get an Open Library works link only and a #TODO: Wilde, Christle, Groom, McLuhan (Medium is the Massage), Trend, Eno, Fox, Martin. Open Library-only or Google-only records flagged: Small, Gnyp, Hodge, Steyerl, Cocker, Flusser, Aranda et al., Vitamin V. Hudek has no LC record. 'The Short Story of Contemporary Art', 'Wendy' and others are US/Canadian or Google-sourced editions, which is fine under the new policy.
    - Batch 7 and 8 notes: most are US editions with a `#TODO` asking for a UK print edition. Several have only an Open Library record (Poor Artists, Campany, Cotton, Dvořák and Parikka, Hershberger, Hickey's Pirates and Farmers, O'Connor, Weber, Martínez Celaya, Sybil Andrews), each flagged. For translations (Kristeva, Bachelard) `year` is the first English edition.
 3. **Enrich other types** via Wikidata (connector available): artists and writers (dates, nationality, description, Wikipedia/site, Getty ULAN id); films (year, director, where to watch); articles via Crossref (DOI); websites and organisations (URL, one line).
-4. **Topics.** Draft of 50 in `data/topics.csv`; Kim has looked it over and is broadly happy. Ids filled where Wikidata has them. Next: confirm topics per work from `topics_suggested` (perhaps in bulk per list), then add a Topic filter to the page.
+4. **Topics.** All 50 in `data/topics.csv` marked `agreed` (8 Dec). Claude drafted topics for every work (from description, LC subjects and list context, not just `topics_suggested`) into `review/topics-on-works-2026-12-08.md`, with a list of possible gaps in the topic list at the top. Kim edits that file; then run `python3 scripts/apply-topics.py review/topics-on-works-2026-12-08.md` (`--dry-run` first; works that already have topics are skipped unless `--replace`), then `build.py`. Tested on a copy: 1,009 works change, a re-run changes nothing, build is clean. Next after that: add a Topic filter to the page (data.json already carries topic labels; the filter will want ids and facets too).
 4a. **Curated lists:** Ruskin BFA 1994 and 2024, a gallery list, an RA list. Kim to drop them in `lists/_inbox/`.
 4b. **Home page** for mildlydiverting.github.io linking to each project (reading list, arena-toolkit).
 5. **UK editions** for the first 42 where one exists.

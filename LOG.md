@@ -172,3 +172,4 @@ Newest first. One entry per working session.
 - Added Kim's Postproduction cover (converted from avif).
 - 2026-12-08: lists/ is now gitignored (saved threads stay local, out of the public repo).
 - 2026-12-08: search now matches each word separately, ignores accents, and includes "why it matters" (site/app.js).
+- 2026-12-08: added a theme switcher (device / light / dark), top right.
