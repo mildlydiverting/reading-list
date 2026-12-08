@@ -6,15 +6,26 @@ For whoever picks this up next (person or model). Read `README.md` for the routi
 
 | | Count |
 | --- | --- |
-| Lists | 102 (101 Reddit, 1 Instagram) from 2 venues |
-| Mentions | 1,353 |
-| Works | 1,024 (Collings "High Art Lite / Blimey!" split into `stallabrass-high-art-lite` and `collings-blimey`; the 948 plus 75 from the Candace Hicks Instagram post on 7 Dec); 46 books still to enrich |
-| Enriched | 509 books: batches 1 to 11. Batches 10 and 11 (7 Dec) took the score-1 books in title order from 'The Family of Man' to 'Writings' (Agnes Martin), skipping 'needs you' items |
-| To enrich | 515 (46 books, all score 1: 5 ready to do, the rest waiting on a human, see below) |
-| Covers | 102 in `sources/covers/`; 3 refused in `sources/covers-rejected/`; batches 2 to 11 (402 books) need `get-covers.sh` |
-| LC records | 80 whole; batches 2 to 11 LCCNs waiting for `get-covers.sh` |
+| Venues | 2: r/ContemporaryArt (Reddit) and Candace Hicks on Instagram, both scored |
+| Lists | 102 (101 Reddit threads, 1 Instagram post) |
+| Mentions | 1,354 |
+| Works | 1,025 |
+| Enriched | All 556 books; all artists and writers (23 still have a `#TODO` for a fuller entry) |
+| To enrich | 163: websites 56, films 38, articles 32, organisations 25, podcasts 8, series 4 |
+| Topics | 50 drafted in `data/topics.csv`; 0 confirmed on works; 775 works have `topics_suggested` |
+| Covers | 633 in `sources/covers/` |
+| LC records | 404 in `sources/lc-records/` |
 
-Page last republished 2026-12-05 (version 1796473841-384c, text for 222 books; batches 5 to 11 are not on it yet; covers only for the first 105) with the new design: category tabs, series, mentions in an accordion, link buttons, a subjects box and Lucide icons where there is no image.
+**The page is live at https://mildlydiverting.github.io/dt-readinglist/** and republishes itself on every push to `main` (GitHub Actions runs `build.py`). To check changes before pushing: `python3 scripts/build.py`, then `python3 -m http.server 8000 -d outputs/page` and open http://localhost:8000.
+
+## 2026-12-08 (late): page polish
+
+- Category tabs bigger (`--size-tab`, 20px). Subjects box and the mentions line run the full width of the entry; running text keeps `--measure`.
+- Counts moved out of the meta block into the mentions line: "Appears in 16 lists, 16 mentions, 6 agreements; by u/… See all". Zero agreements are left out; curated lists read "in <list title>".
+- Copy button after each citation: copies HTML (italic title) and plain text.
+- Shop and link buttons open in a new tab (`rel="noopener"`, screen-reader note).
+- Bug fixed: the "Showing … Show the whole list" bar never hid (its `display:flex` beat the `hidden` attribute). Base rule `[hidden]{display:none !important}` added.
+- Kim rewrote the page copy in `site/index.html` (title "Art Reading List").
 
 ## 2026-12-08 (night): page split into site/
 
@@ -31,7 +42,7 @@ Page last republished 2026-12-05 (version 1796473841-384c, text for 222 books; b
 
 - Folder moved again, to `~/Development/dt-readinglist`, to be its own public repo (the dt-knowledge-base repo is private). `OBSIDIAN_ROOT` updated.
 - `.github/workflows/pages.yml` builds and publishes `outputs/page/` to https://mildlydiverting.github.io/dt-readinglist/ on every push to `main`.
-- Kim to do: `git init -b main`, create the public `dt-readinglist` repo on GitHub, push, and set Settings → Pages → Source to "GitHub Actions".
+- Done by Kim: repo created at https://github.com/mildlydiverting/dt-readinglist, Pages set to GitHub Actions, page live.
 - Plan for mildlydiverting.github.io: the `mildlydiverting.github.io` repo holds only a small home page linking to each project; each project repo publishes itself at its own path.
 
 ## 2026-12-08 (later): folder moved
@@ -67,7 +78,8 @@ Update, later on 8 Dec: 22 of the 23 leftover people are now enriched (batch 10,
 
 ## Where things live outside this folder
 
-- **Web page (Claude artifact):** "Reddit art reading list", slug `32d24b6b-c24f-4e34-871e-999003c42e1a`, https://claude.ai/artifact/7GzHowRyyy8YyhYTupM3nH. Published from `outputs/page/` (index.html, data.json, covers/). Republish with the artifact tool's `publish_files`, mode `patch`, after `build.py`. Remote images are blocked on artifact pages, so covers must be shipped as files.
+- **Web page:** https://mildlydiverting.github.io/dt-readinglist/, published by `.github/workflows/pages.yml` from the public repo https://github.com/mildlydiverting/dt-readinglist.
+- **Old web page (Claude artifact, stale since 2026-12-05):** "Reddit art reading list", slug `32d24b6b-c24f-4e34-871e-999003c42e1a`, https://claude.ai/artifact/7GzHowRyyy8YyhYTupM3nH. Published from `outputs/page/` (index.html, data.json, covers/). Republish with the artifact tool's `publish_files`, mode `patch`, after `build.py`. Remote images are blocked on artifact pages, so covers must be shipped as files.
 - **Claude Sheet (artifact):** "Reddit art reading list", slug `4653ed25-985e-45c2-a6f7-71bd12aa5575`. **Stale**: it predates the move to files. Either re-import `outputs/reading-list.xlsx` into it or leave it; don't edit it as a source.
 - **Original clips:** `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/art-reference/_inbox/reading list/`. Its `_covers/` subfolder is a now-redundant copy; Kim can delete it.
 - **Design system for the page:** the "mildlydiverting.com" Design System artifact (slug `b0e1502a-f17f-488b-89f4-e5804355694d`): Karla, white / #171a1e, Venetian red #bd463b for links and big numbers only, zero radius, flush left, sparing 1px rules, no tiny text.
@@ -115,19 +127,21 @@ Look each book up with the Books and citations MCP (LC record first: it gives IS
 - **Deleting files** in connected folders needs Kim's permission in this setup; prefer not to create temporary files there. Files to delete go in `_to_delete/` (currently 7 stale work-file copies from a rename on 2026-12-07); Kim can empty it.
 - **Obsidian inbox:** processed clips are moved to `_inbox/reading list/_done/` rather than deleted.
 - **Check covers by eye before publishing.** Open Library sometimes returns a blank or a scanned text page. Move a bad one to `sources/covers-rejected/` (and `outputs/covers-rejected/`) so `get-covers.sh` skips it, and add a `#TODO` to the work.
-- `build.py` rewrites only the four build fields in frontmatter and the generated block; `update-lc-subjects.py` rewrites a work's whole frontmatter (key order follows `FIELDS` in `scripts/rl.py`).
+- `build.py` rewrites only the build fields in frontmatter (`score`, `mentions`, `agreements`, `lists`, `platforms`, `venues`, `topics_suggested`) and the generated block; `update-lc-subjects.py` rewrites a work's whole frontmatter (key order follows `FIELDS` in `scripts/rl.py`).
 
 ## Next steps, in Kim's order of interest
 
-**Waiting on Kim:** run `bash scripts/get-covers.sh`, then `python3 scripts/update-lc-subjects.py`, then `python3 scripts/build.py`, then ask Claude to republish (send `covers/` and `images/` as well as `index.html` and `data.json`).
+**After new books are enriched:** Kim runs `bash scripts/get-covers.sh` (the shells Claude uses have no internet), then `python3 scripts/update-lc-subjects.py`, then commits and pushes; the page rebuilds itself.
 
 0. ~~Process the 60 new thread clips~~ Done 2026-12-05. Unresolved items are marked `#TODO` in their work files (`grep -l '#TODO' works/*.md`).
 1. ~~Re-run the LC download~~ Done 2026-12-04: all 39 LC records whole, page republished.
-2. **Enrich the remaining books** (score 1). Batches 1 to 11 done (10 and 11 on 2026-12-07; 85 books). Next: five books are ready, in title order: 'Wyeth at Kuerners', 'You Are an Artist' (Green), 'You Are Here' (Kholeif), 'You See I Am Here After All' (Leonard), 'Your Brain on Art' (Magsamen). After that only skipped books remain. Skipped (need a human to identify the book or pick an edition; each has a #TODO): the earlier list (Bill Traylor monograph, Catholic Tastes, Cinema 2, Dansaekhwa, Hockney autobiography, Wojnarowicz diaries, For Dummies, Doré, Eco-Visionaries, Egon Schiele, Fifteen Pictures, Give My Regards to Eighth Street, High Art Lite / Blimey!, Hokusai Manga, Ithell Colquhoun, Marjorie Cameron, Max Beckmann letters, Paul Klee letters, Nina Chanel Abney, Taschen 'Sculpture', Diamond Sutra, Symposium, Supervision, Talking Art 2, Sega Mega Drive/Genesis, The Art Book for Children, Tender Buttons, Ethics of Ambiguity, The Big Idea, The Evolution of Mimi, The Experimenters) plus, from batch 11: The Vimalakirti Nirdesa Sutra (pick a translation), Tracey Emin's writings (which book?), Thin Places (Karpowicz: no record), Who's Afraid of Contemporary Art? (no author).
+2. ~~**Enrich the remaining books**~~ Done: all 556 books enriched. Earlier notes kept for reference: Batches 1 to 11 done (10 and 11 on 2026-12-07; 85 books). Next: five books are ready, in title order: 'Wyeth at Kuerners', 'You Are an Artist' (Green), 'You Are Here' (Kholeif), 'You See I Am Here After All' (Leonard), 'Your Brain on Art' (Magsamen). After that only skipped books remain. Skipped (need a human to identify the book or pick an edition; each has a #TODO): the earlier list (Bill Traylor monograph, Catholic Tastes, Cinema 2, Dansaekhwa, Hockney autobiography, Wojnarowicz diaries, For Dummies, Doré, Eco-Visionaries, Egon Schiele, Fifteen Pictures, Give My Regards to Eighth Street, High Art Lite / Blimey!, Hokusai Manga, Ithell Colquhoun, Marjorie Cameron, Max Beckmann letters, Paul Klee letters, Nina Chanel Abney, Taschen 'Sculpture', Diamond Sutra, Symposium, Supervision, Talking Art 2, Sega Mega Drive/Genesis, The Art Book for Children, Tender Buttons, Ethics of Ambiguity, The Big Idea, The Evolution of Mimi, The Experimenters) plus, from batch 11: The Vimalakirti Nirdesa Sutra (pick a translation), Tracey Emin's writings (which book?), Thin Places (Karpowicz: no record), Who's Afraid of Contemporary Art? (no author).
    - Batch 10 and 11 notes: titles corrected for 'The Organic Line' (now 'Toward a Topology of Modernism'), 'The Yes of the No' (was 'The Yes and the No'), 'Time Within Time', 'Wendy' (Walter Scott), 'Writings / Schriften' (Martin); creators corrected for Eno ('Bette Adriaanse'). Records with no usable ISBN get an Open Library works link only and a #TODO: Wilde, Christle, Groom, McLuhan (Medium is the Massage), Trend, Eno, Fox, Martin. Open Library-only or Google-only records flagged: Small, Gnyp, Hodge, Steyerl, Cocker, Flusser, Aranda et al., Vitamin V. Hudek has no LC record. 'The Short Story of Contemporary Art', 'Wendy' and others are US/Canadian or Google-sourced editions, which is fine under the new policy.
    - Batch 7 and 8 notes: most are US editions with a `#TODO` asking for a UK print edition. Several have only an Open Library record (Poor Artists, Campany, Cotton, Dvořák and Parikka, Hershberger, Hickey's Pirates and Farmers, O'Connor, Weber, Martínez Celaya, Sybil Andrews), each flagged. For translations (Kristeva, Bachelard) `year` is the first English edition.
 3. **Enrich other types** via Wikidata (connector available): artists and writers (dates, nationality, description, Wikipedia/site, Getty ULAN id); films (year, director, where to watch); articles via Crossref (DOI); websites and organisations (URL, one line).
-4. **Topics.** Draft of 50 in `data/topics.csv` (2026-12-08), waiting for Kim to review. Then confirm topics per work from `topics_suggested`.
+4. **Topics.** Draft of 50 in `data/topics.csv`; Kim has looked it over and is broadly happy. Ids filled where Wikidata has them. Next: confirm topics per work from `topics_suggested` (perhaps in bulk per list), then add a Topic filter to the page.
+4a. **Curated lists:** Ruskin BFA 1994 and 2024, a gallery list, an RA list. Kim to drop them in `lists/_inbox/`.
+4b. **Home page** for mildlydiverting.github.io linking to each project (reading list, arena-toolkit).
 5. **UK editions** for the first 42 where one exists.
 6. Once the inbox routine has run once or twice, turn it into a saved skill ("process the reading list inbox").
 

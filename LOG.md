@@ -2,6 +2,13 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-08 (late) — page structure and polish
+
+- Page split into `site/` (`index.html`, `tokens.css`, `styles.css`, `app.js`); every CSS value now a token named after the mildlydiverting.com design system.
+- Centred layout, Score eyebrow, bigger category tabs, full-width subjects box and mentions line, counts moved into the mentions line, copy-citation button, links open in a new tab, Safari dropdowns styled, focus-bar bug fixed.
+- Kim's paths moved into a gitignored `config.toml`; README explains clipping straight into `lists/_inbox/`.
+- Topic ids filled for 7 more topics from Wikidata.
+
 ## 2026-12-08 (night) — own repo
 
 - Moved to `~/Development/dt-readinglist` as its own repo. Added a GitHub Actions workflow to publish the page to GitHub Pages. Candace Hicks venue now scored.

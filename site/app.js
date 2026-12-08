@@ -47,7 +47,7 @@ const card=w=>{
   if(w.members.length) body+=`<p class="part">On this list from the series:</p><ul class="members">${w.members.map(m=>`<li><a href="#${esc(m.id)}">${esc(m.title)}</a></li>`).join('')}</ul>`;
   const doi=w.doi&&(w.doi.startsWith('http')?w.doi:'https://doi.org/'+w.doi);
   const links=[[w.bookshop,'Bookshop.org*'],[w.amazon,'Amazon UK*'],[w.ol,'Open Library'],[doi,'DOI'],[w.wikipedia,'Wikipedia'],[w.url,'Website']].filter(l=>l[0]);
-  if(links.length) body+=`<div class="btns">${links.map(([h,t])=>`<a class="btn" href="${esc(h)}">${esc(t)} ${icon('out')}</a>`).join('')}</div>`;
+  if(links.length) body+=`<div class="btns">${links.map(([h,t])=>`<a class="btn" href="${esc(h)}" target="_blank" rel="noopener">${esc(t)} ${icon('out')}<span class="sr-only"> (opens in a new tab)</span></a>`).join('')}</div>`;
   const tags=[...new Set([...(w.topics||[]),...(w.lcsh||[]).map(x=>x.replace(/ -- /g,' – ')),...(w.bisac||[])])];
   if(tags.length) body+=`<div class="subjects"><h3>Subjects</h3><div class="tags">${tags.map(x=>`<span class="tag">${esc(x)}</span>`).join('')}</div></div>`;
   const recs=w.recs.map(r=>`<li>${esc(r.ctx||'Listed.')}<br><span class="who">${r.who?esc(person(r.who,r.platform))+(r.also.length?` (also ${esc(r.also.map(n=>person(n,r.platform)).join(', '))})`:'')+' in ':''}<a href="${esc(r.url)}">${esc(r.thread)}</a>${r.section?`, under “${esc(r.section)}”`:''}, ${esc((r.date||'').slice(0,4))}${r.scored?'':' (not scored)'}</span></li>`).join('');

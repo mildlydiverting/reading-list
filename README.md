@@ -91,7 +91,13 @@ python3 scripts/build.py                # update scores, works.csv and outputs/
 
 The page is published to GitHub Pages at https://mildlydiverting.github.io/dt-readinglist/ by `.github/workflows/pages.yml`. Every push to `main` runs `build.py` on GitHub and publishes `outputs/page/`, so commit and push your edits and the page follows. You don't need to commit `outputs/`.
 
-An older copy is also a Claude artifact (see HANDOVER.md).
+To check changes before you push:
+
+1. `python3 scripts/build.py`
+2. `python3 -m http.server 8000 -d outputs/page`
+3. Open http://localhost:8000. Leave the server running; after each edit, run step 1 again and refresh.
+
+Edit the page itself in `site/` (words in `index.html`, look for `EDIT`), never in `outputs/`, which the build replaces.
 
 ## How the score works
 
