@@ -3,10 +3,17 @@ id: "henry-curchod"
 title: "Henry Curchod"
 creator: ""
 year:
+born: 1992
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+London-based painter, born in Palo Alto, whose crowded, dreamlike scenes are made in oil stick, gouache and charcoal.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Platform](https://www.platformart.com/artists/henry-curchod)
 
 ## Recommended in
 

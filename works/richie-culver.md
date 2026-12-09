@@ -3,10 +3,17 @@ id: "richie-culver"
 title: "Richie Culver"
 creator: ""
 year:
+born: 1979
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Artist born in Withernsea, Yorkshire, whose paintings, text works, photography and sound draw on his working-class upbringing.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Kristin Hjellegjerde Gallery](https://kristinhjellegjerde.com/artists/170/overview/)
 
 ## Recommended in
 

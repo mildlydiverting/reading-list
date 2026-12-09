@@ -3,10 +3,17 @@ id: "daisy-parris"
 title: "Daisy Parris"
 creator: ""
 year:
+born: 1993
+died:
+nationality: "British"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Painter born in Kent whose large, emotionally direct abstract paintings often include words and fragments of text.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Sim Smith](https://www.sim-smith.com/artists/32-daisy-parris/biography/)
 
 ## Recommended in
 

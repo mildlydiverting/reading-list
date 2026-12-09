@@ -3,10 +3,17 @@ id: "kate-spencer-stewart"
 title: "Kate Spencer Stewart"
 creator: ""
 year:
+born: 1984
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Los Angeles painter, born in Phoenix, Arizona, who makes large abstract paintings.
 
 ## Why it matters
 
+Named in the question of the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Bureau](https://bureau-inc.com/artists/kate-spencer-stewart/bio)
 
 ## Recommended in
 

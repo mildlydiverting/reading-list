@@ -3,10 +3,17 @@ id: "joel-holmberg"
 title: "Joel Holmberg"
 creator: ""
 year:
+born: 1982
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+New York-based artist, born in Bethesda, Maryland, who works across sculpture, websites and digital images, often about life online.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Tell Me About Your Favorite Artist(s)!”.
 
 ## Notes
+
+- Source: [Yerba Buena Center for the Arts](https://ybca.org/artist/joel-holmberg/)
 
 ## Recommended in
 

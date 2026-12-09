@@ -3,10 +3,17 @@ id: "alicia-adamerovich"
 title: "Alicia Adamerovich"
 creator: ""
 year:
+born: 1989
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Brooklyn-based artist from Pennsylvania whose surreal drawings and paintings of soft, bodily forms often sit inside carved sculptural frames.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Fondazione Imago Mundi](https://fondazioneimagomundi.org/en/webdoc/alicia-adamerovich/)
 
 ## Recommended in
 

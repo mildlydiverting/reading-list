@@ -3,10 +3,17 @@ id: "brianna-rose-brooks"
 title: "Brianna Rose Brooks"
 creator: ""
 year:
+born: 1997
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Artist from Providence, Rhode Island, who paints and draws scenes of Black youth, memory and daydreaming.
 
 ## Why it matters
 
+Named in the question of the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Hesse Flatow](https://hesseflatow.com/artists/315-brianna-rose-brooks/)
 
 ## Recommended in
 

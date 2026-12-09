@@ -3,10 +3,17 @@ id: "jonathan-todryk"
 title: "Jonathan Todryk"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Abstract painter whose canvases use materials such as concrete, clay, acrylic and oil.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”, as poetic, honest and little known.
 
 ## Notes
+
+- Source: [Circle Culture](https://circleculture-gallery.com/artists/jonathan-todryk/)
 
 ## Recommended in
 

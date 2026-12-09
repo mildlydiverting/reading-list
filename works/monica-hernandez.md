@@ -3,10 +3,17 @@ id: "monica-hernandez"
 title: "Monica Hernandez"
 creator: ""
 year:
+born: 1995
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+New York painter, born in Santiago in the Dominican Republic, whose large figures explore womanhood, identity and sexuality.
 
 ## Why it matters
 
+Named in the question of the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Louis Buhl](https://louisbuhl.com/monica-hernandez-artist-bio)
 
 ## Recommended in
 

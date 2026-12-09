@@ -3,11 +3,17 @@ id: "gusty-ferro"
 title: "Gusty Ferro"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://gustyferro.com/Turning-Into"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 0
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+Artist working across sound, sculpture, video, drawing and installation, looking at architecture, the body, everyday objects and displacement.
 
 ## Why it matters
 
+On Modern Art Oxford's list “Reading and viewing list for Tender Grounds”, for *Turning Into*, a 2023 show made at the RA Schools.
 
 ## Notes
+
+- Source: [the artist's site](https://gustyferro.com/Turning-Into)
 
 ## Recommended in
 

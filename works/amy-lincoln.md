@@ -3,10 +3,17 @@ id: "amy-lincoln"
 title: "Amy Lincoln"
 creator: ""
 year:
+born: 1981
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+New York-based painter, born in Bloomington, Indiana, whose dreamlike landscapes, seascapes and plants use bold, unnatural colour.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Sperone Westwater](https://www.speronewestwater.com/artists/amy-lincoln)
 
 ## Recommended in
 

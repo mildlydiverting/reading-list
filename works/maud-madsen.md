@@ -3,10 +3,17 @@ id: "maud-madsen"
 title: "Maud Madsen"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Figurative painter, trained at the New York Academy of Art, whose scenes of adults in childhood settings deal with memory and the body.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [New York Academy of Art](https://nyaa.edu/maud-madsen/)
 
 ## Recommended in
 

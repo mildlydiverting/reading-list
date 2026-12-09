@@ -3,10 +3,17 @@ id: "michael-berryhill"
 title: "Michael Berryhill"
 creator: ""
 year:
+born: 1972
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Painter, born in El Paso, Texas, whose loosely handled paintings sit between figuration and abstraction.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Harkawik](https://harkawik.com/michael-berryhill)
 
 ## Recommended in
 

@@ -3,10 +3,17 @@ id: "kathleen-ryan"
 title: "Kathleen Ryan"
 creator: ""
 year:
+born: 1984
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 4
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Sculptor, born in Santa Monica, best known for her *Bad Fruit* series: giant mouldy fruit made from beads and semi-precious stones.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”, for the mouldy fruit.
 
 ## Notes
+
+- Source: [Carnegie Museum of Art](https://carnegieart.org/exhibition/kathleen-ryan/). Not the Irish actress or the Wikidata namesakes.
 
 ## Recommended in
 

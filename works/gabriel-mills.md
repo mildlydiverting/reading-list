@@ -3,10 +3,17 @@ id: "gabriel-mills"
 title: "Gabriel Mills"
 creator: ""
 year:
+born: 1992
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Painter born in New Rochelle, New York, who moves between figuration and abstraction, often in triptychs, around ideas of time and presence.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Alexander Berggruen](https://alexanderberggruen.com/artists/gabriel-mills/)
 
 ## Recommended in
 

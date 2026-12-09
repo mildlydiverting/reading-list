@@ -1,12 +1,20 @@
 ---
 id: "judy-bamber"
-title: "Judy Bamber"
+title: "Judie Bamber"
 creator: ""
 year:
+born: 1961
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Judy Bamber"
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Judie_Bamber"
+wikidata: "Q15991813"
+ulan: "500333355"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +28,19 @@ topics_suggested:
   - "art-since-2000"
 ---
 
-# Judy Bamber
+# Judie Bamber
 
 ## Description
 
+Los Angeles painter, usually spelt Judie Bamber, whose small, precise paintings and watercolours draw on photographs and family history to explore gender, sexuality and memory.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?” (as “Judy Bamber”).
 
 ## Notes
+
+- Source: Wikidata [Q15991813](https://www.wikidata.org/wiki/Q15991813). Identified from the spelling and the other Los Angeles and New York artists in the same comment.
 
 ## Recommended in
 

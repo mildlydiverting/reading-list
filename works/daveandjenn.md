@@ -3,10 +3,17 @@ id: "daveandjenn"
 title: "daveandjenn"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+Calgary artist duo who work as one, known for layered paintings in resin and fantastical sculptures of creatures.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Tell Me About Your Favorite Artist(s)!”, as little-known local artists.
 
 ## Notes
+
+- Source: [Glenbow](https://www.glenbow.org/blog/collections-feature-recent-acquisitions-from-daveandjenn/)
 
 ## Recommended in
 

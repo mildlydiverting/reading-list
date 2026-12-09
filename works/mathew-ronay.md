@@ -1,12 +1,20 @@
 ---
 id: "mathew-ronay"
-title: "Mathew Ronay"
+title: "Matthew Ronay"
 creator: ""
 year:
+born: 1976
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Mathew Ronay"
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Matthew_Ronay"
+wikidata: "Q55219704"
+ulan: "500122616"
 topics: []
 score: 1
 mentions: 1
@@ -20,17 +28,19 @@ topics_suggested:
   - "art-since-2000"
 ---
 
-# Mathew Ronay
+# Matthew Ronay
 
 ## Description
 
+Sculptor, usually spelt Matthew Ronay, who carves brightly dyed abstract forms from basswood that look half-organic, half-machine; each starts as a drawing.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?” (as “Mathew Ronay”).
 
 ## Notes
 
-#TODO - check the name: given in the list as written, not yet identified
+- Source: Wikidata [Q55219704](https://www.wikidata.org/wiki/Q55219704).
 
 ## Recommended in
 

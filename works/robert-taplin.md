@@ -3,10 +3,17 @@ id: "robert-taplin"
 title: "Robert Taplin"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata: "Q21550131"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Sculptor working in New Haven, Connecticut, known for small staged figure groups in boxed settings, including a long series after Dante, and for public commissions.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: Wikidata [Q21550131](https://www.wikidata.org/wiki/Q21550131) and [Museum of Non Visible Art](https://museumofnonvisibleart.com/interviews/robert-taplin/). Wikidata has one Robert Taplin: the sculptor with MTA Arts & Design work, which matches the New Haven sculptor's MTA commissions. #TODO - confirm this is the Robert Taplin the commenter meant (no context in the thread).
 
 ## Recommended in
 

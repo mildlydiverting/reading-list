@@ -3,10 +3,17 @@ id: "amanda-baldwin"
 title: "Amanda Baldwin"
 creator: ""
 year:
+born: 1984
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Painter born in Seattle and based in Queens, New York, known for flattened, brightly coloured still lifes and landscapes built from layered shapes.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Hesse Flatow](https://hesseflatow.com/artists/27-amanda-baldwin/)
 
 ## Recommended in
 

@@ -3,10 +3,17 @@ id: "biogal"
 title: "Biogal"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 0
 mentions: 1
@@ -23,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+Artist and trans activist who works mainly in performance and installation; her live piece *A Hatching Place* was staged at Modern Art Oxford.
 
 ## Why it matters
 
+On Modern Art Oxford's list “Reading and viewing list for Tender Grounds”, for *A Hatching Place* (2023).
 
 ## Notes
+
+- Source: [Modern Art Oxford](https://www.modernartoxford.org.uk/mao-studio/blog/capturing-a-night-with-haute-mess)
 
 ## Recommended in
 

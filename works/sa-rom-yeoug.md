@@ -30,7 +30,7 @@ topics_suggested:
 
 ## Notes
 
-#TODO - check the name: given in the list as written, not yet identified
+#TODO - still not identified (9 Dec): no match on Wikidata or the web for “Sa Rom Yeoug” or variants (Saerom, Yeoung). Named with Shara Hughes, Liz Markus, Amy Lincoln, Adam Handler, Katherine Bernhardt and Amanda Baldwin, so probably a painter in that circle.
 
 ## Recommended in
 

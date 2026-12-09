@@ -3,11 +3,18 @@ id: "daniel-crews-chubb"
 title: "Daniel Crews-Chubb"
 creator: ""
 year:
+born: 1984
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Daniel Crews Chubs"
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+London-based painter, born in Northampton, whose heavily textured figures and flowers are built up from paint, sand, charcoal and collaged fabric.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?” (as “Daniel Crews Chubs”).
 
 ## Notes
+
+- Source: [Timothy Taylor](https://www.timothytaylor.com/artists/daniel-crews-chubb/)
 
 ## Recommended in
 

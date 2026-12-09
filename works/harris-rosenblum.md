@@ -3,10 +3,17 @@ id: "harris-rosenblum"
 title: "Harris Rosenblum"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+New York sculptor whose recent work includes 3D-printed plastic plates.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [DAAP, University of Cincinnati](https://daap.mediaspace.kaltura.com/media/2024-11-01+Harris+Rosenblum/1_93tihdhe); works on [Platform](https://www.platformart.com/artists/harris-rosenblum/).
 
 ## Recommended in
 

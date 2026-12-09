@@ -3,10 +3,17 @@ id: "basil-kincaid"
 title: "Basil Kincaid"
 creator: ""
 year:
+born: 1986
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://basilkincaid.art/"
+wikipedia:
+wikidata: "Q43387662"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+St. Louis artist best known for large quilts pieced from donated and found fabric, carrying on a family quilting tradition; also works in collage, photography and performance.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”, for the quilts.
 
 ## Notes
+
+- Source: Wikidata [Q43387662](https://www.wikidata.org/wiki/Q43387662); birth year from [United States Artists](https://www.unitedstatesartists.org/fellow/basil-kincaid).
 
 ## Recommended in
 

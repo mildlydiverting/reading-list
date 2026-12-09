@@ -1,12 +1,20 @@
 ---
 id: "lizzy-fitch"
-title: "Lizzy Fitch"
+title: "Lizzie Fitch"
 creator: ""
 year:
+born: 1981
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Lizzy Fitch"
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Lizzie_Fitch"
+wikidata: "Q16221290"
+ulan: "500470851"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +27,19 @@ venues:
 topics_suggested: []
 ---
 
-# Lizzy Fitch
+# Lizzie Fitch
 
 ## Description
 
+Artist, usually spelt Lizzie Fitch, who has made video installations with Ryan Trecartin since they met as students; their frantic films borrow the language of reality TV and the internet.
 
 ## Why it matters
 
+Named with Ryan Trecartin in the r/ContemporaryArt thread “Tell Me About Your Favorite Artist(s)!”.
 
 ## Notes
+
+- Source: Wikidata [Q16221290](https://www.wikidata.org/wiki/Q16221290).
 
 ## Recommended in
 

@@ -3,10 +3,17 @@ id: "joe-webb"
 title: "Joe Webb"
 creator: ""
 year:
+born: 1976
+died:
+nationality: "British"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+Collage artist who cuts up vintage magazines and printed ephemera by hand to make witty images with a political edge.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Tell Me About Your Favorite Artist(s)!”, for collage.
 
 ## Notes
+
+- Source: [CCA Galleries](https://ccagalleries.com/artists/58-joe-webb/biography/)
 
 ## Recommended in
 

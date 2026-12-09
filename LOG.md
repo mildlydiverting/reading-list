@@ -2,6 +2,14 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-09 (night, later) — the last 43 artists
+
+- Committed the uncommitted 9 Dec import first, at Kim's request (one commit, not pushed).
+- Wikidata text search found Basil Kincaid, Judie Bamber, Matthew Ronay, Lizzie Fitch and Robert Taplin. 33 more from one web source each (gallery, institution or artist's site), every link opened on 9 Dec; source in each work's Notes. Applied with `enrich-people.py` (`2026-12-09-people-13.txt`, 38 people).
+- Titles corrected for Judie Bamber, Matthew Ronay, Lizzie Fitch (old spellings in `aliases`).
+- Left `to enrich` with a `#TODO`: Dennis Scholl, Felipe Gómez, Eric Hancock, Toshio Ebine, Sa Rom Yeoug. Flagged to confirm: Robert Taplin, Benjamin Spier(s), Lena Becerra.
+- Ran `build.py`: no problems; TODO.md 89 items. Not committed.
+
 ## 2026-12-09 (night) — enriched the new works
 
 - Books: all 66 new books and 2 articles enriched (`data/enrichment/2026-12-09-books-batch-12` to `-15.json`), checked against LC, Open Library and Google Books via the Books MCP; Open Library works links set by hand after `enrich-batch.py`. No ISBN for Agee, Delacroix, Leonardo and Vitamin Ph; Koerner's *Monstrance* has no catalogue record (needs Kim). Gaps marked `#TODO`.

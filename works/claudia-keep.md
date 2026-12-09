@@ -3,10 +3,17 @@ id: "claudia-keep"
 title: "Claudia Keep"
 creator: ""
 year:
+born: 1993
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Painter born in Low Moor, Virginia, who makes small oil paintings of everyday moments, rooms and passing light.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Parker Gallery](https://parkergallery.com/artists/claudia-keep)
 
 ## Recommended in
 

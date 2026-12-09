@@ -3,10 +3,17 @@ id: "lena-becerra"
 title: "Lena Becerra"
 creator: ""
 year:
+born: 1994
+died:
+nationality: "Italian-Argentinian"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Artist working across several media whose installations deal with memory, the body and repair.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Urban Nation](https://urban-nation.com/artist/lena-becerra-ita/). #TODO - only one artist of this name found; no context in the thread to confirm.
 
 ## Recommended in
 

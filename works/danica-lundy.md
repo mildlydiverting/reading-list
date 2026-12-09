@@ -3,10 +3,17 @@ id: "danica-lundy"
 title: "Danica Lundy"
 creator: ""
 year:
+born: 1991
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 2
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Painter born on Salt Spring Island, Canada, whose crowded figurative paintings show bodies and scenes from several viewpoints at once.
 
 ## Why it matters
 
+Named twice in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [White Cube](https://www.whitecube.com/artists/danica-lundy)
 
 ## Recommended in
 

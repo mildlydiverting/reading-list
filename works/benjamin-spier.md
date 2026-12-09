@@ -3,10 +3,17 @@ id: "benjamin-spier"
 title: "Benjamin Spier"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Probably the London painter Benjamin Spiers, whose distorted figures and portraits mix Cubism and Surrealism with Baroque drama.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?” (as “Benjamin Spier”).
 
 ## Notes
+
+- Source: [City & Guilds of London Art School](https://www.cityandguildsartschool.ac.uk/ben-spiers/). #TODO - confirm the thread's “Benjamin Spier” is Benjamin Spiers (likely: same comment misspells other names); if so, correct the title and keep the old spelling in aliases.
 
 ## Recommended in
 

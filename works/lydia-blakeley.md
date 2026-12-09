@@ -3,11 +3,18 @@ id: "lydia-blakeley"
 title: "Lydia Blakeley"
 creator: ""
 year:
+born: 1980
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Lydia Blakely"
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Painter, born in Bracknell, who paints scenes of British life (races, dogs, food, leisure) taken from phone pictures and the internet.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
+
+- Source: [Kristin Hjellegjerde Gallery](https://kristinhjellegjerde.com/artists/189/)
 
 ## Recommended in
 
