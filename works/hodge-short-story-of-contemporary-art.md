@@ -11,7 +11,9 @@ isbn: "9781399618731"
 citation: "Hodge, S. (2024) *The Short Story of Contemporary Art: A Pocket Guide to Key Movements, Works, Themes and Techniques*. Laurence King."
 bookshop: "https://uk.bookshop.org/a/18816/9781399618731"
 amazon: "https://www.amazon.co.uk/dp/1399618733?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "introduction"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0

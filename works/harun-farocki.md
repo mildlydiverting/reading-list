@@ -14,7 +14,10 @@ url: "http://www.harunfarocki.de/"
 wikipedia: "https://en.wikipedia.org/wiki/Harun_Farocki"
 wikidata: "Q67547"
 ulan: "500375238"
-topics: []
+topics:
+  - "moving-image"
+  - "labour"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,9 +27,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-and-technology"
   - "environment-and-ecology"
-  - "labour"
 ---
 
 # Harun Farocki

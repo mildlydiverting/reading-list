@@ -15,7 +15,8 @@ openlibrary: "https://openlibrary.org/isbn/9780135161135"
 lc_subjects:
   - "Haring, Keith"
   - "Artists -- United States -- Biography"
-topics: []
+topics:
+  - "biography"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "biography"
+topics_suggested: []
 ---
 
 # Keith Haring: The Authorized Biography

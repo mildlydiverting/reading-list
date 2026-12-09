@@ -14,7 +14,10 @@ url: "https://archive.org/details/designanexposit00hattgoog"
 lc_subjects:
   - "Decoration and ornament"
   - "Patternmaking"
-topics: []
+topics:
+  - "graphic-design"
+  - "art-education"
+  - "craft"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Isa_Genzken"
 wikidata: "Q462325"
 ulan: "500097314"
-topics: []
+topics:
+  - "sculpture"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

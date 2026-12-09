@@ -7,7 +7,9 @@ type: "podcast"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "interviews"
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

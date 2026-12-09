@@ -14,7 +14,9 @@ url: "https://bhoite.com/"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "electronic-art"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "electronic-art"
+topics_suggested: []
 ---
 
 # Mohit Bhoite

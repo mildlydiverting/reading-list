@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Sarah_Thornton"
 wikidata: "Q7422836"
 ulan:
-topics: []
+topics:
+  - "art-world"
 score: 2
 mentions: 2
 agreements: 0

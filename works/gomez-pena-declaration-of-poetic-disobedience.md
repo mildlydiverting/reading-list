@@ -7,7 +7,9 @@ type: "article"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "performance-art"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -16,8 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "performance-art"
+topics_suggested: []
 ---
 
 # A Declaration of Poetic Disobedience from the New Border

@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9781906838256"
 lc_subjects:
   - "Kiki, 1901-1953 -- Comic books, strips, etc"
   - "Artists' models -- France -- Biography -- Comic books, strips, etc"
-topics: []
+topics:
+  - "biography"
+  - "comics"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "biography"
+topics_suggested: []
 ---
 
 # Kiki de Montparnasse

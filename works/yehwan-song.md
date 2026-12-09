@@ -14,7 +14,8 @@ url: "https://yhsong.com/"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "internet-art"
 score: 1
 mentions: 1
 agreements: 0

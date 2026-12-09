@@ -8,7 +8,10 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.jstor.org/stable/778375"
-topics: []
+topics:
+  - "painting"
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -19,7 +22,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
-  - "painting"
 ---
 
 # The End of Painting

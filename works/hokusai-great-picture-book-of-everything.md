@@ -13,7 +13,9 @@ citation: "Clark, T. (2021) *Hokusai: The Great Picture Book of Everything*. Lon
 bookshop: "https://uk.bookshop.org/a/18816/9780714124896"
 amazon: "https://www.amazon.co.uk/dp/0714124893?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780714124896"
-topics: []
+topics:
+  - "drawing"
+  - "illustration"
 score: 1
 mentions: 1
 agreements: 0

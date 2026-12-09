@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Pat_Ward_Williams"
 wikidata: "Q16983519"
 ulan:
-topics: []
+topics:
+  - "african-american-art"
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0

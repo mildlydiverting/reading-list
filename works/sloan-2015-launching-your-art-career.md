@@ -14,7 +14,8 @@ openlibrary: "https://openlibrary.org/isbn/9781514628447"
 bisac:
   - "Art / Business Aspects"
   - "Education / Counseling / Career Development"
-topics: []
+topics:
+  - "professional-practice"
 score: 2
 mentions: 1
 agreements: 1
@@ -23,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "professional-practice"
+topics_suggested: []
 ---
 
 # Launching Your Art Career

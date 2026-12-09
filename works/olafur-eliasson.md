@@ -14,7 +14,10 @@ url: "https://olafureliasson.net/"
 wikipedia: "https://en.wikipedia.org/wiki/Olafur_Eliasson"
 wikidata: "Q365691"
 ulan: "500116131"
-topics: []
+topics:
+  - "installation-art"
+  - "interactive-and-immersive-art"
+  - "environment-and-ecology"
 score: 3
 mentions: 3
 agreements: 0
@@ -25,8 +28,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "digital-art"
-  - "installation-art"
-  - "interactive-and-immersive-art"
   - "theory"
 ---
 

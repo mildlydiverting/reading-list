@@ -14,7 +14,8 @@ url: "https://nerdrum.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Odd_Nerdrum"
 wikidata: "Q434374"
 ulan: "500029689"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

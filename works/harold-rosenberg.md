@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Harold_Rosenberg"
 wikidata: "Q959768"
 ulan: "500325123"
-topics: []
+topics:
+  - "criticism"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,7 +27,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
-  - "painting"
 ---
 
 # Harold Rosenberg

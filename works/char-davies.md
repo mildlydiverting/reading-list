@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Char_Davies"
 wikidata: "Q5073619"
 ulan:
-topics: []
+topics:
+  - "virtual-reality"
+  - "interactive-and-immersive-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "interactive-and-immersive-art"
   - "video-art"
 ---
 

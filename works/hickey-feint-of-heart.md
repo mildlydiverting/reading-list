@@ -16,7 +16,9 @@ amazon: "https://www.amazon.co.uk/dp/1644231271?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781644231272"
 lc_subjects:
   - "Art"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

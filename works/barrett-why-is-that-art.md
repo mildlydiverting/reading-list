@@ -12,7 +12,10 @@ lccn: "2016051899"
 citation: "Barrett, T. (2017) *Why Is That Art? Aesthetics and Criticism of Contemporary Art*. 3rd edn. New York: Oxford University Press."
 amazon: "https://www.amazon.co.uk/dp/0190268840?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL281795W"
-topics: []
+topics:
+  - "introduction"
+  - "art-education"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

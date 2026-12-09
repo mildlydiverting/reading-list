@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Jacques_Ranci%C3%A8re"
 wikidata: "Q467470"
 ulan:
-topics: []
+topics:
+  - "theory"
 score: 2
 mentions: 2
 agreements: 0

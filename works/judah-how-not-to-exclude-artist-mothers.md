@@ -13,7 +13,10 @@ citation: "Judah, H. (2022) *How Not to Exclude Artist Mothers (and Other Parent
 bookshop: "https://uk.bookshop.org/a/18816/9781848226128"
 amazon: "https://www.amazon.co.uk/dp/1848226128?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781848226128"
-topics: []
+topics:
+  - "motherhood"
+  - "professional-practice"
+  - "art-world"
 score: 2
 mentions: 1
 agreements: 1
@@ -22,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "motherhood"
+topics_suggested: []
 ---
 
 # How Not to Exclude Artist Mothers (and Other Parents)

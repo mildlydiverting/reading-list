@@ -17,7 +17,9 @@ bisac:
   - "Art / History / General"
 lc_subjects:
   - "Art -- History"
-topics: []
+topics:
+  - "survey"
+  - "introduction"
 score: 2
 mentions: 2
 agreements: 0
@@ -28,7 +30,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "introduction"
   - "professional-practice"
 ---
 

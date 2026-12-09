@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Kerry_James_Marshall"
 wikidata: "Q832432"
 ulan: "500116210"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
 score: 2
 mentions: 2
 agreements: 0

@@ -11,7 +11,8 @@ isbn: "9780806501604"
 citation: "de Beauvoir, S. (1994) *The Ethics of Ambiguity*. Translated by B. Frechtman. Secaucus, NJ: Carol Publishing Group."
 amazon: "https://www.amazon.co.uk/dp/080650160X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL767898W"
-topics: []
+topics:
+  - "philosophy"
 score: 1
 mentions: 1
 agreements: 0

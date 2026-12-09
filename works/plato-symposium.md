@@ -13,7 +13,8 @@ citation: "Plato (n.d.) *The Symposium*. Translated by C. Gill. London: Penguin 
 bookshop: "https://uk.bookshop.org/a/18816/9780140449273"
 amazon: "https://www.amazon.co.uk/dp/0140449272?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL51815W"
-topics: []
+topics:
+  - "philosophy"
 score: 1
 mentions: 1
 agreements: 0

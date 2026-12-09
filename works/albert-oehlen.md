@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Albert_Oehlen"
 wikidata: "Q529337"
 ulan: "500047413"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

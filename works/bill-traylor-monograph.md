@@ -12,7 +12,9 @@ isbn: "9780300081633"
 citation: "Traylor, B. (1999) *Bill Traylor, 1854-1949: Deep Blues*. New Haven, CT: Yale University Press."
 amazon: "https://www.amazon.co.uk/dp/0300081634?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL65036W"
-topics: []
+topics:
+  - "drawing"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0

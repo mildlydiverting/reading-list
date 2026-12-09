@@ -15,7 +15,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Random_International"
 wikidata: "Q16671937"
 ulan:
-topics: []
+topics:
+  - "interactive-and-immersive-art"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "interactive-and-immersive-art"
+topics_suggested: []
 ---
 
 # Random International

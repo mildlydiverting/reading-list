@@ -15,7 +15,8 @@ amazon: "https://www.amazon.co.uk/dp/906303783X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9789063037833"
 lc_subjects:
   - "Art, Modern -- 20th century"
-topics: []
+topics:
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0

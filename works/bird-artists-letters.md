@@ -17,7 +17,8 @@ amazon: "https://www.amazon.co.uk/dp/0711241287?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780711241282"
 lc_subjects:
   - "Artists -- Correspondence"
-topics: []
+topics:
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,7 +28,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "artists-writings"
   - "periodicals"
 ---
 

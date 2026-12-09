@@ -20,7 +20,9 @@ bisac:
 lc_subjects:
   - "Art, Modern -- 19th century"
   - "Art, Modern -- 20th century"
-topics: []
+topics:
+  - "survey"
+  - "introduction"
 score: 4
 mentions: 4
 agreements: 0
@@ -33,7 +35,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "introduction"
   - "painting"
   - "professional-practice"
 ---

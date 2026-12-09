@@ -15,7 +15,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Allan_Sekula"
 wikidata: "Q324864"
 ulan: "500085803"
-topics: []
+topics:
+  - "photography"
+  - "theory"
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # Allan Sekula

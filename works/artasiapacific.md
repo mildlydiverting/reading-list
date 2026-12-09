@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://artasiapacific.com/"
-topics: []
+topics:
+  - "periodicals"
+  - "global-art"
 score: 1
 mentions: 1
 agreements: 0

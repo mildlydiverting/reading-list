@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780807007068"
 lc_subjects:
   - "Cultural industries"
   - "Capitalism -- Moral and ethical aspects"
-topics: []
+topics:
+  - "labour"
+  - "art-and-technology"
+  - "audiobook"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "audiobook"
+topics_suggested: []
 ---
 
 # Chokepoint Capitalism

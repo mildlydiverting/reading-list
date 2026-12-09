@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780262044240"
 lc_subjects:
   - "Photography -- History"
   - "Photography -- Philosophy"
-topics: []
+topics:
+  - "photography"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # On Photographs

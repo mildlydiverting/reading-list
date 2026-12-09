@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Gordon_Parks"
 wikidata: "Q365682"
 ulan: "500019962"
-topics: []
+topics:
+  - "african-american-art"
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0

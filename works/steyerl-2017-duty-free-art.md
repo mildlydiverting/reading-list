@@ -20,7 +20,10 @@ bisac:
 lc_subjects:
   - "Art, Modern -- 21st century -- Philosophy"
   - "Art, Modern -- 21st century -- Political aspects"
-topics: []
+topics:
+  - "theory"
+  - "art-since-2000"
+  - "art-and-technology"
 score: 5
 mentions: 2
 agreements: 3

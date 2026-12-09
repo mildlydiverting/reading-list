@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780300165951"
 lc_subjects:
   - "Thek, Paul -- Themes, motives -- Exhibitions"
   - "Thek, Paul -- Criticism and interpretation"
-topics: []
+topics:
+  - "sculpture"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

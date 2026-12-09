@@ -21,7 +21,11 @@ lc_subjects:
   - "Art -- Competitions"
   - "Art auctions"
   - "Art criticism"
-topics: []
+topics:
+  - "art-world"
+  - "art-market"
+  - "introduction"
+  - "audiobook"
 score: 22
 mentions: 16
 agreements: 6
@@ -33,12 +37,8 @@ venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
-  - "art-world"
-  - "audiobook"
   - "criticism"
   - "essays"
-  - "introduction"
   - "museums-and-galleries"
   - "printmaking"
 ---

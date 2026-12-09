@@ -17,7 +17,10 @@ openlibrary: "https://openlibrary.org/isbn/9780520052567"
 lc_subjects:
   - "Art, Modern -- 19th century -- History"
   - "Art, Modern -- 20th century -- History"
-topics: []
+topics:
+  - "artists-writings"
+  - "theory"
+  - "survey"
 score: 3
 mentions: 3
 agreements: 0
@@ -28,7 +31,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "artists-writings"
   - "introduction"
 ---
 

@@ -16,7 +16,9 @@ citation: "Boon, M. and Levine, G. (eds) (2018) *Practice*. London: Whitechapel 
 bookshop: "https://uk.bookshop.org/a/18816/9780854882618"
 amazon: "https://www.amazon.co.uk/dp/0854882618?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL24360891W"
-topics: []
+topics:
+  - "studio-practice"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # Practice

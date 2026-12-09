@@ -16,7 +16,8 @@ amazon: "https://www.amazon.co.uk/dp/0385480016?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780385480017"
 lc_subjects:
   - "Authorship -- Handbooks, manuals, etc"
-topics: []
+topics:
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0

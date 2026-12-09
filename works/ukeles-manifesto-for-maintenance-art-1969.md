@@ -7,7 +7,11 @@ type: "article"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "labour"
+  - "artists-writings"
+  - "feminist"
+  - "conceptual-art"
 score: 2
 mentions: 2
 agreements: 0
@@ -18,8 +22,7 @@ platforms:
 venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
-topics_suggested:
-  - "labour"
+topics_suggested: []
 ---
 
 # Manifesto for Maintenance Art 1969!

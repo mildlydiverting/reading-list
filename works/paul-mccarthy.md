@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Paul_McCarthy"
 wikidata: "Q221732"
 ulan: "500115653"
-topics: []
+topics:
+  - "performance-art"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

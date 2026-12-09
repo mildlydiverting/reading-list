@@ -14,7 +14,9 @@ url: "https://art.teleportacia.org/olia.html"
 wikipedia: "https://en.wikipedia.org/wiki/Olia_Lialina"
 wikidata: "Q2019803"
 ulan: "500355835"
-topics: []
+topics:
+  - "internet-art"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

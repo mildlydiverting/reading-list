@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Rosalind_E._Krauss"
 wikidata: "Q431963"
 ulan: "500253177"
-topics: []
+topics:
+  - "criticism"
+  - "theory"
 score: 2
 mentions: 2
 agreements: 0
@@ -25,7 +27,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "criticism"
 ---
 
 # Rosalind Krauss

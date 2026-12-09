@@ -15,7 +15,8 @@ amazon: "https://www.amazon.co.uk/dp/1780936591?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780826476913"
 lc_subjects:
   - "Aesthetics"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

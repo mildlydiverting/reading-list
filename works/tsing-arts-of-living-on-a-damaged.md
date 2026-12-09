@@ -18,7 +18,9 @@ lc_subjects:
   - "Nature -- Effect of human beings on"
   - "Human ecology"
   - "Global environmental change"
-topics: []
+topics:
+  - "environment-and-ecology"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,8 +29,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "environment-and-ecology"
+topics_suggested: []
 ---
 
 # Arts of Living on a Damaged Planet: Ghosts and Monsters of the Anthropocene

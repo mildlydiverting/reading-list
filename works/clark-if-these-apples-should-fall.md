@@ -17,7 +17,9 @@ lc_subjects:
   - "Cézanne, Paul, 1839-1906 -- Criticism and interpretation"
   - "Cézanne, Paul, 1839-1906 -- Influence"
   - "Painting, French -- 19th century -- 20th century"
-topics: []
+topics:
+  - "painting"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

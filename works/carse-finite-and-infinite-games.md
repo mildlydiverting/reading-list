@@ -18,7 +18,8 @@ lc_subjects:
   - "Games -- Symbolic aspects"
   - "Religion"
   - "Philosophy"
-topics: []
+topics:
+  - "philosophy"
 score: 2
 mentions: 2
 agreements: 0

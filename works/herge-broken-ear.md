@@ -12,7 +12,9 @@ citation: "Hergé (2003) *The Broken Ear*. Translated by L. Lonsdale-Cooper and 
 bookshop: "https://uk.bookshop.org/a/18816/9781405208055"
 amazon: "https://www.amazon.co.uk/dp/1405208058?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781405208055"
-topics: []
+topics:
+  - "comics"
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

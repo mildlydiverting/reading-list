@@ -13,7 +13,9 @@ citation: "Agamben, G. (2009) 'What is the contemporary?', in *\"What Is an Appa
 bookshop: "https://uk.bookshop.org/a/18816/9780804762298"
 amazon: "https://www.amazon.co.uk/dp/0804762295?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL61528W"
-topics: []
+topics:
+  - "theory"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

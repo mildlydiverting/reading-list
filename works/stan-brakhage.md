@@ -15,7 +15,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Stan_Brakhage"
 wikidata: "Q698676"
 ulan: "500122419"
-topics: []
+topics:
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0

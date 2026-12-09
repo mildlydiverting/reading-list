@@ -14,7 +14,9 @@ url: "https://www.samuellevijones.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Samuel_Levi_Jones"
 wikidata: "Q22669197"
 ulan: "500451070"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

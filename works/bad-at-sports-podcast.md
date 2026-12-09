@@ -7,7 +7,10 @@ type: "podcast"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "art-world"
+  - "studio-practice"
+  - "interviews"
 score: 2
 mentions: 2
 agreements: 0

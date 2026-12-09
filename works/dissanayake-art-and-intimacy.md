@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9780295979113"
 lc_subjects:
   - "Arts and society"
   - "Intimacy (Psychology)"
-topics: []
+topics:
+  - "theory"
+  - "motherhood"
 score: 1
 mentions: 1
 agreements: 0

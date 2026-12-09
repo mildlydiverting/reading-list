@@ -22,7 +22,9 @@ lc_subjects:
   - "Sex -- Social aspects -- United States"
   - "Drugs of abuse -- Social aspects -- United States"
   - "Climate change mitigation -- Social aspects"
-topics: []
+topics:
+  - "essays"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0
@@ -32,7 +34,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "culture-and-society"
   - "fiction"
 ---
 

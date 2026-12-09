@@ -12,7 +12,10 @@ citation: "Groys, B. (2016) *In the Flow*. London: Verso."
 bookshop: "https://uk.bookshop.org/a/18816/9781784783488"
 amazon: "https://www.amazon.co.uk/dp/178478348X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781784783488"
-topics: []
+topics:
+  - "theory"
+  - "digital-art"
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,9 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "digital-art"
-  - "theory"
+topics_suggested: []
 ---
 
 # In the Flow

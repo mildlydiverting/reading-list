@@ -14,7 +14,10 @@ url: "https://amfq.xyz/"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "art-and-technology"
+  - "criticism"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,9 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
-  - "culture-and-society"
+topics_suggested: []
 ---
 
 # Alex Quicho

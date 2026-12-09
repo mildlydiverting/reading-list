@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Pierre_Bourdieu"
 wikidata: "Q156268"
 ulan: "500248421"
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # Pierre Bourdieu

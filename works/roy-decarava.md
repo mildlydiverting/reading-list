@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Roy_DeCarava"
 wikidata: "Q2475981"
 ulan: "500095793"
-topics: []
+topics:
+  - "african-american-art"
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0

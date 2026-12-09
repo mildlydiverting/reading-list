@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Richard_Serra"
 wikidata: "Q321245"
 ulan: "500029327"
-topics: []
+topics:
+  - "sculpture"
+  - "drawing"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "drawing"
   - "introduction"
 ---
 

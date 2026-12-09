@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Philip_Guston"
 wikidata: "Q701952"
 ulan: "500023901"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

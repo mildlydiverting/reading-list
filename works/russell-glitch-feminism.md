@@ -20,7 +20,12 @@ lc_subjects:
   - "Feminism and art -- 21st century"
   - "Feminist art criticism"
   - "Self-knowledge in art"
-topics: []
+topics:
+  - "feminist"
+  - "race"
+  - "digital-art"
+  - "theory"
+  - "queer"
 score: 2
 mentions: 2
 agreements: 0
@@ -31,10 +36,7 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "audiobook"
-  - "feminist"
-  - "race"
   - "studio-practice"
-  - "theory"
 ---
 
 # Glitch Feminism: A Manifesto

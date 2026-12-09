@@ -14,7 +14,10 @@ citation: "Adam, G. (2017) *Dark Side of the Boom: The Excesses of the Art Marke
 bookshop: "https://uk.bookshop.org/a/18816/9781848222205"
 amazon: "https://www.amazon.co.uk/dp/1848222203?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781848222229"
-topics: []
+topics:
+  - "art-market"
+  - "art-world"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +27,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
-  - "art-world"
   - "museums-and-galleries"
 ---
 

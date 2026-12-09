@@ -16,7 +16,10 @@ bisac:
   - "Art / Criticism & Theory"
   - "Art / History / General"
   - "Art / General"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
+  - "introduction"
 score: 3
 mentions: 2
 agreements: 1
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "introduction"
+topics_suggested: []
 ---
 
 # Hot, Cold, Heavy, Light

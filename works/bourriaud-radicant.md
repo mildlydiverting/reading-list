@@ -12,7 +12,9 @@ citation: "Bourriaud, N. (2009) *The Radicant*. New York: Lukas & Sternberg."
 bookshop: "https://uk.bookshop.org/a/18816/9781933128429"
 amazon: "https://www.amazon.co.uk/dp/1933128429?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781933128429"
-topics: []
+topics:
+  - "theory"
+  - "art-since-2000"
 score: 5
 mentions: 5
 agreements: 0

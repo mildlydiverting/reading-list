@@ -15,7 +15,9 @@ openlibrary: "https://openlibrary.org/isbn/9780941920018"
 lc_subjects:
   - "Modernism (Aesthetics)"
   - "Civilization, Modern -- 1950-"
-topics: []
+topics:
+  - "theory"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

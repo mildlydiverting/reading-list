@@ -7,7 +7,9 @@ type: "organisation"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "korean-art"
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,7 +19,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "korean-art"
   - "painting"
 ---
 

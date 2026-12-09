@@ -14,7 +14,9 @@ citation: "Shiner, L. (2001) *The Invention of Art: A Cultural History*. Chicago
 bookshop: "https://uk.bookshop.org/a/18816/9780226753430"
 amazon: "https://www.amazon.co.uk/dp/0226753433?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL9223355W"
-topics: []
+topics:
+  - "theory"
+  - "craft"
 score: 1
 mentions: 1
 agreements: 0

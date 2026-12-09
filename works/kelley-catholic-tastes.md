@@ -12,7 +12,9 @@ isbn: "9780874270877"
 citation: "Kelley, M. (1993) *Catholic Tastes*. Edited by E. Sussman. New York: Whitney Museum of American Art."
 amazon: "https://www.amazon.co.uk/dp/0874270871?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2914956W"
-topics: []
+topics:
+  - "installation-art"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

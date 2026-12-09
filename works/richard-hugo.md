@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Richard_Hugo"
 wikidata: "Q3430884"
 ulan:
-topics: []
+topics:
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

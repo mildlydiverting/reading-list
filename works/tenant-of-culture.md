@@ -15,7 +15,11 @@ url:
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "sculpture"
+  - "labour"
+  - "environment-and-ecology"
+  - "textiles"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,8 +30,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-and-technology"
-  - "environment-and-ecology"
-  - "labour"
 ---
 
 # Tenant of Culture

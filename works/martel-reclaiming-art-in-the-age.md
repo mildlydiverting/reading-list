@@ -17,7 +17,8 @@ openlibrary: "https://openlibrary.org/isbn/9781583945780"
 lc_subjects:
   - "Aesthetics"
   - "Arts and society"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

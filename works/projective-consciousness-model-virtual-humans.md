@@ -11,7 +11,9 @@ aliases:
 doi: "10.1145/3583886"
 url: "https://dl.acm.org/doi/10.1145/3583886"
 citation: "Rudrauf, D., Sergeant-Perhtuis, G., Tisserand, Y., Monnor, T., De Gevigney, V. and Belli, O. (2023) 'Combining the Projective Consciousness Model and Virtual Humans for Immersive Psychological Research: A Proof-of-concept Simulating a ToM Assessment', *ACM Transactions on Interactive Intelligent Systems*, 13(2), Article 8. doi:10.1145/3583886."
-topics: []
+topics:
+  - "virtual-reality"
+  - "artificial-intelligence"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,7 +24,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "theory"
-  - "virtual-reality"
 ---
 
 # Combining the Projective Consciousness Model and Virtual Humans for Immersive Psychological Research: A Proof-of-concept Simulating a ToM Assessment

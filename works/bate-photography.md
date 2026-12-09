@@ -14,7 +14,9 @@ amazon: "https://www.amazon.co.uk/dp/1845206673?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781845206673"
 lc_subjects:
   - "Photography"
-topics: []
+topics:
+  - "photography"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Photography: The Key Concepts

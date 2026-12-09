@@ -12,7 +12,9 @@ isbn: "9783960981787"
 citation: "Filipovic, E. (ed.) (2017) *The Artist as Curator: An Anthology*. Cologne: Walther König."
 amazon: "https://www.amazon.co.uk/dp/3960981783?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19740079W"
-topics: []
+topics:
+  - "curating"
+  - "professional-practice"
 score: 1
 mentions: 1
 agreements: 0

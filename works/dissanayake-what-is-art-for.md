@@ -13,7 +13,8 @@ citation: "Dissanayake, E. (1988) *What Is Art For?* Seattle: University of Wash
 bookshop: "https://uk.bookshop.org/a/18816/9780295970172"
 amazon: "https://www.amazon.co.uk/dp/0295970170?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2912985W"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

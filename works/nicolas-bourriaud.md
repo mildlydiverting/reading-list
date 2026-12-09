@@ -15,7 +15,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Nicolas_Bourriaud"
 wikidata: "Q1979892"
 ulan:
-topics: []
+topics:
+  - "relational-art"
+  - "criticism"
+  - "curating"
 score: 3
 mentions: 3
 agreements: 0
@@ -28,7 +31,6 @@ topics_suggested:
   - "art-education"
   - "essays"
   - "illustration"
-  - "relational-art"
   - "social-practice"
 ---
 

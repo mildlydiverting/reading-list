@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Lawrence_Weschler"
 wikidata: "Q2315504"
 ulan:
-topics: []
+topics:
+  - "essays"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

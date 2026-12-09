@@ -14,7 +14,8 @@ url: "https://cevdeterek.com"
 wikipedia: "https://en.wikipedia.org/wiki/Cevdet_Erek"
 wikidata: "Q21572885"
 ulan: "500650067"
-topics: []
+topics:
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

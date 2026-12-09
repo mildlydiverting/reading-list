@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9781838663094"
 lc_subjects:
   - "Martin, Agnes, 1912-2004"
   - "Painting, Modern -- 20th century"
-topics: []
+topics:
+  - "painting"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Agnes Martin: Paintings, Writings, Remembrances

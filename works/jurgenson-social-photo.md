@@ -13,7 +13,10 @@ citation: "Jurgenson, N. (2019) *The Social Photo: On Photography and Social Med
 bookshop: "https://uk.bookshop.org/a/18816/9781804298275"
 amazon: "https://www.amazon.co.uk/dp/1804298271?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20830906W"
-topics: []
+topics:
+  - "photography"
+  - "art-and-technology"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0

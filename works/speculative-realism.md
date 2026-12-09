@@ -8,7 +8,9 @@ status: "enriched"
 checked: false
 aliases:
   - "Speculative realists"
-topics: []
+topics:
+  - "theory"
+  - "philosophy"
 score: 2
 mentions: 2
 agreements: 0
@@ -20,7 +22,6 @@ venues:
 topics_suggested:
   - "art-since-2000"
   - "studio-practice"
-  - "theory"
 ---
 
 # Speculative realism

@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Lynette_Yiadom-Boakye"
 wikidata: "Q6708834"
 ulan: "500356130"
-topics: []
+topics:
+  - "painting"
+  - "african-and-diaspora-art"
+  - "black-british-art"
 score: 1
 mentions: 1
 agreements: 0

@@ -12,7 +12,11 @@ citation: "Guston, P. (2022) *I Paint What I Want to See*. London: Penguin Books
 bookshop: "https://uk.bookshop.org/a/18816/9780241525715"
 amazon: "https://www.amazon.co.uk/dp/0241525713?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780241525715"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
+  - "introduction"
+  - "interviews"
 score: 5
 mentions: 4
 agreements: 1
@@ -25,7 +29,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "introduction"
 ---
 
 # I Paint What I Want to See

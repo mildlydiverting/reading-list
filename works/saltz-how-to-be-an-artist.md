@@ -12,7 +12,9 @@ citation: "Saltz, J. (2020) *How to Be an Artist*. London: Ilex Press."
 bookshop: "https://uk.bookshop.org/a/18816/9781781578001"
 amazon: "https://www.amazon.co.uk/dp/1781578001?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781781578001"
-topics: []
+topics:
+  - "studio-practice"
+  - "professional-practice"
 score: 3
 mentions: 2
 agreements: 1
@@ -21,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # How to Be an Artist

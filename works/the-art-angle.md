@@ -7,7 +7,9 @@ type: "podcast"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "art-market"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0
@@ -16,8 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-market"
+topics_suggested: []
 ---
 
 # The Art Angle (Artnet)

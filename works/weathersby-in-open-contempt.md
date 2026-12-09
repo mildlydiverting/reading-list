@@ -16,7 +16,10 @@ lc_subjects:
   - "Racism and the arts -- United States"
   - "Arts and society -- United States"
   - "White supremacy (Social structure) -- United States"
-topics: []
+topics:
+  - "race"
+  - "museums-and-galleries"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0

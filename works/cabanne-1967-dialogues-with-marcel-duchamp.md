@@ -24,7 +24,10 @@ bisac:
 lc_subjects:
   - "Duchamp, Marcel, 1887-1968 -- Interviews"
   - "Artists -- France -- Interviews"
-topics: []
+topics:
+  - "interviews"
+  - "conceptual-art"
+  - "introduction"
 score: 2
 mentions: 2
 agreements: 0
@@ -35,7 +38,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "introduction"
   - "professional-practice"
 ---
 

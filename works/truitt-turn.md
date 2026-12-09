@@ -13,7 +13,9 @@ lccn: "85041099"
 citation: "Truitt, A. (1986) *Turn: The Journal of an Artist*. New York: Viking."
 amazon: "https://www.amazon.co.uk/dp/0670811750?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2940401W"
-topics: []
+topics:
+  - "artists-writings"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Turn: The Journal of an Artist

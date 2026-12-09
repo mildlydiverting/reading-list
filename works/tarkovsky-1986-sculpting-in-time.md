@@ -18,7 +18,10 @@ bisac:
   - "Performing Arts / Film / General"
 lc_subjects:
   - "Motion pictures"
-topics: []
+topics:
+  - "time"
+  - "artists-writings"
+  - "moving-image"
 score: 5
 mentions: 3
 agreements: 2
@@ -27,8 +30,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "time"
+topics_suggested: []
 ---
 
 # Sculpting in Time

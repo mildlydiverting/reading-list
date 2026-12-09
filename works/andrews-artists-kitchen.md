@@ -10,7 +10,9 @@ aliases: []
 isbn: "9780951204702"
 citation: "Andrews, S. (1985) *Artist's Kitchen*. R.K. Hudson."
 amazon: "https://www.amazon.co.uk/dp/095120470X?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "drawing"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0

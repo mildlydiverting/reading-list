@@ -8,7 +8,10 @@ status: "to enrich"
 checked: false
 aliases:
   - "Herb and Dorothy"
-topics: []
+topics:
+  - "art-market"
+  - "introduction"
+  - "documentary"
 score: 1
 mentions: 1
 agreements: 0

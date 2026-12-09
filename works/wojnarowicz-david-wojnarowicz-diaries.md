@@ -13,7 +13,9 @@ lccn: "98025647"
 citation: "Wojnarowicz, D. (1999) *In the Shadow of the American Dream: The Diaries of David Wojnarowicz*. Edited by A. Scholder. New York: Grove Press."
 amazon: "https://www.amazon.co.uk/dp/0802116329?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1909106W"
-topics: []
+topics:
+  - "artists-writings"
+  - "queer"
 score: 1
 mentions: 1
 agreements: 0

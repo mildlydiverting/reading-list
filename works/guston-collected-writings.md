@@ -16,7 +16,10 @@ amazon: "https://www.amazon.co.uk/dp/0520235096?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780520235090"
 lc_subjects:
   - "Guston, Philip, 1913-1980 -- Written works"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
+  - "interviews"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Collected Writings, Lectures, and Conversations

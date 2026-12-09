@@ -7,7 +7,9 @@ type: "film"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "painting"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -18,7 +20,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-world"
-  - "criticism"
 ---
 
 # The Cave of Apelles (YouTube)

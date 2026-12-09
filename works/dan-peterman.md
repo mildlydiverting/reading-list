@@ -15,7 +15,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Dan_Peterman"
 wikidata: "Q3013167"
 ulan: "500116159"
-topics: []
+topics:
+  - "environment-and-ecology"
+  - "installation-art"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,7 +29,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-and-technology"
-  - "environment-and-ecology"
   - "labour"
 ---
 

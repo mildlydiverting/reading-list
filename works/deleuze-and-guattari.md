@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Gilles_Deleuze"
 wikidata:
 ulan:
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,7 +26,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "studio-practice"
-  - "theory"
 ---
 
 # Deleuze & Guattari

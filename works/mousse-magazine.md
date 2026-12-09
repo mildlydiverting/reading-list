@@ -9,7 +9,8 @@ checked: false
 aliases:
   - "Mousse magazine"
 url: "https://www.moussemagazine.it/"
-topics: []
+topics:
+  - "periodicals"
 score: 1
 mentions: 1
 agreements: 0

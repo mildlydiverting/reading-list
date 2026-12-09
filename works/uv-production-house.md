@@ -8,7 +8,8 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.uvproductionhouse.com/"
-topics: []
+topics:
+  - "internet-art"
 score: 1
 mentions: 1
 agreements: 0

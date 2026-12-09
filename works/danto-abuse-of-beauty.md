@@ -17,7 +17,8 @@ openlibrary: "https://openlibrary.org/isbn/9780812695403"
 lc_subjects:
   - "Aesthetics"
   - "Art -- Philosophy"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

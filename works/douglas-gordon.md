@@ -15,7 +15,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Douglas_Gordon"
 wikidata: "Q1252327"
 ulan: "500115974"
-topics: []
+topics:
+  - "video-art"
+  - "time"
 score: 1
 mentions: 1
 agreements: 0

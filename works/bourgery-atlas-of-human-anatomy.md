@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9783836556620"
 lc_subjects:
   - "Human anatomy -- Atlases"
   - "Surgery -- Atlases"
-topics: []
+topics:
+  - "drawing"
+  - "anatomy"
 score: 1
 mentions: 1
 agreements: 0

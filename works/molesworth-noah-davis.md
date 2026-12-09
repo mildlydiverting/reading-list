@@ -12,7 +12,9 @@ citation: "Molesworth, H. (ed.) (2020) *Noah Davis*. New York: David Zwirner Boo
 bookshop: "https://uk.bookshop.org/a/18816/9781644230374"
 amazon: "https://www.amazon.co.uk/dp/1644230372?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781644230374"
-topics: []
+topics:
+  - "painting"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Noah Davis

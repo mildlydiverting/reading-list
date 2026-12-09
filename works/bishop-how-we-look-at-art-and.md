@@ -21,7 +21,10 @@ lc_subjects:
   - "Engagement (Philosophy)"
   - "Arts audiences"
   - "Arts and society -- History -- 21st century"
-topics: []
+topics:
+  - "performance-art"
+  - "criticism"
+  - "art-since-2000"
 score: 2
 mentions: 2
 agreements: 0
@@ -30,8 +33,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "performance-art"
+topics_suggested: []
 ---
 
 # Disordered Attention: How We See Art and Performance Today

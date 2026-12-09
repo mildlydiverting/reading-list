@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Rashid_Johnson"
 wikidata: "Q7294901"
 ulan: "500475066"
-topics: []
+topics:
+  - "african-american-art"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

@@ -17,7 +17,9 @@ lc_subjects:
   - "Eno, Brian, 1948- -- Diaries"
   - "Composers -- England -- Diaries"
   - "Rock musicians -- England -- Diaries"
-topics: []
+topics:
+  - "artists-writings"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0

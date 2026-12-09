@@ -14,7 +14,8 @@ url:
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0

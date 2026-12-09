@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Alex_Da_Corte"
 wikidata: "Q26251370"
 ulan:
-topics: []
+topics:
+  - "installation-art"
+  - "video-art"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

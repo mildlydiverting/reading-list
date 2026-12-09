@@ -13,7 +13,10 @@ citation: "Dow, A.W. (1997) *Composition: A Series of Exercises in Art Structure
 bookshop: "https://uk.bookshop.org/a/18816/9780520207493"
 amazon: "https://www.amazon.co.uk/dp/0520207491?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780520207493"
-topics: []
+topics:
+  - "art-education"
+  - "studio-practice"
+  - "printmaking"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # Composition: A Series of Exercises in Art Structure for the Use of Students and Teachers

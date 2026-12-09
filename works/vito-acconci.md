@@ -15,7 +15,9 @@ url: "http://acconci.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Vito_Acconci"
 wikidata: "Q433471"
 ulan: "500014538"
-topics: []
+topics:
+  - "performance-art"
+  - "video-art"
 score: 1
 mentions: 1
 agreements: 0

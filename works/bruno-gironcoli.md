@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Bruno_Gironcoli"
 wikidata: "Q689223"
 ulan: "500074080"
-topics: []
+topics:
+  - "sculpture"
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "drawing"
+topics_suggested: []
 ---
 
 # Bruno Gironcoli

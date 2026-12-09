@@ -8,7 +8,10 @@ status: "to enrich"
 checked: false
 aliases:
   - "exit through the giftshop"
-topics: []
+topics:
+  - "art-world"
+  - "art-market"
+  - "documentary"
 score: 1
 mentions: 1
 agreements: 0

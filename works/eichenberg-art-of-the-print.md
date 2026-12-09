@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780810901032"
 lc_subjects:
   - "Prints -- History"
   - "Prints -- Technique"
-topics: []
+topics:
+  - "printmaking"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,7 +29,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-market"
-  - "printmaking"
 ---
 
 # The Art of the Print: Masterpieces, History, Techniques

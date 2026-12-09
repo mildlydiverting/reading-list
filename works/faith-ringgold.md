@@ -14,7 +14,11 @@ url: "http://faithringgold.com"
 wikipedia: "https://en.wikipedia.org/wiki/Faith_Ringgold"
 wikidata: "Q5431220"
 ulan: "500063866"
-topics: []
+topics:
+  - "african-american-art"
+  - "feminist"
+  - "painting"
+  - "textiles"
 score: 1
 mentions: 1
 agreements: 0

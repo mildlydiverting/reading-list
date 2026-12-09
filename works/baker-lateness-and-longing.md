@@ -23,7 +23,10 @@ lc_subjects:
   - "Time and photography"
   - "Photographs -- Psychological aspects"
   - "Cinematography and photography"
-topics: []
+topics:
+  - "photography"
+  - "criticism"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0

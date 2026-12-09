@@ -15,7 +15,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Jorge_Luis_Borges"
 wikidata: "Q909"
 ulan: "500006476"
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

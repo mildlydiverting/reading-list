@@ -13,7 +13,9 @@ citation: "DeCarava, R. (2001) *The Sound I Saw: Improvisation on a Jazz Theme*.
 bookshop: "https://uk.bookshop.org/a/18816/9781644230107"
 amazon: "https://www.amazon.co.uk/dp/1644230100?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL3008257W"
-topics: []
+topics:
+  - "photography"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # The Sound I Saw

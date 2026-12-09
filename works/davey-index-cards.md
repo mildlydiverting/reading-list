@@ -15,7 +15,10 @@ amazon: "https://www.amazon.co.uk/dp/0811229513?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780811229517"
 lc_subjects:
   - "Davey, Moyra, 1958-"
-topics: []
+topics:
+  - "photography"
+  - "artists-writings"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

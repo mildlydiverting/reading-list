@@ -16,7 +16,8 @@ openlibrary: "https://openlibrary.org/isbn/9780271015941"
 lc_subjects:
   - "Kitsch"
   - "Arts, Modern -- 20th century"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

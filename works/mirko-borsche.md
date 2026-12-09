@@ -14,7 +14,8 @@ url:
 wikipedia:
 wikidata: "Q1938262"
 ulan:
-topics: []
+topics:
+  - "graphic-design"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "graphic-design"
+topics_suggested: []
 ---
 
 # Mirko Borsche

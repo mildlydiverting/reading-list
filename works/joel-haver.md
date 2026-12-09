@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Joel_Haver"
 wikidata: "Q109520671"
 ulan:
-topics: []
+topics:
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0

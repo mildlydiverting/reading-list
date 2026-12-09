@@ -8,7 +8,8 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.contemporaryartdaily.com/"
-topics: []
+topics:
+  - "art-since-2000"
 score: 2
 mentions: 2
 agreements: 0
@@ -18,7 +19,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-since-2000"
   - "introduction"
   - "survey"
 ---

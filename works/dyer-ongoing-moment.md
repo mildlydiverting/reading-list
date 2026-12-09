@@ -13,7 +13,9 @@ citation: "Dyer, G. (2012) *The Ongoing Moment: A Book About Photographs*. Edinb
 bookshop: "https://uk.bookshop.org/a/18816/9780857863386"
 amazon: "https://www.amazon.co.uk/dp/085786338X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780857863386"
-topics: []
+topics:
+  - "photography"
+  - "criticism"
 score: 2
 mentions: 2
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # The Ongoing Moment: A Book About Photographs

@@ -26,7 +26,10 @@ lc_subjects:
   - "Irwin, Robert, 1928- -- Aesthetics"
   - "Artists -- United States -- Biography"
   - "Art, Modern -- 20th century"
-topics: []
+topics:
+  - "biography"
+  - "installation-art"
+  - "studio-practice"
 score: 10
 mentions: 7
 agreements: 3
@@ -41,7 +44,6 @@ topics_suggested:
   - "art-education"
   - "introduction"
   - "painting"
-  - "studio-practice"
   - "theory"
 ---
 

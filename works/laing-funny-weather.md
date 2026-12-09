@@ -12,7 +12,9 @@ citation: "Laing, O. (2020) *Funny Weather: Art in an Emergency*. London: Picado
 bookshop: "https://uk.bookshop.org/a/18816/9781529027662"
 amazon: "https://www.amazon.co.uk/dp/1529027667?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781529027662"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

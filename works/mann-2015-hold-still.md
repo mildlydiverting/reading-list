@@ -26,7 +26,10 @@ lc_subjects:
   - "Photographers -- United States -- Biography"
   - "Photography, Artistic"
   - "Portrait photography"
-topics: []
+topics:
+  - "photography"
+  - "artists-writings"
+  - "motherhood"
 score: 2
 mentions: 2
 agreements: 0
@@ -35,8 +38,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Hold Still: A Memoir with Photographs

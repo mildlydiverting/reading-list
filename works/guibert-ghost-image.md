@@ -12,7 +12,9 @@ citation: "Guibert, H. (2014) *Ghost Image*. Translated by R. Bononno. Chicago: 
 bookshop: "https://uk.bookshop.org/a/18816/9780226132341"
 amazon: "https://www.amazon.co.uk/dp/022613234X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781892295057"
-topics: []
+topics:
+  - "photography"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Ghost Image

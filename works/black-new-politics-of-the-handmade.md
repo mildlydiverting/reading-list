@@ -12,7 +12,10 @@ lccn: "2020011228"
 citation: "Black, A. and Burisch, N. (eds) (2021) *The New Politics of the Handmade: Craft, Art and Design*. London: Bloomsbury Visual Arts."
 bookshop: "https://uk.bookshop.org/a/18816/9781784538248"
 amazon: "https://www.amazon.co.uk/dp/1784538248?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "craft"
+  - "labour"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

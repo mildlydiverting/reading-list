@@ -7,7 +7,9 @@ type: "podcast"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "interviews"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0

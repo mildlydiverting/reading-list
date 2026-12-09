@@ -12,7 +12,10 @@ citation: "Batchelor, D. (2000) *Chromophobia*. London: Reaktion Books."
 bookshop: "https://uk.bookshop.org/a/18816/9781861890740"
 amazon: "https://www.amazon.co.uk/dp/1861890745?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781861890740"
-topics: []
+topics:
+  - "theory"
+  - "essays"
+  - "colour"
 score: 3
 mentions: 3
 agreements: 0

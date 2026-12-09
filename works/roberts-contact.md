@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0691255857?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780691255859"
 lc_subjects:
   - "Prints -- Technique"
-topics: []
+topics:
+  - "printmaking"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

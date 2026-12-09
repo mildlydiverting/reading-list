@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Cameron_Rowland"
 wikidata: "Q68572593"
 ulan: "500474779"
-topics: []
+topics:
+  - "labour"
+  - "race"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,7 +29,6 @@ venues:
 topics_suggested:
   - "art-and-technology"
   - "environment-and-ecology"
-  - "labour"
 ---
 
 # Cameron Rowland

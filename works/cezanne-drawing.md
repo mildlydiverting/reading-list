@@ -17,7 +17,8 @@ lc_subjects:
   - "Cézanne, Paul, 1839-1906 -- Exhibitions"
   - "Post-impressionism (Art) -- Exhibitions"
   - "Drawing, French -- 19th century -- Exhibitions"
-topics: []
+topics:
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0

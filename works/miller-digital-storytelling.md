@@ -19,7 +19,9 @@ lc_subjects:
   - "Interactive multimedia"
   - "Storytelling -- Data processing"
   - "Digital storytelling"
-topics: []
+topics:
+  - "interactive-and-immersive-art"
+  - "virtual-reality"
 score: 1
 mentions: 1
 agreements: 0
@@ -28,8 +30,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "interactive-and-immersive-art"
+topics_suggested: []
 ---
 
 # Digital Storytelling: A Creator's Guide to Interactive Entertainment

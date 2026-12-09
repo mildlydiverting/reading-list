@@ -22,7 +22,9 @@ bisac:
 lc_subjects:
   - "Literature, Modern -- 20th century -- History and criticism"
   - "Criticism"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 4
 mentions: 4
 agreements: 0
@@ -33,8 +35,7 @@ platforms:
 venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
+topics_suggested: []
 ---
 
 # Against Interpretation

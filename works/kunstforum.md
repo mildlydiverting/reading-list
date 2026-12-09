@@ -9,7 +9,8 @@ checked: false
 aliases:
   - "Kunstforum"
 url: "https://www.kunstforum.de/"
-topics: []
+topics:
+  - "periodicals"
 score: 1
 mentions: 1
 agreements: 0
@@ -18,8 +19,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "periodicals"
+topics_suggested: []
 ---
 
 # Kunstforum International

@@ -16,7 +16,9 @@ lc_subjects:
   - "Life"
   - "Philosophy, Marxist"
   - "Sociology -- Philosophy"
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # Critique of Everyday Life

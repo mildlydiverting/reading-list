@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9780307273604"
 lc_subjects:
   - "Artists -- Psychology"
   - "Work ethic -- Miscellanea"
-topics: []
+topics:
+  - "studio-practice"
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # Daily Rituals: How Artists Work

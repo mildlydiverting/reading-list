@@ -19,7 +19,10 @@ lc_subjects:
   - "Modernism (Art) -- History -- 21st century"
   - "Art and society -- History -- 21st century"
   - "Art and globalization -- History -- 21st century"
-topics: []
+topics:
+  - "theory"
+  - "art-since-2000"
+  - "global-art"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Mavis_Pusey"
 wikidata: "Q55219662"
 ulan: "500464806"
-topics: []
+topics:
+  - "painting"
+  - "printmaking"
 score: 1
 mentions: 1
 agreements: 0

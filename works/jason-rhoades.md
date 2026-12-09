@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Jason_Rhoades"
 wikidata: "Q328106"
 ulan: "500114740"
-topics: []
+topics:
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

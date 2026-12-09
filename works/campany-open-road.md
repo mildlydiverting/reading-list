@@ -12,7 +12,8 @@ lccn: "2014020321"
 citation: "Campany, D. (2014) *The Open Road: Photography and the American Road Trip*. New York: Aperture Foundation."
 amazon: "https://www.amazon.co.uk/dp/1597112402?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19993133W"
-topics: []
+topics:
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +22,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # The Open Road: Photography & the American Road Trip

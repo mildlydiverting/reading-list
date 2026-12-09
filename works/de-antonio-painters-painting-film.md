@@ -7,7 +7,10 @@ type: "film"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "painting"
+  - "art-world"
+  - "documentary"
 score: 3
 mentions: 2
 agreements: 1

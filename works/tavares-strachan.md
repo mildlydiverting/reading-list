@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Tavares_Strachan"
 wikidata: "Q7689031"
 ulan:
-topics: []
+topics:
+  - "installation-art"
+  - "african-and-diaspora-art"
 score: 1
 mentions: 1
 agreements: 0

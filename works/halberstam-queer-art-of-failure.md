@@ -18,7 +18,10 @@ lc_subjects:
   - "Failure (Psychology)"
   - "Stupidity"
   - "Queer theory"
-topics: []
+topics:
+  - "theory"
+  - "audiobook"
+  - "queer"
 score: 2
 mentions: 2
 agreements: 0
@@ -30,10 +33,8 @@ venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
 topics_suggested:
-  - "audiobook"
   - "feminist"
   - "race"
-  - "theory"
 ---
 
 # The Queer Art of Failure

@@ -12,7 +12,10 @@ isbn: "9780500028964"
 citation: "Stuart, K. (2025) *Sega Mega Drive/Genesis: Ultimate Works*. London: Thames & Hudson."
 bookshop: "https://uk.bookshop.org/a/18816/9780500028964"
 amazon: "https://www.amazon.co.uk/dp/0500028966?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "illustration"
+  - "graphic-design"
+  - "electronic-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "electronic-art"
+topics_suggested: []
 ---
 
 # Sega Mega Drive/Genesis: Ultimate Works

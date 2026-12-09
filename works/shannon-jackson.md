@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Shannon_Jackson"
 wikidata: "Q73199791"
 ulan:
-topics: []
+topics:
+  - "social-practice"
+  - "performance-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "social-practice"
+topics_suggested: []
 ---
 
 # Shannon Jackson

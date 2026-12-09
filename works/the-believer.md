@@ -9,7 +9,9 @@ checked: false
 aliases:
   - "Believer magazine"
 url: "https://www.thebeliever.net/"
-topics: []
+topics:
+  - "periodicals"
+  - "interviews"
 score: 1
 mentions: 1
 agreements: 0
@@ -20,7 +22,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "artists-writings"
-  - "periodicals"
 ---
 
 # The Believer

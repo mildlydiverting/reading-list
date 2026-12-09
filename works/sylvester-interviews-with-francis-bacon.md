@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9780500292532"
 lc_subjects:
   - "Bacon, Francis, 1909-1992 -- Interviews"
   - "Painters -- Great Britain -- Interviews"
-topics: []
+topics:
+  - "painting"
+  - "interviews"
 score: 2
 mentions: 2
 agreements: 0

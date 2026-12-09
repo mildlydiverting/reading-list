@@ -14,7 +14,8 @@ url: "http://www.benmarcus.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Ben_Marcus"
 wikidata: "Q816553"
 ulan:
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

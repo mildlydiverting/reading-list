@@ -17,7 +17,10 @@ lc_subjects:
   - "Painting, Modern -- 21st century -- Exhibitions"
   - "Contemporary, The -- Exhibitions"
   - "Contemporary, The, in art -- Exhibitions"
-topics: []
+topics:
+  - "painting"
+  - "art-since-2000"
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0

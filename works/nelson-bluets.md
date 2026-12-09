@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9781933517407"
 lc_subjects:
   - "Blue"
   - "Color (Philosophy)"
-topics: []
+topics:
+  - "essays"
+  - "colour"
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

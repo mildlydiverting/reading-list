@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Peter_Doig"
 wikidata: "Q1281272"
 ulan: "500094247"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

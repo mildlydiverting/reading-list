@@ -13,7 +13,10 @@ citation: "Louden, S. (ed.) (2013) *Living and Sustaining a Creative Life: Essay
 bookshop: "https://uk.bookshop.org/a/18816/9781783200122"
 amazon: "https://www.amazon.co.uk/dp/178320012X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781783200122"
-topics: []
+topics:
+  - "professional-practice"
+  - "labour"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

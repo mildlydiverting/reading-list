@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.1854.photography/"
-topics: []
+topics:
+  - "photography"
+  - "periodicals"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,8 +19,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # British Journal of Photography

@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Hal_Foster_(art_critic)"
 wikidata: "Q1570107"
 ulan:
-topics: []
+topics:
+  - "criticism"
+  - "theory"
 score: 4
 mentions: 4
 agreements: 0
@@ -25,9 +27,7 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "criticism"
   - "introduction"
-  - "theory"
 ---
 
 # Hal Foster

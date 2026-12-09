@@ -13,7 +13,8 @@ citation: "Aira, C. (2018) *On Contemporary Art*. Translated by K. Silver. New Y
 bookshop: "https://uk.bookshop.org/a/18816/9781941701867"
 amazon: "https://www.amazon.co.uk/dp/1941701868?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781941701867"
-topics: []
+topics:
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

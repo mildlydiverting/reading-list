@@ -13,7 +13,11 @@ citation: "Belting, H., Buddensieg, A. and Weibel, P. (eds) (2013) *The Global C
 bookshop: "https://uk.bookshop.org/a/18816/9780262518345"
 amazon: "https://www.amazon.co.uk/dp/0262518341?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL17575147W"
-topics: []
+topics:
+  - "art-since-2000"
+  - "art-world"
+  - "theory"
+  - "global-art"
 score: 1
 mentions: 1
 agreements: 0

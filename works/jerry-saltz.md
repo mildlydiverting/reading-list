@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Jerry_Saltz"
 wikidata: "Q6090102"
 ulan:
-topics: []
+topics:
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +25,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "criticism"
   - "survey"
 ---
 

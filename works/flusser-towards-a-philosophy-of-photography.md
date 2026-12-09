@@ -12,7 +12,9 @@ citation: "Flusser, V. (2000) *Towards a Philosophy of Photography*. London: Rea
 bookshop: "https://uk.bookshop.org/a/18816/9781861890764"
 amazon: "https://www.amazon.co.uk/dp/1861890761?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL11855539W"
-topics: []
+topics:
+  - "photography"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Towards a Philosophy of Photography

@@ -14,7 +14,9 @@ url: "https://www.georgiadickie.com/"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "sculpture"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

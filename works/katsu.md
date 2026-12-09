@@ -14,7 +14,9 @@ url: "https://thedrones.art/"
 wikipedia: "https://en.wikipedia.org/wiki/KATSU"
 wikidata: "Q6325418"
 ulan:
-topics: []
+topics:
+  - "digital-art"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "digital-art"
   - "installation-art"
 ---
 

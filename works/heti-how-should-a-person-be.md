@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0099583569?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780805094725"
 lc_subjects:
   - "Women dramatists -- Fiction"
-topics: []
+topics:
+  - "fiction"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0

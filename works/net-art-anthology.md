@@ -7,7 +7,8 @@ type: "website"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "internet-art"
 score: 2
 mentions: 2
 agreements: 0
@@ -19,7 +20,6 @@ venues:
 topics_suggested:
   - "art-education"
   - "digital-art"
-  - "internet-art"
   - "theory"
 ---
 

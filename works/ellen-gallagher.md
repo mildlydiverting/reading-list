@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Ellen_Gallagher"
 wikidata: "Q4132681"
 ulan: "500126100"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
+  - "race"
 score: 1
 mentions: 1
 agreements: 0

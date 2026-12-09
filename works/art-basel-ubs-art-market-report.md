@@ -7,7 +7,8 @@ type: "article"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "art-market"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,7 +18,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
   - "printmaking"
 ---
 

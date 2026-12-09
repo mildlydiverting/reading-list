@@ -17,7 +17,8 @@ lc_subjects:
   - "Men -- Canada -- Fiction"
   - "Death -- Fiction"
   - "Grief -- Fiction"
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

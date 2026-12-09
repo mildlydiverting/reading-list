@@ -17,7 +17,10 @@ openlibrary: "https://openlibrary.org/isbn/9781476740980"
 lc_subjects:
   - "Truitt, Anne, 1921-2004 -- Diaries"
   - "Artists -- United States -- Diaries"
-topics: []
+topics:
+  - "artists-writings"
+  - "sculpture"
+  - "motherhood"
 score: 3
 mentions: 3
 agreements: 0
@@ -29,7 +32,6 @@ venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
 topics_suggested:
-  - "artists-writings"
   - "biography"
   - "periodicals"
 ---

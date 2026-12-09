@@ -14,7 +14,10 @@ url: "https://www.heather-hart.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Heather_Hart"
 wikidata: "Q5693860"
 ulan:
-topics: []
+topics:
+  - "african-american-art"
+  - "installation-art"
+  - "social-practice"
 score: 1
 mentions: 1
 agreements: 0

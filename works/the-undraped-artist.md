@@ -7,7 +7,8 @@ type: "podcast"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0

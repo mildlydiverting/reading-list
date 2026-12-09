@@ -16,7 +16,8 @@ amazon: "https://www.amazon.co.uk/dp/0300282567?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780300282566"
 lc_subjects:
   - "Art"
-topics: []
+topics:
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

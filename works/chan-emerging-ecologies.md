@@ -18,7 +18,8 @@ lc_subjects:
   - "Architects -- Exhibitions"
   - "Sustainable architecture -- Exhibitions"
   - "Sustainable buildings -- Designs and plans"
-topics: []
+topics:
+  - "environment-and-ecology"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "environment-and-ecology"
+topics_suggested: []
 ---
 
 # Emerging Ecologies: Architecture and the Rise of Environmentalism

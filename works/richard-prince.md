@@ -14,7 +14,9 @@ url: "https://www.richardprince.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Richard_Prince"
 wikidata: "Q661520"
 ulan: "500118750"
-topics: []
+topics:
+  - "photography"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

@@ -13,7 +13,10 @@ citation: "Laws, J.M. (2016) *The Laws Guide to Nature Drawing and Journaling*. 
 bookshop: "https://uk.bookshop.org/a/18816/9781597143158"
 amazon: "https://www.amazon.co.uk/dp/1597143154?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20025230W"
-topics: []
+topics:
+  - "drawing"
+  - "art-education"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0

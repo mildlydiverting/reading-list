@@ -15,7 +15,10 @@ amazon: "https://www.amazon.co.uk/dp/0893813680?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780893813680"
 lc_subjects:
   - "Photography, Artistic"
-topics: []
+topics:
+  - "photography"
+  - "essays"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Beauty in Photography: Essays in Defense of Traditional Values

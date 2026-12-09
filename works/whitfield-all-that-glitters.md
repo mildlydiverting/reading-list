@@ -13,7 +13,9 @@ citation: "Whitfield, O. (2024) *All That Glitters: A Story of Friendship, Fraud
 bookshop: "https://uk.bookshop.org/a/18816/9781782839583"
 amazon: "https://www.amazon.co.uk/dp/1782839585?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781782839583"
-topics: []
+topics:
+  - "art-market"
+  - "art-world"
 score: 2
 mentions: 2
 agreements: 0
@@ -23,8 +25,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
-  - "art-world"
   - "museums-and-galleries"
 ---
 

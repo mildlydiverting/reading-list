@@ -12,7 +12,9 @@ isbn: "9780141976655"
 bookshop: "https://uk.bookshop.org/a/18816/9780141976655"
 amazon: "https://www.amazon.co.uk/dp/0141976659?tag=mildlydiverti-21"
 citation: "Fox, J. (2022) *The World According to Colour: A Cultural History*. Penguin."
-topics: []
+topics:
+  - "colour"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0

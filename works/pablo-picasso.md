@@ -15,7 +15,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Pablo_Picasso"
 wikidata: "Q5593"
 ulan: "500009666"
-topics: []
+topics:
+  - "painting"
+  - "drawing"
+  - "printmaking"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "drawing"
+topics_suggested: []
 ---
 
 # Pablo Picasso

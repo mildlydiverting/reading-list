@@ -13,7 +13,9 @@ citation: "de Certeau, M. (1984) *The Practice of Everyday Life*. Berkeley, CA: 
 bookshop: "https://uk.bookshop.org/a/18816/9780520271456"
 amazon: "https://www.amazon.co.uk/dp/0520271459?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL77175W"
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # The Practice of Everyday Life

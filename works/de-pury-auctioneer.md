@@ -18,7 +18,9 @@ lc_subjects:
   - "Auctioneers -- Switzerland -- Biography"
   - "Art -- Economic aspects -- History -- 20th century"
   - "Art -- Economic aspects -- History -- 21st century"
-topics: []
+topics:
+  - "art-market"
+  - "audiobook"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,9 +29,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-market"
-  - "audiobook"
+topics_suggested: []
 ---
 
 # The Auctioneer: Adventures in the Art Trade

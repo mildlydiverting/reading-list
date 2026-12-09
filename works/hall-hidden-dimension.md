@@ -18,7 +18,8 @@ lc_subjects:
   - "Personal space"
   - "Architecture -- Psychological aspects"
   - "City planning -- Psychological aspects"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

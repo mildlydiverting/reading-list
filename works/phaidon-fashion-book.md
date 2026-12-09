@@ -23,7 +23,8 @@ lc_subjects:
   - "Fashion designers"
   - "Fashion designers -- Encyclopedias"
   - "Fashion design -- Pictorial works"
-topics: []
+topics:
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -32,8 +33,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "survey"
+topics_suggested: []
 ---
 
 # The Fashion Book

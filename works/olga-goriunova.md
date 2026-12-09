@@ -14,7 +14,9 @@ url:
 wikipedia:
 wikidata: "Q128793056"
 ulan:
-topics: []
+topics:
+  - "digital-art"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,9 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "digital-art"
-  - "theory"
+topics_suggested: []
 ---
 
 # Olga Goriunova

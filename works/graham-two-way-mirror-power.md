@@ -15,7 +15,11 @@ amazon: "https://www.amazon.co.uk/dp/0262571307?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780262571302"
 lc_subjects:
   - "Graham, Dan, 1942- -- Themes, motives"
-topics: []
+topics:
+  - "artists-writings"
+  - "installation-art"
+  - "video-art"
+  - "conceptual-art"
 score: 2
 mentions: 2
 agreements: 0

@@ -7,7 +7,9 @@ type: "website"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "theory"
+  - "digital-art"
 score: 2
 mentions: 2
 agreements: 0
@@ -17,9 +19,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "digital-art"
   - "introduction"
-  - "theory"
 ---
 
 # Monoskop

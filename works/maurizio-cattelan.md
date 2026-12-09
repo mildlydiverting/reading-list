@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Maurizio_Cattelan"
 wikidata: "Q655398"
 ulan: "500116125"
-topics: []
+topics:
+  - "sculpture"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

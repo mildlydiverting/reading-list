@@ -12,7 +12,10 @@ citation: "Crane, W. (1900) *Line and Form*. London: George Bell & Sons."
 lc_subjects:
   - "Drawing"
   - "Decoration and ornament"
-topics: []
+topics:
+  - "drawing"
+  - "illustration"
+  - "art-education"
 score: 1
 mentions: 1
 agreements: 0

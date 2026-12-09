@@ -20,7 +20,10 @@ lc_subjects:
   - "Human ecology -- Political aspects"
   - "Human ecology -- Philosophy"
   - "Environmentalism -- Philosophy"
-topics: []
+topics:
+  - "theory"
+  - "environment-and-ecology"
+  - "materials-and-process"
 score: 3
 mentions: 2
 agreements: 1

@@ -13,7 +13,8 @@ citation: "Miller, H. (1983) *Tropic of Cancer*. New York: Modern Library."
 bookshop: "https://uk.bookshop.org/a/18816/9780141399133"
 amazon: "https://www.amazon.co.uk/dp/0141399139?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL261866W"
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

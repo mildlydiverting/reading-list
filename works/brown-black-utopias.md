@@ -22,7 +22,9 @@ lc_subjects:
   - "African Americans -- Attitudes"
   - "African Americans -- Race identity"
   - "Utopias in literature"
-topics: []
+topics:
+  - "afrofuturism"
+  - "black-studies"
 score: 1
 mentions: 1
 agreements: 0
@@ -31,9 +33,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "afrofuturism"
-  - "black-studies"
+topics_suggested: []
 ---
 
 # Black Utopias: Speculative Life and the Music of Other Worlds

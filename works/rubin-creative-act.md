@@ -12,7 +12,9 @@ citation: "Rubin, R. (2023) *The Creative Act: A Way of Being*. Edinburgh: Canon
 bookshop: "https://uk.bookshop.org/a/18816/9781838858643"
 amazon: "https://www.amazon.co.uk/dp/1838858644?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781838858643"
-topics: []
+topics:
+  - "creativity"
+  - "spirituality"
 score: 5
 mentions: 4
 agreements: 1

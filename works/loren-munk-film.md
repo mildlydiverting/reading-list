@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases:
   - "James Kalm"
-topics: []
+topics:
+  - "painting"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

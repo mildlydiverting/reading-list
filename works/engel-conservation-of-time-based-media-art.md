@@ -16,7 +16,11 @@ openlibrary: "https://openlibrary.org/isbn/9780367460426"
 lc_subjects:
   - "New media art -- Conservation and restoration"
   - "Time-based art -- Conservation and restoration"
-topics: []
+topics:
+  - "video-art"
+  - "new-media-art"
+  - "museums-and-galleries"
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0

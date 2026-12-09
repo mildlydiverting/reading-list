@@ -14,7 +14,8 @@ url: "https://www.thomashirschhorn.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Thomas_Hirschhorn"
 wikidata: "Q115700"
 ulan: "500193846"
-topics: []
+topics:
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

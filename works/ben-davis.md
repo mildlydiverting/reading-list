@@ -14,7 +14,10 @@ url: "http://www.benadavis.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Ben_Davis_(art_critic)"
 wikidata: "Q25189226"
 ulan:
-topics: []
+topics:
+  - "criticism"
+  - "labour"
+  - "art-market"
 score: 1
 mentions: 1
 agreements: 0

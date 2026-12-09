@@ -8,7 +8,10 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.youtube.com/watch?v=aqJTellOG3I"
-topics: []
+topics:
+  - "performance-art"
+  - "biography"
+  - "documentary"
 score: 1
 mentions: 1
 agreements: 0

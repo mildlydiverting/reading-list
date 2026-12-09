@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9781621536567"
 lc_subjects:
   - "Art galleries, Commercial -- Management"
   - "New business enterprises -- Management"
-topics: []
+topics:
+  - "art-market"
+  - "museums-and-galleries"
+  - "professional-practice"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-market"
+topics_suggested: []
 ---
 
 # How to Start and Run a Commercial Art Gallery

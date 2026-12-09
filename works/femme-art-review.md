@@ -8,7 +8,11 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://femmeartreview.com/"
-topics: []
+topics:
+  - "periodicals"
+  - "feminist"
+  - "artists-writings"
+  - "queer"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,9 +21,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
-  - "periodicals"
+topics_suggested: []
 ---
 
 # Femme Art Review

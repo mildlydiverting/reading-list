@@ -14,7 +14,9 @@ url: "https://visarts.ucsd.edu/people/faculty/grant-kester.html"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "social-practice"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

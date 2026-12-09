@@ -8,7 +8,8 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://motherartistsmakingart.com/about"
-topics: []
+topics:
+  - "motherhood"
 score: 2
 mentions: 1
 agreements: 1
@@ -17,8 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "motherhood"
+topics_suggested: []
 ---
 
 # Mother Artists Making Art

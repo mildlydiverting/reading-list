@@ -7,7 +7,8 @@ type: "writer"
 status: "enriched"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

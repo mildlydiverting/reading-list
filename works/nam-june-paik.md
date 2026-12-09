@@ -14,7 +14,9 @@ url: "https://www.paikstudios.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Nam_June_Paik"
 wikidata: "Q158056"
 ulan: "500118744"
-topics: []
+topics:
+  - "video-art"
+  - "electronic-art"
 score: 2
 mentions: 2
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "video-art"
+topics_suggested: []
 ---
 
 # Nam June Paik

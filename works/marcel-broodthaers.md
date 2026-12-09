@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Marcel_Broodthaers"
 wikidata: "Q834926"
 ulan: "500004693"
-topics: []
+topics:
+  - "museums-and-galleries"
+  - "installation-art"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0

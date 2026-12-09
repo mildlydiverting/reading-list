@@ -14,7 +14,10 @@ url: "http://www.stephaniesyjuco.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Stephanie_Syjuco"
 wikidata: "Q7608409"
 ulan: "500781543"
-topics: []
+topics:
+  - "labour"
+  - "photography"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "labour"
+topics_suggested: []
 ---
 
 # Stephanie Syjuco

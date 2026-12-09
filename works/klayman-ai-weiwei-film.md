@@ -7,7 +7,10 @@ type: "film"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "biography"
+  - "global-art"
+  - "documentary"
 score: 2
 mentions: 2
 agreements: 0

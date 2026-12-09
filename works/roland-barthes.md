@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Roland_Barthes"
 wikidata: "Q179109"
 ulan: "500223316"
-topics: []
+topics:
+  - "theory"
 score: 2
 mentions: 2
 agreements: 0
@@ -25,7 +26,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
-  - "theory"
 ---
 
 # Roland Barthes

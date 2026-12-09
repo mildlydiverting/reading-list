@@ -17,7 +17,9 @@ lc_subjects:
   - "Art and society -- West (U.S.)"
   - "Land use -- Social aspects -- West (U.S.)"
   - "Nature -- Effect of human beings on -- West (U.S.)"
-topics: []
+topics:
+  - "environment-and-ecology"
+  - "criticism"
 score: 2
 mentions: 2
 agreements: 0
@@ -26,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "environment-and-ecology"
+topics_suggested: []
 ---
 
 # Undermining: A Wild Ride Through Land Use, Politics, and Art in the Changing West

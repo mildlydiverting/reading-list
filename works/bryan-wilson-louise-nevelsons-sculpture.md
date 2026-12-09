@@ -14,7 +14,11 @@ bookshop: "https://uk.bookshop.org/a/18816/9780300236705"
 amazon: "https://www.amazon.co.uk/dp/0300236700?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780300236705"
 lc_subjects: []
-topics: []
+topics:
+  - "sculpture"
+  - "feminist"
+  - "criticism"
+  - "queer"
 score: 1
 mentions: 1
 agreements: 0

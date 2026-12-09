@@ -18,7 +18,9 @@ lc_subjects:
   - "Copyright -- Neighboring rights -- Economic aspects -- United States"
   - "Copyright and electronic data processing -- Economic aspects -- United States"
   - "Cultural industries -- Law and legislation -- Economic aspects -- United States"
-topics: []
+topics:
+  - "culture-and-society"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0

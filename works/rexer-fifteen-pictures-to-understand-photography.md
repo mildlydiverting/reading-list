@@ -13,7 +13,9 @@ citation: "Rexer, L. (2019) *The Critical Eye: Fifteen Pictures to Understand Ph
 bookshop: "https://uk.bookshop.org/a/18816/9781783209842"
 amazon: "https://www.amazon.co.uk/dp/1783209844?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21203112W"
-topics: []
+topics:
+  - "photography"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # The Critical Eye: Fifteen Pictures to Understand Photography

@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780374105952"
 lc_subjects:
   - "Women and the arts"
   - "Women artists"
-topics: []
+topics:
+  - "feminist"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

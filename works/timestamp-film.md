@@ -9,7 +9,9 @@ checked: false
 aliases:
   - "Timestamp (YouTube channel)"
 url: "https://www.youtube.com/@Timestamp-Channel"
-topics: []
+topics:
+  - "interviews"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0

@@ -9,7 +9,10 @@ checked: false
 aliases:
   - "October journal"
 url: "https://direct.mit.edu/octo"
-topics: []
+topics:
+  - "periodicals"
+  - "theory"
+  - "criticism"
 score: 2
 mentions: 2
 agreements: 0
@@ -22,7 +25,6 @@ topics_suggested:
   - "installation-art"
   - "introduction"
   - "sculpture"
-  - "theory"
 ---
 
 # October

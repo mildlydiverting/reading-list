@@ -18,7 +18,9 @@ lc_subjects:
   - "Pricing -- Social aspects -- New York (State) -- New York"
   - "Pricing -- Social aspects -- Netherlands -- Amsterdam"
   - "Art dealers -- Psychology"
-topics: []
+topics:
+  - "art-market"
+  - "art-world"
 score: 3
 mentions: 3
 agreements: 0
@@ -28,8 +30,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
-  - "art-world"
   - "criticism"
   - "printmaking"
 ---

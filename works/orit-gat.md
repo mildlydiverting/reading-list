@@ -14,7 +14,9 @@ url: "https://www.rca.ac.uk/more/staff/orit-gat/"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "criticism"
+  - "internet-art"
 score: 1
 mentions: 1
 agreements: 0

@@ -8,7 +8,11 @@ status: "to enrich"
 checked: false
 aliases:
   - "Documenta"
-topics: []
+topics:
+  - "museums-and-galleries"
+  - "art-since-2000"
+  - "global-art"
+  - "curating"
 score: 1
 mentions: 1
 agreements: 0

@@ -20,7 +20,9 @@ lc_subjects:
   - "Photojournalism -- Social aspects"
   - "Atrocities"
   - "Violence"
-topics: []
+topics:
+  - "photography"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -29,8 +31,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Regarding the Pain of Others

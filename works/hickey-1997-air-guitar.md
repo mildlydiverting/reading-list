@@ -22,7 +22,10 @@ bisac:
 lc_subjects:
   - "Popular culture -- United States"
   - "Arts, American -- 20th century"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
+  - "culture-and-society"
 score: 10
 mentions: 6
 agreements: 4
@@ -35,7 +38,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-world"
-  - "criticism"
   - "introduction"
   - "studio-practice"
   - "theory"

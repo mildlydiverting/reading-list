@@ -21,7 +21,11 @@ lc_subjects:
   - "Art, Modern -- 21st century"
   - "Art -- Political aspects"
   - "Art -- Philosophy"
-topics: []
+topics:
+  - "criticism"
+  - "art-since-2000"
+  - "artificial-intelligence"
+  - "art-market"
 score: 3
 mentions: 2
 agreements: 1
@@ -30,8 +34,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artificial-intelligence"
+topics_suggested: []
 ---
 
 # Art in the After-Culture: Capitalist Crisis and Cultural Strategy

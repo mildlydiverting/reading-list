@@ -19,7 +19,9 @@ lc_subjects:
   - "Performance artists -- Québec (Province) -- Biography"
   - "Performance art -- Québec (Province)"
   - "Performance art -- Philosophy"
-topics: []
+topics:
+  - "performance-art"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -29,7 +31,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "performance-art"
   - "theory"
 ---
 

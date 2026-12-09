@@ -13,7 +13,10 @@ citation: "Szreder, K. (2021) *The ABC of the Projectariat: Living and Working i
 bookshop: "https://uk.bookshop.org/a/18816/9781526161321"
 amazon: "https://www.amazon.co.uk/dp/152616132X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781526161338"
-topics: []
+topics:
+  - "labour"
+  - "professional-practice"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0

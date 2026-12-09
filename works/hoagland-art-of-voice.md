@@ -16,7 +16,9 @@ amazon: "https://www.amazon.co.uk/dp/1324002689?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781324002680"
 lc_subjects:
   - "Poetics"
-topics: []
+topics:
+  - "poetry"
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0

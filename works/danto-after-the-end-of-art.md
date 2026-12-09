@@ -18,7 +18,8 @@ lc_subjects:
   - "Art -- Historiography"
   - "Postmodernism"
   - "Art criticism -- Philosophy"
-topics: []
+topics:
+  - "theory"
 score: 2
 mentions: 1
 agreements: 1

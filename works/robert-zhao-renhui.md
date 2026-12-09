@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Robert_Zhao_Renhui"
 wikidata: "Q97816837"
 ulan:
-topics: []
+topics:
+  - "photography"
+  - "environment-and-ecology"
 score: 1
 mentions: 1
 agreements: 0

@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases:
   - "Sound and Vision"
-topics: []
+topics:
+  - "interviews"
+  - "studio-practice"
 score: 2
 mentions: 1
 agreements: 1

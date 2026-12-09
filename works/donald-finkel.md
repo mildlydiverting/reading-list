@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Donald_Finkel"
 wikidata: "Q5294356"
 ulan:
-topics: []
+topics:
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

@@ -7,7 +7,10 @@ type: "article"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "theory"
+  - "essays"
+  - "photography"
 score: 4
 mentions: 4
 agreements: 0
@@ -20,11 +23,8 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "essays"
   - "illustration"
-  - "photography"
   - "studio-practice"
-  - "theory"
 ---
 
 # The Work of Art in the Age of Mechanical Reproduction

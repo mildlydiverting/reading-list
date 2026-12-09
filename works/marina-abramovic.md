@@ -15,7 +15,8 @@ url: "http://www.marinaabramovic.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Marina_Abramovi%C4%87"
 wikidata: "Q47496"
 ulan: "500115967"
-topics: []
+topics:
+  - "performance-art"
 score: 2
 mentions: 2
 agreements: 0

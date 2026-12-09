@@ -13,7 +13,9 @@ citation: "An, K. and Cerasi, J. (2020) *Who's Afraid of Contemporary Art?: An A
 bookshop: "https://uk.bookshop.org/a/18816/9780500295731"
 amazon: "https://www.amazon.co.uk/dp/0500295735?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21596322W"
-topics: []
+topics:
+  - "art-world"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0

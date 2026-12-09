@@ -15,7 +15,10 @@ amazon: "https://www.amazon.co.uk/dp/081667020X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780816670208"
 lc_subjects:
   - "Photography -- Philosophy"
-topics: []
+topics:
+  - "theory"
+  - "photography"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0

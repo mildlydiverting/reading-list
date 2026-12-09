@@ -15,7 +15,8 @@ amazon: "https://www.amazon.co.uk/dp/0544959124?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780544959125"
 lc_subjects:
   - "Calvino, Italo -- Translations into English"
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

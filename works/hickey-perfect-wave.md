@@ -16,7 +16,9 @@ amazon: "https://www.amazon.co.uk/dp/0226333132?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780226333137"
 lc_subjects:
   - "Art criticism"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

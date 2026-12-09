@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Lucian_Freud"
 wikidata: "Q154594"
 ulan: "500116243"
-topics: []
+topics:
+  - "painting"
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0

@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780691177854"
 lc_subjects:
   - "Textile design"
   - "Weaving"
-topics: []
+topics:
+  - "textiles"
+  - "craft"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

@@ -13,7 +13,9 @@ isbn: "9783775716116"
 lccn: "92213978"
 citation: "Martin, A. (1992) *Writings*. Edited by D. Schwarz. Hatje Cantz (3rd edn)."
 amazon: "https://www.amazon.co.uk/dp/3775716114?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Writings / Schriften

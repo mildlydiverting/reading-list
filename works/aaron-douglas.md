@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Aaron_Douglas_(artist)"
 wikidata: "Q4661979"
 ulan: "500110570"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
+  - "illustration"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Aaron Douglas

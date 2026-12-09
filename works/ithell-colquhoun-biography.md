@@ -13,7 +13,10 @@ citation: "Hale, A. (2020) *Ithell Colquhoun: Genius of the Fern Loved Gully*. S
 bookshop: "https://uk.bookshop.org/a/18816/9781907222863"
 amazon: "https://www.amazon.co.uk/dp/1907222863?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21213995W"
-topics: []
+topics:
+  - "biography"
+  - "painting"
+  - "spirituality"
 score: 1
 mentions: 1
 agreements: 0

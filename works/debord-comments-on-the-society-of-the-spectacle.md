@@ -17,7 +17,9 @@ lc_subjects:
   - "Social psychology"
   - "Proletariat"
   - "Social classes"
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0

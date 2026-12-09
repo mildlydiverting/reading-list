@@ -14,7 +14,9 @@ amazon: "https://www.amazon.co.uk/dp/093675642X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780936756424"
 lc_subjects:
   - "Aesthetics"
-topics: []
+topics:
+  - "theory"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0

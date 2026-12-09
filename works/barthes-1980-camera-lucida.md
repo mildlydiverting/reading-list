@@ -19,7 +19,9 @@ bisac:
 lc_subjects:
   - "Photography, Artistic"
   - "Photography -- Philosophy"
-topics: []
+topics:
+  - "photography"
+  - "theory"
 score: 6
 mentions: 5
 agreements: 1
@@ -34,7 +36,6 @@ topics_suggested:
   - "art-education"
   - "criticism"
   - "introduction"
-  - "photography"
 ---
 
 # Camera Lucida

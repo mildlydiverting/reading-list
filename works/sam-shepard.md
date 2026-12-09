@@ -14,7 +14,8 @@ url: "http://www.samshepardarchive.com"
 wikipedia: "https://en.wikipedia.org/wiki/Sam_Shepard"
 wikidata: "Q294583"
 ulan: "500471723"
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

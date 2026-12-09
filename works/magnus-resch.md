@@ -14,7 +14,8 @@ url: "https://www.magnusresch.com/"
 wikipedia:
 wikidata: "Q112504499"
 ulan:
-topics: []
+topics:
+  - "art-market"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +25,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
   - "printmaking"
 ---
 

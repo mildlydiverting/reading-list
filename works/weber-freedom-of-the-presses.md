@@ -13,7 +13,10 @@ citation: "Weber, M. (ed.) (2019) *Freedom of the Presses: Artists' Books in the
 bookshop: "https://uk.bookshop.org/a/18816/9780692166789"
 amazon: "https://www.amazon.co.uk/dp/0692166785?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780692166789"
-topics: []
+topics:
+  - "printmaking"
+  - "graphic-design"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0

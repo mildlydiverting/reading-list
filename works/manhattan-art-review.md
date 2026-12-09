@@ -7,7 +7,9 @@ type: "website"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "criticism"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

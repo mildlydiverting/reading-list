@@ -14,7 +14,9 @@ url: "https://www.karlnawrot.com/"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "graphic-design"
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "graphic-design"
+topics_suggested: []
 ---
 
 # Karl Nawrot

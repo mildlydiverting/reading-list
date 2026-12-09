@@ -2,6 +2,12 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-08 (night) — topics on works and Topic filter
+
+- 50 draft topics agreed; 18 more added from Kim's answers to the gaps list (68 in all). New ids from Wikidata (AAT P1014, LCSH P244). `african-american-art` now in `african-and-diaspora-art`, `video-art` in `moving-image`.
+- Claude drafted topics for all 1,025 works in `review/topics-on-works-2026-12-08.md`; Kim accepted them. Applied with the new `scripts/apply-topics.py` (1,022 works changed).
+- Page: Kim asked for a calmer filter UI, so the Type, Source and Topic dropdowns became a Filters panel (closed by default) with clickable options and live counts. Topics are grouped by facet and can be combined (must match all). Active filters show as pills with Clear all. Each entry's Subjects box is now a grey bar that opens with "See all". Topic tags are a quiet grey fill (lighter in dark mode), black when that topic is chosen. `?topic=a,b` links. New LOCAL tokens `--chip` and `--filter-label`. `build.py` now writes `topics` (id, label, facet, broader) to data.json and `tids` on each work. Checked in a headless browser: no script errors.
+
 ## 2026-12-08 (late) — page structure and polish
 
 - Page split into `site/` (`index.html`, `tokens.css`, `styles.css`, `app.js`); every CSS value now a token named after the mildlydiverting.com design system.

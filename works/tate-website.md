@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.tate.org.uk/"
-topics: []
+topics:
+  - "introduction"
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,8 +19,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "introduction"
+topics_suggested: []
 ---
 
 # Tate website essays

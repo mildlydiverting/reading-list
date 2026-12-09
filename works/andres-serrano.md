@@ -14,7 +14,8 @@ url: "http://andresserrano.org/"
 wikipedia: "https://en.wikipedia.org/wiki/Andres_Serrano"
 wikidata: "Q503335"
 ulan: "500059149"
-topics: []
+topics:
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0

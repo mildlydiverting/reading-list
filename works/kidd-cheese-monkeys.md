@@ -20,7 +20,10 @@ lc_subjects:
   - "College students -- Fiction"
   - "Art students -- Fiction"
   - "Young men -- Fiction"
-topics: []
+topics:
+  - "fiction"
+  - "graphic-design"
+  - "art-education"
 score: 1
 mentions: 1
 agreements: 0

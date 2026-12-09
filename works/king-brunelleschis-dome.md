@@ -13,7 +13,8 @@ citation: "King, R. (2008) *Brunelleschi's Dome: The Story of the Great Cathedra
 bookshop: "https://uk.bookshop.org/a/18816/9780099526780"
 amazon: "https://www.amazon.co.uk/dp/0099526786?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780099526780"
-topics: []
+topics:
+  - "biography"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "biography"
+topics_suggested: []
 ---
 
 # Brunelleschi's Dome: The Story of the Great Cathedral in Florence

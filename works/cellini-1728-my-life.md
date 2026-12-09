@@ -22,7 +22,9 @@ bisac:
 lc_subjects:
   - "Cellini, Benvenuto, 1500-1571"
   - "Sculptors -- Italy -- Biography"
-topics: []
+topics:
+  - "artists-writings"
+  - "sculpture"
 score: 2
 mentions: 2
 agreements: 0
@@ -32,7 +34,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "artists-writings"
   - "professional-practice"
 ---
 

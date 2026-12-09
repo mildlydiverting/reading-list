@@ -10,7 +10,9 @@ aliases: []
 isbn: "9780500180037"
 citation: "Bazin, G. (1972) *Impressionist Paintings in the Louvre*. Translated by S. Cunliffe-Owen. London: Thames & Hudson."
 amazon: "https://www.amazon.co.uk/dp/0500180032?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "painting"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,7 +23,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "introduction"
 ---
 
 # Impressionist Paintings in the Louvre

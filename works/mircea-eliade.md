@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Mircea_Eliade"
 wikidata: "Q41590"
 ulan:
-topics: []
+topics:
+  - "spirituality"
 score: 1
 mentions: 1
 agreements: 0

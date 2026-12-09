@@ -15,7 +15,8 @@ amazon: "https://www.amazon.co.uk/dp/1854377493?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781854377494"
 lc_subjects:
   - "Art, Modern"
-topics: []
+topics:
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0

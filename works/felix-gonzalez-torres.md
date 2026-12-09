@@ -14,7 +14,11 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/F%C3%A9lix_Gonz%C3%A1lez-Torres"
 wikidata: "Q1288359"
 ulan: "500114715"
-topics: []
+topics:
+  - "installation-art"
+  - "sculpture"
+  - "minimalism"
+  - "queer"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,9 +28,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "installation-art"
   - "introduction"
-  - "sculpture"
   - "theory"
 ---
 

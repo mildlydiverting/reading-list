@@ -14,7 +14,11 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Bruce_Nauman"
 wikidata: "Q168665"
 ulan: "500118742"
-topics: []
+topics:
+  - "sculpture"
+  - "video-art"
+  - "performance-art"
+  - "installation-art"
 score: 3
 mentions: 2
 agreements: 1
@@ -24,9 +28,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "installation-art"
   - "introduction"
-  - "sculpture"
   - "theory"
 ---
 

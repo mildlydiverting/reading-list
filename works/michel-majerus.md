@@ -14,7 +14,9 @@ url: "https://michelmajerus.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Michel_Majerus"
 wikidata: "Q1353731"
 ulan: "500116155"
-topics: []
+topics:
+  - "painting"
+  - "digital-art"
 score: 1
 mentions: 1
 agreements: 0

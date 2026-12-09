@@ -14,7 +14,8 @@ url: "https://karenrussellauthor.com"
 wikipedia: "https://en.wikipedia.org/wiki/Karen_Russell"
 wikidata: "Q3812975"
 ulan:
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

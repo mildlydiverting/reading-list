@@ -14,7 +14,10 @@ url: "http://www.chakaiabooker.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Chakaia_Booker"
 wikidata: "Q5068272"
 ulan: "500114580"
-topics: []
+topics:
+  - "african-american-art"
+  - "sculpture"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

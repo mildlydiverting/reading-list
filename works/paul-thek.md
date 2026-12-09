@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Paul_Thek"
 wikidata: "Q1346819"
 ulan: "500097373"
-topics: []
+topics:
+  - "sculpture"
+  - "installation-art"
+  - "drawing"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,7 +27,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "drawing"
   - "introduction"
 ---
 

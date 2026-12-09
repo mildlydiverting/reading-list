@@ -13,7 +13,10 @@ citation: "Hickey, D. (2013) *Pirates and Farmers: Essays on the Frontiers of Ar
 bookshop: "https://uk.bookshop.org/a/18816/9781905464722"
 amazon: "https://www.amazon.co.uk/dp/190546472X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781905464722"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0

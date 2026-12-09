@@ -16,7 +16,9 @@ lc_subjects:
   - "Documentary photography"
   - "Photographic criticism"
   - "Photography -- History"
-topics: []
+topics:
+  - "photography"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0300075324?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780300075328"
 lc_subjects:
   - "Modernism (Art)"
-topics: []
+topics:
+  - "criticism"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

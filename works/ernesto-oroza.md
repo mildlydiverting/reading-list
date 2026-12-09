@@ -15,7 +15,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Ernesto_Oroza"
 wikidata: "Q5394223"
 ulan:
-topics: []
+topics:
+  - "art-and-technology"
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,9 +27,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-and-technology"
   - "environment-and-ecology"
-  - "labour"
 ---
 
 # Ernesto Oroza

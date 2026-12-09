@@ -16,7 +16,9 @@ lc_subjects:
   - "Commercial art -- Europe -- History -- 20th century"
   - "Graphic design (Typography) -- Europe -- History -- 20th century"
   - "Avant-garde (Aesthetics) -- Europe -- History -- 20th century"
-topics: []
+topics:
+  - "graphic-design"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "graphic-design"
+topics_suggested: []
 ---
 
 # Avant-Garde Page Design 1900–1950

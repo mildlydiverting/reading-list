@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780822309291"
 lc_subjects:
   - "Postmodernism (Literature)"
   - "Postmodernism"
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
 score: 2
 mentions: 2
 agreements: 0

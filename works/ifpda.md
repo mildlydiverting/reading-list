@@ -9,7 +9,9 @@ checked: false
 aliases:
   - "IFPDA"
 url: "https://www.ifpda.org/"
-topics: []
+topics:
+  - "printmaking"
+  - "art-market"
 score: 1
 mentions: 1
 agreements: 0
@@ -18,9 +20,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-market"
-  - "printmaking"
+topics_suggested: []
 ---
 
 # International Fine Print Dealers Association

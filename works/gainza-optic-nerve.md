@@ -14,7 +14,9 @@ citation: "Gainza, M. (2019) *Optic Nerve*. Translated by T. Bunstead. London: H
 bookshop: "https://uk.bookshop.org/a/18816/9781473549784"
 amazon: "https://www.amazon.co.uk/dp/1473549787?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781787300279"
-topics: []
+topics:
+  - "fiction"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

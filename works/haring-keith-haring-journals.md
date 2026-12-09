@@ -12,7 +12,9 @@ citation: "Haring, K. (2010) *Keith Haring Journals*. New York: Penguin Books."
 bookshop: "https://uk.bookshop.org/a/18816/9780143105978"
 amazon: "https://www.amazon.co.uk/dp/0143105973?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780143105978"
-topics: []
+topics:
+  - "artists-writings"
+  - "queer"
 score: 5
 mentions: 3
 agreements: 2
@@ -22,7 +24,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "artists-writings"
   - "biography"
   - "professional-practice"
 ---

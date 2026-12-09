@@ -14,7 +14,9 @@ url: "https://www.kaikaikiki.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Takashi_Murakami"
 wikidata: "Q352437"
 ulan: "500116211"
-topics: []
+topics:
+  - "painting"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

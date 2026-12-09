@@ -14,7 +14,10 @@ url: "http://clairebishopresearch.blogspot.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Claire_Bishop"
 wikidata: "Q19666872"
 ulan:
-topics: []
+topics:
+  - "criticism"
+  - "social-practice"
+  - "performance-art"
 score: 3
 mentions: 3
 agreements: 0
@@ -25,8 +28,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "essays"
-  - "performance-art"
-  - "social-practice"
 ---
 
 # Claire Bishop

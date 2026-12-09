@@ -7,7 +7,8 @@ type: "website"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0
@@ -16,8 +17,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Foam Talent

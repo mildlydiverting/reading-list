@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Anne_Imhof"
 wikidata: "Q23059531"
 ulan: "500724147"
-topics: []
+topics:
+  - "performance-art"
 score: 1
 mentions: 1
 agreements: 0

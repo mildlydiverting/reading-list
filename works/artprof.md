@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://artprof.org/"
-topics: []
+topics:
+  - "art-education"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0

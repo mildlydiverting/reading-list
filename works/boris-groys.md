@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Boris_Groys"
 wikidata: "Q68860"
 ulan: "500373602"
-topics: []
+topics:
+  - "theory"
+  - "criticism"
 score: 3
 mentions: 3
 agreements: 0
@@ -25,7 +27,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "digital-art"
-  - "theory"
 ---
 
 # Boris Groys

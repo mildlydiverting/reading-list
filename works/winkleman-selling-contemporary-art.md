@@ -13,7 +13,9 @@ citation: "Winkleman, E. (2015) *Selling Contemporary Art: How to Navigate the E
 bookshop: "https://uk.bookshop.org/a/18816/9781621534730"
 amazon: "https://www.amazon.co.uk/dp/1621534731?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781621534730"
-topics: []
+topics:
+  - "art-market"
+  - "professional-practice"
 score: 2
 mentions: 2
 agreements: 0
@@ -23,7 +25,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
   - "printmaking"
 ---
 

@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Lygia_Clark"
 wikidata: "Q1791520"
 ulan: "500118001"
-topics: []
+topics:
+  - "interactive-and-immersive-art"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

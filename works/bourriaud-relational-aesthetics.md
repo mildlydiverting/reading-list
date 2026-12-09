@@ -11,7 +11,10 @@ isbn: "9782840660606"
 citation: "Bourriaud, N. (2002) *Relational Aesthetics*. Translated by S. Pleasance and F. Woods. Dijon: Les Presses du réel."
 amazon: "https://www.amazon.co.uk/dp/2840660601?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9782840660606"
-topics: []
+topics:
+  - "relational-art"
+  - "theory"
+  - "essays"
 score: 6
 mentions: 3
 agreements: 3
@@ -20,9 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "essays"
-  - "relational-art"
+topics_suggested: []
 ---
 
 # Relational Aesthetics

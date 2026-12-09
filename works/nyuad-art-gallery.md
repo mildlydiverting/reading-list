@@ -7,7 +7,8 @@ type: "organisation"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0
@@ -18,7 +19,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "museums-and-galleries"
 ---
 
 # NYU Abu Dhabi Art Gallery

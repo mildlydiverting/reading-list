@@ -20,7 +20,10 @@ bisac:
   - "Design / Essays"
 lc_subjects:
   - "Photography, Artistic"
-topics: []
+topics:
+  - "photography"
+  - "theory"
+  - "essays"
 score: 8
 mentions: 5
 agreements: 3
@@ -34,7 +37,6 @@ venues:
 topics_suggested:
   - "art-education"
   - "introduction"
-  - "photography"
 ---
 
 # On Photography

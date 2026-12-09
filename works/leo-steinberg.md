@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Leo_Steinberg"
 wikidata: "Q457739"
 ulan: "500257933"
-topics: []
+topics:
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

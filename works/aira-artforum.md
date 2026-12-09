@@ -12,7 +12,9 @@ citation: "Aira, C. (2020) *Artforum*. Translated by K. Silver. New York: New Di
 bookshop: "https://uk.bookshop.org/a/18816/9780811229272"
 amazon: "https://www.amazon.co.uk/dp/0811229270?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780811229272"
-topics: []
+topics:
+  - "fiction"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0

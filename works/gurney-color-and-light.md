@@ -19,7 +19,11 @@ lc_subjects:
   - "Color in art"
   - "Light art"
   - "Realism in art"
-topics: []
+topics:
+  - "painting"
+  - "illustration"
+  - "studio-practice"
+  - "colour"
 score: 1
 mentions: 1
 agreements: 0

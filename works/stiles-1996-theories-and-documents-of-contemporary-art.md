@@ -20,7 +20,9 @@ lc_subjects:
   - "Art, Modern -- 21st century"
   - "Art, Modern -- 20th century -- Sources"
   - "Art, Modern -- 21st century -- Sources"
-topics: []
+topics:
+  - "artists-writings"
+  - "theory"
 score: 5
 mentions: 4
 agreements: 1

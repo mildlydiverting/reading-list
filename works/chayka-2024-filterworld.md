@@ -22,7 +22,10 @@ bisac:
 lc_subjects:
   - "Culture"
   - "Culture -- Mathematical models"
-topics: []
+topics:
+  - "art-and-technology"
+  - "culture-and-society"
+  - "audiobook"
 score: 2
 mentions: 1
 agreements: 1
@@ -31,8 +34,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "audiobook"
+topics_suggested: []
 ---
 
 # Filterworld: How Algorithms Flattened Culture

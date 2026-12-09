@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Cildo_Meireles"
 wikidata: "Q657493"
 ulan: "500356470"
-topics: []
+topics:
+  - "installation-art"
+  - "sculpture"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0

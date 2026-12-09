@@ -20,7 +20,10 @@ lc_subjects:
   - "Performing arts -- Moral and ethical aspects"
   - "Performing arts -- Environmental aspects"
   - "Environmental ethics"
-topics: []
+topics:
+  - "performance-art"
+  - "environment-and-ecology"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -29,8 +32,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "environment-and-ecology"
+topics_suggested: []
 ---
 
 # The Ethics of Art: Ecological Turns in the Performing Arts

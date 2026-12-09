@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780919616288"
 lc_subjects:
   - "Sekula, Allan"
   - "Photography, Artistic -- Exhibitions"
-topics: []
+topics:
+  - "photography"
+  - "theory"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Photography Against the Grain: Essays and Photo Works, 1973-1983

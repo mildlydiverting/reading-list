@@ -11,7 +11,9 @@ isbn: "9783958294899"
 citation: "Burtynsky, E., Baichwal, J. and de Pencier, N. (2018) *Anthropocene*. Göttingen: Steidl."
 amazon: "https://www.amazon.co.uk/dp/3958294898?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9783958294899"
-topics: []
+topics:
+  - "photography"
+  - "environment-and-ecology"
 score: 1
 mentions: 1
 agreements: 0

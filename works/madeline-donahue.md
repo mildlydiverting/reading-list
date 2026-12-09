@@ -14,7 +14,9 @@ url: "https://www.madelinedonahue.com/"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "motherhood"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "motherhood"
+topics_suggested: []
 ---
 
 # Madeline Donahue

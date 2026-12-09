@@ -14,7 +14,10 @@ url: "http://www.MarthaRosler.net"
 wikipedia: "https://en.wikipedia.org/wiki/Martha_Rosler"
 wikidata: "Q1903090"
 ulan: "500097623"
-topics: []
+topics:
+  - "video-art"
+  - "photography"
+  - "feminist"
 score: 1
 mentions: 1
 agreements: 0

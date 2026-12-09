@@ -18,7 +18,9 @@ lc_subjects:
   - "Photography -- History"
   - "Photography, Artistic -- History"
   - "Photography -- Case studies"
-topics: []
+topics:
+  - "photography"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,8 +29,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Photography Theory in Historical Perspective: Case Studies from Contemporary Art

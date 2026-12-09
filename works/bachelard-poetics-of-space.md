@@ -17,7 +17,8 @@ lc_subjects:
   - "Space and time"
   - "Imagination"
   - "Poetry"
-topics: []
+topics:
+  - "theory"
 score: 2
 mentions: 2
 agreements: 0

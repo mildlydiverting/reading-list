@@ -22,7 +22,9 @@ bisac:
 lc_subjects:
   - "Gogh, Vincent van, 1853-1890"
   - "Painters -- Netherlands -- Correspondence"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
 score: 4
 mentions: 4
 agreements: 0
@@ -34,7 +36,6 @@ venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
 topics_suggested:
-  - "artists-writings"
   - "periodicals"
   - "professional-practice"
 ---

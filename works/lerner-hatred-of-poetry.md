@@ -19,7 +19,9 @@ lc_subjects:
   - "Poetics"
   - "Poetry -- Public opinion"
   - "Poetry -- Appreciation"
-topics: []
+topics:
+  - "essays"
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

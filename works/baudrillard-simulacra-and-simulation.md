@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780472065219"
 lc_subjects:
   - "Resemblance (Philosophy)"
   - "Reality"
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
 score: 3
 mentions: 3
 agreements: 0
@@ -28,7 +30,6 @@ venues:
 topics_suggested:
   - "art-education"
   - "introduction"
-  - "theory"
   - "virtual-reality"
 ---
 

@@ -14,7 +14,8 @@ url: "http://joerlansdale.com"
 wikipedia: "https://en.wikipedia.org/wiki/Joe_R._Lansdale"
 wikidata: "Q665768"
 ulan:
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

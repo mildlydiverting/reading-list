@@ -18,7 +18,9 @@ lc_subjects:
   - "Art, Modern -- 21st century -- Themes, motives"
   - "Art criticism"
   - "Art and literature"
-topics: []
+topics:
+  - "art-world"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

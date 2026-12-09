@@ -17,7 +17,8 @@ lc_subjects:
   - "Art, Modern -- 20th century"
   - "Art -- Philosophy"
   - "Art criticism -- History -- 20th century"
-topics: []
+topics:
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

@@ -8,7 +8,8 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://delugebooks.com/"
-topics: []
+topics:
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0
@@ -19,7 +20,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "criticism"
-  - "culture-and-society"
 ---
 
 # Deluge Books

@@ -11,7 +11,8 @@ isbn: "9783908247692"
 citation: "Eggleston, W. (2003) *Los Alamos*. Edited by T. Weski. Zurich: Scalo."
 amazon: "https://www.amazon.co.uk/dp/3908247691?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9783908247692"
-topics: []
+topics:
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0

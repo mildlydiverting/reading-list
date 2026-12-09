@@ -12,7 +12,9 @@ citation: "Díaz, E. (2014) *The Experimenters: Chance and Design at Black Mount
 bookshop: "https://uk.bookshop.org/a/18816/9780226067988"
 amazon: "https://www.amazon.co.uk/dp/022606798X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19997155W"
-topics: []
+topics:
+  - "art-education"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # The Experimenters: Chance and Design at Black Mountain College

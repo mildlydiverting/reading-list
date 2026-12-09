@@ -15,7 +15,10 @@ amazon: "https://www.amazon.co.uk/dp/0520203852?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780520203853"
 lc_subjects:
   - "Art"
-topics: []
+topics:
+  - "artists-writings"
+  - "environment-and-ecology"
+  - "sculpture"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Robert Smithson: The Collected Writings

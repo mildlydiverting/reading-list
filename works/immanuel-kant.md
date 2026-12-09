@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Immanuel_Kant"
 wikidata: "Q9312"
 ulan: "500107055"
-topics: []
+topics:
+  - "theory"
+  - "philosophy"
 score: 1
 mentions: 1
 agreements: 0

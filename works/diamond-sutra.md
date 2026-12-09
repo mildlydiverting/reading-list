@@ -12,7 +12,9 @@ isbn: "9780877730057"
 citation: "Humphreys, C. (1990) *The Diamond Sutra and the Sutra of Hui-Neng*. Boston: Shambhala."
 amazon: "https://www.amazon.co.uk/dp/0877730059?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL15375090W"
-topics: []
+topics:
+  - "spirituality"
+  - "philosophy"
 score: 1
 mentions: 1
 agreements: 0

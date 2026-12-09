@@ -14,7 +14,9 @@ url: "https://jamesturrell.com"
 wikipedia: "https://en.wikipedia.org/wiki/James_Turrell"
 wikidata: "Q740966"
 ulan: "500009338"
-topics: []
+topics:
+  - "installation-art"
+  - "interactive-and-immersive-art"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "interactive-and-immersive-art"
   - "introduction"
 ---
 

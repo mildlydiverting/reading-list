@@ -14,7 +14,10 @@ amazon: "https://www.amazon.co.uk/dp/0415854288?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780415854283"
 lc_subjects:
   - "Photography"
-topics: []
+topics:
+  - "photography"
+  - "introduction"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Photography: A Critical Introduction

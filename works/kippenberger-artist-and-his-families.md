@@ -11,7 +11,8 @@ isbn: "9780982964217"
 citation: "Kippenberger, S. (2011) *Kippenberger: The Artist and His Families*. Translated by D. Searls. New York: J&L Books."
 amazon: "https://www.amazon.co.uk/dp/0982964218?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780982964217"
-topics: []
+topics:
+  - "biography"
 score: 1
 mentions: 1
 agreements: 0
@@ -20,8 +21,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "biography"
+topics_suggested: []
 ---
 
 # Kippenberger: The Artist and His Families

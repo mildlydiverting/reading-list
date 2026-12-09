@@ -20,7 +20,10 @@ bisac:
 lc_subjects:
   - "Cruelty in art"
   - "Art -- Moral and ethical aspects"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
+  - "theory"
 score: 3
 mentions: 3
 agreements: 0

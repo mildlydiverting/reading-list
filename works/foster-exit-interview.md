@@ -18,7 +18,9 @@ lc_subjects:
   - "Buchloh, B. H. D -- Interviews"
   - "Art critics -- United States -- Interviews"
   - "Art critics -- United States -- Biography"
-topics: []
+topics:
+  - "criticism"
+  - "interviews"
 score: 1
 mentions: 1
 agreements: 0

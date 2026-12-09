@@ -14,7 +14,8 @@ amazon: "https://www.amazon.co.uk/dp/0521353815?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780521353816"
 lc_subjects:
   - "Language and languages -- Philosophy"
-topics: []
+topics:
+  - "philosophy"
 score: 1
 mentions: 1
 agreements: 0

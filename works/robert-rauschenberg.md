@@ -15,7 +15,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Robert_Rauschenberg"
 wikidata: "Q164358"
 ulan: "500002941"
-topics: []
+topics:
+  - "painting"
+  - "printmaking"
 score: 1
 mentions: 1
 agreements: 0

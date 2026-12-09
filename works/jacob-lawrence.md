@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Jacob_Lawrence"
 wikidata: "Q355566"
 ulan: "500027690"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Jacob Lawrence

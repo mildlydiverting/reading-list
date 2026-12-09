@@ -19,7 +19,9 @@ lc_subjects:
   - "Artists -- Canada -- Biography"
   - "Art, Canadian -- 21st century"
   - "Art, Modern -- 21st century"
-topics: []
+topics:
+  - "artists-writings"
+  - "race"
 score: 3
 mentions: 1
 agreements: 2

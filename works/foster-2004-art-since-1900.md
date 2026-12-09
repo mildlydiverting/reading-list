@@ -25,7 +25,10 @@ lc_subjects:
   - "Art, Modern -- 21st century"
   - "Modernism (Art)"
   - "Postmodernism"
-topics: []
+topics:
+  - "survey"
+  - "art-since-2000"
+  - "theory"
 score: 8
 mentions: 6
 agreements: 2
@@ -35,9 +38,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-since-2000"
   - "introduction"
-  - "survey"
 ---
 
 # Art Since 1900: Modernism, Antimodernism, Postmodernism

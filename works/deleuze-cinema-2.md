@@ -12,7 +12,10 @@ isbn: "9780816616763"
 citation: "Deleuze, G. (1989) *Cinema 2: The Time-Image*. Minneapolis: University of Minnesota Press."
 amazon: "https://www.amazon.co.uk/dp/0816616760?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL10447116W"
-topics: []
+topics:
+  - "theory"
+  - "time"
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # Cinema 2: The Time-Image

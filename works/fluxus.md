@@ -7,7 +7,9 @@ type: "organisation"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "performance-art"
+  - "video-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -16,8 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "video-art"
+topics_suggested: []
 ---
 
 # Fluxus

@@ -19,7 +19,10 @@ lc_subjects:
   - "Computer art -- Study and teaching"
   - "Computer art -- Problems, exercises, etc"
   - "Computer programming -- Problems, exercises, etc"
-topics: []
+topics:
+  - "digital-art"
+  - "art-education"
+  - "studio-practice"
 score: 2
 mentions: 1
 agreements: 1
@@ -28,8 +31,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # Code as Creative Medium: A Handbook for Computational Art and Design

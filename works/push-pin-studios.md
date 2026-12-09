@@ -12,7 +12,9 @@ isbn: "9780811841030"
 citation: "Chwast, S. (2004) *The Push Pin Graphic: A Quarter Century of Innovative Design and Illustration*. Chronicle Books."
 amazon: "https://www.amazon.co.uk/dp/0811841030?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1983760W"
-topics: []
+topics:
+  - "graphic-design"
+  - "illustration"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +26,6 @@ venues:
 topics_suggested:
   - "art-education"
   - "essays"
-  - "illustration"
 ---
 
 # The Push Pin Graphic: A Quarter Century of Innovative Design and Illustration

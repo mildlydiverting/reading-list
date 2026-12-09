@@ -12,7 +12,10 @@ isbn: "9780974568898"
 citation: "Bourriaud, N. (2005) *Postproduction: Culture as Screenplay: How Art Reprograms the World*. New York: Lukas & Sternberg."
 amazon: "https://www.amazon.co.uk/dp/0974568899?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780974568898"
-topics: []
+topics:
+  - "theory"
+  - "art-since-2000"
+  - "essays"
 score: 6
 mentions: 5
 agreements: 1
@@ -22,7 +25,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "essays"
   - "introduction"
   - "relational-art"
 ---

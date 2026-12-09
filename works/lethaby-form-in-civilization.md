@@ -15,7 +15,10 @@ lc_subjects:
   - "Art, Municipal"
   - "Architecture"
   - "Aesthetics"
-topics: []
+topics:
+  - "labour"
+  - "essays"
+  - "craft"
 score: 1
 mentions: 1
 agreements: 0

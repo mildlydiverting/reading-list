@@ -8,7 +8,8 @@ status: "to enrich"
 checked: false
 aliases:
   - "Afterall One Work series"
-topics: []
+topics:
+  - "criticism"
 score: 0
 mentions: 0
 agreements: 0

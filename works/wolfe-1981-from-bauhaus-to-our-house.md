@@ -20,7 +20,9 @@ bisac:
 lc_subjects:
   - "Bauhaus -- Influence"
   - "Architecture -- United States -- History -- 20th century"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 2
 mentions: 2
 agreements: 0
@@ -31,7 +33,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-world"
-  - "criticism"
   - "professional-practice"
 ---
 

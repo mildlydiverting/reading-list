@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Maria_Gaspar"
 wikidata: "Q58922737"
 ulan:
-topics: []
+topics:
+  - "social-practice"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,7 +27,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "digital-art"
-  - "installation-art"
 ---
 
 # Maria Gaspar

@@ -24,7 +24,9 @@ lc_subjects:
   - "Social psychology"
   - "Proletariat"
   - "Social classes"
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
 score: 7
 mentions: 6
 agreements: 1
@@ -40,7 +42,6 @@ topics_suggested:
   - "artists-writings"
   - "introduction"
   - "social-practice"
-  - "theory"
 ---
 
 # The Society of the Spectacle

@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Elizabeth_Peyton"
 wikidata: "Q442486"
 ulan: "500116160"
-topics: []
+topics:
+  - "painting"
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0

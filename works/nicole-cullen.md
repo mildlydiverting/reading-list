@@ -14,7 +14,8 @@ url:
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

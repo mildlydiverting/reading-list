@@ -16,7 +16,8 @@ amazon: "https://www.amazon.co.uk/dp/0199537194?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780192834102"
 lc_subjects:
   - "Artists -- Italy -- Biography"
-topics: []
+topics:
+  - "biography"
 score: 1
 mentions: 1
 agreements: 0

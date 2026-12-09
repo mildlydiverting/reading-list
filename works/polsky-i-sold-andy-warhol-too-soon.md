@@ -16,7 +16,8 @@ lc_subjects:
   - "Art -- Economic aspects -- History -- 21st century"
   - "Art -- Marketing -- History -- 21st century"
   - "Art -- Collectors and collecting -- Psychology"
-topics: []
+topics:
+  - "art-market"
 score: 1
 mentions: 1
 agreements: 0

@@ -17,7 +17,8 @@ openlibrary: "https://openlibrary.org/isbn/9781612190440"
 lc_subjects:
   - "Arts -- Political aspects"
   - "Art and social action"
-topics: []
+topics:
+  - "social-practice"
 score: 1
 mentions: 1
 agreements: 0

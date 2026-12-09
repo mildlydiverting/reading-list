@@ -17,7 +17,9 @@ lc_subjects:
   - "Artists -- Interviews"
   - "Art, Modern -- 20th century"
   - "Artists -- Biography"
-topics: []
+topics:
+  - "interviews"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0

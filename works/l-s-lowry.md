@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/L._S._Lowry"
 wikidata: "Q1354277"
 ulan: "500022208"
-topics: []
+topics:
+  - "painting"
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "labour"
+topics_suggested: []
 ---
 
 # L. S. Lowry

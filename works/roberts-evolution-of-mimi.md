@@ -12,7 +12,8 @@ isbn: "9781946657107"
 citation: "Brownlee, A.B. (ed.) (2019) *Deborah Roberts: The Evolution of Mimi*. Atlanta, GA: Spelman College Museum of Fine Art."
 amazon: "https://www.amazon.co.uk/dp/1946657107?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL31870212W"
-topics: []
+topics:
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +22,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Deborah Roberts: The Evolution of Mimi

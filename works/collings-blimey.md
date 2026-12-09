@@ -13,7 +13,9 @@ citation: "Collings, M. (1998) *Blimey!: From Bohemia to Britpop: The London Art
 bookshop: "https://uk.bookshop.org/a/18816/9781901785005"
 amazon: "https://www.amazon.co.uk/dp/1901785009?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL18477101W"
-topics: []
+topics:
+  - "art-world"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "introduction"
+topics_suggested: []
 ---
 
 # Blimey!: From Bohemia to Britpop

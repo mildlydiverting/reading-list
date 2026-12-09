@@ -15,7 +15,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Alberto_Giacometti"
 wikidata: "Q157194"
 ulan: "500118871"
-topics: []
+topics:
+  - "sculpture"
+  - "drawing"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "drawing"
+topics_suggested: []
 ---
 
 # Alberto Giacometti

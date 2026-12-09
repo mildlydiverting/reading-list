@@ -14,7 +14,10 @@ url: "http://www.baldessari.org/"
 wikipedia: "https://en.wikipedia.org/wiki/John_Baldessari"
 wikidata: "Q683378"
 ulan: "500098854"
-topics: []
+topics:
+  - "photography"
+  - "art-education"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +27,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-education"
   - "introduction"
 ---
 

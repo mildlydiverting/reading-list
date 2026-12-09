@@ -19,7 +19,9 @@ lc_subjects:
   - "African Americans -- Portraits -- Exhibitions"
   - "Portraits on quilts -- Exhibitions"
   - "Art quilts -- Exhibitions"
-topics: []
+topics:
+  - "african-american-art"
+  - "textiles"
 score: 1
 mentions: 1
 agreements: 0
@@ -28,8 +30,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Bisa Butler: Portraits

@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Jos%C3%A9_Esteban_Mu%C3%B1oz"
 wikidata: "Q6292143"
 ulan:
-topics: []
+topics:
+  - "performance-art"
+  - "theory"
+  - "queer"
 score: 1
 mentions: 1
 agreements: 0

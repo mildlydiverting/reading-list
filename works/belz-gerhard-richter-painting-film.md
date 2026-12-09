@@ -8,7 +8,10 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "http://www.gerhardrichterpainting.com/"
-topics: []
+topics:
+  - "painting"
+  - "studio-practice"
+  - "documentary"
 score: 1
 mentions: 1
 agreements: 0

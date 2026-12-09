@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Cy_Twombly"
 wikidata: "Q159566"
 ulan: "500032301"
-topics: []
+topics:
+  - "painting"
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0

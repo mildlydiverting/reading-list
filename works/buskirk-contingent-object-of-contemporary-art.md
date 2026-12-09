@@ -17,7 +17,10 @@ lc_subjects:
   - "Art -- Attribution"
   - "Art, Modern -- 20th century"
   - "Aesthetics, Modern -- 20th century"
-topics: []
+topics:
+  - "theory"
+  - "installation-art"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0

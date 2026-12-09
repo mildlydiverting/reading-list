@@ -14,7 +14,12 @@ url: "http://elanatsui.com/"
 wikipedia: "https://en.wikipedia.org/wiki/El_Anatsui"
 wikidata: "Q1323876"
 ulan: "500034780"
-topics: []
+topics:
+  - "sculpture"
+  - "materials-and-process"
+  - "environment-and-ecology"
+  - "textiles"
+  - "african-and-diaspora-art"
 score: 2
 mentions: 2
 agreements: 0
@@ -26,7 +31,6 @@ venues:
 topics_suggested:
   - "african-american-art"
   - "art-and-technology"
-  - "environment-and-ecology"
   - "labour"
 ---
 

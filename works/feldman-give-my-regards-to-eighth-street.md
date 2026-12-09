@@ -12,7 +12,8 @@ citation: "Feldman, M. (2000) *Give My Regards to Eighth Street: Collected Writi
 bookshop: "https://uk.bookshop.org/a/18816/9781878972316"
 amazon: "https://www.amazon.co.uk/dp/1878972316?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL703883W"
-topics: []
+topics:
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +22,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Give My Regards to Eighth Street

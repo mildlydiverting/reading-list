@@ -14,7 +14,8 @@ url: "https://www.jetset.nl/"
 wikipedia: "https://en.wikipedia.org/wiki/Experimental_Jetset"
 wikidata: "Q77353508"
 ulan: "500472115"
-topics: []
+topics:
+  - "graphic-design"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "graphic-design"
+topics_suggested: []
 ---
 
 # Experimental Jetset

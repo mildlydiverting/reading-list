@@ -14,7 +14,10 @@ url: "https://hitosteyerl.net/"
 wikipedia: "https://en.wikipedia.org/wiki/Hito_Steyerl"
 wikidata: "Q98366"
 ulan: "500470855"
-topics: []
+topics:
+  - "video-art"
+  - "theory"
+  - "art-and-technology"
 score: 3
 mentions: 2
 agreements: 1

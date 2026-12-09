@@ -23,7 +23,11 @@ lc_subjects:
   - "Black people -- Portraits"
   - "Africans -- Portraits"
   - "African diaspora"
-topics: []
+topics:
+  - "photography"
+  - "black-studies"
+  - "feminist"
+  - "theory"
 score: 2
 mentions: 2
 agreements: 0
@@ -32,8 +36,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Listening to Images

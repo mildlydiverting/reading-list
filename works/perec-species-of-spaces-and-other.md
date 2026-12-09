@@ -15,7 +15,8 @@ amazon: "https://www.amazon.co.uk/dp/0141442247?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780140189865"
 lc_subjects:
   - "Perec, Georges, 1936-1982 -- Translations into English"
-topics: []
+topics:
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

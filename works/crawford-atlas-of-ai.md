@@ -18,7 +18,11 @@ lc_subjects:
   - "Artificial intelligence"
   - "Artificial intelligence -- Sociological aspects"
   - "Artificial intelligence -- Political aspects"
-topics: []
+topics:
+  - "artificial-intelligence"
+  - "labour"
+  - "environment-and-ecology"
+  - "audiobook"
 score: 2
 mentions: 2
 agreements: 0
@@ -29,9 +33,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-and-technology"
-  - "audiobook"
-  - "environment-and-ecology"
-  - "labour"
 ---
 
 # Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence

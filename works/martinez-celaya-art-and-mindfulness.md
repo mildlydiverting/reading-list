@@ -13,7 +13,10 @@ citation: "Martínez Celaya, E. (2015) *On Art and Mindfulness: Notes from the A
 bookshop: "https://uk.bookshop.org/a/18816/9780979975295"
 amazon: "https://www.amazon.co.uk/dp/0979975298?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780979975295"
-topics: []
+topics:
+  - "studio-practice"
+  - "artists-writings"
+  - "spirituality"
 score: 1
 mentions: 1
 agreements: 0

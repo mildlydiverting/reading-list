@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780306805080"
 lc_subjects:
   - "Mondrian, Piet, 1872-1944 -- Aesthetics"
   - "Neoplasticism"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # The New Art—The New Life: The Collected Writings of Piet Mondrian

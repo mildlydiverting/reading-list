@@ -14,7 +14,9 @@ url:
 wikipedia:
 wikidata: "Q51273006"
 ulan: "500114724"
-topics: []
+topics:
+  - "sculpture"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

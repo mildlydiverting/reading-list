@@ -15,7 +15,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Robert_Motherwell"
 wikidata: "Q165275"
 ulan: "500016415"
-topics: []
+topics:
+  - "painting"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Robert Motherwell

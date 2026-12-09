@@ -14,7 +14,9 @@ amazon: "https://www.amazon.co.uk/dp/3791351362?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9783791351360"
 lc_subjects:
   - "African American art -- California -- Los Angeles -- 20th century -- Exhibitions"
-topics: []
+topics:
+  - "african-american-art"
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0

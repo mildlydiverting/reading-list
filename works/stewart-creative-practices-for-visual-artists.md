@@ -13,7 +13,8 @@ citation: "Steinbach, K. (2018) *Creative Practices for Visual Artists: Time, Sp
 isbn: "9781138299207"
 bookshop: "https://uk.bookshop.org/a/18816/9781138299207"
 amazon: "https://www.amazon.co.uk/dp/1138299200?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # Creative Practices for Visual Artists: Time, Space, Process

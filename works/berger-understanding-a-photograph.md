@@ -13,7 +13,10 @@ citation: "Berger, J. (2013) *Understanding a Photograph*. Edited by G. Dyer. Ne
 bookshop: "https://uk.bookshop.org/a/18816/9780141392028"
 amazon: "https://www.amazon.co.uk/dp/0141392029?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL17361343W"
-topics: []
+topics:
+  - "photography"
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Understanding a Photograph

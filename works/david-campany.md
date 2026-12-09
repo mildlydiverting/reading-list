@@ -14,7 +14,9 @@ url: "http://davidcampany.com"
 wikipedia: "https://en.wikipedia.org/wiki/David_Campany"
 wikidata: "Q19609832"
 ulan:
-topics: []
+topics:
+  - "photography"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

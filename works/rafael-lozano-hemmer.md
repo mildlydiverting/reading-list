@@ -15,7 +15,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Rafael_Lozano-Hemmer"
 wikidata: "Q1872461"
 ulan: "500121260"
-topics: []
+topics:
+  - "interactive-and-immersive-art"
+  - "electronic-art"
 score: 1
 mentions: 1
 agreements: 0

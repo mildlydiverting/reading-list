@@ -15,7 +15,10 @@ amazon: "https://www.amazon.co.uk/dp/0192838970?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780192838971"
 lc_subjects:
   - "Leonardo, da Vinci, 1452-1519 -- Notebooks, sketchbooks, etc"
-topics: []
+topics:
+  - "artists-writings"
+  - "drawing"
+  - "anatomy"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # The Notebooks of Leonardo da Vinci

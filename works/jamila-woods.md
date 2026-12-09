@@ -15,7 +15,8 @@ url: "http://jamilawoodswrites.com"
 wikipedia: "https://en.wikipedia.org/wiki/Jamila_Woods"
 wikidata: "Q23761865"
 ulan:
-topics: []
+topics:
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

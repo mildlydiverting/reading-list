@@ -13,7 +13,10 @@ isbn: "9781838668730"
 citation: "Phaidon Editors (2025) *Vitamin V: Video and the Moving Image in Contemporary Art*. London: Phaidon Press."
 bookshop: "https://uk.bookshop.org/a/18816/9781838668730"
 amazon: "https://www.amazon.co.uk/dp/183866873X?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "video-art"
+  - "art-since-2000"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "video-art"
+topics_suggested: []
 ---
 
 # Vitamin V: Video and the Moving Image in Contemporary Art

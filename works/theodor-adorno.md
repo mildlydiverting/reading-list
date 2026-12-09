@@ -15,7 +15,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Theodor_W._Adorno"
 wikidata: "Q152388"
 ulan: "500225672"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # Theodor W. Adorno

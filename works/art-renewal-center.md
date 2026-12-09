@@ -7,7 +7,8 @@ type: "organisation"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

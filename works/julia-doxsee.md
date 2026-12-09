@@ -14,7 +14,8 @@ url: "https://juliedoxsee.wixsite.com/author"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

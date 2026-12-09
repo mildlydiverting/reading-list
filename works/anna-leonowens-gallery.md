@@ -7,7 +7,9 @@ type: "organisation"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "museums-and-galleries"
+  - "art-education"
 score: 1
 mentions: 1
 agreements: 0
@@ -16,9 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-education"
-  - "museums-and-galleries"
+topics_suggested: []
 ---
 
 # Anna Leonowens Gallery (NSCAD)

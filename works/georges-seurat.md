@@ -15,7 +15,9 @@ url: "https://www.moma.org/calendar/exhibitions/27"
 wikipedia: "https://en.wikipedia.org/wiki/Georges_Seurat"
 wikidata: "Q34013"
 ulan: "500008873"
-topics: []
+topics:
+  - "drawing"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "drawing"
+topics_suggested: []
 ---
 
 # Georges Seurat

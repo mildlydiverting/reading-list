@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Dara_Birnbaum"
 wikidata: "Q3702470"
 ulan: "500034772"
-topics: []
+topics:
+  - "video-art"
+  - "feminist"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "video-art"
+topics_suggested: []
 ---
 
 # Dara Birnbaum

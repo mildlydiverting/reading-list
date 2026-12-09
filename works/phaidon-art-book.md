@@ -17,7 +17,9 @@ lc_subjects:
   - "Art"
   - "Art -- History"
   - "Art -- Pictorial works"
-topics: []
+topics:
+  - "survey"
+  - "introduction"
 score: 2
 mentions: 2
 agreements: 0
@@ -27,7 +29,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "survey"
   - "theory"
 ---
 

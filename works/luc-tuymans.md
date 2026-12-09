@@ -14,7 +14,8 @@ url: "http://www.luctuymans.com"
 wikipedia: "https://en.wikipedia.org/wiki/Luc_Tuymans"
 wikidata: "Q200622"
 ulan: "500116172"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

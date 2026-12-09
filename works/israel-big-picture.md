@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9783791382845"
 lc_subjects:
   - "Art, Modern -- 21st century"
   - "Art and society -- History -- 21st century"
-topics: []
+topics:
+  - "introduction"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "introduction"
+topics_suggested: []
 ---
 
 # The Big Picture: Contemporary Art in 10 Works by 10 Artists

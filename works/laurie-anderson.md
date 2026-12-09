@@ -14,7 +14,9 @@ url: "http://www.laurieanderson.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Laurie_Anderson"
 wikidata: "Q235066"
 ulan: "500070794"
-topics: []
+topics:
+  - "performance-art"
+  - "electronic-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "electronic-art"
+topics_suggested: []
 ---
 
 # Laurie Anderson

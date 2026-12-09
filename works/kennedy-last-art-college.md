@@ -15,7 +15,9 @@ citation: "Kennedy, G.N. (2012) *The Last Art College: Nova Scotia College of Ar
 bookshop: "https://uk.bookshop.org/a/18816/9780262016902"
 amazon: "https://www.amazon.co.uk/dp/0262016907?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL15952250W"
-topics: []
+topics:
+  - "art-education"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,7 +27,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-education"
   - "museums-and-galleries"
 ---
 

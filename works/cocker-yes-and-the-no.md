@@ -12,7 +12,10 @@ isbn: "9781899926022"
 citation: "Cocker, E. (2016) *The Yes of the No*."
 amazon: "https://www.amazon.co.uk/dp/189992602X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL45273739W"
-topics: []
+topics:
+  - "theory"
+  - "studio-practice"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

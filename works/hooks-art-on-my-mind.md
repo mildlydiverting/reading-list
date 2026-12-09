@@ -16,7 +16,11 @@ openlibrary: "https://openlibrary.org/isbn/9781565842632"
 lc_subjects:
   - "hooks, bell, 1952-2021 -- Philosophy"
   - "African American art -- Political aspects"
-topics: []
+topics:
+  - "black-studies"
+  - "feminist"
+  - "criticism"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,7 +31,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "audiobook"
-  - "feminist"
   - "race"
   - "theory"
 ---

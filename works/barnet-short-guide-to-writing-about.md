@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/1292059907?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21542095W"
 lc_subjects:
   - "Art criticism -- Authorship"
-topics: []
+topics:
+  - "criticism"
+  - "art-education"
 score: 1
 mentions: 1
 agreements: 0

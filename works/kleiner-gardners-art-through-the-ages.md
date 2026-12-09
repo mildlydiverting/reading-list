@@ -16,7 +16,9 @@ amazon: "https://www.amazon.co.uk/dp/1337630705?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781337630702"
 lc_subjects:
   - "Art -- History"
-topics: []
+topics:
+  - "survey"
+  - "global-art"
 score: 3
 mentions: 3
 agreements: 0
@@ -28,7 +30,6 @@ venues:
 topics_suggested:
   - "art-education"
   - "introduction"
-  - "survey"
 ---
 
 # Gardner's Art Through the Ages: A Global History

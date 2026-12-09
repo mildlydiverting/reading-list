@@ -14,7 +14,8 @@ url: "http://rosa-menkman.blogspot.nl/"
 wikipedia: "https://en.wikipedia.org/wiki/Rosa_Menkman"
 wikidata: "Q16892461"
 ulan:
-topics: []
+topics:
+  - "digital-art"
 score: 1
 mentions: 1
 agreements: 0

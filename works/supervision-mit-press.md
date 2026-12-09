@@ -14,7 +14,9 @@ citation: "Hamacher, S. and Hankey, J. (eds) (2023) *Supervision: On Motherhood 
 bookshop: "https://uk.bookshop.org/a/18816/9780262047814"
 amazon: "https://www.amazon.co.uk/dp/0262047810?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL28921281W"
-topics: []
+topics:
+  - "motherhood"
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "motherhood"
+topics_suggested: []
 ---
 
 # Supervision: On Motherhood and Surveillance

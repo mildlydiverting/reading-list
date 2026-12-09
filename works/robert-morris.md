@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Robert_Morris_(artist)"
 wikidata: "Q465168"
 ulan: "500020041"
-topics: []
+topics:
+  - "minimalism"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

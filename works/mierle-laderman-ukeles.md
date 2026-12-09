@@ -14,7 +14,11 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Mierle_Laderman_Ukeles"
 wikidata: "Q14564647"
 ulan: "500002812"
-topics: []
+topics:
+  - "labour"
+  - "performance-art"
+  - "feminist"
+  - "conceptual-art"
 score: 3
 mentions: 2
 agreements: 1
@@ -26,7 +30,6 @@ venues:
 topics_suggested:
   - "art-and-technology"
   - "environment-and-ecology"
-  - "labour"
 ---
 
 # Mierle Laderman Ukeles

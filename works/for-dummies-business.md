@@ -13,7 +13,8 @@ citation: "Curtis, V. (2024) *Creating a Business Plan For Dummies*. 2nd edn. Wi
 bookshop: "https://uk.bookshop.org/a/18816/9781394237302"
 amazon: "https://www.amazon.co.uk/dp/1394237308?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL37579280W"
-topics: []
+topics:
+  - "professional-practice"
 score: 1
 mentions: 1
 agreements: 0

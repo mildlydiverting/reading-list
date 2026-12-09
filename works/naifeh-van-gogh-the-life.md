@@ -12,7 +12,9 @@ lccn: "2010053005"
 citation: "Naifeh, S. and Smith, G.W. (2011) *Van Gogh: The Life*. New York: Random House."
 amazon: "https://www.amazon.co.uk/dp/0375507485?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL16441496W"
-topics: []
+topics:
+  - "biography"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "biography"
+topics_suggested: []
 ---
 
 # Van Gogh: The Life

@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9781597111997"
 lc_subjects:
   - "Photography -- Social aspects"
   - "Photography -- Philosophy"
-topics: []
+topics:
+  - "photography"
+  - "culture-and-society"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Photography Changes Everything

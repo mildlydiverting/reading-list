@@ -21,7 +21,10 @@ lc_subjects:
   - "Art -- Political aspects"
   - "Aesthetics -- Political aspects"
   - "Aesthetics -- Social aspects"
-topics: []
+topics:
+  - "social-practice"
+  - "theory"
+  - "global-art"
 score: 1
 mentions: 1
 agreements: 0

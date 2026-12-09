@@ -24,7 +24,9 @@ bisac:
   - "Education / Counseling / Career Development"
 lc_subjects:
   - "Art -- Vocational guidance -- United States"
-topics: []
+topics:
+  - "professional-practice"
+  - "art-market"
 score: 4
 mentions: 3
 agreements: 1
@@ -33,9 +35,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-market"
-  - "professional-practice"
+topics_suggested: []
 ---
 
 # Art/Work

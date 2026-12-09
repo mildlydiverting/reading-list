@@ -15,7 +15,9 @@ bookshop: "https://uk.bookshop.org/a/18816/9781913512095"
 amazon: "https://www.amazon.co.uk/dp/1913512096?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781593764050"
 lc_subjects: []
-topics: []
+topics:
+  - "fiction"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0

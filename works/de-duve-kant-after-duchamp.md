@@ -18,7 +18,9 @@ lc_subjects:
   - "Aesthetics, Modern -- 19th century"
   - "Aesthetics, Modern -- 20th century"
   - "Modernism (Art) -- France"
-topics: []
+topics:
+  - "theory"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0

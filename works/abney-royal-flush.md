@@ -12,7 +12,9 @@ isbn: "9780938989417"
 citation: "Abney, N.C. (2017) *Nina Chanel Abney: Royal Flush*. Durham, NC: Nasher Museum of Art at Duke University."
 amazon: "https://www.amazon.co.uk/dp/0938989413?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19732949W"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Nina Chanel Abney: Royal Flush

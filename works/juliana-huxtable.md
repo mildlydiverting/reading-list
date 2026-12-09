@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Juliana_Huxtable"
 wikidata: "Q19880824"
 ulan:
-topics: []
+topics:
+  - "performance-art"
+  - "queer"
 score: 2
 mentions: 1
 agreements: 1
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "performance-art"
+topics_suggested: []
 ---
 
 # Juliana Huxtable

@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780500238165"
 lc_subjects:
   - "Collage"
   - "Art, Modern -- 20th century"
-topics: []
+topics:
+  - "survey"
+  - "illustration"
 score: 1
 mentions: 1
 agreements: 0
@@ -28,7 +30,6 @@ venues:
 topics_suggested:
   - "art-education"
   - "essays"
-  - "illustration"
 ---
 
 # Collage: The Making of Modern Art

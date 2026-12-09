@@ -13,7 +13,11 @@ citation: "Roberts, J. (2007) *The Intangibilities of Form: Skill and Deskilling
 bookshop: "https://uk.bookshop.org/a/18816/9781844671670"
 amazon: "https://www.amazon.co.uk/dp/1844671674?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL6238719W"
-topics: []
+topics:
+  - "labour"
+  - "theory"
+  - "materials-and-process"
+  - "craft"
 score: 1
 mentions: 1
 agreements: 0

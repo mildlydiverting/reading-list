@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Arthur_Danto"
 wikidata: "Q365129"
 ulan:
-topics: []
+topics:
+  - "theory"
+  - "criticism"
 score: 2
 mentions: 2
 agreements: 0
@@ -25,7 +27,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "criticism"
 ---
 
 # Arthur Danto

@@ -9,7 +9,8 @@ checked: false
 aliases:
   - "Apartmento Magazine"
 url: "https://www.apartamentomagazine.com/"
-topics: []
+topics:
+  - "periodicals"
 score: 1
 mentions: 1
 agreements: 0
@@ -20,7 +21,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "artists-writings"
-  - "periodicals"
 ---
 
 # Apartamento

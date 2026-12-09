@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Joanne_McNeil"
 wikidata: "Q13560910"
 ulan:
-topics: []
+topics:
+  - "internet-art"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Robert_D._Putnam"
 wikidata: "Q351815"
 ulan:
-topics: []
+topics:
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0

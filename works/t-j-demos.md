@@ -14,7 +14,9 @@ citation: "Demos, T.J. (2023) *Radical Futurisms: Ecologies of Collapse, Chronop
 bookshop: "https://uk.bookshop.org/a/18816/9783956795275"
 amazon: "https://www.amazon.co.uk/dp/395679527X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21914864W"
-topics: []
+topics:
+  - "environment-and-ecology"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

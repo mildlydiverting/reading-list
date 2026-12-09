@@ -14,7 +14,10 @@ url: "http://www.williecole.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Willie_Cole"
 wikidata: "Q8021437"
 ulan: "500334448"
-topics: []
+topics:
+  - "african-american-art"
+  - "sculpture"
+  - "printmaking"
 score: 2
 mentions: 2
 agreements: 0

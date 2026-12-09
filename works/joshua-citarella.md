@@ -14,7 +14,9 @@ url: "http://joshuacitarella.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Joshua_Citarella"
 wikidata: "Q51593896"
 ulan:
-topics: []
+topics:
+  - "internet-art"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,7 +27,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "criticism"
-  - "culture-and-society"
 ---
 
 # Joshua Citarella

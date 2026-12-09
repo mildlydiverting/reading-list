@@ -13,7 +13,9 @@ citation: "Stallabrass, J. (2006) *High Art Lite: The Rise and Fall of Young Bri
 bookshop: "https://uk.bookshop.org/a/18816/9781844670857"
 amazon: "https://www.amazon.co.uk/dp/1844670856?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2981764W"
-topics: []
+topics:
+  - "art-world"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

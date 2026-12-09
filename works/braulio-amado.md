@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Br%C3%A1ulio_Amado"
 wikidata: "Q107507671"
 ulan:
-topics: []
+topics:
+  - "graphic-design"
+  - "illustration"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "graphic-design"
+topics_suggested: []
 ---
 
 # Braulio Amado

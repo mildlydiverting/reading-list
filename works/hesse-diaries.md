@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780300185508"
 lc_subjects:
   - "Hesse, Eva, 1936-1970 -- Diaries"
   - "Artists -- United States -- Diaries"
-topics: []
+topics:
+  - "artists-writings"
+  - "sculpture"
+  - "feminist"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,7 +29,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "artists-writings"
   - "periodicals"
 ---
 

@@ -7,7 +7,11 @@ type: "film"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "art-market"
+  - "art-world"
+  - "moving-image"
+  - "documentary"
 score: 1
 mentions: 1
 agreements: 0

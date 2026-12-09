@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Robert_Hughes_(critic)"
 wikidata: "Q1811222"
 ulan: "500251203"
-topics: []
+topics:
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
+topics_suggested: []
 ---
 
 # Robert Hughes

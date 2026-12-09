@@ -14,7 +14,11 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Dan_Graham"
 wikidata: "Q698436"
 ulan: "500115596"
-topics: []
+topics:
+  - "installation-art"
+  - "video-art"
+  - "criticism"
+  - "conceptual-art"
 score: 3
 mentions: 3
 agreements: 0
@@ -24,7 +28,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "installation-art"
   - "introduction"
   - "sculpture"
   - "theory"

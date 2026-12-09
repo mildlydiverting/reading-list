@@ -14,7 +14,8 @@ amazon: "https://www.amazon.co.uk/dp/0810935821?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780810935822"
 lc_subjects:
   - "Anderson, Laurie, 1947- -- Criticism and interpretation"
-topics: []
+topics:
+  - "performance-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "performance-art"
+topics_suggested: []
 ---
 
 # Laurie Anderson

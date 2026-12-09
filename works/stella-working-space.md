@@ -13,7 +13,9 @@ citation: "Stella, F. (1986) *Working Space*. Cambridge, MA: Harvard University 
 bookshop: "https://uk.bookshop.org/a/18816/9780674959613"
 amazon: "https://www.amazon.co.uk/dp/0674959612?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1719546W"
-topics: []
+topics:
+  - "painting"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

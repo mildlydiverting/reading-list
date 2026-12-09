@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Fred_Moten"
 wikidata: "Q47493070"
 ulan:
-topics: []
+topics:
+  - "black-studies"
+  - "theory"
+  - "performance-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # Fred Moten

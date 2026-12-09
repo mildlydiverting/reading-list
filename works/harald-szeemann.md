@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Harald_Szeemann"
 wikidata: "Q115816"
 ulan: "500196090"
-topics: []
+topics:
+  - "curating"
 score: 1
 mentions: 1
 agreements: 0

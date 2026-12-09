@@ -18,7 +18,11 @@ lc_subjects:
   - "Operationalism"
   - "Photography -- Philosophy"
   - "Photography -- Social aspects"
-topics: []
+topics:
+  - "photography"
+  - "art-and-technology"
+  - "artificial-intelligence"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,8 +31,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Operational Images: From the Visual to the Invisual

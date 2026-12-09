@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Sigmar_Polke"
 wikidata: "Q376062"
 ulan: "500115233"
-topics: []
+topics:
+  - "painting"
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0

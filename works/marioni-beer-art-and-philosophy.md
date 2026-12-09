@@ -17,7 +17,10 @@ lc_subjects:
   - "Marioni, Tom, 1937-"
   - "Artists -- California -- Biography"
   - "Conceptual art -- California"
-topics: []
+topics:
+  - "artists-writings"
+  - "social-practice"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0

@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/1839764155?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781784781767"
 lc_subjects:
   - "Art"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

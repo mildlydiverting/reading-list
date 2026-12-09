@@ -15,7 +15,9 @@ url: "http://fischli-weiss.com"
 wikipedia: "https://en.wikipedia.org/wiki/Peter_Fischli_%26_David_Weiss"
 wikidata: "Q568809"
 ulan: "500124629"
-topics: []
+topics:
+  - "sculpture"
+  - "video-art"
 score: 1
 mentions: 1
 agreements: 0

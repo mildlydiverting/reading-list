@@ -8,7 +8,10 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://meowwolf.com/blob/approachable-art-a-beginners-guide-to-installation-art"
-topics: []
+topics:
+  - "installation-art"
+  - "interactive-and-immersive-art"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,8 +20,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "interactive-and-immersive-art"
+topics_suggested: []
 ---
 
 # Approachable Art: A Beginner's Guide to Installation Art

@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Stanley_Whitney"
 wikidata: "Q27876364"
 ulan: "500329696"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

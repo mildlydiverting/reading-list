@@ -20,7 +20,10 @@ lc_subjects:
   - "Existentialism in art"
   - "Cybernetics in art"
   - "Arts, Modern -- Themes, motives"
-topics: []
+topics:
+  - "art-and-technology"
+  - "performance-art"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

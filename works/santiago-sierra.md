@@ -14,7 +14,9 @@ url: "http://www.santiago-sierra.com"
 wikipedia: "https://en.wikipedia.org/wiki/Santiago_Sierra"
 wikidata: "Q1350715"
 ulan: "500116340"
-topics: []
+topics:
+  - "labour"
+  - "performance-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "labour"
+topics_suggested: []
 ---
 
 # Santiago Sierra

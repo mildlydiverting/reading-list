@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/William_Pope.L"
 wikidata: "Q2547113"
 ulan: "500332876"
-topics: []
+topics:
+  - "african-american-art"
+  - "performance-art"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,9 @@ url: "http://www.cyriak.co.uk/"
 wikipedia: "https://en.wikipedia.org/wiki/Cyriak"
 wikidata: "Q1133926"
 ulan:
-topics: []
+topics:
+  - "moving-image"
+  - "digital-art"
 score: 1
 mentions: 1
 agreements: 0

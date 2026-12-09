@@ -8,7 +8,10 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://en.wikipedia.org/wiki/The_Clock_(2010_film)"
-topics: []
+topics:
+  - "video-art"
+  - "time"
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,8 +20,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "video-art"
+topics_suggested: []
 ---
 
 # The Clock

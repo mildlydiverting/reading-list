@@ -13,7 +13,9 @@ citation: "Balzac, H. de (2001) *The Unknown Masterpiece and Gambara*. Translate
 bookshop: "https://uk.bookshop.org/a/18816/9780940322745"
 amazon: "https://www.amazon.co.uk/dp/0940322749?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL85189W"
-topics: []
+topics:
+  - "fiction"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

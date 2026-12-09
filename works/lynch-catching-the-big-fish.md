@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9781585425402"
 lc_subjects:
   - "Transcendental Meditation"
   - "Creation (Literary, artistic, etc.)"
-topics: []
+topics:
+  - "creativity"
+  - "spirituality"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,10 @@ url: "http://mickalenethomas.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Mickalene_Thomas"
 wikidata: "Q3311753"
 ulan: "500356217"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
+  - "feminist"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,7 +27,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "african-american-art"
   - "black-studies"
   - "criticism"
 ---

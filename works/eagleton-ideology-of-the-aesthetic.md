@@ -14,7 +14,8 @@ amazon: "https://www.amazon.co.uk/dp/0631163018?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780631163015"
 lc_subjects:
   - "Aesthetics, Modern"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,9 @@ amazon: "https://www.amazon.co.uk/dp/0938989316?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780938989318"
 lc_subjects:
   - "Hendricks, Barkley L., 1945-2017 -- Exhibitions"
-topics: []
+topics:
+  - "painting"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Barkley L. Hendricks: Birth of the Cool

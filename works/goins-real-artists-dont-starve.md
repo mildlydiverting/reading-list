@@ -18,7 +18,9 @@ lc_subjects:
   - "Arts -- Vocational guidance"
   - "Arts -- Economic aspects"
   - "Creation (Literary, artistic, etc.) -- Vocational guidance"
-topics: []
+topics:
+  - "professional-practice"
+  - "art-market"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,8 +29,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-market"
+topics_suggested: []
 ---
 
 # Real Artists Don't Starve: Timeless Strategies for Thriving in the New Creative Age

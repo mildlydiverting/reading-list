@@ -18,7 +18,10 @@ lc_subjects:
   - "Artists -- New York (State) -- New York -- Biography"
   - "AIDS (Disease) -- Patients -- New York (State) -- New York -- Biography"
   - "Gay people -- New York (State) -- New York -- Biography"
-topics: []
+topics:
+  - "artists-writings"
+  - "art-world"
+  - "queer"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,8 +30,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-world"
+topics_suggested: []
 ---
 
 # I've Seen the Future and I'm Not Going: The Art Scene and Downtown New York in the 1980s

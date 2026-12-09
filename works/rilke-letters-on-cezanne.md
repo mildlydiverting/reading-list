@@ -19,7 +19,9 @@ lc_subjects:
   - "Rilke, Rainer Maria, 1875-1926 -- Knowledge -- Art"
   - "Cézanne, Paul, 1839-1906 -- Criticism and interpretation"
   - "Authors, German -- 20th century -- Correspondence"
-topics: []
+topics:
+  - "painting"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

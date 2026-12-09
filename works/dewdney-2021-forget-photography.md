@@ -23,7 +23,10 @@ lc_subjects:
   - "Photography -- Philosophy"
   - "Information visualization"
   - "Visual analytics"
-topics: []
+topics:
+  - "photography"
+  - "theory"
+  - "art-and-technology"
 score: 2
 mentions: 2
 agreements: 0
@@ -32,8 +35,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Forget Photography

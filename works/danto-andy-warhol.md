@@ -15,7 +15,8 @@ openlibrary: "https://openlibrary.org/isbn/9780300135558"
 lc_subjects:
   - "Warhol, Andy, 1928-1987 -- Criticism and interpretation"
   - "Art and society -- United States -- History -- 20th century"
-topics: []
+topics:
+  - "biography"
 score: 1
 mentions: 1
 agreements: 0

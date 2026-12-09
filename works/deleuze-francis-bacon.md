@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9780816643417"
 lc_subjects:
   - "Bacon, Francis, 1909-1992 -- Criticism and interpretation"
   - "Figurative expressionism -- England"
-topics: []
+topics:
+  - "painting"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # Francis Bacon: The Logic of Sensation

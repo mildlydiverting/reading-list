@@ -16,7 +16,10 @@ amazon: "https://www.amazon.co.uk/dp/1350069035?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780413464309"
 lc_subjects:
   - "Improvisation (Acting)"
-topics: []
+topics:
+  - "performance-art"
+  - "studio-practice"
+  - "creativity"
 score: 2
 mentions: 1
 agreements: 1

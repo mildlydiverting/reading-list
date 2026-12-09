@@ -12,7 +12,10 @@ citation: "The White Pube (2024) *Poor Artists*. Penguin."
 bookshop: "https://uk.bookshop.org/a/18816/9780241633762"
 amazon: "https://www.amazon.co.uk/dp/0241633761?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780241633762"
-topics: []
+topics:
+  - "labour"
+  - "art-world"
+  - "professional-practice"
 score: 4
 mentions: 2
 agreements: 2

@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Raymond_Pettibon"
 wikidata: "Q564945"
 ulan: "500115615"
-topics: []
+topics:
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0

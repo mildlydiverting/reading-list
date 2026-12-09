@@ -14,7 +14,10 @@ url:
 wikipedia:
 wikidata: "Q63254197"
 ulan:
-topics: []
+topics:
+  - "digital-art"
+  - "internet-art"
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +27,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "digital-art"
   - "theory"
 ---
 

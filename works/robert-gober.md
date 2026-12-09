@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Robert_Gober"
 wikidata: "Q1353414"
 ulan: "500118768"
-topics: []
+topics:
+  - "sculpture"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

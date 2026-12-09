@@ -19,7 +19,9 @@ bisac:
   - "Philosophy / Aesthetics"
 lc_subjects:
   - "Art -- Philosophy"
-topics: []
+topics:
+  - "theory"
+  - "introduction"
 score: 2
 mentions: 1
 agreements: 1
@@ -30,7 +32,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "introduction"
 ---
 
 # What Art Is

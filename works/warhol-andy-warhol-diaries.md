@@ -17,7 +17,9 @@ lc_subjects:
   - "Warhol, Andy, 1928-1987 -- Diaries"
   - "Artists -- United States -- Diaries"
   - "Artists -- United States -- Biography"
-topics: []
+topics:
+  - "artists-writings"
+  - "art-world"
 score: 5
 mentions: 4
 agreements: 1
@@ -28,7 +30,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "artists-writings"
   - "biography"
   - "introduction"
 ---

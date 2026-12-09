@@ -18,7 +18,10 @@ lc_subjects:
   - "Art -- Study and teaching"
   - "Art -- Terminology"
   - "Art appreciation"
-topics: []
+topics:
+  - "art-education"
+  - "studio-practice"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,8 +30,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # How Art Can Be Thought: A Handbook for Change

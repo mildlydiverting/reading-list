@@ -7,7 +7,9 @@ type: "website"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "periodicals"
+  - "electronic-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -16,8 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "electronic-art"
+topics_suggested: []
 ---
 
 # Neural magazine

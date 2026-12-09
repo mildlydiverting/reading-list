@@ -16,7 +16,9 @@ lc_subjects:
   - "Sontag, Susan, 1933-2004 -- Interviews"
   - "Authors, American -- 20th century -- Interviews"
   - "Motion picture producers and directors -- United States -- Interviews"
-topics: []
+topics:
+  - "criticism"
+  - "interviews"
 score: 1
 mentions: 1
 agreements: 0

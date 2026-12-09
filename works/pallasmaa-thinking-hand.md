@@ -17,7 +17,11 @@ openlibrary: "https://openlibrary.org/isbn/9780470779286"
 lc_subjects:
   - "Architecture -- Aesthetics"
   - "Architecture -- Philosophy"
-topics: []
+topics:
+  - "drawing"
+  - "materials-and-process"
+  - "theory"
+  - "craft"
 score: 2
 mentions: 2
 agreements: 0

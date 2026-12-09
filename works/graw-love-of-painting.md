@@ -16,7 +16,9 @@ amazon: "https://www.amazon.co.uk/dp/3956792513?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9783956792519"
 lc_subjects:
   - "Painting -- History"
-topics: []
+topics:
+  - "painting"
+  - "theory"
 score: 2
 mentions: 2
 agreements: 0
@@ -27,7 +29,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
-  - "painting"
 ---
 
 # The Love of Painting: Genealogy of a Success Medium

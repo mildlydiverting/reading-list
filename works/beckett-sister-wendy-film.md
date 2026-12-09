@@ -7,7 +7,10 @@ type: "film"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "introduction"
+  - "painting"
+  - "documentary"
 score: 1
 mentions: 1
 agreements: 0
@@ -18,7 +21,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "introduction"
 ---
 
 # Sister Wendy (BBC series)

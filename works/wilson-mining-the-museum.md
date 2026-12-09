@@ -18,7 +18,11 @@ lc_subjects:
   - "Maryland Historical Society -- Exhibitions"
   - "Installations (Art) -- Maryland -- Baltimore -- Exhibitions"
   - "Museum techniques -- Exhibitions"
-topics: []
+topics:
+  - "installation-art"
+  - "museums-and-galleries"
+  - "race"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0

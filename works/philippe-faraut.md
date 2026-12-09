@@ -14,7 +14,9 @@ url: "https://philippefaraut.com/"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "sculpture"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0

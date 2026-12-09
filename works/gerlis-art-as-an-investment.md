@@ -15,7 +15,8 @@ amazon: "https://www.amazon.co.uk/dp/1848221347?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781848221345"
 lc_subjects:
   - "Art as an investment"
-topics: []
+topics:
+  - "art-market"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
   - "art-world"
   - "museums-and-galleries"
 ---

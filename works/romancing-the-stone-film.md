@@ -9,7 +9,10 @@ checked: false
 aliases:
   - "Romancing the Stone: The Golden Age of British Sculpture"
 url: "https://www.bbc.co.uk/programmes/m0032bg5"
-topics: []
+topics:
+  - "sculpture"
+  - "survey"
+  - "documentary"
 score: 1
 mentions: 1
 agreements: 0
@@ -18,8 +21,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "sculpture"
+topics_suggested: []
 ---
 
 # Romancing the Stone: The Golden Ages of British Sculpture

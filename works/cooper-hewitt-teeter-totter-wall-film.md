@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://youtu.be/TaMThO4fJzo"
-topics: []
+topics:
+  - "interactive-and-immersive-art"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,8 +19,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "interactive-and-immersive-art"
+topics_suggested: []
 ---
 
 # Teeter-Totter Wall installation video

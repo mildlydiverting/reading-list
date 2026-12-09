@@ -14,7 +14,9 @@ amazon: "https://www.amazon.co.uk/dp/1580933076?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781580933070"
 lc_subjects:
   - "Happenings (Art) -- New York (State) -- New York"
-topics: []
+topics:
+  - "performance-art"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "performance-art"
   - "theory"
 ---
 

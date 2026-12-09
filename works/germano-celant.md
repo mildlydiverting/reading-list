@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Germano_Celant"
 wikidata: "Q1093350"
 ulan: "500093614"
-topics: []
+topics:
+  - "criticism"
+  - "curating"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
+topics_suggested: []
 ---
 
 # Germano Celant

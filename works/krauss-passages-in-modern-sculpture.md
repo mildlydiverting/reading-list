@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0262610337?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780262610339"
 lc_subjects:
   - "Sculpture, Modern -- 20th century"
-topics: []
+topics:
+  - "sculpture"
+  - "survey"
 score: 2
 mentions: 2
 agreements: 0
@@ -26,7 +28,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "criticism"
-  - "sculpture"
 ---
 
 # Passages in Modern Sculpture

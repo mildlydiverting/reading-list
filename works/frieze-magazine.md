@@ -9,7 +9,9 @@ checked: false
 aliases:
   - "Frieze magazine"
 url: "https://www.frieze.com/"
-topics: []
+topics:
+  - "periodicals"
+  - "criticism"
 score: 4
 mentions: 4
 agreements: 0

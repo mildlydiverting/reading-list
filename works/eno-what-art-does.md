@@ -13,7 +13,9 @@ bookshop: "https://uk.bookshop.org/a/18816/9780571395514"
 amazon: "https://www.amazon.co.uk/dp/0571395511?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780571395514"
 citation: "Eno, B. and Adriaanse, B. (2025) *What Art Does: An Unfinished Theory*. Faber & Faber."
-topics: []
+topics:
+  - "theory"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # What Art Does: An Unfinished Theory

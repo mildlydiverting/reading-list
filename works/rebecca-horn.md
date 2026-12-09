@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Rebecca_Horn"
 wikidata: "Q442192"
 ulan: "500047281"
-topics: []
+topics:
+  - "sculpture"
+  - "performance-art"
 score: 1
 mentions: 1
 agreements: 0

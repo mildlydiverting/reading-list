@@ -16,7 +16,8 @@ openlibrary: "https://openlibrary.org/isbn/9781606065549"
 lc_subjects:
   - "Szeemann, Harald -- Translations into English"
   - "Art criticism"
-topics: []
+topics:
+  - "curating"
 score: 1
 mentions: 1
 agreements: 0

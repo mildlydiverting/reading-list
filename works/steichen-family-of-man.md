@@ -13,7 +13,9 @@ citation: "Steichen, E. (1983) *The Family of Man: The 30th Anniversary Edition 
 bookshop: "https://uk.bookshop.org/a/18816/9780870703416"
 amazon: "https://www.amazon.co.uk/dp/0870703412?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL18431093W"
-topics: []
+topics:
+  - "photography"
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # The Family of Man

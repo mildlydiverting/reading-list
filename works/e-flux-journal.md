@@ -7,7 +7,9 @@ type: "website"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "periodicals"
+  - "theory"
 score: 7
 mentions: 5
 agreements: 2
@@ -18,7 +20,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
-  - "periodicals"
   - "virtual-reality"
 ---
 

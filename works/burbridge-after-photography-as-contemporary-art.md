@@ -7,7 +7,10 @@ type: "article"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "photography"
+  - "essays"
+  - "art-since-2000"
 score: 2
 mentions: 2
 agreements: 0
@@ -16,8 +19,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # After Photography as Contemporary Art

@@ -11,7 +11,9 @@ isbn: "9788416411573"
 citation: "Bestué, D. (2021) *El sentido de la escultura*. Barcelona: Fundació Joan Miró."
 amazon: "https://www.amazon.co.uk/dp/8416411573?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL32138019W"
-topics: []
+topics:
+  - "sculpture"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

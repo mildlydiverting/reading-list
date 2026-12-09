@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Oscar_Wilde"
 wikidata: "Q30875"
 ulan: "500094070"
-topics: []
+topics:
+  - "essays"
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

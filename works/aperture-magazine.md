@@ -9,7 +9,9 @@ checked: false
 aliases:
   - "Aperture magazine"
 url: "https://aperture.org/"
-topics: []
+topics:
+  - "photography"
+  - "periodicals"
 score: 1
 mentions: 1
 agreements: 0
@@ -18,8 +20,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Aperture

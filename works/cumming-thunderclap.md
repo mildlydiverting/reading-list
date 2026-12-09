@@ -13,7 +13,8 @@ citation: "Cumming, L. (2023) *Thunderclap: A Memoir of Art and Life and Sudden 
 bookshop: "https://uk.bookshop.org/a/18816/9781529922530"
 amazon: "https://www.amazon.co.uk/dp/1529922534?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL28623987W"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

@@ -12,7 +12,10 @@ citation: "Barthes, R. (1993) *Mythologies*. Translated by A. Lavers. London: Vi
 bookshop: "https://uk.bookshop.org/a/18816/9781138925366"
 amazon: "https://www.amazon.co.uk/dp/1138925365?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780099972204"
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

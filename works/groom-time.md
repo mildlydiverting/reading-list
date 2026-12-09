@@ -15,7 +15,9 @@ bookshop: "https://uk.bookshop.org/a/18816/9780262519663"
 amazon: "https://www.amazon.co.uk/dp/0262519666?tag=mildlydiverti-21"
 lccn: "2013012828"
 citation: "Groom, A. (ed.) (2013) *Time*. London: Whitechapel Gallery."
-topics: []
+topics:
+  - "time"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "time"
+topics_suggested: []
 ---
 
 # Time (Documents of Contemporary Art)

@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Victor_Papanek"
 wikidata: "Q89542"
 ulan: "500230983"
-topics: []
+topics:
+  - "environment-and-ecology"
 score: 1
 mentions: 1
 agreements: 0

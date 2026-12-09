@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.juxtapoz.com/"
-topics: []
+topics:
+  - "periodicals"
+  - "interviews"
 score: 1
 mentions: 1
 agreements: 0
@@ -19,7 +21,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "artists-writings"
-  - "periodicals"
 ---
 
 # Juxtapoz

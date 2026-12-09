@@ -13,7 +13,9 @@ citation: "O'Connor, J. (2024) *Culture Is Not an Industry: Reclaiming Art and C
 bookshop: "https://uk.bookshop.org/a/18816/9781526171252"
 amazon: "https://www.amazon.co.uk/dp/1526171252?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781526171252"
-topics: []
+topics:
+  - "culture-and-society"
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0

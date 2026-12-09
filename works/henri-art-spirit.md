@@ -15,7 +15,10 @@ amazon: "https://www.amazon.co.uk/dp/0486826732?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780486826738"
 lc_subjects:
   - "Art"
-topics: []
+topics:
+  - "painting"
+  - "artists-writings"
+  - "art-education"
 score: 2
 mentions: 1
 agreements: 1

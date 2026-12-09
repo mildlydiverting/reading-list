@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9781681374833"
 lc_subjects:
   - "Paul, Celia, 1959-"
   - "Painters -- Great Britain -- Biography"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
+  - "motherhood"
 score: 1
 mentions: 1
 agreements: 0

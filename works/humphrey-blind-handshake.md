@@ -11,7 +11,10 @@ isbn: "9781934772324"
 citation: "Humphrey, D. (2009) *Blind Handshake*. New York: Periscope."
 amazon: "https://www.amazon.co.uk/dp/1934772321?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781934772324"
-topics: []
+topics:
+  - "criticism"
+  - "artists-writings"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0

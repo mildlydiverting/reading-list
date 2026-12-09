@@ -12,7 +12,9 @@ citation: "Hirst, D. and Burn, G. (2001) *On the Way to Work*. London: Faber."
 bookshop: "https://uk.bookshop.org/a/18816/9780571202577"
 amazon: "https://www.amazon.co.uk/dp/0571202578?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780571202577"
-topics: []
+topics:
+  - "interviews"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0

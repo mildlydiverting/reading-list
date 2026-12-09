@@ -12,7 +12,9 @@ isbn: "9780385414869"
 citation: "Lois, G. and Pitts, B. (1991) *What's the Big Idea? How to Win with Outrageous Ideas (That Sell!)*. New York: Doubleday Currency."
 amazon: "https://www.amazon.co.uk/dp/0385414862?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2979116W"
-topics: []
+topics:
+  - "graphic-design"
+  - "professional-practice"
 score: 1
 mentions: 1
 agreements: 0

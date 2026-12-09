@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Donald_Kuspit"
 wikidata: "Q5294655"
 ulan: "500057116"
-topics: []
+topics:
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
+topics_suggested: []
 ---
 
 # Donald Kuspit

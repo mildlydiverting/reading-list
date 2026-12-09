@@ -19,7 +19,9 @@ lc_subjects:
   - "Artists, Black -- 21st century -- Exhibitions"
   - "African Americans in art -- Exhibitions"
   - "Painting, American -- Exhibitions"
-topics: []
+topics:
+  - "painting"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -28,8 +30,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Kerry James Marshall: Mastry

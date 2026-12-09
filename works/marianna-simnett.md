@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Marianna_Simnett"
 wikidata: "Q90874008"
 ulan:
-topics: []
+topics:
+  - "video-art"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

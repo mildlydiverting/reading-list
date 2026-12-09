@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://aaa.org.hk/"
-topics: []
+topics:
+  - "museums-and-galleries"
+  - "global-art"
 score: 1
 mentions: 1
 agreements: 0

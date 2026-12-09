@@ -22,7 +22,10 @@ bisac:
 lc_subjects:
   - "Visual perception"
   - "Art -- Technique"
-topics: []
+topics:
+  - "theory"
+  - "essays"
+  - "introduction"
 score: 19
 mentions: 11
 agreements: 8
@@ -35,11 +38,8 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "essays"
   - "illustration"
-  - "introduction"
   - "photography"
-  - "theory"
 ---
 
 # Ways of Seeing

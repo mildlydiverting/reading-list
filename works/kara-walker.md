@@ -14,7 +14,10 @@ url: "http://www.karawalkerstudio.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Kara_Walker"
 wikidata: "Q444277"
 ulan: "500123343"
-topics: []
+topics:
+  - "african-american-art"
+  - "race"
+  - "installation-art"
 score: 3
 mentions: 3
 agreements: 0
@@ -24,7 +27,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "african-american-art"
   - "black-studies"
   - "criticism"
   - "introduction"

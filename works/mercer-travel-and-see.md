@@ -13,7 +13,12 @@ citation: "Mercer, K. (2016) *Travel and See: Black Diaspora Art Practices since
 bookshop: "https://uk.bookshop.org/a/18816/9780822360803"
 amazon: "https://www.amazon.co.uk/dp/0822360802?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL22319542W"
-topics: []
+topics:
+  - "black-studies"
+  - "criticism"
+  - "race"
+  - "african-and-diaspora-art"
+  - "black-british-art"
 score: 1
 mentions: 1
 agreements: 0

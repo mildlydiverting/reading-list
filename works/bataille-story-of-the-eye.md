@@ -15,7 +15,8 @@ amazon: "https://www.amazon.co.uk/dp/0141185384?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780872862098"
 lc_subjects:
   - "Erotic stories, French -- Translations into English"
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

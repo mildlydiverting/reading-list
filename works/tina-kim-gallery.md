@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://tinakimgallery.com/store/"
-topics: []
+topics:
+  - "korean-art"
+  - "museums-and-galleries"
 score: 2
 mentions: 1
 agreements: 1
@@ -18,7 +20,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "korean-art"
   - "painting"
 ---
 

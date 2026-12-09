@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Mike_Kelley_(artist)"
 wikidata: "Q543294"
 ulan: "500118776"
-topics: []
+topics:
+  - "installation-art"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

@@ -12,7 +12,9 @@ citation: "Perry, G. (2014) *Playing to the Gallery: Helping Contemporary Art in
 bookshop: "https://uk.bookshop.org/a/18816/9780141979625"
 amazon: "https://www.amazon.co.uk/dp/0141979623?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780141979625"
-topics: []
+topics:
+  - "art-world"
+  - "introduction"
 score: 4
 mentions: 4
 agreements: 0
@@ -25,7 +27,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-market"
-  - "art-world"
   - "museums-and-galleries"
   - "professional-practice"
 ---

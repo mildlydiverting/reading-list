@@ -19,7 +19,8 @@ lc_subjects:
   - "Conceptual art -- Great Britain"
   - "Installations (Art) -- Great Britain"
   - "Art, British -- 20th century"
-topics: []
+topics:
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0
@@ -28,8 +29,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-world"
+topics_suggested: []
 ---
 
 # Lucky Kunst: The Rise and Fall of Young British Art

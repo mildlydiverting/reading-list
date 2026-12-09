@@ -14,7 +14,11 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Donna_Haraway"
 wikidata: "Q253407"
 ulan:
-topics: []
+topics:
+  - "theory"
+  - "feminist"
+  - "environment-and-ecology"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0

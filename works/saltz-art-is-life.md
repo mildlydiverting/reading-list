@@ -16,7 +16,10 @@ amazon: "https://www.amazon.co.uk/dp/178157944X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780593086490"
 lc_subjects:
   - "Art and society"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0

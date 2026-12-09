@@ -13,7 +13,10 @@ citation: "Demos, T.J., Scott, E.E. and Banerjee, S. (eds) (2021) *The Routledge
 bookshop: "https://uk.bookshop.org/a/18816/9780367221102"
 amazon: "https://www.amazon.co.uk/dp/0367221101?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL25764679W"
-topics: []
+topics:
+  - "environment-and-ecology"
+  - "essays"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "environment-and-ecology"
+topics_suggested: []
 ---
 
 # The Routledge Companion to Contemporary Art, Visual Culture, and Climate Change

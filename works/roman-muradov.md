@@ -14,7 +14,9 @@ url: "https://bluebed.net/"
 wikipedia:
 wikidata: "Q117360711"
 ulan:
-topics: []
+topics:
+  - "illustration"
+  - "comics"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,7 +28,6 @@ venues:
 topics_suggested:
   - "art-education"
   - "essays"
-  - "illustration"
 ---
 
 # Roman Muradov

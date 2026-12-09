@@ -14,7 +14,10 @@ url: "http://artievierkant.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Artie_Vierkant"
 wikidata: "Q48963145"
 ulan:
-topics: []
+topics:
+  - "internet-art"
+  - "digital-art"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

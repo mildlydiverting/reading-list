@@ -17,7 +17,9 @@ lc_subjects:
   - "African Americans -- New York (State) -- New York -- Pictorial works"
   - "Harlem (New York, N.Y.) -- Pictorial works"
   - "New York (N.Y.) -- Pictorial works"
-topics: []
+topics:
+  - "photography"
+  - "african-american-art"
 score: 2
 mentions: 2
 agreements: 0
@@ -26,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # The Sweet Flypaper of Life

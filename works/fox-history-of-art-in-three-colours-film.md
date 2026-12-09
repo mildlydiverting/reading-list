@@ -8,7 +8,11 @@ status: "to enrich"
 checked: false
 aliases:
   - "Art in three colors"
-topics: []
+topics:
+  - "survey"
+  - "introduction"
+  - "colour"
+  - "documentary"
 score: 1
 mentions: 1
 agreements: 0

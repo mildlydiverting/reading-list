@@ -14,7 +14,10 @@ amazon: "https://www.amazon.co.uk/dp/1908966297?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781908966292"
 lc_subjects:
   - "Art and philosophy"
-topics: []
+topics:
+  - "studio-practice"
+  - "essays"
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0

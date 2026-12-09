@@ -9,7 +9,9 @@ checked: false
 aliases:
   - "Nato Thompson lecture on socially engaged art"
 url: "https://www.youtube.com/watch?v=u6YF3gyDEoQ"
-topics: []
+topics:
+  - "social-practice"
+  - "interviews"
 score: 1
 mentions: 1
 agreements: 0

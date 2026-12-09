@@ -13,7 +13,10 @@ citation: "Dumbadze, A. and Hudson, S. (eds) (2013) *Contemporary Art: 1989 to t
 bookshop: "https://uk.bookshop.org/a/18816/9781444338669"
 amazon: "https://www.amazon.co.uk/dp/1444338668?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781444338669"
-topics: []
+topics:
+  - "art-since-2000"
+  - "introduction"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "introduction"
+topics_suggested: []
 ---
 
 # Contemporary Art: 1989 to the Present

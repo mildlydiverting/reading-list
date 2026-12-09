@@ -160,6 +160,7 @@ def main():
             "img": img,
             "bisac": fm.get("bisac") or [], "lcsh": fm.get("lc_subjects") or [],
             "topics": [label(tp) for tp in fm.get("topics") or []],
+            "tids": list(fm.get("topics") or []),
             "recs": [{"who": m["recommended_by"], "also": split(m["also"]), "ctx": m["context"],
                       "section": m.get("section") or "",
                       "thread": L(m).get("title", ""), "url": L(m).get("url", ""),
@@ -182,6 +183,8 @@ def main():
     payload = {
         "venues": [{"id": k, "name": v["name"], "platform": v["platform"], "url": v["url"], "scored": yes(v["scored"])}
                    for k, v in venues.items() if k in used],
+        "topics": [{"id": k, "label": v["label"], "facet": v["facet"], "broader": v.get("broader") or ""}
+                   for k, v in topics.items()],
         "works": page,
     }
     (out / "data.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

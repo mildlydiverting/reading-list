@@ -17,7 +17,10 @@ openlibrary: "https://openlibrary.org/isbn/9780892075614"
 lc_subjects:
   - "Art, Korean -- 20th century"
   - "Arts -- Korea (South) -- Experimental methods"
-topics: []
+topics:
+  - "korean-art"
+  - "performance-art"
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,7 +30,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "korean-art"
   - "painting"
 ---
 

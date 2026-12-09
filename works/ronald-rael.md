@@ -14,7 +14,9 @@ url: "https://www.rael-sanfratello.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Ronald_Rael"
 wikidata: "Q107012903"
 ulan: "500470193"
-topics: []
+topics:
+  - "interactive-and-immersive-art"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "interactive-and-immersive-art"
+topics_suggested: []
 ---
 
 # Ronald Rael

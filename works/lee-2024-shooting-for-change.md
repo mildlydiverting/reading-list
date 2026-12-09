@@ -25,7 +25,9 @@ lc_subjects:
   - "Korean diaspora in art"
   - "Postcolonialism and the arts -- Korea (South)"
   - "Nationalism in art"
-topics: []
+topics:
+  - "photography"
+  - "korean-art"
 score: 2
 mentions: 2
 agreements: 0
@@ -34,8 +36,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Shooting for Change: Korean Photography after the War

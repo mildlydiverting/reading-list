@@ -16,7 +16,10 @@ amazon: "https://www.amazon.co.uk/dp/0761169253?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780761169253"
 lc_subjects:
   - "Creative ability"
-topics: []
+topics:
+  - "studio-practice"
+  - "introduction"
+  - "creativity"
 score: 4
 mentions: 3
 agreements: 1
@@ -27,9 +30,7 @@ platforms:
 venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
-topics_suggested:
-  - "introduction"
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # Steal Like an Artist: 10 Things Nobody Told You About Being Creative

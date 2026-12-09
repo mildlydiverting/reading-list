@@ -20,7 +20,9 @@ lc_subjects:
   - "Art -- Economic aspects -- Yugoslavia"
   - "Unpaid labor -- Yugoslavia"
   - "Yugoslavia -- Cultural policy"
-topics: []
+topics:
+  - "labour"
+  - "professional-practice"
 score: 1
 mentions: 1
 agreements: 0

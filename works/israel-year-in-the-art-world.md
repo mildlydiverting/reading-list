@@ -17,7 +17,10 @@ openlibrary: "https://openlibrary.org/isbn/9780500239926"
 lc_subjects:
   - "Art, Modern -- 21st century"
   - "Art and business"
-topics: []
+topics:
+  - "art-world"
+  - "professional-practice"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,7 +30,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-world"
   - "criticism"
 ---
 

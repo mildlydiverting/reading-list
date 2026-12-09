@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Olivia_Laing"
 wikidata: "Q28871669"
 ulan:
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
+topics_suggested: []
 ---
 
 # Olivia Laing

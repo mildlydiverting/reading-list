@@ -14,7 +14,10 @@ url: "https://gertrude.org.au/artist/debris-facility-pty-ltd"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "installation-art"
+  - "performance-art"
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,7 +29,6 @@ venues:
 topics_suggested:
   - "art-and-technology"
   - "environment-and-ecology"
-  - "labour"
 ---
 
 # Debris Facility

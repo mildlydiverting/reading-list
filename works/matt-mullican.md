@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Matt_Mullican"
 wikidata: "Q13539263"
 ulan: "500115023"
-topics: []
+topics:
+  - "drawing"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

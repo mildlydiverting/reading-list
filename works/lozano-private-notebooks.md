@@ -14,7 +14,9 @@ citation: "Lozano, L. (2019) *Private Book 1*. 2nd edn. New York: Karma."
 bookshop: "https://uk.bookshop.org/a/18816/9781949172072"
 amazon: "https://www.amazon.co.uk/dp/1949172074?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21242024W"
-topics: []
+topics:
+  - "artists-writings"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Private Book 1

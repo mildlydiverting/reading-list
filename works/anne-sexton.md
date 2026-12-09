@@ -15,7 +15,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Anne_Sexton"
 wikidata: "Q270728"
 ulan:
-topics: []
+topics:
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

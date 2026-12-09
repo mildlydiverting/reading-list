@@ -14,7 +14,9 @@ url: "https://www.marcjancou.com/archive/hotel-drawings?view=slider"
 wikipedia: "https://en.wikipedia.org/wiki/Martin_Kippenberger"
 wikidata: "Q736247"
 ulan: "500069290"
-topics: []
+topics:
+  - "painting"
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "drawing"
+topics_suggested: []
 ---
 
 # Martin Kippenberger

@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Agnes_Martin"
 wikidata: "Q275610"
 ulan: "500024489"
-topics: []
+topics:
+  - "painting"
+  - "minimalism"
 score: 1
 mentions: 1
 agreements: 0

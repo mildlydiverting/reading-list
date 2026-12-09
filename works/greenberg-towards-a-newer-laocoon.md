@@ -9,7 +9,10 @@ checked: false
 aliases:
   - "Towards a Newer Loacoon"
 url: "http://txt-bk.info/arthistory/files/GrnbrgLaocoon.pdf"
-topics: []
+topics:
+  - "criticism"
+  - "painting"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -20,7 +23,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
-  - "painting"
 ---
 
 # Towards a Newer Laocoon

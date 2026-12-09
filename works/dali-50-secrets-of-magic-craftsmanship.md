@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780486271323"
 lc_subjects:
   - "Painting -- Technique"
   - "Color in art"
-topics: []
+topics:
+  - "painting"
+  - "artists-writings"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # 50 Secrets of Magic Craftsmanship

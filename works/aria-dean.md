@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Aria_Dean"
 wikidata: "Q47501257"
 ulan:
-topics: []
+topics:
+  - "digital-art"
+  - "black-studies"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +27,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "digital-art"
   - "theory"
 ---
 

@@ -11,7 +11,8 @@ isbn: "9780993010354"
 citation: "Storr, R. (2016) *Interviews on Art*. Edited by F. Pietropaolo. London: HENI Publishing."
 amazon: "https://www.amazon.co.uk/dp/0993010350?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780993010354"
-topics: []
+topics:
+  - "interviews"
 score: 1
 mentions: 1
 agreements: 0

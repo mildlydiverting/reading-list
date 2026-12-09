@@ -22,7 +22,10 @@ lc_subjects:
   - "Art -- Marketing -- History -- 20th century"
   - "Art -- Marketing -- History -- 21st century"
   - "Art -- Collectors and collecting -- Psychology"
-topics: []
+topics:
+  - "art-market"
+  - "art-world"
+  - "audiobook"
 score: 14
 mentions: 11
 agreements: 3
@@ -32,9 +35,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
-  - "art-world"
-  - "audiobook"
   - "essays"
   - "introduction"
   - "museums-and-galleries"

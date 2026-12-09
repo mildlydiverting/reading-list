@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://publicartonline.org.uk/resources/practicaladvice/commissioning/project_management.php.html"
-topics: []
+topics:
+  - "professional-practice"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,10 @@ url: "http://www.carriemaeweems.net"
 wikipedia: "https://en.wikipedia.org/wiki/Carrie_Mae_Weems"
 wikidata: "Q5046268"
 ulan: "500329422"
-topics: []
+topics:
+  - "african-american-art"
+  - "photography"
+  - "feminist"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,7 +27,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "african-american-art"
   - "black-studies"
   - "criticism"
 ---

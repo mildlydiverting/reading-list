@@ -18,7 +18,8 @@ lc_subjects:
   - "History -- Philosophy"
   - "Critical theory"
   - "Radicalism"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

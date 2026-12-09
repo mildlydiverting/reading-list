@@ -13,7 +13,8 @@ citation: "Gallwey, W.T. (1997) *The Inner Game of Tennis*. New York: Random Hou
 bookshop: "https://uk.bookshop.org/a/18816/9780679778318"
 amazon: "https://www.amazon.co.uk/dp/0679778314?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2619503W"
-topics: []
+topics:
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0

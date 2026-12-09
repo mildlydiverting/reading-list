@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases:
   - "Frieda"
-topics: []
+topics:
+  - "biography"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

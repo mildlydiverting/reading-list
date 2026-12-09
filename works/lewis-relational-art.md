@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://benlewisprojects.com/blog/relational-art/relational-art"
-topics: []
+topics:
+  - "relational-art"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,8 +19,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "relational-art"
+topics_suggested: []
 ---
 
 # Relational Art

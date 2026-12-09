@@ -18,7 +18,10 @@ lc_subjects:
   - "Illustration of books -- Psychological aspects"
   - "Illustrated children's books -- Psychological aspects"
   - "Visual perception -- Psychological aspects"
-topics: []
+topics:
+  - "illustration"
+  - "art-education"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0

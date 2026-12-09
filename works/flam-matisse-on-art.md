@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780520200371"
 lc_subjects:
   - "Matisse, Henri, 1869-1954 -- Aesthetics"
   - "Art"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Matisse on Art

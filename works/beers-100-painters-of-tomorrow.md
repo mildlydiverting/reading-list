@@ -15,7 +15,9 @@ openlibrary: "https://openlibrary.org/isbn/9780500239230"
 lc_subjects:
   - "Painting, Modern -- 21st century"
   - "Painters -- 21st century -- Biography"
-topics: []
+topics:
+  - "painting"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "painting"
+topics_suggested: []
 ---
 
 # 100 Painters of Tomorrow

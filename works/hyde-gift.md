@@ -19,7 +19,10 @@ lc_subjects:
   - "Creation (Literary, artistic, etc.)"
   - "Economic anthropology"
   - "Art and society"
-topics: []
+topics:
+  - "theory"
+  - "art-market"
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0

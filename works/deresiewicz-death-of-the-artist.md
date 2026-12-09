@@ -21,7 +21,10 @@ lc_subjects:
   - "Entrepreneurship"
   - "Art and business"
   - "Art and the Internet"
-topics: []
+topics:
+  - "labour"
+  - "professional-practice"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0

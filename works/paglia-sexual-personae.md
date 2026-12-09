@@ -24,7 +24,9 @@ lc_subjects:
   - "Romanticism"
   - "Sex in art"
   - "Arts"
-topics: []
+topics:
+  - "theory"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0

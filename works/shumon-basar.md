@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Shumon_Basar"
 wikidata: "Q18921402"
 ulan: "500269450"
-topics: []
+topics:
+  - "culture-and-society"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,9 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
-  - "culture-and-society"
+topics_suggested: []
 ---
 
 # Shumon Basar

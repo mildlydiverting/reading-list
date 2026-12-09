@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780704380257"
 lc_subjects:
   - "Popular music -- History and criticism"
   - "Black people -- Music -- History and criticism"
-topics: []
+topics:
+  - "afrofuturism"
+  - "black-studies"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,9 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "afrofuturism"
-  - "black-studies"
+topics_suggested: []
 ---
 
 # More Brilliant than the Sun: Adventures in Sonic Fiction

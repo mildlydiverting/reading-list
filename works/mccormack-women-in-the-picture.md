@@ -21,7 +21,9 @@ lc_subjects:
   - "Art criticism"
   - "Women in popular culture"
   - "Body image in art"
-topics: []
+topics:
+  - "feminist"
+  - "criticism"
 score: 2
 mentions: 1
 agreements: 1

@@ -14,7 +14,9 @@ url:
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "electronic-art"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0

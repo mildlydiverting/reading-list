@@ -11,7 +11,8 @@ isbn: "9780500930045"
 citation: "Siegel, K. and Mattick, P. (2004) *Art Works: Money*. London: Thames & Hudson."
 amazon: "https://www.amazon.co.uk/dp/050093004X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780500930045"
-topics: []
+topics:
+  - "art-market"
 score: 1
 mentions: 1
 agreements: 0

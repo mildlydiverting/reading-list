@@ -19,7 +19,9 @@ lc_subjects:
   - "Stesichorus -- Gēryonēis -- Adaptations"
   - "Epic poetry, Greek -- Adaptations"
   - "Monsters -- Poetry"
-topics: []
+topics:
+  - "poetry"
+  - "queer"
 score: 1
 mentions: 1
 agreements: 0

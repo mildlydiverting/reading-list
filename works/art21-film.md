@@ -7,7 +7,11 @@ type: "film"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "studio-practice"
+  - "art-since-2000"
+  - "introduction"
+  - "documentary"
 score: 10
 mentions: 9
 agreements: 1
@@ -21,10 +25,8 @@ venues:
 topics_suggested:
   - "art-education"
   - "artists-writings"
-  - "introduction"
   - "materials-and-process"
   - "professional-practice"
-  - "studio-practice"
   - "theory"
 ---
 

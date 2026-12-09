@@ -21,7 +21,8 @@ lc_subjects:
   - "Psychoanalysis"
   - "Radicalism"
   - "Postmodernism"
-topics: []
+topics:
+  - "theory"
 score: 5
 mentions: 3
 agreements: 2
@@ -33,7 +34,6 @@ venues:
 topics_suggested:
   - "art-education"
   - "introduction"
-  - "theory"
 ---
 
 # A Thousand Plateaus: Capitalism and Schizophrenia

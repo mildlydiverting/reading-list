@@ -14,7 +14,10 @@ url:
 wikipedia:
 wikidata: "Q132291901"
 ulan:
-topics: []
+topics:
+  - "digital-art"
+  - "environment-and-ecology"
+  - "video-art"
 score: 1
 mentions: 1
 agreements: 0

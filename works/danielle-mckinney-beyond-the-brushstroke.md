@@ -14,7 +14,9 @@ bookshop: "https://uk.bookshop.org/a/18816/9781580937092"
 amazon: "https://www.amazon.co.uk/dp/1580937098?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781580937092"
 lc_subjects: []
-topics: []
+topics:
+  - "painting"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0

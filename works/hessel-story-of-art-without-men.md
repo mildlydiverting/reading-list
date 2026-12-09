@@ -18,7 +18,11 @@ lc_subjects:
   - "Women artists -- History"
   - "Art -- History"
   - "Arts"
-topics: []
+topics:
+  - "feminist"
+  - "survey"
+  - "introduction"
+  - "audiobook"
 score: 3
 mentions: 3
 agreements: 0
@@ -29,7 +33,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-market"
-  - "audiobook"
   - "periodicals"
 ---
 

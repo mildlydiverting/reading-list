@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780262048743"
 lc_subjects:
   - "Johnson, Ray, 1927-1995"
   - "Artists -- United States -- Biography"
-topics: []
+topics:
+  - "biography"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

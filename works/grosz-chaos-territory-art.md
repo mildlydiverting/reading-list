@@ -17,7 +17,8 @@ openlibrary: "https://openlibrary.org/isbn/9780231145183"
 lc_subjects:
   - "Deleuze, Gilles, 1925-1995"
   - "Arts -- Philosophy"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

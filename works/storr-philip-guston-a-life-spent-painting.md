@@ -12,7 +12,8 @@ citation: "Storr, R. (2020) *Philip Guston: A Life Spent Painting*. London: Laur
 bookshop: "https://uk.bookshop.org/a/18816/9781786274168"
 amazon: "https://www.amazon.co.uk/dp/1786274167?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781786274168"
-topics: []
+topics:
+  - "painting"
 score: 3
 mentions: 1
 agreements: 2

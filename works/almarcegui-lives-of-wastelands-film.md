@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.youtube.com/watch?v=jQuD-y7VBe0"
-topics: []
+topics:
+  - "environment-and-ecology"
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0
@@ -19,8 +21,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-and-technology"
-  - "environment-and-ecology"
-  - "labour"
 ---
 
 # Lara Almarcegui on the Lives of Wastelands

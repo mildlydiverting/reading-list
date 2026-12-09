@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780670136667"
 lc_subjects:
   - "Painting -- Technique"
   - "Artists' materials"
-topics: []
+topics:
+  - "painting"
+  - "materials-and-process"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0

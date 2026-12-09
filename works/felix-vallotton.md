@@ -15,7 +15,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/F%C3%A9lix_Vallotton"
 wikidata: "Q123740"
 ulan: "500017056"
-topics: []
+topics:
+  - "printmaking"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0029273714?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780029273715"
 lc_subjects:
   - "Prints -- Technique"
-topics: []
+topics:
+  - "printmaking"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,7 +28,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-market"
-  - "printmaking"
 ---
 
 # The Complete Printmaker: Techniques, Traditions, Innovations

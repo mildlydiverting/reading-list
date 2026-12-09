@@ -20,7 +20,9 @@ lc_subjects:
   - "Education, Higher -- Aims and objectives"
   - "Education, Higher -- Social aspects"
   - "Education, Higher -- Moral and ethical aspects"
-topics: []
+topics:
+  - "art-education"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -29,8 +31,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # How to Make Art at the End of the World: A Manifesto for Research-Creation

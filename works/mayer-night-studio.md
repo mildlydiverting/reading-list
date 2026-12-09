@@ -18,7 +18,9 @@ lc_subjects:
   - "Guston, Philip, 1913-1980 -- Criticism and interpretation"
   - "Guston, Philip, 1913-1980 -- Family"
   - "Mayer, Musa -- Family"
-topics: []
+topics:
+  - "biography"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,8 +29,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "biography"
+topics_suggested: []
 ---
 
 # Night Studio: A Memoir of Philip Guston

@@ -16,7 +16,11 @@ openlibrary: "https://openlibrary.org/isbn/9780241384800"
 lc_subjects:
   - "Aesthetics"
   - "Painting"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
+  - "theory"
+  - "spirituality"
 score: 6
 mentions: 6
 agreements: 0
@@ -27,11 +31,9 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "artists-writings"
   - "essays"
   - "illustration"
   - "introduction"
-  - "theory"
 ---
 
 # Concerning the Spiritual in Art

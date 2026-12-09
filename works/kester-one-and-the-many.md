@@ -18,7 +18,9 @@ lc_subjects:
   - "Artistic collaboration"
   - "Creation (Literary, artistic, etc.)"
   - "Art -- Philosophy"
-topics: []
+topics:
+  - "social-practice"
+  - "theory"
 score: 2
 mentions: 1
 agreements: 1
@@ -27,8 +29,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "social-practice"
+topics_suggested: []
 ---
 
 # The One and the Many: Contemporary Collaborative Art in a Global Context

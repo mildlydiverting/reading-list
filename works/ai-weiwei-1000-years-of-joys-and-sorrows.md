@@ -13,7 +13,9 @@ citation: "Ai, W. (2021) *1000 Years of Joys and Sorrows: A Memoir*. London: Jon
 bookshop: "https://uk.bookshop.org/a/18816/9781847923509"
 amazon: "https://www.amazon.co.uk/dp/184792350X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781847923509"
-topics: []
+topics:
+  - "artists-writings"
+  - "global-art"
 score: 1
 mentions: 1
 agreements: 0

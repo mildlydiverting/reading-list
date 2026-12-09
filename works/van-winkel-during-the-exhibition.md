@@ -15,7 +15,10 @@ openlibrary: "https://openlibrary.org/isbn/9789078088561"
 lc_subjects:
   - "Conceptual art"
   - "Art, Modern -- 20th century"
-topics: []
+topics:
+  - "theory"
+  - "art-since-2000"
+  - "conceptual-art"
 score: 2
 mentions: 1
 agreements: 1

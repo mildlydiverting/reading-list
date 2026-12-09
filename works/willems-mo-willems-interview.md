@@ -7,7 +7,9 @@ type: "article"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "illustration"
+  - "interviews"
 score: 1
 mentions: 1
 agreements: 0

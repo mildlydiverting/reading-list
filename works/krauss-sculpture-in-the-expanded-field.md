@@ -7,7 +7,11 @@ type: "article"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "sculpture"
+  - "installation-art"
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -16,8 +20,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "sculpture"
+topics_suggested: []
 ---
 
 # Sculpture in the Expanded Field

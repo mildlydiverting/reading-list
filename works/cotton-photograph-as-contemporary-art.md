@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780500204481"
 lc_subjects:
   - "Photography, Artistic"
   - "Photography, Artistic -- History"
-topics: []
+topics:
+  - "photography"
+  - "survey"
+  - "art-since-2000"
 score: 3
 mentions: 3
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # The Photograph as Contemporary Art

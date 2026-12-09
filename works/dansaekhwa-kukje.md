@@ -13,7 +13,9 @@ url: "https://tinakimgallery.com/store/products/10-dansaekhwa/"
 citation: "Lee, Y. (2016) *Dansaekhwa*. Kukje Gallery."
 amazon: "https://www.amazon.co.uk/dp/8992233760?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21307522W"
-topics: []
+topics:
+  - "korean-art"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,9 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "korean-art"
-  - "painting"
+topics_suggested: []
 ---
 
 # Dansaekhwa

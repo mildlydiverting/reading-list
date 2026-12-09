@@ -14,7 +14,8 @@ url: "http://wool735.com/cw/home/"
 wikipedia: "https://en.wikipedia.org/wiki/Christopher_Wool"
 wikidata: "Q1087064"
 ulan: "500118710"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

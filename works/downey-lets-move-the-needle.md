@@ -18,7 +18,10 @@ lc_subjects:
   - "Craftivism"
   - "Handicraft -- Social aspects"
   - "Political activists"
-topics: []
+topics:
+  - "social-practice"
+  - "craft"
+  - "textiles"
 score: 1
 mentions: 1
 agreements: 0

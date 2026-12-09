@@ -14,7 +14,9 @@ url: "http://www.gerhard-richter.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Gerhard_Richter"
 wikidata: "Q164351"
 ulan: "500003003"
-topics: []
+topics:
+  - "painting"
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0

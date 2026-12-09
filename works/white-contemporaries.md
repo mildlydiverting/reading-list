@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9781620400944"
 lc_subjects:
   - "Art, Modern -- 21st century -- Economic aspects"
   - "Art and society -- History -- 21st century"
-topics: []
+topics:
+  - "art-world"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,7 +28,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-since-2000"
   - "survey"
 ---
 

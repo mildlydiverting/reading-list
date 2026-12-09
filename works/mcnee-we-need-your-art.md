@@ -13,7 +13,8 @@ lccn: "2024035235"
 citation: "McNee, A. (2025) *We Need Your Art: Stop Messing Around and Make Something*. New York: Penguin Life."
 bookshop: "https://uk.bookshop.org/a/18816/9781529937015"
 amazon: "https://www.amazon.co.uk/dp/1529937019?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0

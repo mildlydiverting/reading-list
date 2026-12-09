@@ -19,7 +19,8 @@ lc_subjects:
   - "Runaway teenagers -- California -- Los Angeles -- Interviews"
   - "Homeless youth -- California -- San Francisco -- Interviews"
   - "Homeless youth -- California -- Los Angeles -- Interviews"
-topics: []
+topics:
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0

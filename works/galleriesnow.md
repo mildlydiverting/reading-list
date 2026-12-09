@@ -8,7 +8,8 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.galleriesnow.net/"
-topics: []
+topics:
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0

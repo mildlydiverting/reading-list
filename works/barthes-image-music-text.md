@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780006348801"
 lc_subjects:
   - "Literature"
   - "Performing arts"
-topics: []
+topics:
+  - "theory"
+  - "photography"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Image-Music-Text

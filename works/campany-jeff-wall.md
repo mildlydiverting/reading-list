@@ -18,7 +18,9 @@ lc_subjects:
   - "Wall, Jeff, 1946- -- Picture for women"
   - "Wall, Jeff, 1946- -- Criticism and interpretation"
   - "Photography, Artistic"
-topics: []
+topics:
+  - "photography"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,8 +29,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Jeff Wall: Picture for Women

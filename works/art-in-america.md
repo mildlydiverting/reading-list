@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.artnews.com/c/art-in-america/"
-topics: []
+topics:
+  - "periodicals"
+  - "criticism"
 score: 2
 mentions: 1
 agreements: 1

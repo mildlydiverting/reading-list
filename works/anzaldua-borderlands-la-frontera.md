@@ -16,7 +16,11 @@ openlibrary: "https://openlibrary.org/isbn/9781879960855"
 lc_subjects:
   - "Mexican American women -- Poetry"
   - "Mexican-American Border Region -- Poetry"
-topics: []
+topics:
+  - "race"
+  - "feminist"
+  - "queer"
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

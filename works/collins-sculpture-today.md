@@ -15,7 +15,9 @@ openlibrary: "https://openlibrary.org/isbn/9780714857633"
 lc_subjects:
   - "Sculpture, Modern -- 20th century"
   - "Sculpture, Modern -- 21st century"
-topics: []
+topics:
+  - "sculpture"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "sculpture"
+topics_suggested: []
 ---
 
 # Sculpture Today

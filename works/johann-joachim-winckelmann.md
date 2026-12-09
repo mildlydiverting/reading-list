@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Johann_Joachim_Winckelmann"
 wikidata: "Q57280"
 ulan: "500021722"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

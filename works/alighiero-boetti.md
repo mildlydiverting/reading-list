@@ -14,7 +14,9 @@ url: "https://www.archivioalighieroboetti.it/"
 wikipedia: "https://en.wikipedia.org/wiki/Alighiero_Boetti"
 wikidata: "Q556337"
 ulan: "500053938"
-topics: []
+topics:
+  - "materials-and-process"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0

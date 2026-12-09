@@ -8,7 +8,10 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://thenewinquiry.com/the-accidental-audience/"
-topics: []
+topics:
+  - "internet-art"
+  - "artists-writings"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

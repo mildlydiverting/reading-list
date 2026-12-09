@@ -70,6 +70,8 @@
   --side-col: 96px;                          /* cover and score column */
   --side-col-narrow: 72px;
   --tap: 44px;                               /* smallest tap target */
+  --chip: 36px;                              /* LOCAL: filter options and pills (above the 24px WCAG minimum) */
+  --filter-label: 7rem;                      /* LOCAL: label column in the filters panel */
   --rule-width: 1px;
   --tab-underline: 3px;
   --radius: 0;                               /* always square */

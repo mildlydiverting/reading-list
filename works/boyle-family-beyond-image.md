@@ -8,7 +8,8 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "http://www.boylefamily.co.uk/boyle/texts/beyond.html"
-topics: []
+topics:
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,8 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Beyond Image

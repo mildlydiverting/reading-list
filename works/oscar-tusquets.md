@@ -14,7 +14,8 @@ url: "https://www.tusquets.com/"
 wikipedia: "https://en.wikipedia.org/wiki/%C3%92scar_Tusquets"
 wikidata: "Q1401071"
 ulan: "500026816"
-topics: []
+topics:
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

@@ -21,7 +21,10 @@ lc_subjects:
   - "Art -- Economic aspects -- History -- 21st century"
   - "Art -- Marketing -- History -- 21st century"
   - "Art and society -- History -- 21st century"
-topics: []
+topics:
+  - "art-market"
+  - "art-world"
+  - "audiobook"
 score: 7
 mentions: 5
 agreements: 2
@@ -31,8 +34,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
-  - "audiobook"
   - "culture-and-society"
   - "fiction"
   - "introduction"

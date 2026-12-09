@@ -13,7 +13,9 @@ lccn: "2010532008"
 citation: "Kansa, S. (2011) *Wormwood Star: The Magickal Life of Marjorie Cameron*. Oxford: Mandrake."
 amazon: "https://www.amazon.co.uk/dp/1906958084?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL22413482W"
-topics: []
+topics:
+  - "biography"
+  - "spirituality"
 score: 1
 mentions: 1
 agreements: 0

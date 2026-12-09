@@ -12,7 +12,8 @@ isbn: "9781628727043"
 citation: "Yourgrau, B. (2016) *Wearing Dad's Head: Stories*. New York: Arcade."
 amazon: "https://www.amazon.co.uk/dp/1628727047?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2007827W"
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

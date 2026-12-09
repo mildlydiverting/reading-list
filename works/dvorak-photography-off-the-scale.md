@@ -12,7 +12,10 @@ citation: "Dvořák, T. and Parikka, J. (eds) (2021) *Photography Off the Scale:
 bookshop: "https://uk.bookshop.org/a/18816/9781474478816"
 amazon: "https://www.amazon.co.uk/dp/1474478816?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781474478816"
-topics: []
+topics:
+  - "photography"
+  - "art-and-technology"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Photography Off the Scale: Technologies and Theories of the Mass Image

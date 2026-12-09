@@ -13,7 +13,9 @@ isbn: "9781930589179"
 citation: "Saltz, J. (2003) *Seeing Out Loud: The Voice Art Columns, Fall 1998-Winter 2003*. Great Barrington, MA: The Figures."
 amazon: "https://www.amazon.co.uk/dp/1930589174?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781930589179"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "essays"
+topics_suggested: []
 ---
 
 # Seeing Out Loud: The Voice Art Columns, Fall 1998-Winter 2003

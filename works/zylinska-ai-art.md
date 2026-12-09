@@ -15,7 +15,9 @@ openlibrary: "https://openlibrary.org/isbn/9781785420856"
 lc_subjects:
   - "AI art"
   - "Art and technology"
-topics: []
+topics:
+  - "artificial-intelligence"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artificial-intelligence"
+topics_suggested: []
 ---
 
 # AI Art: Machine Visions and Warped Dreams

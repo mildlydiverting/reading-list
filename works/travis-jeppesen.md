@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Travis_Jeppesen"
 wikidata: "Q7836284"
 ulan:
-topics: []
+topics:
+  - "criticism"
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

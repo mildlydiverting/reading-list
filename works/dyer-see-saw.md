@@ -16,7 +16,10 @@ amazon: "https://www.amazon.co.uk/dp/1838852093?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781838852092"
 lc_subjects:
   - "Photography, Artistic -- History and criticism"
-topics: []
+topics:
+  - "photography"
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # See/Saw: Looking at Photographs: Essays 2010-2020

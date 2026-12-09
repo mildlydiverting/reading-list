@@ -14,7 +14,9 @@ bookshop: "https://uk.bookshop.org/a/18816/9781644231548"
 amazon: "https://www.amazon.co.uk/dp/1644231549?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781644231548"
 lc_subjects: []
-topics: []
+topics:
+  - "painting"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

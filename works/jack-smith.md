@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Jack_Smith_(film_director)"
 wikidata: "Q706886"
 ulan: "500350481"
-topics: []
+topics:
+  - "performance-art"
+  - "queer"
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0

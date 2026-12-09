@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Walter_Benjamin"
 wikidata: "Q61078"
 ulan: "500220359"
-topics: []
+topics:
+  - "theory"
 score: 2
 mentions: 2
 agreements: 0

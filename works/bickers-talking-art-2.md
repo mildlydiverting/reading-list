@@ -13,7 +13,9 @@ citation: "Bickers, P. (ed.) (2018) *Talking Art 2: Art Monthly Interviews*. Lon
 bookshop: "https://uk.bookshop.org/a/18816/9781909932425"
 amazon: "https://www.amazon.co.uk/dp/1909932426?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21361113W"
-topics: []
+topics:
+  - "interviews"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +26,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "materials-and-process"
-  - "studio-practice"
 ---
 
 # Talking Art 2: Art Monthly Interviews

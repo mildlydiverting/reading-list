@@ -15,7 +15,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Alejandro_Jodorowsky"
 wikidata: "Q263730"
 ulan: "500356436"
-topics: []
+topics:
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,8 @@ citation: "McLuhan, M. (1994) *Understanding Media: The Extensions of Man*. Camb
 bookshop: "https://uk.bookshop.org/a/18816/9780262631594"
 amazon: "https://www.amazon.co.uk/dp/0262631598?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL871783W"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

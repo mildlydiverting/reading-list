@@ -16,7 +16,8 @@ openlibrary: "https://openlibrary.org/isbn/9780714865911"
 lc_subjects:
   - "Art appreciation"
   - "Art -- Psychology"
-topics: []
+topics:
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0

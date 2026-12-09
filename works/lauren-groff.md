@@ -14,7 +14,8 @@ url: "https://laurengroff.com"
 wikipedia: "https://en.wikipedia.org/wiki/Lauren_Groff"
 wikidata: "Q6500240"
 ulan:
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

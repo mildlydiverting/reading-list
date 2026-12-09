@@ -13,7 +13,9 @@ citation: "Small, I.V. (2024) *The Organic Line: Toward a Topology of Modernism*
 bookshop: "https://uk.bookshop.org/a/18816/9781890951993"
 amazon: "https://www.amazon.co.uk/dp/1890951994?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL37624972W"
-topics: []
+topics:
+  - "drawing"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

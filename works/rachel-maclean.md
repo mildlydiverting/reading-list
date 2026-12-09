@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Rachel_Maclean_(artist)"
 wikidata: "Q23664312"
 ulan: "500782999"
-topics: []
+topics:
+  - "video-art"
 score: 1
 mentions: 1
 agreements: 0

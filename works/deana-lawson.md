@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Deana_Lawson"
 wikidata: "Q21663183"
 ulan: "500451077"
-topics: []
+topics:
+  - "african-american-art"
+  - "photography"
 score: 2
 mentions: 1
 agreements: 1
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Deana Lawson

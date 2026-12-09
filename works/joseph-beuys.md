@@ -15,7 +15,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Joseph_Beuys"
 wikidata: "Q153965"
 ulan: "500024607"
-topics: []
+topics:
+  - "performance-art"
+  - "sculpture"
+  - "art-education"
 score: 3
 mentions: 2
 agreements: 1
@@ -24,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "performance-art"
+topics_suggested: []
 ---
 
 # Joseph Beuys

@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Peter_Kropotkin"
 wikidata: "Q5752"
 ulan:
-topics: []
+topics:
+  - "philosophy"
 score: 1
 mentions: 1
 agreements: 0

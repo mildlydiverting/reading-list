@@ -13,7 +13,8 @@ citation: "Danchev, A. (ed.) (2011) *100 Artists' Manifestos: From the Futurists
 bookshop: "https://uk.bookshop.org/a/18816/9780141191799"
 amazon: "https://www.amazon.co.uk/dp/0141191791?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL17068311W"
-topics: []
+topics:
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

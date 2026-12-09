@@ -14,7 +14,8 @@ citation: "Emin, T. (2006) *Strangeland*. London: Sceptre."
 bookshop: "https://uk.bookshop.org/a/18816/9780340769461"
 amazon: "https://www.amazon.co.uk/dp/0340769467?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL8630444W"
-topics: []
+topics:
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Strangeland

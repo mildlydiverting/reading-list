@@ -14,7 +14,10 @@ url: "https://lsimpsonstudio.com"
 wikipedia: "https://en.wikipedia.org/wiki/Lorna_Simpson"
 wikidata: "Q6681389"
 ulan: "500088695"
-topics: []
+topics:
+  - "african-american-art"
+  - "photography"
+  - "feminist"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/W._E._B._Du_Bois"
 wikidata: "Q158060"
 ulan:
-topics: []
+topics:
+  - "black-studies"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "black-studies"
   - "criticism"
 ---
 

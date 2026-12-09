@@ -7,7 +7,10 @@ type: "article"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "theory"
+  - "essays"
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0

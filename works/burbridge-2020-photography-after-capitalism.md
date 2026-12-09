@@ -20,7 +20,10 @@ lc_subjects:
   - "Photography"
   - "Photography -- Philosophy"
   - "Photography -- Economic aspects"
-topics: []
+topics:
+  - "photography"
+  - "art-and-technology"
+  - "labour"
 score: 2
 mentions: 2
 agreements: 0
@@ -29,8 +32,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Photography After Capitalism

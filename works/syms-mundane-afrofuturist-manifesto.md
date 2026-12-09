@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases:
   - "Mundane Afrofuturist Manifesto"
-topics: []
+topics:
+  - "afrofuturism"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -18,7 +20,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "afrofuturism"
   - "black-studies"
 ---
 

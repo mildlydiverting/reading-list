@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/1856695840?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780205645435"
 lc_subjects:
   - "Art -- History"
-topics: []
+topics:
+  - "survey"
+  - "global-art"
 score: 1
 mentions: 1
 agreements: 0

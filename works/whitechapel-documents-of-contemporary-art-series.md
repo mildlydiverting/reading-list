@@ -9,7 +9,9 @@ checked: false
 aliases:
   - "Whitechapel Documents of Contemporary Art series"
   - "Whitechapel Documents"
-topics: []
+topics:
+  - "artists-writings"
+  - "theory"
 score: 7
 mentions: 5
 agreements: 2

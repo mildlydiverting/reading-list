@@ -17,7 +17,9 @@ lc_subjects:
   - "Aesthetics"
   - "Ugliness in art"
   - "Art -- Philosophy"
-topics: []
+topics:
+  - "theory"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0

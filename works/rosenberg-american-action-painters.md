@@ -8,7 +8,10 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.csus.edu/indiv/o/obriene/art112/readings/rosenberg%20american%20action%20painters.pdf"
-topics: []
+topics:
+  - "painting"
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -19,7 +22,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
-  - "painting"
 ---
 
 # The American Action Painters

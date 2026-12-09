@@ -13,7 +13,9 @@ citation: "Federici, S. (2004) *Caliban and the Witch: Women, the Body and Primi
 bookshop: "https://uk.bookshop.org/a/18816/9780241532539"
 amazon: "https://www.amazon.co.uk/dp/0241532531?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781570270598"
-topics: []
+topics:
+  - "feminist"
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0

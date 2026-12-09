@@ -13,7 +13,8 @@ citation: "Tegmark, M. (2017) *Life 3.0: Being Human in the Age of Artificial In
 bookshop: "https://uk.bookshop.org/a/18816/9780141981796"
 amazon: "https://www.amazon.co.uk/dp/0141981792?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780141981796"
-topics: []
+topics:
+  - "artificial-intelligence"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artificial-intelligence"
+topics_suggested: []
 ---
 
 # Life 3.0: Being Human in the Age of Artificial Intelligence

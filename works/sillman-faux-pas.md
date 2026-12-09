@@ -13,7 +13,9 @@ citation: "Sillman, A. (2020) *Faux Pas: Selected Writings and Drawings*. Edited
 bookshop: "https://uk.bookshop.org/a/18816/9782492650048"
 amazon: "https://www.amazon.co.uk/dp/2492650049?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9782955948651"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
 score: 4
 mentions: 2
 agreements: 2

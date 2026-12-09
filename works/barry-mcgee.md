@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Barry_McGee"
 wikidata: "Q4864491"
 ulan: "500116337"
-topics: []
+topics:
+  - "painting"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

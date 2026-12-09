@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9781555976903"
 lc_subjects:
   - "Racism -- United States"
   - "United States -- Race relations"
-topics: []
+topics:
+  - "race"
+  - "black-studies"
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

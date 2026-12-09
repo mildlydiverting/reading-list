@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Jamal_Cyrus"
 wikidata: "Q28856090"
 ulan: "500127944"
-topics: []
+topics:
+  - "african-american-art"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

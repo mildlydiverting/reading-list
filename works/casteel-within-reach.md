@@ -11,7 +11,9 @@ isbn: "9780915557233"
 citation: "Casteel, J. (2020) *Jordan Casteel: Within Reach*. New York: New Museum."
 amazon: "https://www.amazon.co.uk/dp/0915557231?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780915557233"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -20,8 +22,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Jordan Casteel: Within Reach

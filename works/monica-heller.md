@@ -14,7 +14,9 @@ url:
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "video-art"
+  - "digital-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "video-art"
+topics_suggested: []
 ---
 
 # Mónica Heller

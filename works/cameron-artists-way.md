@@ -18,7 +18,8 @@ openlibrary: "https://openlibrary.org/isbn/9780143129257"
 lc_subjects:
   - "Creative ability -- Problems, exercises, etc"
   - "Self-actualization (Psychology) -- Problems, exercises, etc"
-topics: []
+topics:
+  - "creativity"
 score: 2
 mentions: 2
 agreements: 0

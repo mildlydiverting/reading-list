@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Don_Ritter_(artist)"
 wikidata: "Q5293403"
 ulan:
-topics: []
+topics:
+  - "interactive-and-immersive-art"
+  - "electronic-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "interactive-and-immersive-art"
+topics_suggested: []
 ---
 
 # Don Ritter

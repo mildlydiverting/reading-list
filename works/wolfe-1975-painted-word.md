@@ -18,7 +18,10 @@ bisac:
 lc_subjects:
   - "Painting, Modern -- 20th century"
   - "Painting -- Psychological aspects"
-topics: []
+topics:
+  - "art-world"
+  - "criticism"
+  - "essays"
 score: 5
 mentions: 5
 agreements: 0
@@ -30,8 +33,6 @@ venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
 topics_suggested:
-  - "art-world"
-  - "criticism"
   - "introduction"
   - "professional-practice"
 ---

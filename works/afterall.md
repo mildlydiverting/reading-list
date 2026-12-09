@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.afterall.org/"
-topics: []
+topics:
+  - "periodicals"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

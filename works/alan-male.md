@@ -14,7 +14,9 @@ url: "https://alanmale.com/"
 wikipedia:
 wikidata: "Q116726172"
 ulan:
-topics: []
+topics:
+  - "illustration"
+  - "art-education"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,9 +26,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-education"
   - "essays"
-  - "illustration"
 ---
 
 # Alan Male

@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Odilon_Redon"
 wikidata: "Q154349"
 ulan: "500007292"
-topics: []
+topics:
+  - "drawing"
+  - "printmaking"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "drawing"
+topics_suggested: []
 ---
 
 # Odilon Redon

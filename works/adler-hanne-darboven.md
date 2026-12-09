@@ -18,7 +18,11 @@ openlibrary: "https://openlibrary.org/isbn/9781846380501"
 lc_subjects:
   - "Darboven, Hanne -- Criticism and interpretation"
   - "Conceptual art -- Germany (West) -- Criticism and interpretation"
-topics: []
+topics:
+  - "installation-art"
+  - "time"
+  - "criticism"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0

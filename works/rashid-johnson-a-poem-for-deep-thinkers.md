@@ -14,7 +14,9 @@ bookshop: "https://uk.bookshop.org/a/18816/9780892075669"
 amazon: "https://www.amazon.co.uk/dp/089207566X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780892075669"
 lc_subjects: []
-topics: []
+topics:
+  - "african-american-art"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

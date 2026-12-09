@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9781612197180"
 lc_subjects:
   - "Twombly, Cy, 1928-2011"
   - "Artists -- United States -- Biography"
-topics: []
+topics:
+  - "biography"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "biography"
+topics_suggested: []
 ---
 
 # Chalk: The Art and Erasure of Cy Twombly

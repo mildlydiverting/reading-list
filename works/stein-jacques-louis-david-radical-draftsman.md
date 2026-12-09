@@ -16,7 +16,9 @@ amazon: "https://www.amazon.co.uk/dp/1588397467?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781588397461"
 lc_subjects:
   - "David, Jacques Louis, 1748-1825 -- Exhibitions"
-topics: []
+topics:
+  - "drawing"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

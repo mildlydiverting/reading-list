@@ -8,7 +8,10 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.e-flux.com/journal/11/61342/what-is-contemporary-art-issue-one/"
-topics: []
+topics:
+  - "art-since-2000"
+  - "theory"
+  - "periodicals"
 score: 1
 mentions: 1
 agreements: 0

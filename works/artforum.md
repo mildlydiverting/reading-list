@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.artforum.com/"
-topics: []
+topics:
+  - "periodicals"
+  - "criticism"
 score: 5
 mentions: 4
 agreements: 1
@@ -20,7 +22,6 @@ venues:
 topics_suggested:
   - "art-since-2000"
   - "introduction"
-  - "periodicals"
   - "survey"
 ---
 

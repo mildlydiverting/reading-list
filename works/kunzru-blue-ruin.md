@@ -12,7 +12,9 @@ citation: "Kunzru, H. (2024) *Blue Ruin*. London: Scribner."
 bookshop: "https://uk.bookshop.org/a/18816/9781398528925"
 amazon: "https://www.amazon.co.uk/dp/1398528927?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781398528925"
-topics: []
+topics:
+  - "fiction"
+  - "art-world"
 score: 2
 mentions: 1
 agreements: 1

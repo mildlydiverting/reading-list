@@ -13,7 +13,8 @@ citation: "Storr, W. (2021) *The Status Game: On Social Position and How We Use 
 bookshop: "https://uk.bookshop.org/a/18816/9780008354633"
 amazon: "https://www.amazon.co.uk/dp/0008354634?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL25342553W"
-topics: []
+topics:
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0

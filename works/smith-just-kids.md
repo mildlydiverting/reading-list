@@ -12,7 +12,9 @@ citation: "Smith, P. (2012) *Just Kids*. London: Bloomsbury."
 bookshop: "https://uk.bookshop.org/a/18816/9780747568766"
 amazon: "https://www.amazon.co.uk/dp/0747568766?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780747568766"
-topics: []
+topics:
+  - "biography"
+  - "photography"
 score: 2
 mentions: 1
 agreements: 1
@@ -21,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "biography"
+topics_suggested: []
 ---
 
 # Just Kids

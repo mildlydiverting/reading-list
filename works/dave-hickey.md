@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Dave_Hickey"
 wikidata: "Q5228949"
 ulan:
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 4
 mentions: 4
 agreements: 0
@@ -23,9 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
-  - "essays"
+topics_suggested: []
 ---
 
 # Dave Hickey

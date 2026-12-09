@@ -7,7 +7,9 @@ type: "website"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "art-education"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -16,9 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-education"
-  - "introduction"
+topics_suggested: []
 ---
 
 # CAI: Best Books for Self-Taught Artists

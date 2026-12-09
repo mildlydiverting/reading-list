@@ -13,7 +13,9 @@ lccn: "00361258"
 citation: "Phaidon Press (1997) *The Photography Book*. London: Phaidon Press."
 amazon: "https://www.amazon.co.uk/dp/0714836346?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL18294637W"
-topics: []
+topics:
+  - "photography"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "survey"
+topics_suggested: []
 ---
 
 # The Photography Book

@@ -7,7 +7,10 @@ type: "article"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "feminist"
+  - "essays"
+  - "criticism"
 score: 2
 mentions: 1
 agreements: 1

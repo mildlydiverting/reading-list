@@ -13,7 +13,9 @@ isbn: "9781570629716"
 lccn: "2002075845"
 citation: "Luk, C. (trans.) (2002) *Ordinary Enlightenment: A Translation of the Vimalakirti Nirdesa Sutra*. Boston: Shambhala."
 amazon: "https://www.amazon.co.uk/dp/1570629714?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "spirituality"
+  - "philosophy"
 score: 1
 mentions: 1
 agreements: 0

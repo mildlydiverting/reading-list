@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/John_Latham_(artist)"
 wikidata: "Q6244080"
 ulan: "500011384"
-topics: []
+topics:
+  - "time"
+  - "sculpture"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "time"
+topics_suggested: []
 ---
 
 # John Latham

@@ -9,7 +9,10 @@ checked: false
 aliases:
   - "Vitamin"
   - "Vitamin P3"
-topics: []
+topics:
+  - "art-since-2000"
+  - "survey"
+  - "introduction"
 score: 7
 mentions: 6
 agreements: 1
@@ -19,10 +22,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-since-2000"
-  - "introduction"
   - "painting"
-  - "survey"
 ---
 
 # Vitamin series (Vitamin P, D, 3-D)

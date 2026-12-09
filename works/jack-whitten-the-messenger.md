@@ -14,7 +14,10 @@ bookshop: "https://uk.bookshop.org/a/18816/9781633451704"
 amazon: "https://www.amazon.co.uk/dp/1633451704?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781633451704"
 lc_subjects: []
-topics: []
+topics:
+  - "painting"
+  - "african-american-art"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

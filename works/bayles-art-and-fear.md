@@ -20,7 +20,9 @@ lc_subjects:
   - "Creation (Literary, artistic, etc.)"
   - "Artist's block"
   - "Fear of failure"
-topics: []
+topics:
+  - "studio-practice"
+  - "creativity"
 score: 5
 mentions: 3
 agreements: 2
@@ -33,7 +35,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
-  - "studio-practice"
 ---
 
 # Art & Fear: Observations on the Perils (and Rewards) of Artmaking

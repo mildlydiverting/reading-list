@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9781910164143"
 lc_subjects:
   - "Photographic criticism"
   - "Photography, Artistic"
-topics: []
+topics:
+  - "photography"
+  - "artists-writings"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # The Complete Essays 1973–1991

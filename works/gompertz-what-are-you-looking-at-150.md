@@ -13,7 +13,9 @@ citation: "Gompertz, W. (2012) *What Are You Looking At? The Surprising, Shockin
 bookshop: "https://uk.bookshop.org/a/18816/9780241965993"
 amazon: "https://www.amazon.co.uk/dp/0241965993?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL16769265W"
-topics: []
+topics:
+  - "introduction"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +26,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "introduction"
 ---
 
 # What Are You Looking At? 150 Years of Modern Art in the Blink of an Eye

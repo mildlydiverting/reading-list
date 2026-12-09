@@ -18,7 +18,8 @@ lc_subjects:
   - "Art, European -- 20th century"
   - "Avant-garde (Aesthetics) -- United States -- History -- 20th century"
   - "Art, American -- 20th century"
-topics: []
+topics:
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

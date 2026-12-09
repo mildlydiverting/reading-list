@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Eva_Hesse"
 wikidata: "Q215457"
 ulan: "500026528"
-topics: []
+topics:
+  - "sculpture"
+  - "materials-and-process"
+  - "minimalism"
 score: 1
 mentions: 1
 agreements: 0

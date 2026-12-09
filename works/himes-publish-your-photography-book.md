@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9781616892265"
 lc_subjects:
   - "Photobooks -- Publishing"
   - "Photobooks -- Publishing -- United States"
-topics: []
+topics:
+  - "photography"
+  - "professional-practice"
 score: 1
 mentions: 1
 agreements: 0

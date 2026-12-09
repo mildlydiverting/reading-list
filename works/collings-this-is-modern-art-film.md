@@ -7,7 +7,10 @@ type: "film"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "introduction"
+  - "art-world"
+  - "documentary"
 score: 2
 mentions: 2
 agreements: 0
@@ -16,8 +19,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "introduction"
+topics_suggested: []
 ---
 
 # This Is Modern Art

@@ -18,7 +18,10 @@ amazon: "https://www.amazon.co.uk/dp/184638186X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781846381867"
 lc_subjects:
   - "Hammons, David, 1943- -- Criticism and interpretation"
-topics: []
+topics:
+  - "performance-art"
+  - "african-american-art"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

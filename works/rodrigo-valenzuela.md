@@ -14,7 +14,9 @@ url: "https://www.rodrigovalenzuela.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Rodrigo_Valenzuela_(artist)"
 wikidata: "Q65030584"
 ulan:
-topics: []
+topics:
+  - "photography"
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,7 +28,6 @@ venues:
 topics_suggested:
   - "art-and-technology"
   - "environment-and-ecology"
-  - "labour"
 ---
 
 # Rodrigo Valenzuela

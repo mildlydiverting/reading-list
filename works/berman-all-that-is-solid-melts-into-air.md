@@ -14,7 +14,9 @@ citation: "Berman, M. (1983) *All That Is Solid Melts into Air: The Experience o
 bookshop: "https://uk.bookshop.org/a/18816/9780860917854"
 amazon: "https://www.amazon.co.uk/dp/0860917851?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780860917854"
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # All That Is Solid Melts into Air: The Experience of Modernity

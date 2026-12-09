@@ -14,7 +14,9 @@ url: "https://www.macba.cat/en/exhibitions/written-on-the-wind/"
 wikipedia: "https://en.wikipedia.org/wiki/Lawrence_Weiner"
 wikidata: "Q680192"
 ulan: "500013081"
-topics: []
+topics:
+  - "sculpture"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0

@@ -20,7 +20,10 @@ bisac:
 lc_subjects:
   - "Artists -- Social conditions -- 21st century"
   - "Artists -- Economic conditions -- 21st century"
-topics: []
+topics:
+  - "art-world"
+  - "art-since-2000"
+  - "audiobook"
 score: 5
 mentions: 4
 agreements: 1
@@ -31,9 +34,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-market"
-  - "art-since-2000"
-  - "art-world"
-  - "audiobook"
   - "essays"
   - "survey"
 ---

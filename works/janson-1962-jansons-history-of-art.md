@@ -17,7 +17,8 @@ bisac:
   - "Art / History / General"
 lc_subjects:
   - "Art -- History"
-topics: []
+topics:
+  - "survey"
 score: 3
 mentions: 3
 agreements: 0

@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0500291578?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780500291573"
 lc_subjects:
   - "Art criticism -- Authorship"
-topics: []
+topics:
+  - "criticism"
+  - "professional-practice"
 score: 1
 mentions: 1
 agreements: 0

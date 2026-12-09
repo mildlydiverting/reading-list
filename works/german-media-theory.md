@@ -8,7 +8,9 @@ status: "enriched"
 checked: false
 aliases:
   - "New German Media Theory"
-topics: []
+topics:
+  - "theory"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0

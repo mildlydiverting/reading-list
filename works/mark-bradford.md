@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Mark_Bradford"
 wikidata: "Q16193971"
 ulan: "500116642"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "african-american-art"
   - "black-studies"
   - "criticism"
 ---

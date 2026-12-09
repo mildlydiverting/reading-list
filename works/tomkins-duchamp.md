@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9780870708923"
 lc_subjects:
   - "Duchamp, Marcel, 1887-1968"
   - "Artists -- France -- Biography"
-topics: []
+topics:
+  - "biography"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "biography"
+topics_suggested: []
 ---
 
 # Duchamp: A Biography

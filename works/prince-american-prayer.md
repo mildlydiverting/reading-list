@@ -13,7 +13,8 @@ citation: "Prince, R. (2011) *Richard Prince: American Prayer*. New York: Rizzol
 bookshop: "https://uk.bookshop.org/a/18816/9780847836499"
 amazon: "https://www.amazon.co.uk/dp/0847836495?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780847836499"
-topics: []
+topics:
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

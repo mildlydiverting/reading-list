@@ -16,7 +16,8 @@ openlibrary: "https://openlibrary.org/isbn/9780393311068"
 lc_subjects:
   - "Creative ability"
   - "Creation (Literary, artistic, etc.)"
-topics: []
+topics:
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0

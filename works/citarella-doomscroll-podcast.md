@@ -7,7 +7,9 @@ type: "podcast"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "culture-and-society"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -16,9 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
-  - "culture-and-society"
+topics_suggested: []
 ---
 
 # Doomscroll

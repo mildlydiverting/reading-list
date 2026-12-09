@@ -26,7 +26,9 @@ bisac:
 lc_subjects:
   - "Warhol, Andy, 1928-1987"
   - "Artists -- United States -- Biography"
-topics: []
+topics:
+  - "artists-writings"
+  - "art-world"
 score: 3
 mentions: 3
 agreements: 0

@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Gaston_Bachelard"
 wikidata: "Q270800"
 ulan: "500313717"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

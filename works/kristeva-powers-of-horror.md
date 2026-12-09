@@ -18,7 +18,8 @@ lc_subjects:
   - "Céline, Louis-Ferdinand, 1894-1961 -- Criticism and interpretation"
   - "Horror in literature"
   - "Abjection in literature"
-topics: []
+topics:
+  - "theory"
 score: 2
 mentions: 1
 agreements: 1

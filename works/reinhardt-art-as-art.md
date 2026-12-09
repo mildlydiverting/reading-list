@@ -16,7 +16,10 @@ amazon: "https://www.amazon.co.uk/dp/0520076702?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780520076709"
 lc_subjects:
   - "Art -- History"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
+  - "minimalism"
 score: 2
 mentions: 2
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Art-as-Art: The Selected Writings of Ad Reinhardt

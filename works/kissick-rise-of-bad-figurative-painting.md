@@ -7,7 +7,11 @@ type: "article"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "painting"
+  - "criticism"
+  - "art-since-2000"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

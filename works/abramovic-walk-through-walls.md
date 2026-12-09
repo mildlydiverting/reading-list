@@ -13,7 +13,9 @@ citation: "Abramović, M. (2016) *Walk Through Walls: A Memoir*. London: Penguin
 bookshop: "https://uk.bookshop.org/a/18816/9780241974513"
 amazon: "https://www.amazon.co.uk/dp/0241974518?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780241974513"
-topics: []
+topics:
+  - "performance-art"
+  - "artists-writings"
 score: 2
 mentions: 2
 agreements: 0

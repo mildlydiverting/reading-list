@@ -14,7 +14,8 @@ bookshop: "https://uk.bookshop.org/a/18816/9781636811017"
 amazon: "https://www.amazon.co.uk/dp/1636811019?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781636811017"
 lc_subjects: []
-topics: []
+topics:
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

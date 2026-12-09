@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9780394580265"
 lc_subjects:
   - "Art"
   - "Artists -- Biography -- History and criticism"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 2
 mentions: 1
 agreements: 1

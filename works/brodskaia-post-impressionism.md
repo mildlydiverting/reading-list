@@ -14,7 +14,10 @@ amazon: "https://www.amazon.co.uk/dp/1780428022?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781780428024"
 lc_subjects:
   - "Post-impressionism (Art)"
-topics: []
+topics:
+  - "painting"
+  - "survey"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0

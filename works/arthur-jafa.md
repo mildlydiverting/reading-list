@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Arthur_Jafa"
 wikidata: "Q28858518"
 ulan: "500114642"
-topics: []
+topics:
+  - "video-art"
+  - "african-american-art"
+  - "black-studies"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +27,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "black-studies"
   - "criticism"
 ---
 

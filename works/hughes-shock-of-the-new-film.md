@@ -7,7 +7,10 @@ type: "film"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "survey"
+  - "introduction"
+  - "documentary"
 score: 3
 mentions: 2
 agreements: 1
@@ -18,7 +21,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "introduction"
   - "professional-practice"
 ---
 

@@ -12,7 +12,9 @@ citation: "Katsushika, H. (2019) *Hokusai Manga*. London: Thames & Hudson."
 bookshop: "https://uk.bookshop.org/a/18816/9780500294611"
 amazon: "https://www.amazon.co.uk/dp/0500294615?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21189417W"
-topics: []
+topics:
+  - "drawing"
+  - "illustration"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,9 @@ url:
 wikipedia:
 wikidata: "Q130618322"
 ulan:
-topics: []
+topics:
+  - "textiles"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

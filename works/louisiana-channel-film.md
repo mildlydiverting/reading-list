@@ -7,7 +7,9 @@ type: "film"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "interviews"
+  - "studio-practice"
 score: 4
 mentions: 3
 agreements: 1

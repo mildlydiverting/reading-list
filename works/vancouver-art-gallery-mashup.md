@@ -17,7 +17,9 @@ lc_subjects:
   - "Appropriation (Arts) -- Exhibitions"
   - "Art, Modern -- 20th century -- Exhibitions"
   - "Art, Modern -- 21st century -- Exhibitions"
-topics: []
+topics:
+  - "museums-and-galleries"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0

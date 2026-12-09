@@ -19,7 +19,9 @@ lc_subjects:
   - "Dancers -- United States -- Biography"
   - "Choreographers -- United States -- Biography"
   - "Independent filmmakers -- United States -- Biography"
-topics: []
+topics:
+  - "performance-art"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

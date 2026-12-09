@@ -14,7 +14,9 @@ citation: "Cousins, M. (2004) *The Story of Film*. New York: Thunder's Mouth Pre
 bookshop: "https://uk.bookshop.org/a/18816/9781911663706"
 amazon: "https://www.amazon.co.uk/dp/1911663704?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL5355430W"
-topics: []
+topics:
+  - "survey"
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0

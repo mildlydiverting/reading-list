@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Jack_Whitten"
 wikidata: "Q6115781"
 ulan: "500077661"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

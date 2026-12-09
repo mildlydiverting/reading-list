@@ -15,7 +15,9 @@ bookshop: "https://uk.bookshop.org/a/18816/9781399719377"
 amazon: "https://www.amazon.co.uk/dp/1399719378?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781419775222"
 lc_subjects: []
-topics: []
+topics:
+  - "fiction"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,7 +28,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-market"
-  - "art-world"
   - "museums-and-galleries"
 ---
 

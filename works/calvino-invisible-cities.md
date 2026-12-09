@@ -12,7 +12,8 @@ citation: "Calvino, I. (1997) *Invisible Cities*. Translated by W. Weaver. Londo
 bookshop: "https://uk.bookshop.org/a/18816/9780099429838"
 amazon: "https://www.amazon.co.uk/dp/0099429837?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780099429838"
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

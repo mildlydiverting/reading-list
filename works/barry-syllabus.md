@@ -20,7 +20,12 @@ lc_subjects:
   - "Art and literature -- Comic books, strips, etc"
   - "Authorship -- Comic books, strips, etc"
   - "Creative writing -- Comic books, strips, etc"
-topics: []
+topics:
+  - "drawing"
+  - "art-education"
+  - "studio-practice"
+  - "artists-writings"
+  - "comics"
 score: 1
 mentions: 1
 agreements: 0

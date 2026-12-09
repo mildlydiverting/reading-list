@@ -13,7 +13,9 @@ citation: "Fisher, M. (2009) *Capitalist Realism: Is There No Alternative?* Winc
 bookshop: "https://uk.bookshop.org/a/18816/9781803414300"
 amazon: "https://www.amazon.co.uk/dp/1803414308?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781846943171"
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0

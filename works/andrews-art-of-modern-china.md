@@ -14,7 +14,9 @@ amazon: "https://www.amazon.co.uk/dp/0520238141?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780520238145"
 lc_subjects:
   - "Art, Chinese -- 20th century"
-topics: []
+topics:
+  - "survey"
+  - "global-art"
 score: 1
 mentions: 1
 agreements: 0

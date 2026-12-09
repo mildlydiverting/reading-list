@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780240810966"
 lc_subjects:
   - "Drawing -- Technique"
   - "Animation (Cinematography)"
-topics: []
+topics:
+  - "drawing"
+  - "illustration"
+  - "art-education"
 score: 1
 mentions: 1
 agreements: 0

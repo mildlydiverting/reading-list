@@ -15,7 +15,8 @@ url: "https://chuckpalahniuk.net"
 wikipedia: "https://en.wikipedia.org/wiki/Chuck_Palahniuk"
 wikidata: "Q268181"
 ulan:
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

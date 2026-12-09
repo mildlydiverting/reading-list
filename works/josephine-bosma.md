@@ -14,7 +14,9 @@ url: "http://www.josephinebosma.com"
 wikipedia:
 wikidata: "Q27928521"
 ulan:
-topics: []
+topics:
+  - "internet-art"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

@@ -13,7 +13,9 @@ citation: "DeLanda, M. (2021) *Materialist Phenomenology: A Philosophy of Percep
 bookshop: "https://uk.bookshop.org/a/18816/9781350263956"
 amazon: "https://www.amazon.co.uk/dp/1350263958?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781350263956"
-topics: []
+topics:
+  - "theory"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

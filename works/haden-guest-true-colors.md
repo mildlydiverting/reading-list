@@ -13,7 +13,9 @@ citation: "Haden-Guest, A. (1996) *True Colors: The Real Life of the Art World*.
 bookshop: "https://uk.bookshop.org/a/18816/9780871137258"
 amazon: "https://www.amazon.co.uk/dp/0871137259?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL3284946W"
-topics: []
+topics:
+  - "art-world"
+  - "art-market"
 score: 1
 mentions: 1
 agreements: 0

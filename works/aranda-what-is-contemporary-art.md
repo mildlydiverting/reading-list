@@ -14,7 +14,10 @@ citation: "Aranda, J., Wood, B.K. and Vidokle, A. (eds) (2010) *What Is Contempo
 bookshop: "https://uk.bookshop.org/a/18816/9781934105108"
 amazon: "https://www.amazon.co.uk/dp/1934105104?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21456864W"
-topics: []
+topics:
+  - "theory"
+  - "essays"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0

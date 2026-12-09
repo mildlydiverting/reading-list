@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Michael_DeForge"
 wikidata: "Q16206483"
 ulan:
-topics: []
+topics:
+  - "illustration"
+  - "comics"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,7 +28,6 @@ venues:
 topics_suggested:
   - "art-education"
   - "essays"
-  - "illustration"
 ---
 
 # Michael DeForge

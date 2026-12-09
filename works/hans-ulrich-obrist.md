@@ -14,7 +14,9 @@ url: "https://huobrist.org/"
 wikipedia: "https://en.wikipedia.org/wiki/Hans_Ulrich_Obrist"
 wikidata: "Q116738"
 ulan: "500263452"
-topics: []
+topics:
+  - "curating"
+  - "interviews"
 score: 1
 mentions: 1
 agreements: 0

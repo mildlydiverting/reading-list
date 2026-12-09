@@ -14,7 +14,9 @@ url: "https://www.victoriamanganiello.com/"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "textiles"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0

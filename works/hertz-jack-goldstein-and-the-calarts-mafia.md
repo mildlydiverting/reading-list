@@ -17,7 +17,10 @@ lc_subjects:
   - "California Institute of the Arts -- Alumni and alumnae -- Interviews"
   - "Artists -- United States -- Biography"
   - "Artists -- United States -- Interviews"
-topics: []
+topics:
+  - "art-world"
+  - "art-education"
+  - "interviews"
 score: 3
 mentions: 1
 agreements: 2

@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780500204757"
 lc_subjects:
   - "Ecology in art"
   - "Political art"
-topics: []
+topics:
+  - "environment-and-ecology"
+  - "survey"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0

@@ -18,7 +18,9 @@ lc_subjects:
   - "Rembrandt Harmenszoon van Rijn, 1606-1669 -- Criticism and interpretation"
   - "Painting -- Technique"
   - "Artists' materials"
-topics: []
+topics:
+  - "painting"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

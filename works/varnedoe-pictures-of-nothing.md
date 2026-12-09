@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780691126784"
 lc_subjects:
   - "Art, Abstract -- United States"
   - "Art, American -- 20th century"
-topics: []
+topics:
+  - "painting"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0

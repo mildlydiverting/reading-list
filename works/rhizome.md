@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://rhizome.org/"
-topics: []
+topics:
+  - "internet-art"
+  - "digital-art"
 score: 1
 mentions: 1
 agreements: 0

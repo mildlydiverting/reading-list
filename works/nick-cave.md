@@ -14,7 +14,10 @@ url: "https://nickcaveart.com"
 wikipedia: "https://en.wikipedia.org/wiki/Nick_Cave_(artist)"
 wikidata: "Q24218"
 ulan: "500294218"
-topics: []
+topics:
+  - "african-american-art"
+  - "sculpture"
+  - "performance-art"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Maya_Deren"
 wikidata: "Q450382"
 ulan: "500060296"
-topics: []
+topics:
+  - "moving-image"
+  - "performance-art"
 score: 1
 mentions: 1
 agreements: 0

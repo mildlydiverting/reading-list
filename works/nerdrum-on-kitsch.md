@@ -11,7 +11,9 @@ isbn: "9788299797832"
 citation: "Nerdrum, O. (2014) *On Kitsch*. NPress."
 amazon: "https://www.amazon.co.uk/dp/8299797837?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9788299797832"
-topics: []
+topics:
+  - "painting"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

@@ -13,7 +13,9 @@ citation: "Marx, K. (1990) *Capital: A Critique of Political Economy*. Volume 1.
 bookshop: "https://uk.bookshop.org/a/18816/9780140445688"
 amazon: "https://www.amazon.co.uk/dp/0140445684?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780140445688"
-topics: []
+topics:
+  - "theory"
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0

@@ -15,7 +15,9 @@ bookshop: "https://uk.bookshop.org/a/18816/9783791359465"
 amazon: "https://www.amazon.co.uk/dp/3791359460?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9783791359465"
 lc_subjects: []
-topics: []
+topics:
+  - "drawing"
+  - "performance-art"
 score: 2
 mentions: 1
 agreements: 1

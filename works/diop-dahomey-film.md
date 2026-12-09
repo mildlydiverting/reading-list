@@ -7,7 +7,11 @@ type: "film"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "museums-and-galleries"
+  - "race"
+  - "african-and-diaspora-art"
+  - "documentary"
 score: 2
 mentions: 1
 agreements: 1

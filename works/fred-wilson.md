@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Fred_Wilson_(artist)"
 wikidata: "Q5496574"
 ulan: "500231677"
-topics: []
+topics:
+  - "african-american-art"
+  - "installation-art"
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0

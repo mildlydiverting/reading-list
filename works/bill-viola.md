@@ -14,7 +14,9 @@ url: "https://www.billviola.com"
 wikipedia: "https://en.wikipedia.org/wiki/Bill_Viola"
 wikidata: "Q437616"
 ulan: "500092205"
-topics: []
+topics:
+  - "video-art"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

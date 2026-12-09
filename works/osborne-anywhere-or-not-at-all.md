@@ -17,7 +17,10 @@ openlibrary: "https://openlibrary.org/isbn/9781781680940"
 lc_subjects:
   - "Art, Modern -- 20th century -- Philosophy"
   - "Art, Modern -- 21st century -- Philosophy"
-topics: []
+topics:
+  - "theory"
+  - "art-since-2000"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0

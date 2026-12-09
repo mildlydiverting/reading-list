@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/%C3%89douard_Glissant"
 wikidata: "Q274319"
 ulan:
-topics: []
+topics:
+  - "theory"
+  - "race"
 score: 1
 mentions: 1
 agreements: 0

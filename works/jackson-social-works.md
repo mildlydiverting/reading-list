@@ -18,7 +18,10 @@ lc_subjects:
   - "Arts and society -- History -- 21st century"
   - "Arts audiences -- History -- 20th century"
   - "Arts audiences -- History -- 21st century"
-topics: []
+topics:
+  - "social-practice"
+  - "performance-art"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

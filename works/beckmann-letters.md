@@ -13,7 +13,9 @@ citation: "Beckmann, M. (1999) *Self-Portrait in Words: Collected Writings and S
 bookshop: "https://uk.bookshop.org/a/18816/9780226041360"
 amazon: "https://www.amazon.co.uk/dp/0226041360?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL612109W"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,7 +25,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "artists-writings"
   - "periodicals"
 ---
 

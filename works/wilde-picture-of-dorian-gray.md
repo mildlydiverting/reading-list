@@ -12,7 +12,9 @@ citation: "Wilde, O. (2003) *The Picture of Dorian Gray*. Edited by R. Mighall. 
 bookshop: "https://uk.bookshop.org/a/18816/9780141439570"
 amazon: "https://www.amazon.co.uk/dp/0141439572?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL8193416W"
-topics: []
+topics:
+  - "fiction"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

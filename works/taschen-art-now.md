@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases:
   - "Art Now"
-topics: []
+topics:
+  - "art-since-2000"
+  - "survey"
 score: 3
 mentions: 3
 agreements: 0
@@ -18,10 +20,8 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-since-2000"
   - "introduction"
   - "painting"
-  - "survey"
 ---
 
 # Art Now (series)

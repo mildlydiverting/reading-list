@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Mark_Lombardi"
 wikidata: "Q314444"
 ulan: "500329201"
-topics: []
+topics:
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0

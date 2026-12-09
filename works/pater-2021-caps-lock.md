@@ -17,7 +17,10 @@ bisac:
   - "Art / Art & Politics"
   - "Design / Graphic Arts / General"
   - "Design / Graphic Arts / Typography"
-topics: []
+topics:
+  - "graphic-design"
+  - "labour"
+  - "culture-and-society"
 score: 2
 mentions: 1
 agreements: 1
@@ -26,8 +29,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "graphic-design"
+topics_suggested: []
 ---
 
 # CAPS LOCK

@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://emshort.blog/2018/03/20/worldbuilding-in-immersive-theatre/"
-topics: []
+topics:
+  - "interactive-and-immersive-art"
+  - "performance-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,8 +19,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "interactive-and-immersive-art"
+topics_suggested: []
 ---
 
 # Worldbuilding in Immersive Theatre

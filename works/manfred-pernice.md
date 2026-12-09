@@ -14,7 +14,9 @@ url:
 wikipedia:
 wikidata: "Q877166"
 ulan: "500114914"
-topics: []
+topics:
+  - "sculpture"
+  - "installation-art"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,9 +26,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "installation-art"
   - "introduction"
-  - "sculpture"
   - "theory"
 ---
 

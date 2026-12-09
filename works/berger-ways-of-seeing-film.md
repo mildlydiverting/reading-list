@@ -7,7 +7,10 @@ type: "film"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "theory"
+  - "introduction"
+  - "documentary"
 score: 5
 mentions: 4
 agreements: 1
@@ -17,9 +20,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "introduction"
   - "studio-practice"
-  - "theory"
 ---
 
 # Ways of Seeing (BBC TV series)

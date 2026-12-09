@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Donald_Judd"
 wikidata: "Q250293"
 ulan: "500010358"
-topics: []
+topics:
+  - "minimalism"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

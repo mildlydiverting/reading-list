@@ -16,7 +16,8 @@ openlibrary: "https://openlibrary.org/isbn/9780874776317"
 lc_subjects:
   - "Creation (Literary, artistic, etc.)"
   - "Improvisation (Music)"
-topics: []
+topics:
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0

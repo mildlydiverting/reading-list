@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780262140829"
 lc_subjects:
   - "Nauman, Bruce, 1941- -- Interviews"
   - "Artists -- United States -- Interviews"
-topics: []
+topics:
+  - "artists-writings"
+  - "interviews"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Please Pay Attention Please: Bruce Nauman's Words, Writings and Interviews

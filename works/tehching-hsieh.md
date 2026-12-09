@@ -14,7 +14,9 @@ url: "https://www.tehchinghsieh.net/"
 wikipedia: "https://en.wikipedia.org/wiki/Tehching_Hsieh"
 wikidata: "Q554030"
 ulan: "500090725"
-topics: []
+topics:
+  - "performance-art"
+  - "time"
 score: 2
 mentions: 2
 agreements: 0
@@ -25,7 +27,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
-  - "time"
 ---
 
 # Tehching Hsieh

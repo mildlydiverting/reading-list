@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Kelly_Jazvac"
 wikidata: "Q29452164"
 ulan:
-topics: []
+topics:
+  - "environment-and-ecology"
+  - "sculpture"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

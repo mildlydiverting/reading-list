@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0262543532?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780262543538"
 lc_subjects:
   - "Richter, Gerhard, 1932- -- Criticism and interpretation"
-topics: []
+topics:
+  - "painting"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

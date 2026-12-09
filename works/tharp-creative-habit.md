@@ -17,7 +17,8 @@ lc_subjects:
   - "Creative ability"
   - "Creative thinking"
   - "Creation (Literary, artistic, etc.)"
-topics: []
+topics:
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0

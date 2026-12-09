@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0300073240?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780300073249"
 lc_subjects:
   - "Art, German -- 20th century -- Exhibitions"
-topics: []
+topics:
+  - "survey"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

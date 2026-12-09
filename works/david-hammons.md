@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/David_Hammons"
 wikidata: "Q320846"
 ulan: "500114717"
-topics: []
+topics:
+  - "african-american-art"
+  - "sculpture"
+  - "performance-art"
 score: 1
 mentions: 1
 agreements: 0

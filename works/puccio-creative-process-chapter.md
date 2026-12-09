@@ -7,7 +7,8 @@ type: "article"
 status: "to enrich"
 checked: false
 aliases: []
-topics: []
+topics:
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0

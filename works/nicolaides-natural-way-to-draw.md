@@ -16,7 +16,10 @@ amazon: "https://www.amazon.co.uk/dp/1788169433?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780233963440"
 lc_subjects:
   - "Drawing -- Study and teaching"
-topics: []
+topics:
+  - "drawing"
+  - "art-education"
+  - "studio-practice"
 score: 2
 mentions: 2
 agreements: 0
@@ -27,8 +30,7 @@ platforms:
 venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
-topics_suggested:
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # The Natural Way to Draw: A Working Plan for Art Study

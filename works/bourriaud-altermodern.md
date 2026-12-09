@@ -13,7 +13,10 @@ isbn: "9781854378170"
 citation: "Bourriaud, N. (ed.) (2009) *Altermodern: Tate Triennial 2009*. London: Tate Publishing."
 amazon: "https://www.amazon.co.uk/dp/1854378171?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781854378170"
-topics: []
+topics:
+  - "art-since-2000"
+  - "theory"
+  - "curating"
 score: 1
 mentions: 1
 agreements: 0

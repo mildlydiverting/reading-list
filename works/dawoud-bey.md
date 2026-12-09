@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Dawoud_Bey"
 wikidata: "Q5242608"
 ulan: "500114579"
-topics: []
+topics:
+  - "african-american-art"
+  - "photography"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "african-american-art"
   - "black-studies"
   - "criticism"
 ---

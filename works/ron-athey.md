@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Ron_Athey"
 wikidata: "Q3940950"
 ulan: "500490442"
-topics: []
+topics:
+  - "performance-art"
+  - "queer"
 score: 1
 mentions: 1
 agreements: 0

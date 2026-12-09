@@ -8,7 +8,8 @@ status: to enrich
 checked: false
 aliases: []
 url: https://www.smh.com.au/national/a-baby-shaped-hole-when-creativity-clashes-with-the-call-of-motherhood-20250609-p5m5w8.html
-topics: []
+topics:
+  - "motherhood"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,8 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "motherhood"
+topics_suggested: []
 ---
 
 # 'A baby-shaped hole': when creativity clashes with the call of motherhood

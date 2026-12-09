@@ -12,7 +12,9 @@ citation: "Behrman, S.N. (2014) *Duveen*. London: Daunt Books."
 bookshop: "https://uk.bookshop.org/a/18816/9781907970573"
 amazon: "https://www.amazon.co.uk/dp/1907970576?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781907970573"
-topics: []
+topics:
+  - "art-market"
+  - "biography"
 score: 2
 mentions: 2
 agreements: 0
@@ -22,7 +24,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
   - "art-world"
 ---
 

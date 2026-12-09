@@ -12,7 +12,10 @@ lccn: "2009013809"
 citation: "Smith, T. (2009) *What Is Contemporary Art?* Chicago: University of Chicago Press."
 amazon: "https://www.amazon.co.uk/dp/0226764303?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL15109656W"
-topics: []
+topics:
+  - "art-since-2000"
+  - "theory"
+  - "global-art"
 score: 1
 mentions: 1
 agreements: 0

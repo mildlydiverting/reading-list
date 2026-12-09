@@ -8,7 +8,8 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://thebaerfaxt.com/"
-topics: []
+topics:
+  - "art-market"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,8 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-market"
+topics_suggested: []
 ---
 
 # The Baer Faxt

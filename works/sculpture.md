@@ -11,7 +11,9 @@ isbn: "9783836544849"
 citation: "Duby, G. and Daval, J.-L. (2013) *Sculpture: From Antiquity to the Present Day*. Taschen."
 amazon: "https://www.amazon.co.uk/dp/3836544849?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19096850W"
-topics: []
+topics:
+  - "sculpture"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -20,8 +22,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "sculpture"
+topics_suggested: []
 ---
 
 # Sculpture: From Antiquity to the Present Day

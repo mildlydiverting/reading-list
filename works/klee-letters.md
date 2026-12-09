@@ -13,7 +13,8 @@ citation: "Klee, P. (1968) *The Diaries of Paul Klee, 1898-1918*. Edited by F. K
 bookshop: "https://uk.bookshop.org/a/18816/9780520006539"
 amazon: "https://www.amazon.co.uk/dp/0520006534?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL972923W"
-topics: []
+topics:
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,7 +24,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "artists-writings"
   - "periodicals"
 ---
 

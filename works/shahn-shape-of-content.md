@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0674302427?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780674302426"
 lc_subjects:
   - "Art"
-topics: []
+topics:
+  - "artists-writings"
+  - "art-education"
 score: 2
 mentions: 1
 agreements: 1

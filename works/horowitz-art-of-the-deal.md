@@ -20,7 +20,9 @@ lc_subjects:
   - "Art -- Economic aspects -- History -- 20th century"
   - "Art -- Economic aspects -- History -- 21st century"
   - "Art as an investment"
-topics: []
+topics:
+  - "art-market"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0
@@ -30,7 +32,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
   - "art-world"
   - "museums-and-galleries"
 ---

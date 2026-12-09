@@ -8,7 +8,11 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://artsandculture.google.com/asset/standard-time-mark-formanek/VgHgbpRECXJgvQ"
-topics: []
+topics:
+  - "time"
+  - "labour"
+  - "performance-art"
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0
@@ -20,7 +24,6 @@ venues:
 topics_suggested:
   - "art-and-technology"
   - "environment-and-ecology"
-  - "labour"
 ---
 
 # Standard Time

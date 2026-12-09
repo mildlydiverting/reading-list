@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9780714871554"
 lc_subjects:
   - "Marshall, Kerry James, 1955- -- Criticism and interpretation"
   - "Painting, American -- 21st century"
-topics: []
+topics:
+  - "painting"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Kerry James Marshall

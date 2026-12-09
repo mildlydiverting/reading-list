@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/David_Lynch"
 wikidata: "Q2071"
 ulan: "500253091"
-topics: []
+topics:
+  - "moving-image"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

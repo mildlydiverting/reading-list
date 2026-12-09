@@ -8,7 +8,9 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://sites.duke.edu/aahvspdf/files/2020/01/Stiles_UncorruptedJoy.pdf"
-topics: []
+topics:
+  - "performance-art"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -18,7 +20,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "performance-art"
   - "theory"
 ---
 

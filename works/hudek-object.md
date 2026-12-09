@@ -14,7 +14,10 @@ citation: "Hudek, A. (ed.) (2014) *The Object*. London: Whitechapel Gallery; Cam
 bookshop: "https://uk.bookshop.org/a/18816/9780854882182"
 amazon: "https://www.amazon.co.uk/dp/0854882189?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19551313W"
-topics: []
+topics:
+  - "sculpture"
+  - "theory"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "sculpture"
+topics_suggested: []
 ---
 
 # The Object (Documents of Contemporary Art)

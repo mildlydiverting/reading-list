@@ -17,7 +17,10 @@ lc_subjects:
   - "Computer art"
   - "New media art"
   - "Art and technology"
-topics: []
+topics:
+  - "digital-art"
+  - "survey"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,7 +30,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "digital-art"
   - "theory"
 ---
 

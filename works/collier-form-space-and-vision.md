@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780133294422"
 lc_subjects:
   - "Drawing -- Technique"
   - "Creation (Literary, artistic, etc.)"
-topics: []
+topics:
+  - "drawing"
+  - "art-education"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # Form, Space, and Vision: An Introduction to Drawing and Design

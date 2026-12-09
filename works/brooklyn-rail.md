@@ -9,7 +9,9 @@ checked: false
 aliases:
   - "Brooklyn Rail"
 url: "https://brooklynrail.org/"
-topics: []
+topics:
+  - "periodicals"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

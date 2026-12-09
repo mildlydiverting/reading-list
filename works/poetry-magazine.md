@@ -9,7 +9,9 @@ checked: false
 aliases:
   - "Poetry litmag"
 url: "https://www.poetryfoundation.org/poetrymagazine"
-topics: []
+topics:
+  - "periodicals"
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

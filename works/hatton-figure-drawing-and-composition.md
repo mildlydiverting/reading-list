@@ -12,7 +12,9 @@ citation: "Hatton, R.G. (1900) *Figure Drawing and Composition*. London: Chapman
 lc_subjects:
   - "Human figure in art"
   - "Composition (Art)"
-topics: []
+topics:
+  - "drawing"
+  - "art-education"
 score: 1
 mentions: 1
 agreements: 0

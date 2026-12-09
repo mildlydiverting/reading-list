@@ -9,7 +9,10 @@ checked: false
 aliases:
   - "Art News"
 url: "https://www.artnews.com/"
-topics: []
+topics:
+  - "periodicals"
+  - "art-market"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0
@@ -19,8 +22,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
-  - "art-world"
   - "museums-and-galleries"
 ---
 

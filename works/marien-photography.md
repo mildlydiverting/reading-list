@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/1786277859?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780205988945"
 lc_subjects:
   - "Photography -- History"
-topics: []
+topics:
+  - "photography"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Photography: A Cultural History

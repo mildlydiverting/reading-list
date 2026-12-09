@@ -20,7 +20,9 @@ lc_subjects:
   - "Social practice (Art)"
   - "Art, Modern -- 20th century -- Themes, motives -- Exhibitions"
   - "Art, Modern -- Themes, motives -- Exhibitions -- 20th century"
-topics: []
+topics:
+  - "social-practice"
+  - "survey"
 score: 3
 mentions: 2
 agreements: 1
@@ -29,8 +31,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "social-practice"
+topics_suggested: []
 ---
 
 # Living as Form: Socially Engaged Art from 1991–2011

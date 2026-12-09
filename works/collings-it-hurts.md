@@ -17,7 +17,9 @@ lc_subjects:
   - "Art, American -- New York (State) -- New York -- 20th century"
   - "Artists -- New York (State) -- New York -- Anecdotes"
   - "Avant-garde (Aesthetics) -- New York (State) -- New York -- History -- 20th century"
-topics: []
+topics:
+  - "art-world"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,9 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-world"
-  - "criticism"
+topics_suggested: []
 ---
 
 # It Hurts: New York Art from Warhol to Now

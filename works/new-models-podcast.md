@@ -8,7 +8,10 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.newmodels.io/"
-topics: []
+topics:
+  - "culture-and-society"
+  - "internet-art"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,9 +20,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
-  - "culture-and-society"
+topics_suggested: []
 ---
 
 # NEW MODELS

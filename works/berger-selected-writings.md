@@ -15,7 +15,9 @@ bookshop: "https://uk.bookshop.org/a/18816/9780747554196"
 amazon: "https://www.amazon.co.uk/dp/0747554196?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780747554196"
 lc_subjects: []
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

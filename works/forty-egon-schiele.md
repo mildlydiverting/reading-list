@@ -11,7 +11,10 @@ isbn: "9781844061952"
 citation: "Forty, S. (2012) *Egon Schiele*. TAJ Books International."
 amazon: "https://www.amazon.co.uk/dp/1844061957?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL35666663W"
-topics: []
+topics:
+  - "drawing"
+  - "painting"
+  - "biography"
 score: 1
 mentions: 1
 agreements: 0

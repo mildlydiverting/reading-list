@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Robert_Colescott"
 wikidata: "Q2676807"
 ulan: "500102583"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,11 @@ lccn: "2010280837"
 citation: "Phaidon Press (2009) *Vitamin 3-D: New Perspectives in Sculpture and Installation*. London: Phaidon."
 amazon: "https://www.amazon.co.uk/dp/071484974X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL17385755W"
-topics: []
+topics:
+  - "sculpture"
+  - "installation-art"
+  - "art-since-2000"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "sculpture"
+topics_suggested: []
 ---
 
 # Vitamin 3D

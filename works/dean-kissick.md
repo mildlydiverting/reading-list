@@ -15,7 +15,9 @@ url: "https://spikeartmagazine.com/authors/dean-kissick"
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "criticism"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,9 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
-  - "culture-and-society"
+topics_suggested: []
 ---
 
 # Dean Kissick

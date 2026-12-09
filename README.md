@@ -73,7 +73,11 @@ Then, for either kind:
 
 Topics live in `data/topics.csv` in four facets: subject, lens, form and use. Combine them to cut across the list: `black-studies` + `criticism`, or `new-media-art` + `theory`.
 
-Each list has topics in `data/lists.csv`. The build copies them into each work's `topics_suggested`. Move the ones you agree with into `topics`; the rest you can ignore. The "Topics to confirm" view in `works.base` shows what is waiting.
+Every work has its own `topics`, set by hand (first pass: `review/topics-on-works-2026-12-08.md`, applied with `scripts/apply-topics.py`). A topic can sit inside a broader one (`broader` in `topics.csv`), e.g. `video-art` inside `moving-image`.
+
+Each list also has topics in `data/lists.csv`. The build copies them into each new work's `topics_suggested`. Move the ones you agree with into `topics`; the rest you can ignore. The "Topics to confirm" view in `works.base` shows what is waiting.
+
+On the page, topics are in the Filters panel (closed by default), grouped by facet; Subjects shows the 12 most used, then "Show all". Picking several topics narrows the list: an entry must match all of them. A broader topic also matches the topics inside it. Each option's count is the number of entries it would leave, and options that would leave none are hidden. Chosen filters show as removable pills above the results, with Clear all. Topic tags in an entry's Subjects bar add or remove that topic. A filtered view can be linked to: `?topic=queer` or `?topic=black-studies,criticism`.
 
 ## Scripts
 

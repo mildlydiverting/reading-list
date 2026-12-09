@@ -12,7 +12,10 @@ isbn: "9781856697163"
 citation: "Smith, T. (2011) *Contemporary Art: World Currents*. London: Laurence King."
 amazon: "https://www.amazon.co.uk/dp/1856697169?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781856697163"
-topics: []
+topics:
+  - "art-since-2000"
+  - "survey"
+  - "global-art"
 score: 2
 mentions: 2
 agreements: 0
@@ -21,9 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-since-2000"
-  - "survey"
+topics_suggested: []
 ---
 
 # Contemporary Art: World Currents

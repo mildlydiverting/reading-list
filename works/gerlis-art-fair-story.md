@@ -13,7 +13,9 @@ citation: "Gerlis, M. (2021) *The Art Fair Story: A Rollercoaster Ride*. Lund Hu
 bookshop: "https://uk.bookshop.org/a/18816/9781848225039"
 amazon: "https://www.amazon.co.uk/dp/1848225032?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781848225046"
-topics: []
+topics:
+  - "art-market"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-market"
+topics_suggested: []
 ---
 
 # The Art Fair Story: A Rollercoaster Ride

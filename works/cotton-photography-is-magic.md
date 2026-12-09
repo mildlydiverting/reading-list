@@ -12,7 +12,9 @@ citation: "Cotton, C. (2015) *Photography Is Magic*. Aperture."
 bookshop: "https://uk.bookshop.org/a/18816/9781597113311"
 amazon: "https://www.amazon.co.uk/dp/159711331X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781597113311"
-topics: []
+topics:
+  - "photography"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Photography Is Magic

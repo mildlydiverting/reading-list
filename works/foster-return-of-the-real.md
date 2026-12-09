@@ -13,7 +13,9 @@ lccn: "96018323"
 citation: "Foster, H. (1996) *The Return of the Real: The Avant-Garde at the End of the Century*. Cambridge, MA: MIT Press."
 amazon: "https://www.amazon.co.uk/dp/0262061872?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL3268276W"
-topics: []
+topics:
+  - "theory"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

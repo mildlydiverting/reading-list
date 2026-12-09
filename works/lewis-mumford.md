@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Lewis_Mumford"
 wikidata: "Q469888"
 ulan: "500288833"
-topics: []
+topics:
+  - "theory"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # Lewis Mumford

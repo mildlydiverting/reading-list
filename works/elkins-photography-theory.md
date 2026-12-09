@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0415977827?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780415977821"
 lc_subjects:
   - "Photography -- Philosophy"
-topics: []
+topics:
+  - "photography"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Photography Theory

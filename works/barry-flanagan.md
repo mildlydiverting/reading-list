@@ -14,7 +14,8 @@ url: "http://barryflanagan.com"
 wikipedia: "https://en.wikipedia.org/wiki/Barry_Flanagan"
 wikidata: "Q257113"
 ulan: "500017504"
-topics: []
+topics:
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "sculpture"
+topics_suggested: []
 ---
 
 # Barry Flanagan

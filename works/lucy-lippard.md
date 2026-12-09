@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Lucy_R._Lippard"
 wikidata: "Q137115"
 ulan: "500340575"
-topics: []
+topics:
+  - "criticism"
+  - "feminist"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
+topics_suggested: []
 ---
 
 # Lucy Lippard

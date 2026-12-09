@@ -17,7 +17,10 @@ lc_subjects:
   - "Painting, Modern -- 20th century -- Themes, motives"
   - "Art and literature -- United States"
   - "Art and literature -- Great Britain"
-topics: []
+topics:
+  - "painting"
+  - "essays"
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

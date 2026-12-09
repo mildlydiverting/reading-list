@@ -8,7 +8,8 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://www.tumblr.com/thejogging"
-topics: []
+topics:
+  - "internet-art"
 score: 1
 mentions: 1
 agreements: 0

@@ -13,7 +13,8 @@ citation: "Barthelme, D. (2003) *Sixty Stories*. New York: Penguin Books."
 amazon: "https://www.amazon.co.uk/dp/0142437395?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780142437391"
 lc_subjects: []
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

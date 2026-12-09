@@ -20,7 +20,10 @@ bisac:
 lc_subjects:
   - "Art -- Psychology"
   - "Art and society"
-topics: []
+topics:
+  - "art-world"
+  - "art-market"
+  - "audiobook"
 score: 9
 mentions: 5
 agreements: 4
@@ -30,9 +33,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
-  - "art-world"
-  - "audiobook"
   - "museums-and-galleries"
   - "professional-practice"
 ---

@@ -13,7 +13,10 @@ citation: "Steyerl, H. (2012) *The Wretched of the Screen*. Sternberg Press."
 bookshop: "https://uk.bookshop.org/a/18816/9781934105825"
 amazon: "https://www.amazon.co.uk/dp/1934105821?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL17584857W"
-topics: []
+topics:
+  - "theory"
+  - "digital-art"
+  - "video-art"
 score: 1
 mentions: 1
 agreements: 0

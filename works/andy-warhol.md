@@ -15,7 +15,10 @@ url: "http://www.warhol.org"
 wikipedia: "https://en.wikipedia.org/wiki/Andy_Warhol"
 wikidata: "Q5603"
 ulan: "500006031"
-topics: []
+topics:
+  - "painting"
+  - "printmaking"
+  - "video-art"
 score: 2
 mentions: 2
 agreements: 0
@@ -26,7 +29,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
-  - "video-art"
 ---
 
 # Andy Warhol

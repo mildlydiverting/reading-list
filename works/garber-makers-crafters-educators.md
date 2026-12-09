@@ -18,7 +18,10 @@ lc_subjects:
   - "Makerspaces -- Case studies"
   - "Arts and crafts movement -- Case studies"
   - "Social change -- Case studies"
-topics: []
+topics:
+  - "craft"
+  - "art-education"
+  - "social-practice"
 score: 1
 mentions: 1
 agreements: 0

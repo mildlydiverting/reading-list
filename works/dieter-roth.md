@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Dieter_Roth"
 wikidata: "Q25591768"
 ulan: "500023079"
-topics: []
+topics:
+  - "printmaking"
+  - "sculpture"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

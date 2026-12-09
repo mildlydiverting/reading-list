@@ -14,7 +14,10 @@ citation: "Judd, D. (2016) *Donald Judd Writings*. Edited by F. Judd and C. Murr
 bookshop: "https://uk.bookshop.org/a/18816/9781941701355"
 amazon: "https://www.amazon.co.uk/dp/1941701353?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781941701355"
-topics: []
+topics:
+  - "artists-writings"
+  - "minimalism"
+  - "sculpture"
 score: 2
 mentions: 2
 agreements: 0
@@ -25,7 +28,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "installation-art"
-  - "sculpture"
   - "studio-practice"
   - "theory"
 ---

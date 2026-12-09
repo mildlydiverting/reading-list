@@ -18,7 +18,8 @@ lc_subjects:
   - "Peyote"
   - "Mescaline"
   - "Visions"
-topics: []
+topics:
+  - "spirituality"
 score: 1
 mentions: 1
 agreements: 0

@@ -11,7 +11,9 @@ isbn: "9781734831283"
 citation: "Longobardi, P. (2022) *Ocean Gleaning*. Fall Line Press."
 amazon: "https://www.amazon.co.uk/dp/1734831286?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781734831283"
-topics: []
+topics:
+  - "environment-and-ecology"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

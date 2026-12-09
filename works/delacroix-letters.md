@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/works/OL8250455W"
 lc_subjects:
   - "Delacroix, Eugène, 1798-1863"
   - "Painters, French -- Correspondence"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,7 +28,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "artists-writings"
   - "periodicals"
 ---
 

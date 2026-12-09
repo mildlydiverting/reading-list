@@ -14,7 +14,11 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Glenn_Ligon"
 wikidata: "Q5568956"
 ulan: "500191072"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
+  - "race"
+  - "queer"
 score: 2
 mentions: 2
 agreements: 0

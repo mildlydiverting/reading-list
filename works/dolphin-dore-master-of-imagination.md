@@ -13,7 +13,9 @@ citation: "Kaenel, P. et al. (2014) *Gustave Doré (1832-1883): Master of Imagin
 bookshop: "https://uk.bookshop.org/a/18816/9782081316430"
 amazon: "https://www.amazon.co.uk/dp/2081316439?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL22450997W"
-topics: []
+topics:
+  - "illustration"
+  - "printmaking"
 score: 1
 mentions: 1
 agreements: 0

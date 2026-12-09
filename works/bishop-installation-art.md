@@ -13,7 +13,10 @@ citation: "Bishop, C. (2005) *Installation Art: A Critical History*. London: Tat
 bookshop: "https://uk.bookshop.org/a/18816/9781854375186"
 amazon: "https://www.amazon.co.uk/dp/1854375180?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781854375186"
-topics: []
+topics:
+  - "installation-art"
+  - "survey"
+  - "theory"
 score: 2
 mentions: 2
 agreements: 0
@@ -23,9 +26,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "installation-art"
   - "sculpture"
-  - "theory"
   - "virtual-reality"
 ---
 

@@ -13,7 +13,9 @@ citation: "Clark, T.J. (2006) *The Sight of Death: An Experiment in Art Writing*
 bookshop: "https://uk.bookshop.org/a/18816/9780300137583"
 amazon: "https://www.amazon.co.uk/dp/0300137583?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL23400W"
-topics: []
+topics:
+  - "painting"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0

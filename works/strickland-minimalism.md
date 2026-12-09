@@ -18,7 +18,8 @@ lc_subjects:
   - "Arts, American -- 20th century"
   - "Minimal music -- History and criticism"
   - "Music -- United States -- 20th century -- History and criticism"
-topics: []
+topics:
+  - "minimalism"
 score: 1
 mentions: 1
 agreements: 0
@@ -28,7 +29,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "minimalism"
   - "theory"
 ---
 

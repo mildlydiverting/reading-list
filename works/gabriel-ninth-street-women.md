@@ -25,7 +25,11 @@ lc_subjects:
   - "Art, Modern -- 20th century"
   - "Artists -- United States -- Biography"
   - "Women artists -- United States -- Biography"
-topics: []
+topics:
+  - "painting"
+  - "feminist"
+  - "biography"
+  - "audiobook"
 score: 4
 mentions: 3
 agreements: 1
@@ -37,7 +41,6 @@ venues:
 topics_suggested:
   - "art-education"
   - "art-market"
-  - "audiobook"
   - "introduction"
 ---
 

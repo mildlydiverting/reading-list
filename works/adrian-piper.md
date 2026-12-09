@@ -14,7 +14,12 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Adrian_Piper"
 wikidata: "Q373948"
 ulan: "500024467"
-topics: []
+topics:
+  - "african-american-art"
+  - "performance-art"
+  - "race"
+  - "theory"
+  - "conceptual-art"
 score: 2
 mentions: 2
 agreements: 0

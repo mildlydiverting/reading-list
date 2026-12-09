@@ -16,7 +16,8 @@ openlibrary: "https://openlibrary.org/isbn/9781559704861"
 lc_subjects:
   - "Experimental fiction, American"
   - "Fantasy fiction, American"
-topics: []
+topics:
+  - "fiction"
 score: 1
 mentions: 1
 agreements: 0

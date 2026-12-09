@@ -16,7 +16,8 @@ lc_subjects:
   - "Labor in art"
   - "Working class in art"
   - "Art, American -- California -- 20th century"
-topics: []
+topics:
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "labour"
+topics_suggested: []
 ---
 
 # At Work: The Art of California Labor

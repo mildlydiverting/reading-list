@@ -21,7 +21,8 @@ lc_subjects:
   - "Confidence"
   - "Courage"
   - "Conduct of life"
-topics: []
+topics:
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0

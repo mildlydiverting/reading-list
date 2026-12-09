@@ -14,7 +14,11 @@ url: "http://www.wangechimutu.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Wangechi_Mutu"
 wikidata: "Q457420"
 ulan: "500341741"
-topics: []
+topics:
+  - "painting"
+  - "sculpture"
+  - "feminist"
+  - "african-and-diaspora-art"
 score: 1
 mentions: 1
 agreements: 0

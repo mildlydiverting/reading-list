@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780442232634"
 lc_subjects:
   - "Graphic arts -- Vocational guidance -- United States"
   - "Commercial art -- Vocational guidance -- United States"
-topics: []
+topics:
+  - "professional-practice"
+  - "graphic-design"
+  - "illustration"
 score: 1
 mentions: 1
 agreements: 0

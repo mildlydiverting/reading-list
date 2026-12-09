@@ -15,7 +15,9 @@ url:
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "criticism"
+  - "curating"
 score: 1
 mentions: 1
 agreements: 0

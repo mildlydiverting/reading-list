@@ -17,7 +17,8 @@ openlibrary: "https://openlibrary.org/isbn/9783791381091"
 lc_subjects:
   - "Painting, Flemish -- Themes, motives"
   - "Painting, Netherlandish -- Themes, motives"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

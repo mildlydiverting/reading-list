@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Karl_Marx"
 wikidata: "Q9061"
 ulan: "500234949"
-topics: []
+topics:
+  - "theory"
+  - "labour"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,7 +27,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "studio-practice"
-  - "theory"
 ---
 
 # Karl Marx

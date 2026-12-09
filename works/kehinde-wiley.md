@@ -14,7 +14,9 @@ url: "http://www.kehindewiley.com"
 wikipedia: "https://en.wikipedia.org/wiki/Kehinde_Wiley"
 wikidata: "Q329092"
 ulan: "500126014"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "african-american-art"
   - "black-studies"
   - "criticism"
 ---

@@ -12,7 +12,8 @@ citation: "Stein, G. (2026) *Tender Buttons*. London: Vintage Classics."
 bookshop: "https://uk.bookshop.org/a/18816/9781529981391"
 amazon: "https://www.amazon.co.uk/dp/1529981395?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/books/OL7091921M/Tender_buttons"
-topics: []
+topics:
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0

@@ -12,7 +12,9 @@ citation: "Knausgård, K.O. (2019) *So Much Longing in So Little Space: The Art 
 bookshop: "https://uk.bookshop.org/a/18816/9781473555464"
 amazon: "https://www.amazon.co.uk/dp/1473555469?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781473555464"
-topics: []
+topics:
+  - "painting"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

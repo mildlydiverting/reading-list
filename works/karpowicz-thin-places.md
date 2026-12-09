@@ -11,7 +11,8 @@ aliases:
 isbn: "9788368259490"
 citation: "Karpowicz, J. (2026) *Anubis: Thin Places 3*."
 amazon: "https://www.amazon.co.uk/dp/8368259495?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

@@ -13,7 +13,10 @@ citation: "González, Á. (2006) *Alberto Giacometti: Works, Writings, Interview
 bookshop: "https://uk.bookshop.org/a/18816/9788434309500"
 amazon: "https://www.amazon.co.uk/dp/8434309505?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9788434309500"
-topics: []
+topics:
+  - "artists-writings"
+  - "sculpture"
+  - "interviews"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Alberto Giacometti: Works, Writings, Interviews

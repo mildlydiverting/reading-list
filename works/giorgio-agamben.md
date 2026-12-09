@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Giorgio_Agamben"
 wikidata: "Q311687"
 ulan: "500433885"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,7 +26,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "studio-practice"
-  - "theory"
 ---
 
 # Giorgio Agamben

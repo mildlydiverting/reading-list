@@ -14,7 +14,9 @@ url: "https://www.henry-moore.org/"
 wikipedia: "https://en.wikipedia.org/wiki/Henry_Moore"
 wikidata: "Q151097"
 ulan: "500032596"
-topics: []
+topics:
+  - "sculpture"
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "drawing"
+topics_suggested: []
 ---
 
 # Henry Moore

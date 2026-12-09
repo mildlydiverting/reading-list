@@ -13,7 +13,10 @@ isbn: "9783037643068"
 citation: "Lippard, L.R. et al. (2013) *Sol LeWitt*. JRP|Ringier."
 amazon: "https://www.amazon.co.uk/dp/3037643064?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19069797W"
-topics: []
+topics:
+  - "artists-writings"
+  - "minimalism"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Sol LeWitt

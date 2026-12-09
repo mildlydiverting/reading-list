@@ -15,7 +15,9 @@ url: "https://www.team-lab.com/"
 wikipedia: "https://en.wikipedia.org/wiki/TeamLab_(art_collective)"
 wikidata: "Q11318607"
 ulan:
-topics: []
+topics:
+  - "interactive-and-immersive-art"
+  - "digital-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "interactive-and-immersive-art"
+topics_suggested: []
 ---
 
 # teamLab

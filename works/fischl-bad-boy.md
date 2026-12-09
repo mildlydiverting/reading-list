@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780770435578"
 lc_subjects:
   - "Fischl, Eric, 1948-"
   - "Painters -- United States -- Biography"
-topics: []
+topics:
+  - "painting"
+  - "artists-writings"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0

@@ -14,7 +14,9 @@ citation: "Magsamen, S. and Ross, I. (2024) *Your Brain on Art: How the Arts Tra
 bookshop: "https://uk.bookshop.org/a/18816/9781805301233"
 amazon: "https://www.amazon.co.uk/dp/1805301233?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL28437836W"
-topics: []
+topics:
+  - "introduction"
+  - "creativity"
 score: 1
 mentions: 1
 agreements: 0

@@ -13,7 +13,9 @@ citation: "DeCarava, R. (2019) *Roy DeCarava: Light Break*. New York: David Zwir
 bookshop: "https://uk.bookshop.org/a/18816/9781644230251"
 amazon: "https://www.amazon.co.uk/dp/1644230259?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781644230251"
-topics: []
+topics:
+  - "photography"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Roy DeCarava: Light Break

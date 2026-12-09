@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9780816654475"
 lc_subjects:
   - "Criticism -- History -- 20th century"
   - "Literature -- History and criticism -- Theory, etc"
-topics: []
+topics:
+  - "theory"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # Literary Theory: An Introduction

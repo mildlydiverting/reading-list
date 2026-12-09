@@ -13,7 +13,9 @@ citation: "Gnyp, M. (2015) *The Shift: Art and the Rise to Power of Contemporary
 bookshop: "https://uk.bookshop.org/a/18816/9788857243962"
 amazon: "https://www.amazon.co.uk/dp/8857243966?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21988705W"
-topics: []
+topics:
+  - "art-market"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-market"
+topics_suggested: []
 ---
 
 # The Shift: Art and the Rise to Power of Contemporary Collectors

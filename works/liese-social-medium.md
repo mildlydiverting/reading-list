@@ -13,7 +13,9 @@ citation: "Liese, J. (ed.) (2016) *Social Medium: Artists Writing, 2000-2015*. B
 bookshop: "https://uk.bookshop.org/a/18816/9780979757587"
 amazon: "https://www.amazon.co.uk/dp/0979757584?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780979757587"
-topics: []
+topics:
+  - "artists-writings"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0

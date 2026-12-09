@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9781400041312"
 lc_subjects:
   - "Art, American -- New York (State) -- New York -- 20th century"
   - "New York (N.Y.) -- Intellectual life -- 20th century"
-topics: []
+topics:
+  - "painting"
+  - "art-world"
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0

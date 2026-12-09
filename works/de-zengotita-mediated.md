@@ -13,7 +13,9 @@ citation: "de Zengotita, T. (2007) *Mediated: How the Media Shape Your World*. L
 bookshop: "https://uk.bookshop.org/a/18816/9780747570868"
 amazon: "https://www.amazon.co.uk/dp/0747570868?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780747570868"
-topics: []
+topics:
+  - "culture-and-society"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

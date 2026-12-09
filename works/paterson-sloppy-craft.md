@@ -18,7 +18,10 @@ lc_subjects:
   - "Avant-garde (Aesthetics)"
   - "Amateurism"
   - "Ugliness in art"
-topics: []
+topics:
+  - "craft"
+  - "art-education"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,8 +30,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-education"
+topics_suggested: []
 ---
 
 # Sloppy Craft: Postdisciplinarity and the Crafts

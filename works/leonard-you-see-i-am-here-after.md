@@ -12,7 +12,8 @@ lccn: "2010042115"
 citation: "Leonard, Z. (2010) *You See I Am Here After All*. New York: Dia Art Foundation."
 amazon: "https://www.amazon.co.uk/dp/0300151683?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL15522129W"
-topics: []
+topics:
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +22,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # You See I Am Here After All

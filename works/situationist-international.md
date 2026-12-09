@@ -8,7 +8,8 @@ status: "to enrich"
 checked: false
 aliases:
   - "situationist theory"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -17,8 +18,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "theory"
+topics_suggested: []
 ---
 
 # Situationist International

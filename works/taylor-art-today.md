@@ -12,7 +12,10 @@ isbn: "9781856694230"
 citation: "Taylor, B. (2005) *Art Today*. London: Laurence King."
 amazon: "https://www.amazon.co.uk/dp/1856694232?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781856694230"
-topics: []
+topics:
+  - "survey"
+  - "art-since-2000"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "introduction"
+topics_suggested: []
 ---
 
 # Art Today

@@ -14,7 +14,9 @@ url: "https://pieromanzoni.org/"
 wikipedia: "https://en.wikipedia.org/wiki/Piero_Manzoni"
 wikidata: "Q472756"
 ulan: "500010451"
-topics: []
+topics:
+  - "sculpture"
+  - "conceptual-art"
 score: 1
 mentions: 1
 agreements: 0

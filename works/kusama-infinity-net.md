@@ -19,7 +19,8 @@ lc_subjects:
   - "Women artists -- Japan -- Biography"
   - "Artists -- Japan -- Biography"
   - "Artists -- United States -- Biography"
-topics: []
+topics:
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

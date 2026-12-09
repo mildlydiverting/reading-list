@@ -14,7 +14,8 @@ citation: "Neve, C. (1990) *Unquiet Landscape: Places and Ideas in Twentieth-Cen
 bookshop: "https://uk.bookshop.org/a/18816/9780500295472"
 amazon: "https://www.amazon.co.uk/dp/0500295476?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL4175148W"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

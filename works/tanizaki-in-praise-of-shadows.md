@@ -12,7 +12,8 @@ citation: "Tanizaki, J. (2019) *In Praise of Shadows*. Translated by T.J. Harper
 bookshop: "https://uk.bookshop.org/a/18816/9781784875572"
 amazon: "https://www.amazon.co.uk/dp/1784875570?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781784875572"
-topics: []
+topics:
+  - "essays"
 score: 2
 mentions: 2
 agreements: 0

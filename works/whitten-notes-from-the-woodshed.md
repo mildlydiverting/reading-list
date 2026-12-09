@@ -16,7 +16,11 @@ amazon: "https://www.amazon.co.uk/dp/3907493117?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9783906915173"
 lc_subjects:
   - "Whitten, Jack, 1939-2018 -- Written works"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
+  - "african-american-art"
+  - "materials-and-process"
 score: 2
 mentions: 2
 agreements: 0
@@ -26,7 +30,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "artists-writings"
   - "studio-practice"
   - "theory"
 ---

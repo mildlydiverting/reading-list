@@ -22,7 +22,10 @@ bisac:
   - "Art / History / Romanticism"
 lc_subjects:
   - "Art, Modern -- 20th century -- Philosophy"
-topics: []
+topics:
+  - "theory"
+  - "artists-writings"
+  - "art-education"
 score: 10
 mentions: 8
 agreements: 2
@@ -32,11 +35,8 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-education"
-  - "artists-writings"
   - "introduction"
   - "survey"
-  - "theory"
 ---
 
 # Art in Theory 1900–2000: An Anthology of Changing Ideas

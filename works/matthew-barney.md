@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Matthew_Barney"
 wikidata: "Q451185"
 ulan: "500114761"
-topics: []
+topics:
+  - "video-art"
+  - "sculpture"
+  - "performance-art"
 score: 2
 mentions: 2
 agreements: 0

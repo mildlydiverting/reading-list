@@ -12,7 +12,10 @@ citation: "Ware, C. (2012) *Building Stories*. New York: Pantheon Books."
 bookshop: "https://uk.bookshop.org/a/18816/9780224078122"
 amazon: "https://www.amazon.co.uk/dp/0224078127?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780375424335"
-topics: []
+topics:
+  - "fiction"
+  - "comics"
+  - "graphic-design"
 score: 1
 mentions: 1
 agreements: 0

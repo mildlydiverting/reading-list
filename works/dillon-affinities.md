@@ -17,7 +17,9 @@ openlibrary: "https://openlibrary.org/isbn/9781681377261"
 lc_subjects:
   - "Artists -- Psychology"
   - "Communication in art"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -26,8 +28,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "criticism"
+topics_suggested: []
 ---
 
 # Affinities: On Art and Fascination

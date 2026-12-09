@@ -17,7 +17,10 @@ openlibrary: "https://openlibrary.org/isbn/9780740785504"
 lc_subjects:
   - "Painting -- Technique"
   - "Realism in art"
-topics: []
+topics:
+  - "painting"
+  - "illustration"
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0

@@ -15,7 +15,8 @@ url: "http://www.limmy.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Limmy"
 wikidata: "Q6549617"
 ulan:
-topics: []
+topics:
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0

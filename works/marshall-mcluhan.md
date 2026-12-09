@@ -14,7 +14,9 @@ url: "https://marshallmcluhan.com"
 wikipedia: "https://en.wikipedia.org/wiki/Marshall_McLuhan"
 wikidata: "Q193871"
 ulan: "500267760"
-topics: []
+topics:
+  - "theory"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0

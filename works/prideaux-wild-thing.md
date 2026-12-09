@@ -13,7 +13,9 @@ citation: "Prideaux, S. (2024) *Wild Thing: A Life of Paul Gauguin*. New York: W
 bookshop: "https://uk.bookshop.org/a/18816/9781324020424"
 amazon: "https://www.amazon.co.uk/dp/1324020423?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL37828156W"
-topics: []
+topics:
+  - "biography"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

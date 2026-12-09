@@ -11,7 +11,9 @@ isbn: "9780395219904"
 lccn: "76006171"
 citation: "Wyeth, A. (1976) *Wyeth at Kuerners*. Boston: Houghton Mifflin."
 amazon: "https://www.amazon.co.uk/dp/0395219906?tag=mildlydiverti-21"
-topics: []
+topics:
+  - "painting"
+  - "drawing"
 score: 1
 mentions: 1
 agreements: 0

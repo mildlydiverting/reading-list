@@ -18,7 +18,10 @@ lc_subjects:
   - "Design and technology"
   - "Art and technology"
   - "Artists -- Philosophy"
-topics: []
+topics:
+  - "electronic-art"
+  - "graphic-design"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,8 +30,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "electronic-art"
+topics_suggested: []
 ---
 
 # Digital by Design: Crafting Technology for Products and Environments

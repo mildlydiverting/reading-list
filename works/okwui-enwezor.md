@@ -14,7 +14,11 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Okwui_Enwezor"
 wikidata: "Q522031"
 ulan: "500486505"
-topics: []
+topics:
+  - "african-and-diaspora-art"
+  - "curating"
+  - "criticism"
+  - "black-studies"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,9 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "black-studies"
-  - "criticism"
+topics_suggested: []
 ---
 
 # Okwui Enwezor

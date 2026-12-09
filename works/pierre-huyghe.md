@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Pierre_Huyghe"
 wikidata: "Q1370630"
 ulan: "500116146"
-topics: []
+topics:
+  - "video-art"
+  - "installation-art"
+  - "environment-and-ecology"
 score: 2
 mentions: 2
 agreements: 0
@@ -23,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "video-art"
+topics_suggested: []
 ---
 
 # Pierre Huyghe

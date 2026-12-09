@@ -20,7 +20,8 @@ lc_subjects:
   - "Pink -- Social aspects -- Exhibitions"
   - "Pink -- Psychological aspects -- Exhibitions"
   - "Fashion -- History -- Exhibitions"
-topics: []
+topics:
+  - "colour"
 score: 1
 mentions: 1
 agreements: 0

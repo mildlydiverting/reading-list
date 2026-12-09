@@ -12,7 +12,9 @@ citation: "Hershberger, A.E. (ed.) (2014) *Photographic Theory: An Historical An
 bookshop: "https://uk.bookshop.org/a/18816/9781405198462"
 amazon: "https://www.amazon.co.uk/dp/140519846X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781405198462"
-topics: []
+topics:
+  - "photography"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "photography"
+topics_suggested: []
 ---
 
 # Photographic Theory: An Historical Anthology

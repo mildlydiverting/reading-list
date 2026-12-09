@@ -11,7 +11,8 @@ isbn: "9781781602355"
 citation: "Eimert, D. (2013) *Art of the 20th Century*. New York: Parkstone Press."
 amazon: "https://www.amazon.co.uk/dp/1781602352?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781781602355"
-topics: []
+topics:
+  - "survey"
 score: 1
 mentions: 1
 agreements: 0
@@ -20,8 +21,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "survey"
+topics_suggested: []
 ---
 
 # Art of the 20th Century

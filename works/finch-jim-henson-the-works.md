@@ -16,7 +16,8 @@ openlibrary: "https://openlibrary.org/isbn/9780679412038"
 lc_subjects:
   - "Henson, Jim"
   - "Puppeteers -- United States -- Biography"
-topics: []
+topics:
+  - "biography"
 score: 1
 mentions: 1
 agreements: 0

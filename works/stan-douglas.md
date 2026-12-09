@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Stan_Douglas"
 wikidata: "Q129554"
 ulan: "500116129"
-topics: []
+topics:
+  - "photography"
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0

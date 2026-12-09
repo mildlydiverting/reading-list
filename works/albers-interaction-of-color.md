@@ -16,7 +16,11 @@ openlibrary: "https://openlibrary.org/isbn/9780300179354"
 lc_subjects:
   - "Color"
   - "Color -- Study and teaching"
-topics: []
+topics:
+  - "studio-practice"
+  - "art-education"
+  - "artists-writings"
+  - "colour"
 score: 4
 mentions: 3
 agreements: 1
@@ -26,9 +30,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-education"
   - "introduction"
-  - "studio-practice"
 ---
 
 # Interaction of Color

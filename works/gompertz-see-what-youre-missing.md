@@ -17,7 +17,8 @@ openlibrary: "https://openlibrary.org/isbn/9781639361731"
 lc_subjects:
   - "Art -- History"
   - "Art appreciation"
-topics: []
+topics:
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0

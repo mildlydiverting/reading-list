@@ -14,7 +14,10 @@ url: "http://paulajwilson.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Paula_Wilson"
 wikidata: "Q28910262"
 ulan:
-topics: []
+topics:
+  - "african-american-art"
+  - "printmaking"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

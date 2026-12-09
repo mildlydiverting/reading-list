@@ -12,7 +12,9 @@ citation: "Hug, C. et al. (2025) *Kerry James Marshall: The Histories*. London: 
 bookshop: "https://uk.bookshop.org/a/18816/9781915815125"
 amazon: "https://www.amazon.co.uk/dp/1915815126?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781915815279"
-topics: []
+topics:
+  - "painting"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0

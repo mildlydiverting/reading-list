@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Matthew_Fuller_(author)"
 wikidata: "Q17305942"
 ulan:
-topics: []
+topics:
+  - "theory"
+  - "digital-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,9 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "digital-art"
-  - "theory"
+topics_suggested: []
 ---
 
 # Matthew Fuller

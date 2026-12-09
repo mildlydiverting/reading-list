@@ -14,7 +14,10 @@ url: "https://basquiat.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat"
 wikidata: "Q155407"
 ulan: "500093239"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
+  - "drawing"
 score: 3
 mentions: 3
 agreements: 0
@@ -27,7 +30,6 @@ topics_suggested:
   - "black-studies"
   - "criticism"
   - "introduction"
-  - "painting"
 ---
 
 # Jean-Michel Basquiat

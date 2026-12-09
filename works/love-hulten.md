@@ -14,7 +14,8 @@ url: "https://www.lovehulten.com/"
 wikipedia:
 wikidata: "Q114834247"
 ulan:
-topics: []
+topics:
+  - "electronic-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "electronic-art"
+topics_suggested: []
 ---
 
 # Love Hultén

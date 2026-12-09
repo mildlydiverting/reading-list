@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780192100559"
 lc_subjects:
   - "Art -- Philosophy"
   - "Aesthetics"
-topics: []
+topics:
+  - "theory"
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0

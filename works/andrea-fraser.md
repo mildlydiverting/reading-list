@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Andrea_Fraser"
 wikidata: "Q273205"
 ulan: "500125322"
-topics: []
+topics:
+  - "performance-art"
+  - "museums-and-galleries"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0

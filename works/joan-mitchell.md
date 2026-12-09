@@ -14,7 +14,8 @@ url: "http://joanmitchellfoundation.org/work"
 wikipedia: "https://en.wikipedia.org/wiki/Joan_Mitchell"
 wikidata: "Q469934"
 ulan: "500000901"
-topics: []
+topics:
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

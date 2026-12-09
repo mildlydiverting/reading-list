@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Cindy_Sherman"
 wikidata: "Q229455"
 ulan: "500104869"
-topics: []
+topics:
+  - "photography"
+  - "feminist"
 score: 1
 mentions: 1
 agreements: 0

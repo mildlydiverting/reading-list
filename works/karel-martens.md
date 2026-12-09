@@ -14,7 +14,9 @@ url: "https://martens-martens.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Karel_Martens"
 wikidata: "Q3193071"
 ulan: "500072729"
-topics: []
+topics:
+  - "graphic-design"
+  - "printmaking"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "graphic-design"
+topics_suggested: []
 ---
 
 # Karel Martens

@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Plato"
 wikidata: "Q859"
 ulan: "500248317"
-topics: []
+topics:
+  - "philosophy"
 score: 1
 mentions: 1
 agreements: 0

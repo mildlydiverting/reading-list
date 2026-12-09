@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Friedrich_Kittler"
 wikidata: "Q69187"
 ulan:
-topics: []
+topics:
+  - "theory"
+  - "art-and-technology"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,7 +27,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "studio-practice"
-  - "theory"
 ---
 
 # Friedrich Kittler

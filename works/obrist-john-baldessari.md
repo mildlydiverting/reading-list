@@ -13,7 +13,10 @@ citation: "Obrist, H.U. (2009) *John Baldessari*. Cologne: Walther König."
 bookshop: "https://uk.bookshop.org/a/18816/9783865605009"
 amazon: "https://www.amazon.co.uk/dp/3865605001?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9783865605009"
-topics: []
+topics:
+  - "interviews"
+  - "conceptual-art"
+  - "art-education"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-education"
   - "introduction"
 ---
 

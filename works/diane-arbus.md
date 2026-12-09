@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Diane_Arbus"
 wikidata: "Q234608"
 ulan: "500012758"
-topics: []
+topics:
+  - "photography"
 score: 1
 mentions: 1
 agreements: 0

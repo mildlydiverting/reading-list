@@ -14,7 +14,10 @@ amazon: "https://www.amazon.co.uk/dp/0714873268?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780714873268"
 lc_subjects:
   - "Art galleries, Commercial -- Management"
-topics: []
+topics:
+  - "art-market"
+  - "museums-and-galleries"
+  - "professional-practice"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +27,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
   - "printmaking"
 ---
 

@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Tom_Friedman_(artist)"
 wikidata: "Q2439673"
 ulan: "500126101"
-topics: []
+topics:
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

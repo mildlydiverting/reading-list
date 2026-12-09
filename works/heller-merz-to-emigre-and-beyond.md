@@ -15,7 +15,9 @@ openlibrary: "https://openlibrary.org/isbn/9780714839271"
 lc_subjects:
   - "Magazine design -- History -- 20th century"
   - "Graphic design (Typography)"
-topics: []
+topics:
+  - "graphic-design"
+  - "periodicals"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "graphic-design"
+topics_suggested: []
 ---
 
 # Merz to Emigre and Beyond: Avant-Garde Magazine Design of the Twentieth Century

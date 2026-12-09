@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Christopher_Alexander"
 wikidata: "Q455076"
 ulan: "500015950"
-topics: []
+topics:
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

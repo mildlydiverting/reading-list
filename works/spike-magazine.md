@@ -9,7 +9,9 @@ checked: false
 aliases:
   - "Spike Magazine"
 url: "https://www.spikeartmagazine.com/"
-topics: []
+topics:
+  - "periodicals"
+  - "criticism"
 score: 1
 mentions: 1
 agreements: 0
@@ -19,7 +21,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "criticism"
   - "culture-and-society"
 ---
 

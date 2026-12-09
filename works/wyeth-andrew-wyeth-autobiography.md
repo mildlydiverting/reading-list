@@ -16,7 +16,9 @@ openlibrary: "https://openlibrary.org/isbn/9780821221594"
 lc_subjects:
   - "Wyeth, Andrew, 1917-2009"
   - "Painters -- United States -- Biography"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

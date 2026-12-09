@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Mark_Fisher"
 wikidata: "Q20740852"
 ulan:
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
 score: 2
 mentions: 2
 agreements: 0
@@ -24,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "culture-and-society"
   - "fiction"
 ---
 

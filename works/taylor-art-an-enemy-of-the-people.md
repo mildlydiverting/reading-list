@@ -18,7 +18,9 @@ lc_subjects:
   - "Popular culture"
   - "Art -- Philosophy"
   - "Jazz -- History and criticism"
-topics: []
+topics:
+  - "theory"
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0

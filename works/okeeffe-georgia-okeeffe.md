@@ -14,7 +14,9 @@ amazon: "https://www.amazon.co.uk/dp/0670337080?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780670337088"
 lc_subjects:
   - "O'Keeffe, Georgia, 1887-1986"
-topics: []
+topics:
+  - "artists-writings"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "artists-writings"
+topics_suggested: []
 ---
 
 # Georgia O'Keeffe

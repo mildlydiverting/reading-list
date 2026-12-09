@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Kenneth_Price"
 wikidata: "Q6390606"
 ulan: "500026883"
-topics: []
+topics:
+  - "sculpture"
+  - "drawing"
+  - "craft"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "drawing"
+topics_suggested: []
 ---
 
 # Ken Price

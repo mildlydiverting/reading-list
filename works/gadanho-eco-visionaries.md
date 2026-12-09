@@ -12,7 +12,10 @@ isbn: "9783775744539"
 citation: "Gadanho, P. (ed.) (2018) *Eco-Visionaries: Art, Architecture, and New Media after the Anthropocene*. Hatje Cantz."
 amazon: "https://www.amazon.co.uk/dp/3775744533?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21187940W"
-topics: []
+topics:
+  - "environment-and-ecology"
+  - "new-media-art"
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +24,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "environment-and-ecology"
+topics_suggested: []
 ---
 
 # Eco-Visionaries: Art, Architecture, and New Media after the Anthropocene

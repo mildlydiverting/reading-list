@@ -14,7 +14,10 @@ url: "http://theastergates.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Theaster_Gates"
 wikidata: "Q7777257"
 ulan: "500294129"
-topics: []
+topics:
+  - "african-american-art"
+  - "social-practice"
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

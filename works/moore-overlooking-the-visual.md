@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0415308690?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780415308694"
 lc_subjects:
   - "Design -- Philosophy"
-topics: []
+topics:
+  - "art-education"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

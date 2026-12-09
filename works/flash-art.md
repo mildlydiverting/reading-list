@@ -8,7 +8,8 @@ status: "to enrich"
 checked: false
 aliases: []
 url: "https://flash---art.com/"
-topics: []
+topics:
+  - "periodicals"
 score: 1
 mentions: 1
 agreements: 0

@@ -15,7 +15,8 @@ amazon: "https://www.amazon.co.uk/dp/1838666257?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781838666255"
 lc_subjects:
   - "Art -- Collectors and collecting"
-topics: []
+topics:
+  - "art-market"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,7 +26,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "art-market"
   - "art-world"
   - "museums-and-galleries"
 ---

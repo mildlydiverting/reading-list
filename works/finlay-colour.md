@@ -13,7 +13,11 @@ citation: "Finlay, V. (2002) *Colour: Travels Through the Paintbox*. London: Sce
 bookshop: "https://uk.bookshop.org/a/18816/9780340733295"
 amazon: "https://www.amazon.co.uk/dp/0340733292?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780340733295"
-topics: []
+topics:
+  - "materials-and-process"
+  - "painting"
+  - "audiobook"
+  - "colour"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,7 +28,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-market"
-  - "audiobook"
 ---
 
 # Colour: Travels Through the Paintbox

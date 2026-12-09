@@ -17,7 +17,10 @@ openlibrary: "https://openlibrary.org/isbn/9780262015219"
 lc_subjects:
   - "Ai, Weiwei -- Blogs"
   - "Dissenters, Artistic -- China -- Blogs"
-topics: []
+topics:
+  - "artists-writings"
+  - "internet-art"
+  - "global-art"
 score: 1
 mentions: 1
 agreements: 0

@@ -17,7 +17,10 @@ openlibrary: "https://openlibrary.org/isbn/9780226333182"
 lc_subjects:
   - "Aesthetics"
   - "Art -- Philosophy"
-topics: []
+topics:
+  - "criticism"
+  - "essays"
+  - "theory"
 score: 3
 mentions: 3
 agreements: 0
@@ -28,7 +31,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-world"
-  - "criticism"
   - "introduction"
 ---
 

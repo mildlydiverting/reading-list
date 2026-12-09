@@ -18,7 +18,9 @@ lc_subjects:
   - "Comic books, strips, etc -- History and criticism"
   - "Cartooning -- Technique"
   - "Comic books, strips, etc -- Illustrations"
-topics: []
+topics:
+  - "comics"
+  - "theory"
 score: 2
 mentions: 1
 agreements: 1

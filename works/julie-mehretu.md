@@ -14,7 +14,11 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Julie_Mehretu"
 wikidata: "Q447568"
 ulan: "500122539"
-topics: []
+topics:
+  - "painting"
+  - "printmaking"
+  - "drawing"
+  - "african-and-diaspora-art"
 score: 2
 mentions: 2
 agreements: 0

@@ -21,7 +21,9 @@ lc_subjects:
   - "Married women -- Fiction"
   - "Contractors -- Fiction"
   - "Islands -- Fiction"
-topics: []
+topics:
+  - "fiction"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0

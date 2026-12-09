@@ -14,7 +14,9 @@ url:
 wikipedia:
 wikidata:
 ulan:
-topics: []
+topics:
+  - "illustration"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -25,8 +27,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
-  - "essays"
-  - "illustration"
 ---
 
 # David Banash

@@ -19,7 +19,9 @@ lc_subjects:
   - "Abstract expressionism -- United States"
   - "Avant-garde (Aesthetics) -- United States -- History -- 20th century"
   - "Art and society -- United States -- History -- 20th century"
-topics: []
+topics:
+  - "painting"
+  - "art-world"
 score: 1
 mentions: 1
 agreements: 0

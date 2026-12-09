@@ -16,7 +16,10 @@ openlibrary: "https://openlibrary.org/isbn/9780807066812"
 lc_subjects:
   - "Arts, Modern -- 19th century"
   - "Arts, Modern -- 20th century"
-topics: []
+topics:
+  - "criticism"
+  - "painting"
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0
@@ -27,7 +30,6 @@ venues:
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
-  - "painting"
 ---
 
 # Art and Culture: Critical Essays

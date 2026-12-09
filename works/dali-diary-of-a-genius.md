@@ -18,7 +18,8 @@ openlibrary: "https://openlibrary.org/isbn/9781871592269"
 lc_subjects:
   - "Dalí, Salvador, 1904-1989 -- Diaries"
   - "Artists -- Spain -- Diaries"
-topics: []
+topics:
+  - "artists-writings"
 score: 2
 mentions: 2
 agreements: 0
@@ -28,7 +29,6 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "artists-writings"
   - "professional-practice"
 ---
 

@@ -12,7 +12,9 @@ isbn: "9781780671932"
 citation: "Ward, O. (2014) *Ways of Looking: How to Experience Contemporary Art*. Laurence King."
 amazon: "https://www.amazon.co.uk/dp/1780671938?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19992640W"
-topics: []
+topics:
+  - "introduction"
+  - "art-since-2000"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "introduction"
+topics_suggested: []
 ---
 
 # Ways of Looking: How to Experience Contemporary Art

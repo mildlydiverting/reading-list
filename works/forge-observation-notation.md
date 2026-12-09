@@ -16,7 +16,10 @@ amazon: "https://www.amazon.co.uk/dp/0985905263?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780985905262"
 lc_subjects:
   - "Art"
-topics: []
+topics:
+  - "painting"
+  - "essays"
+  - "artists-writings"
 score: 1
 mentions: 1
 agreements: 0

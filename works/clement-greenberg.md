@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Clement_Greenberg"
 wikidata: "Q434813"
 ulan: "500287134"
-topics: []
+topics:
+  - "criticism"
+  - "painting"
 score: 3
 mentions: 2
 agreements: 1
@@ -24,9 +26,7 @@ platforms:
 venues:
   - "r-contemporaryart"
 topics_suggested:
-  - "criticism"
   - "introduction"
-  - "painting"
 ---
 
 # Clement Greenberg

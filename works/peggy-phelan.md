@@ -15,7 +15,10 @@ url: "https://profiles.stanford.edu/peggy-phelan"
 wikipedia: "https://en.wikipedia.org/wiki/Peggy_Phelan"
 wikidata: "Q7160717"
 ulan:
-topics: []
+topics:
+  - "performance-art"
+  - "feminist"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +27,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "performance-art"
+topics_suggested: []
 ---
 
 # Peggy Phelan

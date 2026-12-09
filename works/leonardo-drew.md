@@ -14,7 +14,10 @@ url: "http://www.leonardodrew.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Leonardo_Drew"
 wikidata: "Q17198110"
 ulan: "500128679"
-topics: []
+topics:
+  - "african-american-art"
+  - "sculpture"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

@@ -15,7 +15,9 @@ amazon: "https://www.amazon.co.uk/dp/0929701135?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780929701134"
 lc_subjects:
   - "Aesthetics"
-topics: []
+topics:
+  - "criticism"
+  - "theory"
 score: 1
 mentions: 1
 agreements: 0

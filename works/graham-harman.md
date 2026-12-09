@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Graham_Harman"
 wikidata: "Q3113251"
 ulan:
-topics: []
+topics:
+  - "theory"
+  - "philosophy"
 score: 1
 mentions: 1
 agreements: 0

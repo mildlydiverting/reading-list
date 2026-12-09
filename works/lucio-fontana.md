@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Lucio_Fontana"
 wikidata: "Q312392"
 ulan: "500031629"
-topics: []
+topics:
+  - "painting"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

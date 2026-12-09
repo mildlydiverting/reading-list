@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Robert_Irwin_(artist)"
 wikidata: "Q7345814"
 ulan: "500022899"
-topics: []
+topics:
+  - "installation-art"
 score: 1
 mentions: 1
 agreements: 0

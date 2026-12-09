@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Chris_Burden"
 wikidata: "Q720832"
 ulan: "500118760"
-topics: []
+topics:
+  - "performance-art"
+  - "sculpture"
 score: 1
 mentions: 1
 agreements: 0

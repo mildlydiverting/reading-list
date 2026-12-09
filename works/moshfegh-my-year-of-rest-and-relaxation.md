@@ -12,7 +12,9 @@ citation: "Moshfegh, O. (2019) *My Year of Rest and Relaxation*. London: Vintage
 bookshop: "https://uk.bookshop.org/a/18816/9781784707422"
 amazon: "https://www.amazon.co.uk/dp/1784707422?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781784707422"
-topics: []
+topics:
+  - "fiction"
+  - "art-world"
 score: 2
 mentions: 2
 agreements: 0

@@ -14,7 +14,8 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Wael_Shawky"
 wikidata: "Q28059083"
 ulan: "500356105"
-topics: []
+topics:
+  - "moving-image"
 score: 1
 mentions: 1
 agreements: 0

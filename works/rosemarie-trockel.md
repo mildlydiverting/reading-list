@@ -15,7 +15,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Rosemarie_Trockel"
 wikidata: "Q65990"
 ulan: "500033164"
-topics: []
+topics:
+  - "textiles"
+  - "feminist"
 score: 1
 mentions: 1
 agreements: 0

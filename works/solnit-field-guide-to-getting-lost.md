@@ -20,7 +20,8 @@ lc_subjects:
   - "Arts -- Philosophy"
   - "Culture"
   - "Travel -- Philosophy"
-topics: []
+topics:
+  - "essays"
 score: 1
 mentions: 1
 agreements: 0

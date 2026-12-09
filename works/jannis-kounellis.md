@@ -14,7 +14,10 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Jannis_Kounellis"
 wikidata: "Q472557"
 ulan: "500047400"
-topics: []
+topics:
+  - "installation-art"
+  - "sculpture"
+  - "materials-and-process"
 score: 1
 mentions: 1
 agreements: 0

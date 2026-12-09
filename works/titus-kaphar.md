@@ -14,7 +14,9 @@ url: "https://www.kapharstudio.com/"
 wikipedia: "https://en.wikipedia.org/wiki/Titus_Kaphar"
 wikidata: "Q28839817"
 ulan: "500474376"
-topics: []
+topics:
+  - "african-american-art"
+  - "painting"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +25,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "african-american-art"
+topics_suggested: []
 ---
 
 # Titus Kaphar

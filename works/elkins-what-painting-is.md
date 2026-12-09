@@ -16,7 +16,9 @@ amazon: "https://www.amazon.co.uk/dp/1138319880?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781138319882"
 lc_subjects:
   - "Painting"
-topics: []
+topics:
+  - "painting"
+  - "materials-and-process"
 score: 2
 mentions: 1
 agreements: 1

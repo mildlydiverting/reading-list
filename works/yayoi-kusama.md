@@ -15,7 +15,9 @@ url: "https://yayoi-kusama.jp/"
 wikipedia: "https://en.wikipedia.org/wiki/Yayoi_Kusama"
 wikidata: "Q231121"
 ulan: "500122518"
-topics: []
+topics:
+  - "installation-art"
+  - "interactive-and-immersive-art"
 score: 1
 mentions: 1
 agreements: 0
@@ -24,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "interactive-and-immersive-art"
+topics_suggested: []
 ---
 
 # Yayoi Kusama

@@ -14,7 +14,10 @@ url: "https://www.hockney.com/"
 wikipedia: "https://en.wikipedia.org/wiki/David_Hockney"
 wikidata: "Q159907"
 ulan: "500017273"
-topics: []
+topics:
+  - "painting"
+  - "drawing"
+  - "printmaking"
 score: 1
 mentions: 1
 agreements: 0
@@ -23,8 +26,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "drawing"
+topics_suggested: []
 ---
 
 # David Hockney

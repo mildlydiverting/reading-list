@@ -12,7 +12,8 @@ isbn: "9780983472506"
 citation: "West, A. (2011) *Mapping the Intelligence of Artistic Work: An Explorative Guide to Making, Thinking and Writing*. Edited by K. Weslien. Moth Press."
 amazon: "https://www.amazon.co.uk/dp/0983472505?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780983472506"
-topics: []
+topics:
+  - "studio-practice"
 score: 1
 mentions: 1
 agreements: 0
@@ -21,8 +22,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "studio-practice"
+topics_suggested: []
 ---
 
 # Mapping the Intelligence of Artistic Work: An Explorative Guide to Making, Thinking and Writing

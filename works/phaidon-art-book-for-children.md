@@ -11,7 +11,9 @@ isbn: "9780714845111"
 citation: "Phaidon Editors (2005) *The Art Book for Children*. Phaidon Press."
 amazon: "https://www.amazon.co.uk/dp/0714845116?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19369425W"
-topics: []
+topics:
+  - "introduction"
+  - "art-education"
 score: 1
 mentions: 1
 agreements: 0

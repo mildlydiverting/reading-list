@@ -23,7 +23,9 @@ lc_subjects:
   - "Art, Modern -- 20th century"
   - "Art, Modern -- 21st century"
   - "Art -- Philosophy"
-topics: []
+topics:
+  - "introduction"
+  - "art-since-2000"
 score: 2
 mentions: 1
 agreements: 1
@@ -32,8 +34,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "introduction"
+topics_suggested: []
 ---
 
 # Tate: Contemporary Art Decoded

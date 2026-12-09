@@ -12,7 +12,9 @@ citation: "Cuffie, C., Snowden, R., Portnoy, S. and Peeters, J. (2022) *Curtis C
 bookshop: "https://uk.bookshop.org/a/18816/9781953691156"
 amazon: "https://www.amazon.co.uk/dp/1953691153?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL28922963W"
-topics: []
+topics:
+  - "sculpture"
+  - "african-american-art"
 score: 1
 mentions: 1
 agreements: 0

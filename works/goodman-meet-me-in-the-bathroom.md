@@ -13,7 +13,8 @@ citation: "Goodman, L. (2017) *Meet Me in the Bathroom: Rebirth and Rock and Rol
 bookshop: "https://uk.bookshop.org/a/18816/9780571337996"
 amazon: "https://www.amazon.co.uk/dp/0571337996?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780571337996"
-topics: []
+topics:
+  - "culture-and-society"
 score: 1
 mentions: 1
 agreements: 0

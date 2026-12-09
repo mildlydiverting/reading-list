@@ -20,7 +20,10 @@ bisac:
   - "Art / Conceptual"
 lc_subjects:
   - "Interactive art"
-topics: []
+topics:
+  - "social-practice"
+  - "criticism"
+  - "survey"
 score: 9
 mentions: 7
 agreements: 2

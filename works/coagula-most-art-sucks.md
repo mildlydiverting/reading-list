@@ -11,7 +11,10 @@ isbn: "9781889195162"
 citation: "*Most Art Sucks: Five Years of Coagula* (1998). Smart Art Press."
 amazon: "https://www.amazon.co.uk/dp/1889195162?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781889195162"
-topics: []
+topics:
+  - "art-world"
+  - "criticism"
+  - "periodicals"
 score: 1
 mentions: 1
 agreements: 0
@@ -20,9 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "art-world"
-  - "criticism"
+topics_suggested: []
 ---
 
 # Most Art Sucks: Five Years of Coagula

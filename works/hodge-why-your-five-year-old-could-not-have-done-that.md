@@ -13,7 +13,8 @@ citation: "Hodge, S. (2012) *Why Your Five-Year-Old Could Not Have Done That: Mo
 bookshop: "https://uk.bookshop.org/a/18816/9780500290477"
 amazon: "https://www.amazon.co.uk/dp/0500290474?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL17403498W"
-topics: []
+topics:
+  - "introduction"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,8 +23,7 @@ platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
-topics_suggested:
-  - "introduction"
+topics_suggested: []
 ---
 
 # Why Your Five Year Old Could Not Have Done That

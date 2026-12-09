@@ -14,7 +14,9 @@ url:
 wikipedia: "https://en.wikipedia.org/wiki/Marjorie_Perloff"
 wikidata: "Q6766320"
 ulan: "500780655"
-topics: []
+topics:
+  - "criticism"
+  - "poetry"
 score: 1
 mentions: 1
 agreements: 0
