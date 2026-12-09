@@ -13,6 +13,12 @@ citation: "Belting, H., Buddensieg, A. and Weibel, P. (eds) (2013) *The Global C
 bookshop: "https://uk.bookshop.org/a/18816/9780262518345"
 amazon: "https://www.amazon.co.uk/dp/0262518341?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL17575147W"
+lc_subjects:
+  - "Art and globalization -- Exhibitions"
+  - "Art, Modern -- 20th century -- Exhibitions"
+  - "Art, Modern -- 21st century -- Exhibitions"
+  - "Globalization in art -- Exhibitions"
+  - "Biennials (Art fairs)"
 topics:
   - "art-since-2000"
   - "art-world"

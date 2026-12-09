@@ -4,9 +4,10 @@ title: "Goodreads list: Top Artist's Writings, Diaries & Autobiographies"
 creator: "Goodreads"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.goodreads.com/list/show/144512.Top_Artist_s_Writings_Diaries_Autobiographies"
 topics:
   - "artists-writings"
 score: 1
@@ -24,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Goodreads list, ranked by readers' votes, of books written by artists: diaries, letters, autobiographies and other writings. Created by Enrique Polanco.
 
 ## Why it matters
 
+The thread's starter shared it and asked people to add books and vote. Suggested in the r/ContemporaryArt thread “Artist Writings: Care to add books/ vote on this list?”.
 
 ## Notes
+
+Checked 9 Dec 2026: 33 books, 4 voters. Its books are the curated list `goodreads-2020`.
 
 ## Recommended in
 

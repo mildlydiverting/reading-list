@@ -13,6 +13,10 @@ citation: "Salle, D. (2016) *How to See: Looking, Talking, and Thinking about Ar
 bookshop: "https://uk.bookshop.org/a/18816/9780393248135"
 amazon: "https://www.amazon.co.uk/dp/0393248135?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20178740W"
+lc_subjects:
+  - "Art, Modern -- 20th century"
+  - "Art, Modern -- 21st century"
+  - "Art appreciation"
 topics: []
 score: 0
 mentions: 1

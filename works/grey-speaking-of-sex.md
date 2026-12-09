@@ -13,6 +13,9 @@ citation: "Grey, A. (1993) *Speaking of Sex: The Limits of Language*. London: Ca
 bookshop: "https://uk.bookshop.org/a/18816/9780304326983"
 amazon: "https://www.amazon.co.uk/dp/0304326984?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1740272W"
+lc_subjects:
+  - "Language and languages -- Sex differences"
+  - "Interpersonal relations"
 topics: []
 score: 0
 mentions: 1

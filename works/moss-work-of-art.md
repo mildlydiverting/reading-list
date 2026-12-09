@@ -14,6 +14,8 @@ citation: "Moss, A. (2024) *The Work of Art: How Something Comes from Nothing*. 
 bookshop: "https://uk.bookshop.org/a/18816/9780593297582"
 amazon: "https://www.amazon.co.uk/dp/059329758X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL37624891W"
+lc_subjects:
+  - "Art -- Psychology"
 topics:
   - "studio-practice"
   - "materials-and-process"

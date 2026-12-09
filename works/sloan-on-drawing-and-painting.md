@@ -14,6 +14,9 @@ citation: "Sloan, J. (2000) *John Sloan on Drawing and Painting: Gist of Art*. M
 bookshop: "https://uk.bookshop.org/a/18816/9780486409474"
 amazon: "https://www.amazon.co.uk/dp/0486409473?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL3282423W"
+lc_subjects:
+  - "Art -- Study and teaching"
+  - "Art -- Philosophy"
 topics: []
 score: 0
 mentions: 1

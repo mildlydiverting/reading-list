@@ -13,6 +13,10 @@ citation: "Clark, T.J. (2006) *The Sight of Death: An Experiment in Art Writing*
 bookshop: "https://uk.bookshop.org/a/18816/9780300137583"
 amazon: "https://www.amazon.co.uk/dp/0300137583?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL23400W"
+lc_subjects:
+  - "Poussin, Nicolas, 1594?-1665 -- Criticism and interpretation"
+  - "Landscapes in art"
+  - "Painting -- Psychological aspects"
 topics:
   - "painting"
   - "criticism"

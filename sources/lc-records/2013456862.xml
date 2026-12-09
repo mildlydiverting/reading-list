@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>You are here</title>
+    <subTitle>art after the internet</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Kholeif, Omar,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">xxk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2014</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Manchester :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cornerhouse ;</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>SPACE,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2014.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>253 pages : illustrations ; 24 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Preamble / Omar Kholeif -- Foreword / Ed Halter -- Essays. The new aesthetic and its politics / James Bridle ; The context of the digital : a brief inquiry into online relationships / Gene McHugh ; Art after social media / Brad Troemel ; Societies of out of control : language and technology in Ryan Trecartin's movies / Brian Droitcour ; Post-internet : what it is and what it was / Michael Connor ; Against the novelty of new media : the resuscitation of the authentic / Erika Balsom ; The curator's new medium / Omar Kholeif ; Contra-internet aesthetics / Zach Blas -- Provocations. Writers in the expanded field / Lucia Pietroiusti ; Notes on post-internet / Jennifer Chan ; Dataforming the Hinternet / Sophia Al-Maria ; OurSpace : take the net in your hands / Stephanie Bailey ; Post-whatever #usermilitia / Jesse Darling ; Where to for public space? / Constant Dullaart ; Protocological hope / Başak Senova -- Projects. Naturally speaking / Tyler Coburn ; Redact variations (Baghdad observer) / Jamie Shovlin ; Important portraits / Jeremy Bailey ; Virtual worlds / Jon Rafman ; Resolution 978HD : a visual essay / Model Court ; A technology of behaviour / Sam Ashby ; May amnesia never kiss us on the mouth / Basel Abbas &amp; Ruanne Abou-Rahme ; Questionnaire / James Richards -- A note on capitalization / Stephanie Bailey.</tableOfContents>
+  <note type="statement of responsibility">edited by Omar Kholeif.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Art and the Internet</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Technology and the arts</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Technological innovations</topic>
+  </subject>
+  <classification authority="lcc">NX180.I57 Y68 2014</classification>
+  <identifier type="isbn">9780956957177</identifier>
+  <identifier type="isbn">095695717X</identifier>
+  <identifier type="lccn">2013456862</identifier>
+  <identifier type="oclc">880543344</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">FQG</recordContentSource>
+    <recordCreationDate encoding="marc">140130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607060738.6</recordChangeDate>
+    <recordIdentifier>18146275</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -13,6 +13,9 @@ citation: "Steinberg, S. and Buzzi, A. (2002) *Reflections and Shadows*. New Yor
 bookshop: "https://uk.bookshop.org/a/18816/9780375505713"
 amazon: "https://www.amazon.co.uk/dp/0375505717?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL520313W"
+lc_subjects:
+  - "Steinberg, Saul"
+  - "Artists -- United States -- Biography"
 topics: []
 score: 0
 mentions: 1

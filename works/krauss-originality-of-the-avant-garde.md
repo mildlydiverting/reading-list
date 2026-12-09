@@ -13,6 +13,10 @@ citation: "Krauss, R.E. (1985) *The Originality of the Avant-Garde and Other Mod
 bookshop: "https://uk.bookshop.org/a/18816/9780262610469"
 amazon: "https://www.amazon.co.uk/dp/0262610469?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL515737W"
+lc_subjects:
+  - "Avant-garde (Aesthetics) -- History -- 20th century"
+  - "Modernism (Art) -- Themes, motives"
+  - "Creation (Literary, artistic, etc.) -- Psychological aspects"
 topics:
   - "criticism"
   - "theory"

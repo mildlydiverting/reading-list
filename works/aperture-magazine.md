@@ -4,7 +4,7 @@ title: "Aperture"
 creator: "Aperture Foundation"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Aperture magazine"
@@ -27,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+Non-profit photography publisher in New York: *Aperture* magazine, photobooks, a gallery and the PhotoBook Awards.
 
 ## Why it matters
 
+Recommended for current avant-garde photography. Suggested in the r/ContemporaryArt thread “Book suggestion for post modern/avante garde photography”.
 
 ## Notes
+
+Checked 9 Dec 2026: active (magazine issue 265, winter 2026).
 
 ## Recommended in
 

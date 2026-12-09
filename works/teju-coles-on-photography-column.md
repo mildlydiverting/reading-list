@@ -1,12 +1,14 @@
 ---
 id: "teju-coles-on-photography-column"
-title: "Teju Cole's \"On Photography\" column (NYT Magazine)"
+title: "Teju Cole's “On Photography” column"
 creator: "Teju Cole"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Teju Cole's \"On Photography\" column (NYT Magazine)"
+url: "https://www.nytimes.com/column/on-photography"
 topics:
   - "photography"
   - "criticism"
@@ -21,15 +23,19 @@ venues:
 topics_suggested: []
 ---
 
-# Teju Cole's "On Photography" column (NYT Magazine)
+# Teju Cole's “On Photography” column
 
 ## Description
 
+Teju Cole's “On Photography” column for the *New York Times Magazine*, which looked closely at photographs and at the politics of seeing.
 
 ## Why it matters
 
+Recommended because Cole is an excellent photography critic and a terrific writer. Suggested in the r/ContemporaryArt thread “Interesting recent books *about* photography?”.
 
 ## Notes
+
+Cole wrote the column monthly from 2015 to 2019 ([Gagosian Quarterly](https://gagosian.com/quarterly/contributors/teju-cole)). #TODO - the New York Times page couldn't be checked automatically; open it by hand.
 
 ## Recommended in
 

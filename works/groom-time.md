@@ -9,12 +9,16 @@ checked: false
 aliases: []
 series:
   - "whitechapel-documents-of-contemporary-art-series"
-openlibrary: "https://openlibrary.org/works/OL19551312W"
 isbn: "9780262519663"
-bookshop: "https://uk.bookshop.org/a/18816/9780262519663"
-amazon: "https://www.amazon.co.uk/dp/0262519666?tag=mildlydiverti-21"
 lccn: "2013012828"
 citation: "Groom, A. (ed.) (2013) *Time*. London: Whitechapel Gallery."
+bookshop: "https://uk.bookshop.org/a/18816/9780262519663"
+amazon: "https://www.amazon.co.uk/dp/0262519666?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/works/OL19551312W"
+lc_subjects:
+  - "Time in art"
+  - "Arts, Modern -- 20th century"
+  - "Arts, Modern -- 21st century"
 topics:
   - "time"
   - "artists-writings"

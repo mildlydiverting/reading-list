@@ -12,6 +12,8 @@ lccn: "00057882"
 citation: "Manovich, L. (2002) *The Language of New Media*. Cambridge, MA: MIT Press."
 amazon: "https://www.amazon.co.uk/dp/0262133741?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL7798149W"
+lc_subjects:
+  - "Mass media -- Technological innovations"
 topics:
   - "new-media-art"
   - "theory"

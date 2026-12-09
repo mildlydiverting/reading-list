@@ -13,6 +13,10 @@ citation: "Sennett, R. (2008) *The Craftsman*. New Haven: Yale University Press.
 bookshop: "https://uk.bookshop.org/a/18816/9780300119091"
 amazon: "https://www.amazon.co.uk/dp/0300119097?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1870880W"
+lc_subjects:
+  - "Work"
+  - "Work -- Moral and ethical aspects"
+  - "Motivation (Psychology)"
 topics: []
 score: 0
 mentions: 1

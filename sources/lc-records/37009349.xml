@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Dear Theo</title>
+    <subTitle>the autobiography of Vincent Van Gogh</subTitle>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Brieven aan zijn broeder] Abridgment. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Gogh, Vincent van,</namePart>
+    <namePart type="date">1853-1890</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Gogh, Theo van,</namePart>
+    <namePart type="date">1857-1891</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Stone, Irving,</namePart>
+    <namePart type="date">1903-1989</namePart>
+    <role>
+      <roleTerm type="text">ed</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Houghton Mifflin company</namePart>
+    </agent>
+    <dateIssued>1937</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>ix, p., 1 l., 572 p. plates, 2 port. (incl. front.) 22 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Irving Stone.</note>
+  <note>An abridgment of The letters of Vincent van Gogh to his brother.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-ne---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painters</topic>
+    <geographic>Netherlands</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <classification authority="lcc">ND653.G7 A43 1937</classification>
+  <classification authority="ddc">927.5</classification>
+  <identifier type="lccn">37009349</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">790718</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607043754.9</recordChangeDate>
+    <recordIdentifier>1691076</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

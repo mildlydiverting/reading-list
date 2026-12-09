@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>On art and life</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Ruskin, John,</namePart>
+    <namePart type="date">1819-1900</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Penguin Books</namePart>
+    </agent>
+    <dateIssued>2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>97 p. ; 19 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The nature of Gothic -- The work of iron.</tableOfContents>
+  <note type="statement of responsibility">John Ruskin.</note>
+  <note>"Published in Penguin Books (U.K.) 2004."--T.p. verso.</note>
+  <note>Works originally published 1853-1859.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+  </subject>
+  <classification authority="lcc">N7445.2 .R793 2005</classification>
+  <classification authority="ddc" edition="22">709</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Great ideas</title>
+    </titleInfo>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Nature of Gothic</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Ruskin, John,</namePart>
+      <namePart type="date">1819-1900</namePart>
+    </name>
+  </relatedItem>
+  <relatedItem type="constituent">
+    <titleInfo>
+      <title>Work of iron</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Ruskin, John,</namePart>
+      <namePart type="date">1819-1900</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0143036289</identifier>
+  <identifier type="isbn">9780143036289</identifier>
+  <identifier type="lccn">2005047447</identifier>
+  <identifier type="oclc">59360266</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050407</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606214956.2</recordChangeDate>
+    <recordIdentifier>13923113</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

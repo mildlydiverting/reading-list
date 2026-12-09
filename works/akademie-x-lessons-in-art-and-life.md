@@ -13,6 +13,10 @@ citation: "Morrill, R. (ed.) (2015) *Akademie X: Lessons in Art + Life*. London:
 bookshop: "https://uk.bookshop.org/a/18816/9780714867366"
 amazon: "https://www.amazon.co.uk/dp/0714867365?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20007003W"
+lc_subjects:
+  - "Art, Modern -- Vocational guidance"
+  - "Art, Modern"
+  - "Artists' writings"
 topics: []
 score: 0
 mentions: 1

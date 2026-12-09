@@ -15,6 +15,9 @@ citation: "Tarkovsky, A. (1993) *Time Within Time: The Diaries, 1970-1986*. Lond
 bookshop: "https://uk.bookshop.org/a/18816/9780571167173"
 amazon: "https://www.amazon.co.uk/dp/0571167179?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL3403784W"
+lc_subjects:
+  - "Tarkovskiĭ, Andreĭ Arsenʹevich, 1932-1986 -- Diaries"
+  - "Motion picture producers and directors -- Soviet Union -- Diaries"
 topics:
   - "artists-writings"
   - "moving-image"

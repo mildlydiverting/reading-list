@@ -13,6 +13,12 @@ citation: "Clement, J. (2014) *Widow Basquiat: A Love Story*. New York: Broadway
 bookshop: "https://uk.bookshop.org/a/18816/9781782114246"
 amazon: "https://www.amazon.co.uk/dp/1782114246?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19990028W"
+lc_subjects:
+  - "Basquiat, Jean Michel -- Friends and associates"
+  - "Basquiat, Jean Michel -- Relations with women"
+  - "Mallouk, Suzanne"
+  - "African American artists -- Biography"
+  - "New York (N.Y.) -- Biography"
 topics:
   - "biography"
   - "fiction"

@@ -13,6 +13,10 @@ citation: "Hochschild, A.R. (2003) *The Managed Heart: Commercialization of Huma
 bookshop: "https://uk.bookshop.org/a/18816/9780520272941"
 amazon: "https://www.amazon.co.uk/dp/0520272943?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2627283W"
+lc_subjects:
+  - "Emotions -- Economic aspects"
+  - "Work -- Psychological aspects"
+  - "Employee motivation"
 topics:
   - "labour"
 score: 1

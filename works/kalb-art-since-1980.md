@@ -14,6 +14,9 @@ citation: "Kalb, P.R. (2014) *Art Since 1980: Charting the Contemporary*. London
 bookshop: "https://uk.bookshop.org/a/18816/9781780672809"
 amazon: "https://www.amazon.co.uk/dp/1780672802?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21510794W"
+lc_subjects:
+  - "Art, Modern -- 20th century"
+  - "Art, Modern -- 21st century"
 topics: []
 score: 0
 mentions: 1

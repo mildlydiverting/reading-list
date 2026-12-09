@@ -11,12 +11,21 @@ For whoever picks this up next (person or model). Read `README.md` for the routi
 | Mentions | 1,793 |
 | Works | 1,351 (326 added 9 Dec; all enriched except 5 artists) |
 | Enriched | All books; all artists and writers except 5 from 9 Dec (see below) |
-| To enrich | 167: websites 56, films 38, articles 31, organisations 25, podcasts 8, series 4, artists 5 |
+| To enrich | 111: films 38, articles 31, organisations 25, podcasts 8, series 4, artists 5 (all websites done 9 Dec) |
 | Topics | 68 agreed in `data/topics.csv`; applied to 1,022 works (3 have none); Topic filter on the page |
 | Covers | 633 in `sources/covers/` |
 | LC records | 404 in `sources/lc-records/` |
 
 **The page is live at https://mildlydiverting.github.io/dt-readinglist/** and republishes itself on every push to `main` (GitHub Actions runs `build.py`). To check changes before pushing: `python3 scripts/build.py`, then `python3 -m http.server 8000 -d outputs/page` and open http://localhost:8000.
+
+## 2026-12-09 (afternoon): websites and Bookshop checker
+
+- All 56 remaining websites enriched (`data/enrichment/2026-12-09-websites-02.json`). Each link opened with WebFetch on 9 Dec; status in Notes. `enrich-batch.py` now also takes `url`.
+- Not checked (site blocks or didn't answer automated access): AAAARG, UbuWeb Film, UV Production House, the NYT "On Photography" column page. Each has a `#TODO` to open by hand. UV Production House still needs a real description.
+- Possibly stopped publishing (check): AIGA Eye on Design (newest seen Dec 2022), Juxtapoz (site calls itself a read-only archive), The Believer (newest issue spring 2024), October (newest listed no. 188, spring 2024).
+- Decisions for Kim: *Art Reboot* is a book (Hugh Moss, Pavilion), filed as a website; k-punk.org is someone else's copy of Fisher's blog (original address down); the Art School Google Drive folder and AAAARG/Monoskop host copyright texts, so decide whether to link them.
+- Teju Cole column title fixed (was cut off at the quote mark).
+- New `scripts/check-bookshop.py`: see "Edition and link policy" below.
 
 ## 2026-12-09 (night, later): the last 43 artists
 
@@ -175,4 +184,4 @@ Look each book up with the Books and citations MCP (LC record first: it gives IS
 - US editions are fine to cite. Don't add a "UK print edition not found" #TODO.
 - A working link matters more than the edition. Where Open Library has a works page (`/works/OL…W`), link that in preference to an edition page or a Bookshop.org ISBN URL.
 - Only link a Bookshop.org URL if the ISBN is confirmed in a catalogue; many existing ones 404.
-- Later task: check every Bookshop.org link in `works/` (many 404). Needs a script run on the Mac, as the workspace shell has no network.
+- Later task: check every Bookshop.org link in `works/` (many 404). Script ready: `python3 scripts/check-bookshop.py` (run on the Mac; slow, random 10–30 s gaps and long breaks, resumable; report in `outputs/bookshop-check.csv`, changes nothing). Bookshop blocks the plain script (403, tried 9 Dec), so use `python3 scripts/check-bookshop.py --browser`: it writes `outputs/bookshop-check-browser.js` to paste into the console of a uk.bookshop.org tab (same pace, resumes, downloads `bookshop-check.csv` for `outputs/`).

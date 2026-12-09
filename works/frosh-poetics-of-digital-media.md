@@ -13,6 +13,9 @@ citation: "Frosh, P. (2019) *The Poetics of Digital Media*. Medford, MA: Polity 
 bookshop: "https://uk.bookshop.org/a/18816/9780745651323"
 amazon: "https://www.amazon.co.uk/dp/0745651321?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20519229W"
+lc_subjects:
+  - "Mass media -- Philosophy"
+  - "Digital media -- Philosophy"
 topics:
   - "digital-art"
   - "photography"

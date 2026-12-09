@@ -9,6 +9,10 @@ checked: false
 aliases: []
 lccn: "06046243"
 openlibrary: "https://openlibrary.org/works/OL695352W"
+lc_subjects:
+  - "Life"
+  - "Aesthetics -- Early works to 1800"
+  - "Science"
 topics: []
 score: 0
 mentions: 1

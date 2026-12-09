@@ -4,9 +4,10 @@ title: "Art School Google Drive folder (critical theory essays)"
 creator: ""
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://drive.google.com/drive/mobile/folders/0B-QUfvoP4k8NcWMzek1VaGFjOW8?resourcekey=0-jREAazj2q_Q7K-nKj3IeVA"
 topics:
   - "theory"
   - "art-education"
@@ -26,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Shared Google Drive folder called “Art School”, passed around Reddit, of essays and chapters on critical theory for artists.
 
 ## Why it matters
 
+Recommended several times as a ready-made critical theory reader for artists without an art degree. Suggested in 3 lists, including “I don’t have art degree. What should I read to compensate?” and “Recommended reading to prepare for studio MFA programs?”.
 
 ## Notes
+
+Checked 9 Dec 2026: the folder opens, but its contents couldn't be listed automatically. #TODO - open it by hand to see what's in it; it may hold copyright texts.
 
 ## Recommended in
 

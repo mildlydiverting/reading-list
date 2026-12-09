@@ -8,9 +8,9 @@ status: "enriched"
 checked: false
 aliases: []
 lccn: "03012918"
+url: "https://archive.org/details/designanexposit00hattgoog"
 citation: "Hatton, R.G. (1902) *Design: An Exposition of the Principles and Practice of the Making of Patterns*. London: Chapman and Hall."
 amazon: "https://www.amazon.co.uk/dp/1019076909?tag=mildlydiverti-21"
-url: "https://archive.org/details/designanexposit00hattgoog"
 lc_subjects:
   - "Decoration and ornament"
   - "Patternmaking"

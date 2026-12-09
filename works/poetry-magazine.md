@@ -4,7 +4,7 @@ title: "Poetry (magazine)"
 creator: "Poetry Foundation"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Poetry litmag"
@@ -28,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+*Poetry* magazine, published by the Poetry Foundation in Chicago: new poems and essays, with an archive.
 
 ## Why it matters
 
+Suggested for seeing who is writing now. Suggested in the r/ContemporaryArt thread “What books would you recommend for digging deeper into contemporary art theory + What books do you recommend that are not directly about art but can be a great inspiration?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads.
 
 ## Recommended in
 

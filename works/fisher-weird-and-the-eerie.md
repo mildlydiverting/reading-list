@@ -13,6 +13,9 @@ citation: "Fisher, M. (2016) *The Weird and the Eerie*. London: Repeater Books."
 bookshop: "https://uk.bookshop.org/a/18816/9781910924389"
 amazon: "https://www.amazon.co.uk/dp/1910924385?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL23884794W"
+lc_subjects:
+  - "Fiction -- 20th century -- History and criticism"
+  - "Horror in literature"
 topics:
   - "theory"
   - "essays"

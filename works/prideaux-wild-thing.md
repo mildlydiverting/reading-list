@@ -13,6 +13,13 @@ citation: "Prideaux, S. (2024) *Wild Thing: A Life of Paul Gauguin*. New York: W
 bookshop: "https://uk.bookshop.org/a/18816/9781324020424"
 amazon: "https://www.amazon.co.uk/dp/1324020423?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL37828156W"
+lc_subjects:
+  - "Gauguin, Paul, 1848-1903"
+  - "Painters -- France -- Biography"
+  - "Painting, French -- 19th century"
+  - "Post-impressionism (Art) -- France"
+  - "Primitivism in art -- France"
+  - "Tahiti (French Polynesia : Island) -- In art"
 topics:
   - "biography"
   - "painting"

@@ -12,6 +12,8 @@ lccn: "00030881"
 citation: "Clark, L. (2000) *Tulsa*. New York: Grove Press."
 amazon: "https://www.amazon.co.uk/dp/0802137482?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL4676720W"
+lc_subjects:
+  - "Drug addicts -- Oklahoma -- Tulsa -- Pictorial works"
 topics:
   - "photography"
 score: 1

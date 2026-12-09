@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Of walking in ice</title>
+    <subTitle>Munich-Paris, 23 November-14 December 1974</subTitle>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Vom Gehen im Eis. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Herzog, Werner,</namePart>
+    <namePart type="date">1942-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Herzog, Martje,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Greenberg, Alan,</namePart>
+    <role>
+      <roleTerm type="text">translator</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mnu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First University of Minnesota Press edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Minneapolis :</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of Minnesota Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ger</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>125 pages ; 21 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">In the winter of 1974, filmmaker Werner Herzog made a three week solo journey from Munich to Paris on foot. He believed it was the only way his close friend, film historian Lotte Eisner, would survive a horrible sickness that had overtaken her.</abstract>
+  <note type="statement of responsibility">Werner Herzog ; translated by Martje Herzog and Alan Greenberg.</note>
+  <subject>
+    <geographicCode authority="marcgac">e------</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Herzog, Werner,</namePart>
+      <namePart type="date">1942-</namePart>
+    </name>
+    <topic>Travel</topic>
+    <geographic>Germany</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Herzog, Werner,</namePart>
+      <namePart type="date">1942-</namePart>
+    </name>
+    <topic>Travel</topic>
+    <geographic>France</geographic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Herzog, Werner, 1942-</topic>
+    <genre>Diaries</genre>
+  </subject>
+  <classification authority="lcc">PT2668.E774 V6513 2015</classification>
+  <classification authority="ddc" edition="23">838/.91403</classification>
+  <identifier type="isbn">9780816697328</identifier>
+  <identifier type="lccn">2014040586</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">141107</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20260708184744.3</recordChangeDate>
+    <recordIdentifier>18364933</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

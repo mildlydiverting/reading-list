@@ -4,9 +4,10 @@ title: "WikiArt"
 creator: "wikiart.org"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.wikiart.org/"
 topics:
   - "survey"
 score: 1
@@ -26,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Online encyclopedia of art: a large searchable database of images of paintings, with artist biographies.
 
 ## Why it matters
 
+Suggested as a place to spend time browsing. Suggested in the r/ContemporaryArt thread “I don’t have art degree. What should I read to compensate?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads. Image quality and attributions vary.
 
 ## Recommended in
 

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Video art</title>
+    <subTitle>the first fifty years</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>London, Barbara,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London [England] ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>279 pages : illustrations (some color) ; 21 cm</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Barbara London.</note>
+  <note type="bibliography">Includes bibliographical references (pages 268-273) and index.</note>
+  <subject authority="lcsh">
+    <name type="corporate">
+      <namePart>Museum of Modern Art (New York, N.Y.)</namePart>
+    </name>
+    <topic>Exhibitions</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Video installations (Art)</topic>
+    <topic>Exhibitions</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+    <topic>Exhibitions</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+    <topic>Exhibitions</topic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">N6494.V53 L63 2020</classification>
+  <classification authority="ddc" edition="23">777</classification>
+  <identifier type="isbn">9780714877594</identifier>
+  <identifier type="lccn">2020303465</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">201023</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607103529.6</recordChangeDate>
+    <recordIdentifier>21766952</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

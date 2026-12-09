@@ -4,9 +4,10 @@ title: "Art Reboot (Pavilion Gallery catalogue)"
 creator: "Pavilion Gallery"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://paviliongallery.com/catalogues/pavilion-summer-2022-4f5fj"
 topics:
   - "museums-and-galleries"
 score: 1
@@ -25,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+Hardback catalogue by Hugh Moss from Pavilion, a London online gallery of Chinese and diaspora art. It argues that ideas usually credited to 20th-century Western art were central to Chinese art for about two thousand years.
 
 ## Why it matters
 
+Linked as one of three books to read to get into contemporary art. Suggested in the r/ContemporaryArt thread “Give me three books to read if I would like to get into/understand contemporary art?”.
 
 ## Notes
+
+Checked 9 Dec 2026: on sale at Pavilion. #TODO - this is a book, not a website: change `type` to book and enrich it as one?
 
 ## Recommended in
 

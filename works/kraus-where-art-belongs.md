@@ -13,6 +13,8 @@ citation: "Kraus, C. (2011) *Where Art Belongs*. Los Angeles, CA: Semiotext(e)."
 bookshop: "https://uk.bookshop.org/a/18816/9781584350989"
 amazon: "https://www.amazon.co.uk/dp/1584350989?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL16263951W"
+lc_subjects:
+  - "Art, Modern -- 21st century -- Themes, motives"
 topics:
   - "criticism"
   - "essays"

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Thoughts on art and life</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Leonardo,</namePart>
+    <namePart type="termsOfAddress">da Vinci,</namePart>
+    <namePart type="date">1452-1519</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Baring, Maurice,</namePart>
+    <namePart type="date">1874-1945</namePart>
+    <role>
+      <roleTerm type="text">tr</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Einstein, Lewis,</namePart>
+    <namePart type="date">1877-1967</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Oliver Wendell Holmes Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>The Merrymount Press</namePart>
+    </agent>
+    <dateIssued>1906</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language objectPart="translation">
+    <languageTerm authority="iso639-2b" type="code">ita</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxiv, [1], 200, [2] p. ; 25 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Thoughts on life.--Thoughts on art.--Thoughts on science.--Bibliographical note.--Table of references.</tableOfContents>
+  <note type="statement of responsibility">by Leonardo da Vinci; tr. by Maurice Baring.</note>
+  <note>Title within red ornamental border; side-notes in red.</note>
+  <note>"Of this volume translated by Maurice Baring and edited by Lewis Einstein with types &amp; decorations by Herbert P. Horne CCCIII copies were printed by D.B. Updike at the Merrymount Press Boston Massachusetts in the month of September MCMVI."</note>
+  <subject authority="lcsh">
+    <topic>Life</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Aesthetics</topic>
+    <genre>Early works to 1800</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Science</topic>
+  </subject>
+  <classification authority="lcc">ND623.L5 A6</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The humanists' library, ed. by Lewis Einstein</title>
+      <partNumber>I</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">06046243</identifier>
+  <identifier type="oclc">1202446</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">750306</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250608044400.7</recordChangeDate>
+    <recordIdentifier>9615133</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

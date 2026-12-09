@@ -13,6 +13,8 @@ lccn: "85062476"
 citation: "Krauss, R.E. (1986) *Richard Serra: Sculpture*. Edited by L. Rosenstock. With an essay by D. Crimp. New York: Museum of Modern Art."
 amazon: "https://www.amazon.co.uk/dp/0870705903?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL515740W"
+lc_subjects:
+  - "Serra, Richard, 1938-2024 -- Exhibitions"
 topics:
   - "sculpture"
   - "criticism"

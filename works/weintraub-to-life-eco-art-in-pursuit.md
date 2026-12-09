@@ -13,6 +13,12 @@ citation: "Weintraub, L. (2012) *To Life! Eco Art in Pursuit of a Sustainable Pl
 bookshop: "https://uk.bookshop.org/a/18816/9780520273627"
 amazon: "https://www.amazon.co.uk/dp/0520273621?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19340483W"
+lc_subjects:
+  - "Ecology in art"
+  - "Environmental protection in art"
+  - "Environment (Art)"
+  - "Art, Modern -- 20th century"
+  - "Art, Modern -- 21st century"
 topics:
   - "environment-and-ecology"
   - "survey"

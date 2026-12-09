@@ -13,6 +13,8 @@ citation: "Obrist, H.U. (2014) *Ways of Curating*. London: Allen Lane."
 bookshop: "https://uk.bookshop.org/a/18816/9780241950968"
 amazon: "https://www.amazon.co.uk/dp/0241950961?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21801774W"
+lc_subjects:
+  - "Art museums -- Curatorship"
 topics:
   - "curating"
   - "professional-practice"

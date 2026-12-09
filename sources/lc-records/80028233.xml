@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Maurice Utrillo</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Werner, Alfred,</namePart>
+    <namePart type="date">1911-1979</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Rewald, Sabine.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>H.N. Abrams</namePart>
+    </agent>
+    <dateIssued>1981</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>158 p. : ill. (some col.) ; 33 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">text by Alfred Werner ; commentaries by Alfred Werner and Sabine Rewald.</note>
+  <note>Includes index.</note>
+  <note type="bibliography">Bibliography: p. 153-154.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Utrillo, Maurice,</namePart>
+      <namePart type="date">1883-1955</namePart>
+    </name>
+  </subject>
+  <classification authority="lcc">ND553.U7 W48 1981</classification>
+  <classification authority="ddc" edition="19">759.4</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>The Library of great painters</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0810917254 :</identifier>
+  <identifier type="isbn">9780810917255</identifier>
+  <identifier type="lccn">80028233</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">810107</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607163046.6</recordChangeDate>
+    <recordIdentifier>4190836</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

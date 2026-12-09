@@ -13,6 +13,9 @@ citation: "Hodge, S. (2012) *Why Your Five-Year-Old Could Not Have Done That: Mo
 bookshop: "https://uk.bookshop.org/a/18816/9780500290477"
 amazon: "https://www.amazon.co.uk/dp/0500290474?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL17403498W"
+lc_subjects:
+  - "Art, Modern"
+  - "Art criticism"
 topics:
   - "introduction"
 score: 1

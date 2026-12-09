@@ -13,6 +13,10 @@ citation: "Schnabel, J. (1987) *CVJ: Nicknames of Maitre D's & Other Excerpts fr
 bookshop: "https://uk.bookshop.org/a/18816/9780394553139"
 amazon: "https://www.amazon.co.uk/dp/0394553136?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1741956W"
+lc_subjects:
+  - "Schnabel, Julian, 1951-"
+  - "Artists -- United States -- Biography"
+  - "Postmodernism -- United States"
 topics: []
 score: 0
 mentions: 1

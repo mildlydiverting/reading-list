@@ -13,6 +13,10 @@ citation: "Tschumi, B. (1996) *Architecture and Disjunction*. Cambridge, MA: MIT
 bookshop: "https://uk.bookshop.org/a/18816/9780262700603"
 amazon: "https://www.amazon.co.uk/dp/0262700603?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1727574W"
+lc_subjects:
+  - "Architecture and society -- History -- 20th century"
+  - "Joint occupancy of buildings"
+  - "Architecture -- Technological innovations"
 topics: []
 score: 0
 mentions: 1

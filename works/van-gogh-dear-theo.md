@@ -14,6 +14,8 @@ citation: "van Gogh, V. (1995) *Dear Theo: The Autobiography of Vincent van Gogh
 bookshop: "https://uk.bookshop.org/a/18816/9780452275041"
 amazon: "https://www.amazon.co.uk/dp/0452275040?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL29296268W"
+lc_subjects:
+  - "Painters -- Netherlands -- Biography"
 topics: []
 score: 0
 mentions: 1

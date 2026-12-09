@@ -12,6 +12,12 @@ lccn: "95031466"
 citation: "Abram, D. (1996) *The Spell of the Sensuous: Perception and Language in a More-Than-Human World*. New York: Pantheon Books."
 amazon: "https://www.amazon.co.uk/dp/067943819X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL15845262W"
+lc_subjects:
+  - "Philosophy of nature"
+  - "Human body (Philosophy)"
+  - "Sense (Philosophy)"
+  - "Perception (Philosophy)"
+  - "Human ecology"
 topics:
   - "environment-and-ecology"
   - "theory"

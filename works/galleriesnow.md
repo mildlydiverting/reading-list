@@ -4,7 +4,7 @@ title: "Galleries Now"
 creator: "galleriesnow.net"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.galleriesnow.net/"
@@ -25,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Listings guide to shows at modern and contemporary galleries in London, New York, Paris, Berlin, Hong Kong and other cities.
 
 ## Why it matters
 
+Recommended for knowing what's on where. Suggested in the r/ContemporaryArt thread “Looking for book recommendations on NYC contemporary art”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

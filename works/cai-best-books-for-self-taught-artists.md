@@ -4,9 +4,10 @@ title: "CAI: Best Books for Self-Taught Artists"
 creator: "Contemporary Art Issue"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.contemporaryartissue.com/the-ultimate-guide-to-the-best-books-for-self-taught-artists/"
 topics:
   - "art-education"
   - "introduction"
@@ -25,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+Contemporary Art Issue's guide to the best books for self-taught artists, by Julien Delagrange, in five sections plus a list of technique books.
 
 ## Why it matters
 
+Shared as a list of resources for artists without an art degree. Suggested in the r/ContemporaryArt thread “I don’t have art degree. What should I read to compensate?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads. Its books are the curated list `contemporary-art-issue-2023`.
 
 ## Recommended in
 

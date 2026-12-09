@@ -4,9 +4,10 @@ title: "Artstor"
 creator: "JSTOR"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.jstor.org/images"
 topics:
   - "survey"
 score: 1
@@ -24,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Large image library of art and architecture for teaching and research, now part of JSTOR. Access is mostly through universities and libraries.
 
 ## Why it matters
 
+Named as the image library one reader would want, if it weren't so expensive outside a school. Suggested in the r/ContemporaryArt thread “Modern/Contemporary (1900-2018?) illustrated art book recommendations?”.
 
 ## Notes
+
+Checked 9 Dec 2026: artstor.org now redirects to JSTOR's images page, which needs JavaScript, so its content wasn't checked.
 
 ## Recommended in
 

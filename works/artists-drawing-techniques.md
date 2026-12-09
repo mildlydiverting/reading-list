@@ -13,6 +13,8 @@ citation: "Philpott, L. (ed.) (2023) *Artist's Drawing Techniques*. 2nd edn. Lon
 bookshop: "https://uk.bookshop.org/a/18816/9780241650509"
 amazon: "https://www.amazon.co.uk/dp/024165050X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19745235W"
+lc_subjects:
+  - "Drawing -- Technique"
 topics: []
 score: 0
 mentions: 1

@@ -4,7 +4,7 @@ title: "The Art Newspaper"
 creator: "The Art Newspaper"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.theartnewspaper.com/"
@@ -29,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+International newspaper and website of art-world news, including museums and the market.
 
 ## Why it matters
 
+Recommended as worth a subscription for the art market. Suggested in 4 lists, including “Books on the art market” and “[Discussion] Contemporary Art News?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

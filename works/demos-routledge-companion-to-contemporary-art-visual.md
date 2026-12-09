@@ -13,6 +13,10 @@ citation: "Demos, T.J., Scott, E.E. and Banerjee, S. (eds) (2021) *The Routledge
 bookshop: "https://uk.bookshop.org/a/18816/9780367221102"
 amazon: "https://www.amazon.co.uk/dp/0367221101?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL25764679W"
+lc_subjects:
+  - "Climatic changes in art"
+  - "Art, Modern -- 21st century -- Themes, motives"
+  - "Art and social action -- History -- 21st century"
 topics:
   - "environment-and-ecology"
   - "essays"

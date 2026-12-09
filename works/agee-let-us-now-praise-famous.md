@@ -9,6 +9,8 @@ checked: false
 aliases: []
 lccn: "41013770"
 openlibrary: "https://openlibrary.org/works/OL116335W"
+lc_subjects:
+  - "Alabama -- Social conditions"
 topics: []
 score: 0
 mentions: 1

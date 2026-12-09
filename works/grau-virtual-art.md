@@ -13,6 +13,11 @@ citation: "Grau, O. (2003) *Virtual Art: From Illusion to Immersion*. Cambridge,
 bookshop: "https://uk.bookshop.org/a/18816/9780262572231"
 amazon: "https://www.amazon.co.uk/dp/0262572230?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL5961562W"
+lc_subjects:
+  - "Panoramas"
+  - "Virtual reality in art"
+  - "Computer art"
+  - "Art and electronics"
 topics:
   - "virtual-reality"
   - "interactive-and-immersive-art"

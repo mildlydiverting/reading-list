@@ -4,9 +4,10 @@ title: "Midjourney"
 creator: ""
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.midjourney.com/"
 topics:
   - "artificial-intelligence"
 score: 1
@@ -24,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Company that makes AI image and video generators.
 
 ## Why it matters
 
+Named in the question as a tool the thread's starter didn't want critiques to dwell on; not a recommendation. Suggested in the r/ContemporaryArt thread “Can anyone recommend genuinely interesting and original books about AI / ML?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads.
 
 ## Recommended in
 

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>De vacaciones por la vida</title>
+    <subTitle>memorias no autorizadas del pintor Pedro Friedeberg : relatadas a José Miguel Cervantes</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Friedeberg, Pedro,</namePart>
+    <namePart type="date">1937-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Cervantes, José Miguel.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026049">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mx</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">México, D.F</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Monterrey</placeTerm>
+    </place>
+    <agent>
+      <namePart>CONACULTA</namePart>
+    </agent>
+    <agent>
+      <namePart>Trilce Ediciones</namePart>
+    </agent>
+    <agent>
+      <namePart>Universidad Autónoma de Nuevo León</namePart>
+    </agent>
+    <dateIssued>2011</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">spa</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>431 p. : ill. (some col.) ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Pedro Friedeberg.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-mx---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Friedeberg, Pedro,</namePart>
+      <namePart type="date">1937-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painters</topic>
+    <geographic>Mexico</geographic>
+    <genre>Biography</genre>
+  </subject>
+  <classification authority="lcc">ND259.F75 A2 2011</classification>
+  <identifier type="isbn">9786077663249</identifier>
+  <identifier type="isbn">6077663247</identifier>
+  <identifier type="isbn">9786074555035</identifier>
+  <identifier type="isbn">6074555036</identifier>
+  <identifier type="lccn">2012445953</identifier>
+  <identifier type="oclc">759421745</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">AZU</recordContentSource>
+    <recordCreationDate encoding="marc">111128</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607052908.0</recordChangeDate>
+    <recordIdentifier>17612014</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

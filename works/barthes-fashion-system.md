@@ -13,6 +13,10 @@ citation: "Barthes, R. (1990) *The Fashion System*. Translated by M. Ward and R.
 bookshop: "https://uk.bookshop.org/a/18816/9780520071773"
 amazon: "https://www.amazon.co.uk/dp/0520071778?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL10445944W"
+lc_subjects:
+  - "Clothing and dress -- Terminology"
+  - "Fashion -- Social aspects"
+  - "Semiotics"
 topics: []
 score: 0
 mentions: 1

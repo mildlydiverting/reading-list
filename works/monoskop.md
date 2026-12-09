@@ -4,9 +4,10 @@ title: "Monoskop"
 creator: "monoskop.org"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://monoskop.org/"
 topics:
   - "theory"
   - "digital-art"
@@ -26,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Wiki for the arts and humanities with a large library of digitised books and texts on art, media and theory.
 
 ## Why it matters
 
+Recommended for digital-art literature; called a rare gem. Suggested in 2 lists, including “Digital art books and theory?” and “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active. Hosts scanned books, some still in copyright.
 
 ## Recommended in
 

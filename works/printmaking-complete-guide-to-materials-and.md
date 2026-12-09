@@ -14,6 +14,8 @@ citation: "Grabowski, B. and Fick, B. (2015) *Printmaking: A Complete Guide to M
 bookshop: "https://uk.bookshop.org/a/18816/9781786274403"
 amazon: "https://www.amazon.co.uk/dp/178627440X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20021104W"
+lc_subjects:
+  - "Prints -- Technique"
 topics: []
 score: 0
 mentions: 1

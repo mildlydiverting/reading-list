@@ -13,6 +13,10 @@ citation: "Lyotard, J.-F. (1984) *The Postmodern Condition: A Report on Knowledg
 bookshop: "https://uk.bookshop.org/a/18816/9780719014505"
 amazon: "https://www.amazon.co.uk/dp/0719014506?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL566230W"
+lc_subjects:
+  - "Knowledge, Theory of"
+  - "Civilization, Modern -- 20th century"
+  - "Postmodernism"
 topics:
   - "theory"
 score: 1

@@ -4,7 +4,7 @@ title: "Flash Art"
 creator: "Flash Art"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://flash---art.com/"
@@ -27,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+International contemporary art magazine, quarterly in print, with reviews and features online.
 
 ## Why it matters
 
+Called a go-to resource. Suggested in 2 lists, including “What’re some good books to read if you want to start to get your bearings in the contemporary art world?” and “[Discussion] Contemporary Art News?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

@@ -4,7 +4,7 @@ title: "Frieze"
 creator: "Frieze"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Frieze magazine"
@@ -35,11 +35,15 @@ topics_suggested:
 
 ## Description
 
+Contemporary art magazine of reviews, essays and news, from the company that also runs the Frieze art fairs.
 
 ## Why it matters
 
+Recommended in many threads for current discussion and reviews. Suggested in 8 lists, including “Contemporary Art books” and “Current Book Surveys of Contemporary Art?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads (only in part).
 
 ## Recommended in
 

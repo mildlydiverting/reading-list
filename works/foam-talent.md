@@ -4,9 +4,10 @@ title: "Foam Talent"
 creator: "Foam Fotografiemuseum Amsterdam"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.foam.org/talent"
 topics:
   - "photography"
 score: 1
@@ -24,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Foam's programme for young photographers: an open call, a talent issue of *Foam Magazine* and exhibitions. Foam is a photography museum in Amsterdam.
 
 ## Why it matters
 
+Recommended for seeing what new photographers are making. Suggested in the r/ContemporaryArt thread “Book suggestion for post modern/avante garde photography”.
 
 ## Notes
+
+Checked 9 Dec 2026: active (Foam Talent Call 2026).
 
 ## Recommended in
 

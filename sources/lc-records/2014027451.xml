@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>sellout</title>
+    <subTitle>a novel</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Beatty, Paul.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="gsafd">Satire.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Farrar, Straus and Giroux,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>288 pages ; 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Raised in the "agrarian ghetto" of Dickens--improbably smack in the middle of downtown L.A.--the narrator of The Sellout resigned himself to the fate of all other middle-class Californians: "to die in the same bedroom you'd grown up in, looking up at the crack in the stucco ceiling that had been there since '68 quake." Raised by a single father, a controversial sociologist at Riverside Community College, he spent his childhood as the subject in psychological studies, classic experiments revised to include a racially-charged twist. He also grew up believing this pioneering work might result in a memoir that would solve their financial woes. But when his father is killed in a shoot out with the police, he realizes there never was a memoir. All that's left is the bill for a drive-thru funeral and some maudlin what-ifs.  Fuelled by this injustice and the general disrepair of his down-trodden hometown, he sets out to right another wrong: Dickens has literally been removed from the map to save California further embarrassment. Enlisting the help of the town's most famous resident--the last surviving Little Rascal, Hominy Jenkins, our narrator initiates a course of action--one that includes reinstating slavery and segregating the local high school--destined to bring national attention. These outrageous events land him with a law suit heard by the Supreme Court, the latest in a series of cases revolving around the thorny issue of race in America.  The Sellout showcases a comic genius at the top of his game. It challenges the most sacred tenets of the U.S. Constitution, urban life, the civil rights movement, the father-son relationship, and the holy grail of racial equality--the black Chinese restaurant"-- Provided by publisher.</abstract>
+  <abstract type="Summary">"A biting satire about a young man's isolated upbringing and the race trial that sends him to the Supreme Court"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">Paul Beatty.</note>
+  <subject authority="lcsh">
+    <topic>Fathers and sons</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Race relations</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / Literary</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>FICTION / African American / General</topic>
+  </subject>
+  <classification authority="lcc">PS3552.E19 S45 2015</classification>
+  <classification authority="ddc" edition="23">813/.54</classification>
+  <classification authority="bisacsh">FIC019000 FIC049000</classification>
+  <identifier type="isbn">9780374260507</identifier>
+  <identifier invalid="yes" type="isbn">9780374712242 (ebook)</identifier>
+  <identifier type="lccn">2014027451</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">140815</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607061623.9</recordChangeDate>
+    <recordIdentifier>18268801</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

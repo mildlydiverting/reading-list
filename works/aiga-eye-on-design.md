@@ -4,9 +4,10 @@ title: "AIGA Eye on Design"
 creator: "AIGA"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://eyeondesign.aiga.org/"
 topics:
   - "graphic-design"
   - "periodicals"
@@ -25,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+AIGA's online magazine about graphic design, with articles on typography, branding and design history.
 
 ## Why it matters
 
+Recommended for its coverage of avant-garde design. Suggested in the r/ContemporaryArt thread “Looking for a avant-garde graphic design book recommendations”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads, but the newest article seen was from December 2022. #TODO - check whether it is still publishing.
 
 ## Recommended in
 

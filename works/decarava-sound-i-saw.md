@@ -13,6 +13,10 @@ citation: "DeCarava, R. (2001) *The Sound I Saw: Improvisation on a Jazz Theme*.
 bookshop: "https://uk.bookshop.org/a/18816/9781644230107"
 amazon: "https://www.amazon.co.uk/dp/1644230100?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL3008257W"
+lc_subjects:
+  - "Jazz musicians -- New York (State) -- New York -- Portraits"
+  - "Harlem (New York, N.Y.) -- Pictorial works"
+  - "New York (N.Y.) -- Pictorial works"
 topics:
   - "photography"
   - "african-american-art"

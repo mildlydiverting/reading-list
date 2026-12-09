@@ -13,6 +13,11 @@ citation: "London, B. (2020) *Video/Art: The First Fifty Years*. London: Phaidon
 bookshop: "https://uk.bookshop.org/a/18816/9780714877594"
 amazon: "https://www.amazon.co.uk/dp/071487759X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20746222W"
+lc_subjects:
+  - "Museum of Modern Art (New York, N.Y.) -- Exhibitions -- History"
+  - "Video installations (Art) -- Exhibitions -- History"
+  - "Art, Modern -- 20th century -- Exhibitions -- History"
+  - "Art, Modern -- 21st century -- Exhibitions -- History"
 topics: []
 score: 0
 mentions: 1

@@ -12,6 +12,13 @@ lccn: "2002102091"
 citation: "Pressfield, S. (2002) *The War of Art: Winning the Inner Creative Battle*. New York: Rugged Land."
 amazon: "https://www.amazon.co.uk/dp/1590710037?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL497483W"
+lc_subjects:
+  - "Pressfield, Steven"
+  - "Creation (Literary, artistic, etc.)"
+  - "Creative thinking"
+  - "Resistance (Psychoanalysis)"
+  - "Procrastination"
+  - "Inhibition"
 topics:
   - "creativity"
 score: 1

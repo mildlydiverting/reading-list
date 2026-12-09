@@ -4,7 +4,7 @@ title: "ARTnews"
 creator: "ARTnews"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Art News"
@@ -31,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+US art news site and magazine, with free daily newsletters on the art world and market.
 
 ## Why it matters
 
+Recommended for its daily newsletters; one reader called it a lifeline. Suggested in 4 lists, including “good new books on contemporary art, art market, art world, museums, etc?” and “[Discussion] Contemporary Art News?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads.
 
 ## Recommended in
 

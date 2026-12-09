@@ -13,6 +13,9 @@ citation: "Beatty, P. (2016) *The Sellout*. London: Oneworld Publications."
 bookshop: "https://uk.bookshop.org/a/18816/9781786070166"
 amazon: "https://www.amazon.co.uk/dp/1786070162?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL17616758W"
+lc_subjects:
+  - "Fathers and sons -- Fiction"
+  - "Race relations -- Fiction"
 topics: []
 score: 0
 mentions: 1

@@ -13,6 +13,9 @@ citation: "Bois, Y.-A. and Krauss, R.E. (1997) *Formless: A User's Guide*. New Y
 bookshop: "https://uk.bookshop.org/a/18816/9780942299434"
 amazon: "https://www.amazon.co.uk/dp/0942299434?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1978332W"
+lc_subjects:
+  - "Bataille, Georges, 1897-1962 -- Criticism and interpretation"
+  - "Art, Modern -- 20th century -- Exhibitions"
 topics: []
 score: 0
 mentions: 1

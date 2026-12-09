@@ -4,9 +4,10 @@ title: "Hyperallergic"
 creator: "hyperallergic.com"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://hyperallergic.com/"
 topics:
   - "periodicals"
   - "criticism"
@@ -29,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Art news and criticism site, especially strong on New York.
 
 ## Why it matters
 
+Recommended as a great resource for art news. Suggested in 5 lists, including “Reading List for the Last Decade” and “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

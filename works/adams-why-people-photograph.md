@@ -13,6 +13,8 @@ citation: "Adams, R. (1994) *Why People Photograph: Selected Essays and Reviews*
 bookshop: "https://uk.bookshop.org/a/18816/9780893816032"
 amazon: "https://www.amazon.co.uk/dp/0893816035?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL15007289W"
+lc_subjects:
+  - "Photography, Artistic"
 topics:
   - "photography"
   - "essays"

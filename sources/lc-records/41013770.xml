@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Let us now praise famous men</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Agee, James,</namePart>
+    <namePart type="date">1909-1955</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Evans, Walker,</namePart>
+    <namePart type="date">1903-1975</namePart>
+    <role>
+      <roleTerm type="text">joint author</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Ralph Ellison Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>Houghton Mifflin company</namePart>
+    </agent>
+    <dateIssued>1941</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>4 p. l., [vii]-xxii, 471 p. : plates. ; 21 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">[by] James Agee [and] Walker Evans.</note>
+  <note>At head of title: Three tenant families.</note>
+  <note>"This volume is designed in two intentions: as the beginning of a larger piece of work; and to stand of itself, independent of any such further work as may be done ... The title of the work as a whole, this volume included, is 'Three tenant families"."--Pref.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us-al</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <geographic>Alabama</geographic>
+    <topic>Social conditions</topic>
+  </subject>
+  <classification authority="lcc">F326 .A17</classification>
+  <identifier type="lccn">41013770</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730515</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607153156.3</recordChangeDate>
+    <recordIdentifier>3581678</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

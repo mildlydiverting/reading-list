@@ -13,6 +13,8 @@ citation: "Armfield, J. (2019) *Salt Slow: Stories*. London: Picador."
 bookshop: "https://uk.bookshop.org/a/18816/9781529012569"
 amazon: "https://www.amazon.co.uk/dp/1529012562?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20831165W"
+lc_subjects:
+  - "Women -- Fiction"
 topics: []
 score: 0
 mentions: 1

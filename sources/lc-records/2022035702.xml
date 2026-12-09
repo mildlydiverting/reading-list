@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Your brain on art</title>
+    <subTitle>how the arts transform us</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Magsamen, Susan,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Ross, Ivy,</namePart>
+    <namePart type="date">1955-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Random House,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2023]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xvii, 280 pages : chiefly illustrations (some color) ; 24 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Have you ever gotten chills while listening to a particularly gorgeous piece of music? Or felt a sense of calm while gazing at a painting of a serene landscape? We have experiences like those every day, but rarely stop to consider what's happening internally to cause them. In Your Brain on Art, founder of the International Arts + Mind Lab at Johns Hopkins University School of Medicine Susan Magsamen and Google designer Ivy Ross explain how, by understanding how we biologically react to aesthetic experiences, we can not only heal as individuals but thrive as communities. Using the new science of neuroaesthetics, which explores our physiological reactions to art, Magsamen and Ross show us how, for instance, gardening can help a person heal from trauma or listening to a major fifth interval can snap the body out of a fight-or-flight response. Beyond enjoyment and abstraction, art can change the way we operate on a daily, practical level. And, in addition to helping each of us heal from stress, anxiety, burnout, and other malaises of modern life, neuroaesthetics can effect major change in society writ large, whether through public art murals in high-crime areas or music and dance therapy for patients experiencing neurodegenerative disorders"-- Provided by publisher.</abstract>
+  <note type="statement of responsibility">by Susan Magsamen and Ivy Ross.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Aesthetics</topic>
+    <topic>Psychological aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arts</topic>
+    <topic>Psychological aspects</topic>
+  </subject>
+  <classification authority="lcc">BH301.P45 M34 2023</classification>
+  <classification authority="ddc" edition="23/eng/20230209">111/.85</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Your brain on art</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>New York : Random House, [2023]</publisher>
+      <edition>First edition</edition>
+    </originInfo>
+    <identifier type="isbn">9780593449257</identifier>
+    <identifier type="local">(DLC) 2022035703</identifier>
+    <name>
+      <namePart>Magsamen, Susan.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780593449233</identifier>
+  <identifier invalid="yes" type="isbn">9780593449257</identifier>
+  <identifier type="lccn">2022035702</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">220829</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607115219.6</recordChangeDate>
+    <recordIdentifier>22769090</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

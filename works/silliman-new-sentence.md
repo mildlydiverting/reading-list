@@ -12,6 +12,11 @@ lccn: "85063543"
 citation: "Silliman, R. (1987) *The New Sentence*. New York: Roof."
 amazon: "https://www.amazon.co.uk/dp/0937804207?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL3994569W"
+lc_subjects:
+  - "Poetry"
+  - "Metaphor"
+  - "Poetics -- History"
+  - "English language -- Semantics"
 topics:
   - "essays"
   - "poetry"

@@ -13,6 +13,9 @@ citation: "Coomaraswamy, A.K. (2007) *Figures of Speech or Figures of Thought? T
 bookshop: "https://uk.bookshop.org/a/18816/9781933316345"
 amazon: "https://www.amazon.co.uk/dp/1933316349?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1043753W"
+lc_subjects:
+  - "Art"
+  - "Aesthetics"
 topics: []
 score: 0
 mentions: 1

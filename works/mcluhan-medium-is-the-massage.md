@@ -13,6 +13,9 @@ citation: "McLuhan, M. and Fiore, Q. (2008) *The Medium Is the Massage: An Inven
 bookshop: "https://uk.bookshop.org/a/18816/9780141035826"
 amazon: "https://www.amazon.co.uk/dp/014103582X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL871842W"
+lc_subjects:
+  - "Communication"
+  - "Technology and civilization"
 topics:
   - "theory"
   - "graphic-design"

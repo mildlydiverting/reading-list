@@ -4,7 +4,7 @@ title: "Art in America"
 creator: "Art in America"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.artnews.com/c/art-in-america/"
@@ -27,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+US art magazine of reviews, features and criticism, now published online alongside ARTnews.
 
 ## Why it matters
 
+Recommended for writing of a higher quality than most art magazines. Suggested in the r/ContemporaryArt thread “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.
 
 ## Notes
+
+Checked 9 Dec 2026: the page loaded only in part, so not checked in detail.
 
 ## Recommended in
 

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>encyclopedia of oil techniques</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Oil techniques</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Galton, Jeremy,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>[New edition].</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Tunbridge Wells, Kent :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Search Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>176 pages : color illustrations ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"A new, up-to-date edition of the popular and comprehensive encyclopedia by professional and award-winning artist, Jeremy Galton. Ideal for artists of all skill levels, this A-Z reference covers a multitude of topics concerning oil painting. The book is divided into two sections: the first provides step-by-step demonstrations that guide artists through a variety of techniques, from basic colour mixing through to creating special effects such as peinture a l'essence and sgraffito. The second part focuses on themes, illustrating how individual artists tackle a number of common subjects, including landscapes, buildings, portraits, still life, skies and water. This resource provides a wealth of stimulating ideas to help artists - both amateurs and veterans - develop their own oil-painting style"--Provided by publisher.</abstract>
+  <note type="statement of responsibility">Jeremy Galton.</note>
+  <note>"A unique visual directory of oil painting techniques, with guidance on how to use them"--Cover.</note>
+  <note>"A Quarto book"--Title page verso.</note>
+  <note>Includes index.</note>
+  <note>First published in 2007 as The encyclopedia of oil painting techniques .</note>
+  <subject authority="lcsh">
+    <topic>Painting</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painting</topic>
+    <topic>Themes, motives</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01050624">
+    <topic>Painting</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01050628">
+    <topic>Painting</topic>
+    <topic>Themes, motives</topic>
+  </subject>
+  <classification authority="lcc">ND1471 .G35 2017</classification>
+  <classification authority="ddc" edition="23">751.4</classification>
+  <identifier type="isbn">9781782215950</identifier>
+  <identifier type="isbn">1782215956</identifier>
+  <identifier type="lccn">2017471439</identifier>
+  <identifier type="oclc">1017769752</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NZAUC</recordContentSource>
+    <recordCreationDate encoding="marc">180522</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607090222.3</recordChangeDate>
+    <recordIdentifier>20506321</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

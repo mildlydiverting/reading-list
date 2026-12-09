@@ -13,6 +13,9 @@ citation: "Han, B.-C. (2018) *The Expulsion of the Other: Society, Perception an
 bookshop: "https://uk.bookshop.org/a/18816/9781509523061"
 amazon: "https://www.amazon.co.uk/dp/1509523065?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20586482W"
+lc_subjects:
+  - "Fear -- Social aspects"
+  - "Other (Philosophy)"
 topics: []
 score: 0
 mentions: 1

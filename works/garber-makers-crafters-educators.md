@@ -7,9 +7,9 @@ type: "book"
 status: "enriched"
 checked: false
 aliases: []
+isbn: "9781138896222"
 lccn: "2020692110"
 citation: "Garber, E., Hochtritt, L. and Sharma, M. (eds) (2018) *Makers, Crafters, Educators: Working for Cultural Change*. New York: Routledge."
-isbn: "9781138896222"
 bookshop: "https://uk.bookshop.org/a/18816/9781138896222"
 amazon: "https://www.amazon.co.uk/dp/1138896225?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781138896222"

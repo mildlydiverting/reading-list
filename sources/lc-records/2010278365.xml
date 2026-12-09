@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Printmaking</title>
+    <subTitle>a complete guide to materials &amp; processes</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Grabowski, Beth.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Fick, Bill.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2009</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Upper Saddle River, N.J</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prentice Hall</namePart>
+    </agent>
+    <dateIssued>c2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>240 p. : ill. (chiefly col.) ; 29 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Practical matters -- Digital processes -- Screen printing -- Relief -- Intaglio -- Collagraph -- Lithography -- Monoprint -- Mixed media .</tableOfContents>
+  <note type="statement of responsibility">Beth Grabowski &amp; Bill Fick.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Prints</topic>
+    <topic>Technique</topic>
+  </subject>
+  <classification authority="lcc">NE850 .G638 2009</classification>
+  <classification authority="ddc" edition="22">760.28</classification>
+  <identifier type="isbn">9780205664535</identifier>
+  <identifier type="isbn">0205664539</identifier>
+  <identifier type="lccn">2010278365</identifier>
+  <identifier type="oclc">373478935</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">100415</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607034634.5</recordChangeDate>
+    <recordIdentifier>16187629</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

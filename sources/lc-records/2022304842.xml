@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Performance in contemporary art</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Wood, Catherine,</namePart>
+    <namePart type="date">1973-</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <role>
+      <roleTerm authority="marcrelator" type="code">aut</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">History.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Tate,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <originInfo eventType="distribution">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Distributed in the United States and Canada by Abrams</namePart>
+      <role>
+        <roleTerm>distributor</roleTerm>
+      </role>
+    </agent>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>240 pages : illustrations (some colour) ; 27 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In this important new survey, Catherine Wood proposes performance not as a genre of art separate from object-making but as an attitude that has infiltrated the entire terrain of contemporary art. From the musical-theatricals of Marvin-Gaye Chetwynd to the public encounters created by Tino Seghal and the social activism of Tania Bruguera, a hugely divergent set of practices has emerged in the past twenty to thirty years which embrace the worlds of sculpture and painting, spectacle and protest. Examining in turn individual, social and object-based approaches in the field, Wood first examines the influential performance art of the 1960s to 1980s: the body art of the Viennese actionists; the raw performances of Yoko Ono and Chris Burden; and the experiments of the Japanese Gutai group among others. She then explores how these sources have been revisited, reformed or rejected by contemporary artists in the twenty-first century. This impressive book encompasses international artists who fall outside the traditional European and North American focus, giving the reader the broadest and most up-to-date insight into the subject yet published."-- Amazon.com</abstract>
+  <tableOfContents type="Contents">Introduction. Art that moves -- Performance art -- Performance and performativity -- I -- We -- It -- Borders -- I, the individual. Artist's presence: post-1950 -- Proto-performance: the artist as agent, maker and producer -- Body talks: the emergence of 'performance art' in the 1960s and 1970s -- Inhabiting the image -- Contemporary. I, and not I -- Street and site: the body in context -- Auto-portraits -- Body as surface -- Painted scenes Assimilation -- Born digital -- We, the social. Social sculpture: post-1950 -- Reciprocity -- Collectives and networks -- Embedded -- Performing formats; institutions and games -- Contemporary. Situations -- Collectives and networks after the internet -- Interventions -- Entertainment as readymade -- Game-changing: activist strategies and invented institutions -- It, the object. Living sculpture: post-1950 -- Way things go -- Props and prompts -- Object actors -- Animal and organic movement -- Performing structure -- Contemporary. Object actors II -- Acting on the infrastructure -- Theatre of things.</tableOfContents>
+  <note type="statement of responsibility">Catherine Wood.</note>
+  <note type="bibliography">Includes bibliographical references (pages 230-234) and index.</note>
+  <subject authority="fast">
+    <temporal>1900-2099</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Performance art</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Performance art</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Performance artists</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Performance artists</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists and theater</topic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists and theater</topic>
+    <topic>History</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arts, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arts, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art de la performance</topic>
+    <temporal>20e siècle</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art de la performance</topic>
+    <temporal>21e siècle</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Performers</topic>
+    <temporal>20e siècle</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Performers</topic>
+    <temporal>21e siècle</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Artistes et théâtre</topic>
+    <topic>Histoire</topic>
+    <temporal>20e siècle</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Artistes et théâtre</topic>
+    <topic>Histoire</topic>
+    <temporal>21e siècle</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Arts</topic>
+    <temporal>20e siècle</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Arts</topic>
+    <temporal>21e siècle</temporal>
+  </subject>
+  <subject authority="cct">
+    <topic>Performance art</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="cct">
+    <topic>Performance art</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="cct">
+    <topic>Performance artists</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="cct">
+    <topic>Performance artists</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="cct">
+    <topic>Artists and theater</topic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="cct">
+    <topic>Artists and theater</topic>
+    <topic>History</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="cct">
+    <topic>Arts, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="cct">
+    <topic>Arts, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="eflch">
+    <topic>Art and Design</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01429809">
+    <topic>Artists and theater</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00818137">
+    <topic>Arts, Modern</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01057852">
+    <topic>Performance art</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01057858">
+    <topic>Performance artists</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Kunst</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Moderne</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Performance</topic>
+  </subject>
+  <subject authority="gtt">
+    <topic>Performances</topic>
+  </subject>
+  <subject authority="gtt">
+    <topic>Kunst</topic>
+  </subject>
+  <subject authority="nli">
+    <topic>Performance art</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="nli">
+    <topic>Performance art</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="nli">
+    <topic>Performance artists</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="nli">
+    <topic>Performance artists</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="nli">
+    <topic>Artists and theater</topic>
+    <topic>History</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="nli">
+    <topic>Artists and theater</topic>
+    <topic>History</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="nli">
+    <topic>Arts, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="nli">
+    <topic>Arts, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="ukslc">
+    <topic>Art and Design</topic>
+  </subject>
+  <classification authority="lcc">NX460.5.P47 W66 2018</classification>
+  <classification authority="ddc" edition="23">709.04/0755</classification>
+  <identifier type="isbn">9781849763110</identifier>
+  <identifier type="isbn">1849763119</identifier>
+  <identifier type="lccn">2022304842</identifier>
+  <identifier type="oclc">1060181429</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">NZAUC</recordContentSource>
+    <recordCreationDate encoding="marc">220719</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607114719.8</recordChangeDate>
+    <recordIdentifier>22701780</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

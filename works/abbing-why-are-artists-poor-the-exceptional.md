@@ -13,6 +13,9 @@ citation: "Abbing, H. (2002) *Why Are Artists Poor? The Exceptional Economy of t
 bookshop: "https://uk.bookshop.org/a/18816/9789053565650"
 amazon: "https://www.amazon.co.uk/dp/9053565655?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL4857831W"
+lc_subjects:
+  - "Art -- Economic aspects"
+  - "Artists -- Economic conditions"
 topics:
   - "art-market"
   - "labour"

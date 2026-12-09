@@ -13,6 +13,9 @@ citation: "Resch, M. (2021) *How to Become a Successful Artist*. London: Phaidon
 bookshop: "https://uk.bookshop.org/a/18816/9781838662424"
 amazon: "https://www.amazon.co.uk/dp/1838662421?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL25767469W"
+lc_subjects:
+  - "Art -- Vocational guidance"
+  - "Art -- Economic aspects"
 topics: []
 score: 0
 mentions: 1

@@ -13,6 +13,8 @@ citation: "Williams, A. (1995) *Sculpture: Technique, Form, Content*. Rev. edn. 
 bookshop: "https://uk.bookshop.org/a/18816/9780871922779"
 amazon: "https://www.amazon.co.uk/dp/0871922770?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1505709W"
+lc_subjects:
+  - "Sculpture"
 topics: []
 score: 0
 mentions: 1

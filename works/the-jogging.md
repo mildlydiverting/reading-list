@@ -4,7 +4,7 @@ title: "The Jogging"
 creator: "Brad Troemel and others"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.tumblr.com/thejogging"
@@ -27,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Collaborative Tumblr where a group of artists, and anyone who submitted, posted quick image-based works; a key post-internet art project.
 
 ## Why it matters
 
+Suggested as a collaborative artwork from the post-internet era. Suggested in the r/ContemporaryArt thread “Looking for critiques of culture and art like this one guy (but aren't)...”.
 
 ## Notes
+
+Checked 9 Dec 2026: still online; newest posts seen are from 2014.
 
 ## Recommended in
 

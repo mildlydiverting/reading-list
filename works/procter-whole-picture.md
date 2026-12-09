@@ -13,6 +13,14 @@ citation: "Procter, A. (2021) *The Whole Picture: The Colonial Story of the Art 
 bookshop: "https://uk.bookshop.org/a/18816/9781788402453"
 amazon: "https://www.amazon.co.uk/dp/1788402456?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20744755W"
+lc_subjects:
+  - "Art museums -- Exhibitions -- Moral and ethical aspects"
+  - "Art museums -- Acquisitions -- Moral and ethical aspects"
+  - "Museum exhibits -- Moral and ethical aspects"
+  - "Cultural property -- Repatriation"
+  - "Human remains (Archaeology) -- Repatriation"
+  - "Art, Colonial"
+  - "Museums"
 topics: []
 score: 0
 mentions: 1

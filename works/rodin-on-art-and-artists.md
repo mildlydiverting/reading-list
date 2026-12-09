@@ -14,6 +14,10 @@ citation: "Rodin, A. (1983) *Rodin on Art and Artists: Conversations with Paul G
 bookshop: "https://uk.bookshop.org/a/18816/9780486244877"
 amazon: "https://www.amazon.co.uk/dp/0486244873?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL534099W"
+lc_subjects:
+  - "Art"
+  - "Artists"
+  - "Artists -- France -- Interviews"
 topics: []
 score: 0
 mentions: 1

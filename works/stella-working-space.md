@@ -13,6 +13,11 @@ citation: "Stella, F. (1986) *Working Space*. Cambridge, MA: Harvard University 
 bookshop: "https://uk.bookshop.org/a/18816/9780674959613"
 amazon: "https://www.amazon.co.uk/dp/0674959612?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1719546W"
+lc_subjects:
+  - "Caravaggio, Michelangelo Merisi da, 1573-1610 -- Influence"
+  - "Rubens, Peter Paul, 1577-1640 -- Influence"
+  - "Painting, Abstract"
+  - "Space (Art)"
 topics:
   - "painting"
   - "artists-writings"

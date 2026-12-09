@@ -13,6 +13,9 @@ citation: "Munch, E. (2005) *The Private Journals of Edvard Munch: We Are Flames
 bookshop: "https://uk.bookshop.org/a/18816/9780299198145"
 amazon: "https://www.amazon.co.uk/dp/0299198146?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19896677W"
+lc_subjects:
+  - "Munch, Edvard, 1863-1944 -- Diaries"
+  - "Artists -- Norway -- Diaries"
 topics: []
 score: 0
 mentions: 1

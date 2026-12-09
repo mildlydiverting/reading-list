@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Painting today</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Godfrey, Tony.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>447 p. : ill. (chiefly col.) ; 30 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">A worldwide survey of painting from the 1970's to the present.</abstract>
+  <tableOfContents type="Contents">The global scene -- Western traditions -- Neo-expressionism -- Photographic -- Pure abstraction -- Ambiguous abstraction -- The figure -- Painting space -- Landscape -- Death and life -- History painting -- Still life -- Installation painting -- The Leipzig school -- Post-feminism -- Painting tomorrow.</tableOfContents>
+  <note type="statement of responsibility">Tony Godfrey.</note>
+  <note>A worldwide survey of painting from the 1970's to the present.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Painting, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painting, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="gtt">
+    <topic>Schilderkunst</topic>
+  </subject>
+  <classification authority="lcc">ND195 .G62 2009</classification>
+  <classification authority="ddc" edition="22">759.06</classification>
+  <classification authority="bcl">21.02</classification>
+  <identifier type="isbn">9780714846316</identifier>
+  <identifier type="isbn">0714846317</identifier>
+  <identifier type="lccn">2010281509</identifier>
+  <identifier type="oclc">319497649</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1012/2010281509-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy1012/2010281509-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">100805</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607040020.9</recordChangeDate>
+    <recordIdentifier>16376915</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

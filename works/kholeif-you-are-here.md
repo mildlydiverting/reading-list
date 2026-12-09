@@ -12,6 +12,11 @@ lccn: "2013456862"
 citation: "Kholeif, O. (ed.) (2014) *You Are Here: Art After the Internet*. Manchester: Cornerhouse."
 amazon: "https://www.amazon.co.uk/dp/095695717X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21550684W"
+lc_subjects:
+  - "Art and the Internet"
+  - "Art, Modern -- 21st century"
+  - "Technology and the arts"
+  - "Art -- Technological innovations"
 topics:
   - "internet-art"
   - "digital-art"

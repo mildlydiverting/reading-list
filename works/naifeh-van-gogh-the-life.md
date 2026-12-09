@@ -12,6 +12,10 @@ lccn: "2010053005"
 citation: "Naifeh, S. and Smith, G.W. (2011) *Van Gogh: The Life*. New York: Random House."
 amazon: "https://www.amazon.co.uk/dp/0375507485?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL16441496W"
+lc_subjects:
+  - "Gogh, Vincent van, 1853-1890"
+  - "Gogh, Vincent van, 1853-1890 -- Psychology"
+  - "Artists -- Netherlands -- Biography"
 topics:
   - "biography"
   - "painting"

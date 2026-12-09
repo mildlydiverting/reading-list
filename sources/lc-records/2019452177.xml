@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Salt slow</title>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>Short stories. Selections</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Armfield, Julia,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">short story</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026339">Fiction.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2019</dateIssued>
+    <copyrightDate encoding="marc">2019</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Picador,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2019.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>192 pages ; 23 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"This collection of short stories is about women and their experiences in society, about bodies and the bodily, mapping the skin and bones of its characters through their experiences of isolation, obsession and love. Throughout the collection, women become insects, men turn to stone, a city becomes insomniac and bodies are picked apart to make up better ones. The mundane worlds of schools and sea side towns are invaded and transformed, creating a landscape which is constantly shifting to hold on to the bodies of its inhabitants. Blending the mythic and the gothic, the collection considers characters in motion - turning away, turning back or simply turning into something new"--Publisher description.</abstract>
+  <tableOfContents type="Contents">Mantis -- The great awake -- The collectables -- Formerly feral -- Stop your women's ears with wax -- Granite -- Smack -- Cassandra after -- Salt slow.</tableOfContents>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">Julia Armfield.</note>
+  <subject authority="lcsh">
+    <topic>Women</topic>
+    <genre>Fiction</genre>
+  </subject>
+  <classification authority="lcc">PR6101.R638 A6 2019b</classification>
+  <classification authority="ddc" edition="23">823.92</classification>
+  <identifier type="isbn">9781529012569</identifier>
+  <identifier type="isbn">1529012562</identifier>
+  <identifier type="lccn">2019452177</identifier>
+  <identifier type="oclc">1104150930</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">AU@</recordContentSource>
+    <recordCreationDate encoding="marc">190115</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607095239.1</recordChangeDate>
+    <recordIdentifier>21205818</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

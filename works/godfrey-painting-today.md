@@ -13,6 +13,9 @@ citation: "Godfrey, T. (2009) *Painting Today*. London: Phaidon."
 bookshop: "https://uk.bookshop.org/a/18816/9780714846316"
 amazon: "https://www.amazon.co.uk/dp/0714846317?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL15539235W"
+lc_subjects:
+  - "Painting, Modern -- 20th century"
+  - "Painting, Modern -- 21st century"
 topics: []
 score: 0
 mentions: 1

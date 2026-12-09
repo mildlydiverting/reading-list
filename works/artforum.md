@@ -4,7 +4,7 @@ title: "Artforum"
 creator: "Artforum"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.artforum.com/"
@@ -31,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+International art magazine of reviews, essays and news, now owned by Penske Media.
 
 ## Why it matters
 
+Recommended in many threads as the place to see who is being written about, and for its reviews city by city. Suggested in 7 lists, including “Books or magazines like Kunstforum in english” and “Current Book Surveys of Contemporary Art?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

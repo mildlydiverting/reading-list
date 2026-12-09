@@ -13,6 +13,9 @@ citation: "Soyer, R. (1977) *Diary of an Artist*. Washington: New Republic Books
 bookshop: "https://uk.bookshop.org/a/18816/9780915220298"
 amazon: "https://www.amazon.co.uk/dp/0915220296?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL5111120W"
+lc_subjects:
+  - "Soyer, Raphael, 1899-1987 -- Diaries"
+  - "Painters -- United States -- Diaries"
 topics: []
 score: 0
 mentions: 1

@@ -13,6 +13,7 @@ citation: "Morrison, T. (2017) *The Origin of Others*. Cambridge, MA: Harvard Un
 bookshop: "https://uk.bookshop.org/a/18816/9780674976450"
 amazon: "https://www.amazon.co.uk/dp/0674976452?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL17923979W"
+lc_subjects: []
 topics: []
 score: 0
 mentions: 1

@@ -4,7 +4,7 @@ title: "Afterall"
 creator: "Afterall"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.afterall.org/"
@@ -27,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Research and publishing organisation at Central Saint Martins, University of the Arts London. It publishes the *Afterall* journal, books and reading lists on contemporary art and its place in society.
 
 ## Why it matters
 
+Called a go-to resource. Suggested in the r/ContemporaryArt thread “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active (journal issue 59–60 just out).
 
 ## Recommended in
 

@@ -1,0 +1,394 @@
+[
+ {
+  "id": "aaaarg",
+  "desc": "Shadow library of art, theory and philosophy texts uploaded and shared by its users; you need an account to use it.",
+  "why": "Recommended for digital art books and theory. Suggested in the r/ContemporaryArt thread “Digital art books and theory?”.",
+  "note": "#TODO - not checked: the site didn't answer an automated check on 9 Dec. It hosts uploaded copies of books, so decide whether to link it."
+ },
+ {
+  "id": "afterall",
+  "desc": "Research and publishing organisation at Central Saint Martins, University of the Arts London. It publishes the *Afterall* journal, books and reading lists on contemporary art and its place in society.",
+  "why": "Called a go-to resource. Suggested in the r/ContemporaryArt thread “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.",
+  "note": "Checked 9 Dec 2026: active (journal issue 59–60 just out).",
+  "url": "https://www.afterall.org/"
+ },
+ {
+  "id": "aiga-eye-on-design",
+  "desc": "AIGA's online magazine about graphic design, with articles on typography, branding and design history.",
+  "why": "Recommended for its coverage of avant-garde design. Suggested in the r/ContemporaryArt thread “Looking for a avant-garde graphic design book recommendations”.",
+  "note": "Checked 9 Dec 2026: loads, but the newest article seen was from December 2022. #TODO - check whether it is still publishing.",
+  "url": "https://eyeondesign.aiga.org/"
+ },
+ {
+  "id": "apartamento-magazine",
+  "desc": "Barcelona-based interiors magazine about everyday homes and the people who live in them, including many artists; it also publishes books.",
+  "why": "Recommended for its look at artists' spaces and thinking. Suggested in the r/ContemporaryArt thread “Art Magazine / Artist diaries”.",
+  "note": "Checked 9 Dec 2026: active (issue 38 out).",
+  "url": "https://www.apartamentomagazine.com/"
+ },
+ {
+  "id": "aperture-magazine",
+  "desc": "Non-profit photography publisher in New York: *Aperture* magazine, photobooks, a gallery and the PhotoBook Awards.",
+  "why": "Recommended for current avant-garde photography. Suggested in the r/ContemporaryArt thread “Book suggestion for post modern/avante garde photography”.",
+  "note": "Checked 9 Dec 2026: active (magazine issue 265, winter 2026).",
+  "url": "https://aperture.org/"
+ },
+ {
+  "id": "are-na",
+  "desc": "Platform for saving images, links and texts into collections (channels) and connecting them, alone or with others. Popular with artists and designers as a calmer alternative to social media.",
+  "why": "Suggested as a place to turn a reading list into a shared board. Suggested in the r/ContemporaryArt thread “I don’t have art degree. What should I read to compensate?”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://www.are.na/"
+ },
+ {
+  "id": "art-in-america",
+  "desc": "US art magazine of reviews, features and criticism, now published online alongside ARTnews.",
+  "why": "Recommended for writing of a higher quality than most art magazines. Suggested in the r/ContemporaryArt thread “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.",
+  "note": "Checked 9 Dec 2026: the page loaded only in part, so not checked in detail.",
+  "url": "https://www.artnews.com/c/art-in-america/"
+ },
+ {
+  "id": "art-reboot",
+  "desc": "Hardback catalogue by Hugh Moss from Pavilion, a London online gallery of Chinese and diaspora art. It argues that ideas usually credited to 20th-century Western art were central to Chinese art for about two thousand years.",
+  "why": "Linked as one of three books to read to get into contemporary art. Suggested in the r/ContemporaryArt thread “Give me three books to read if I would like to get into/understand contemporary art?”.",
+  "note": "Checked 9 Dec 2026: on sale at Pavilion. #TODO - this is a book, not a website: change `type` to book and enrich it as one?",
+  "url": "https://paviliongallery.com/catalogues/pavilion-summer-2022-4f5fj"
+ },
+ {
+  "id": "art-school-google-drive-folder",
+  "desc": "Shared Google Drive folder called “Art School”, passed around Reddit, of essays and chapters on critical theory for artists.",
+  "why": "Recommended several times as a ready-made critical theory reader for artists without an art degree. Suggested in 3 lists, including “I don’t have art degree. What should I read to compensate?” and “Recommended reading to prepare for studio MFA programs?”.",
+  "note": "Checked 9 Dec 2026: the folder opens, but its contents couldn't be listed automatically. #TODO - open it by hand to see what's in it; it may hold copyright texts.",
+  "url": "https://drive.google.com/drive/mobile/folders/0B-QUfvoP4k8NcWMzek1VaGFjOW8?resourcekey=0-jREAazj2q_Q7K-nKj3IeVA"
+ },
+ {
+  "id": "artasiapacific",
+  "desc": "Hong Kong-based English-language magazine on contemporary art from Asia, the Pacific and the Middle East.",
+  "why": "Called a go-to resource. Suggested in 2 lists, including “What’re some good books to read if you want to start to get your bearings in the contemporary art world?” and “list of online resources for contemporary art”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://artasiapacific.com/"
+ },
+ {
+  "id": "artforum",
+  "desc": "International art magazine of reviews, essays and news, now owned by Penske Media.",
+  "why": "Recommended in many threads as the place to see who is being written about, and for its reviews city by city. Suggested in 7 lists, including “Books or magazines like Kunstforum in english” and “Current Book Surveys of Contemporary Art?”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://www.artforum.com/"
+ },
+ {
+  "id": "artnews",
+  "desc": "US art news site and magazine, with free daily newsletters on the art world and market.",
+  "why": "Recommended for its daily newsletters; one reader called it a lifeline. Suggested in 4 lists, including “good new books on contemporary art, art market, art world, museums, etc?” and “[Discussion] Contemporary Art News?”.",
+  "note": "Checked 9 Dec 2026: loads.",
+  "url": "https://www.artnews.com/"
+ },
+ {
+  "id": "artprof",
+  "desc": "Art education site for self-taught artists and students: free tutorials and videos, plus paid critiques, mentoring and a members' club.",
+  "why": "Recommended for its videos; the commenter suggested asking questions under the newest one. Suggested in the r/ContemporaryArt thread “Immersive and interactive art resources”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://artprof.org/"
+ },
+ {
+  "id": "artstor",
+  "desc": "Large image library of art and architecture for teaching and research, now part of JSTOR. Access is mostly through universities and libraries.",
+  "why": "Named as the image library one reader would want, if it weren't so expensive outside a school. Suggested in the r/ContemporaryArt thread “Modern/Contemporary (1900-2018?) illustrated art book recommendations?”.",
+  "note": "Checked 9 Dec 2026: artstor.org now redirects to JSTOR's images page, which needs JavaScript, so its content wasn't checked.",
+  "url": "https://www.jstor.org/images"
+ },
+ {
+  "id": "bomb-magazine",
+  "desc": "Non-profit magazine known for conversations between artists, writers and other practitioners across disciplines.",
+  "why": "Recommended for long artist-to-artist interviews “that aren't just PR fluff”. Suggested in 3 lists, including “Art Magazine / Artist diaries” and “[Discussion] Contemporary Art News?”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://bombmagazine.org/"
+ },
+ {
+  "id": "british-journal-of-photography",
+  "desc": "Photography magazine with features on contemporary photographers, a print edition and open calls; 1854.photography is its website.",
+  "why": "Recommended for current avant-garde photography. Suggested in the r/ContemporaryArt thread “Book suggestion for post modern/avante garde photography”.",
+  "note": "Checked 9 Dec 2026: loads.",
+  "url": "https://www.1854.photography/"
+ },
+ {
+  "id": "brooklyn-rail",
+  "desc": "Free journal of visual art, culture and politics centred on New York, with reviews, essays and long interviews, in print and online.",
+  "why": "Called assumed reading. Suggested in 3 lists, including “What’re some good books to read if you want to start to get your bearings in the contemporary art world?” and “Where do you find out what's happening in the contemporary art world?”.",
+  "note": "Checked 9 Dec 2026: active (December/January 2026–27 issue).",
+  "url": "https://brooklynrail.org/"
+ },
+ {
+  "id": "cai-best-books-for-self-taught-artists",
+  "desc": "Contemporary Art Issue's guide to the best books for self-taught artists, by Julien Delagrange, in five sections plus a list of technique books.",
+  "why": "Shared as a list of resources for artists without an art degree. Suggested in the r/ContemporaryArt thread “I don’t have art degree. What should I read to compensate?”.",
+  "note": "Checked 9 Dec 2026: loads. Its books are the curated list `contemporary-art-issue-2023`.",
+  "url": "https://www.contemporaryartissue.com/the-ultimate-guide-to-the-best-books-for-self-taught-artists/"
+ },
+ {
+  "id": "contemporary-art-daily",
+  "desc": "Website and newsletter that posts new exhibitions from galleries around the world, one show at a time, with an archive of past shows.",
+  "why": "Recommended for seeing who is showing where. Suggested in 5 lists, including “Current Book Surveys of Contemporary Art?” and “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://www.contemporaryartdaily.com/"
+ },
+ {
+  "id": "critical-ai",
+  "desc": "Interdisciplinary journal on artificial intelligence from the humanities, social sciences and arts, based at Rutgers and published with Duke University Press; it also runs a blog and teaching resources.",
+  "why": "Suggested as a scholarly journal on AI. Suggested in the r/ContemporaryArt thread “Can anyone recommend genuinely interesting and original books about AI / ML?”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://criticalai.org/"
+ },
+ {
+  "id": "e-flux-journal",
+  "desc": "Journal of essays on art, theory and politics from e-flux, free to read online.",
+  "why": "Recommended in many threads for terrific, free articles; also searchable for writing on VR and AR. Suggested in 9 lists, including “Give me three books to read if I would like to get into/understand contemporary art?” and “Book - article suggestion for Augment Reality - Mixed Reality (VR) in Contemporary art installations”.",
+  "note": "Checked 9 Dec 2026: active (issue 167, November 2026).",
+  "url": "https://www.e-flux.com/journal/"
+ },
+ {
+  "id": "femme-art-review",
+  "desc": "Online magazine that gives space to women and LGBTQ+ writers and artists, with reviews, features and interviews.",
+  "why": "Recommended for its interviews. Suggested in the r/ContemporaryArt thread “Art Magazine / Artist diaries”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://femmeartreview.com/"
+ },
+ {
+  "id": "flash-art",
+  "desc": "International contemporary art magazine, quarterly in print, with reviews and features online.",
+  "why": "Called a go-to resource. Suggested in 2 lists, including “What’re some good books to read if you want to start to get your bearings in the contemporary art world?” and “[Discussion] Contemporary Art News?”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://flash---art.com/"
+ },
+ {
+  "id": "foam-talent",
+  "desc": "Foam's programme for young photographers: an open call, a talent issue of *Foam Magazine* and exhibitions. Foam is a photography museum in Amsterdam.",
+  "why": "Recommended for seeing what new photographers are making. Suggested in the r/ContemporaryArt thread “Book suggestion for post modern/avante garde photography”.",
+  "note": "Checked 9 Dec 2026: active (Foam Talent Call 2026).",
+  "url": "https://www.foam.org/talent"
+ },
+ {
+  "id": "frieze-magazine",
+  "desc": "Contemporary art magazine of reviews, essays and news, from the company that also runs the Frieze art fairs.",
+  "why": "Recommended in many threads for current discussion and reviews. Suggested in 8 lists, including “Contemporary Art books” and “Current Book Surveys of Contemporary Art?”.",
+  "note": "Checked 9 Dec 2026: loads (only in part).",
+  "url": "https://www.frieze.com/"
+ },
+ {
+  "id": "galleriesnow",
+  "desc": "Listings guide to shows at modern and contemporary galleries in London, New York, Paris, Berlin, Hong Kong and other cities.",
+  "why": "Recommended for knowing what's on where. Suggested in the r/ContemporaryArt thread “Looking for book recommendations on NYC contemporary art”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://www.galleriesnow.net/"
+ },
+ {
+  "id": "goodreads-list-top-artists-writings-diaries-and-autobiographies",
+  "desc": "Goodreads list, ranked by readers' votes, of books written by artists: diaries, letters, autobiographies and other writings. Created by Enrique Polanco.",
+  "why": "The thread's starter shared it and asked people to add books and vote. Suggested in the r/ContemporaryArt thread “Artist Writings: Care to add books/ vote on this list?”.",
+  "note": "Checked 9 Dec 2026: 33 books, 4 voters. Its books are the curated list `goodreads-2020`.",
+  "url": "https://www.goodreads.com/list/show/144512.Top_Artist_s_Writings_Diaries_Autobiographies"
+ },
+ {
+  "id": "hyperallergic",
+  "desc": "Art news and criticism site, especially strong on New York.",
+  "why": "Recommended as a great resource for art news. Suggested in 5 lists, including “Reading List for the Last Decade” and “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://hyperallergic.com/"
+ },
+ {
+  "id": "juxtapoz",
+  "desc": "Art magazine on street art, graffiti, illustration and figurative painting, with interviews and studio visits.",
+  "why": "Recommended for its interviews showing artists' studios and process. Suggested in 2 lists, including “Art Magazine / Artist diaries” and “Where do you find out what's happening in the contemporary art world?”.",
+  "note": "Checked 9 Dec 2026: loads, but calls itself a read-only archive; newest post seen was May 2026. #TODO - check whether Juxtapoz has stopped publishing.",
+  "url": "https://www.juxtapoz.com/"
+ },
+ {
+  "id": "k-punk-blog",
+  "desc": "Mark Fisher's blog on music, film, politics and theory, later collected as the book *k-punk*.",
+  "why": "Called a hidden gem. Suggested in the r/ContemporaryArt thread “I don’t have art degree. What should I read to compensate?”.",
+  "note": "Checked 9 Dec 2026: k-punk.org loads but seems to be a copy kept by someone else (posts 2003–2015). Fisher's original address, k-punk.abstractdynamics.org, didn't answer. #TODO - choose which link to keep.",
+  "url": "https://k-punk.org/"
+ },
+ {
+  "id": "kunstforum",
+  "desc": "German-language art magazine published in themed volumes, with an online archive of its texts and images.",
+  "why": "The magazine the thread's starter wanted an English equivalent of. Suggested in the r/ContemporaryArt thread “Books or magazines like Kunstforum in english”.",
+  "note": "Checked 9 Dec 2026: active (volume 277).",
+  "url": "https://www.kunstforum.de/"
+ },
+ {
+  "id": "leonardo",
+  "desc": "Journal of art, science and technology from Leonardo/ISAST, published with MIT Press; also a book series, reviews and a podcast.",
+  "why": "Recommended for “more info than you can read” by leading practitioners of interactive and video art. Suggested in the r/ContemporaryArt thread “Books/essays on interactive video art?”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://leonardo.info/"
+ },
+ {
+  "id": "manhattan-art-review",
+  "desc": "Sean Tatol's art criticism site, known for very short, opinionated reviews of New York gallery shows with star ratings, plus longer essays.",
+  "why": "Recommended for its round-ups of current New York shows and as a guide to how painting is talked about now. Suggested in the r/ContemporaryArt thread “Book Rec”.",
+  "note": "Checked 9 Dec 2026: loads. Also on Substack: manhattanartreview.substack.com.",
+  "url": "https://tmar.nfshost.com/"
+ },
+ {
+  "id": "midjourney",
+  "desc": "Company that makes AI image and video generators.",
+  "why": "Named in the question as a tool the thread's starter didn't want critiques to dwell on; not a recommendation. Suggested in the r/ContemporaryArt thread “Can anyone recommend genuinely interesting and original books about AI / ML?”.",
+  "note": "Checked 9 Dec 2026: loads.",
+  "url": "https://www.midjourney.com/"
+ },
+ {
+  "id": "monoskop",
+  "desc": "Wiki for the arts and humanities with a large library of digitised books and texts on art, media and theory.",
+  "why": "Recommended for digital-art literature; called a rare gem. Suggested in 2 lists, including “Digital art books and theory?” and “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.",
+  "note": "Checked 9 Dec 2026: active. Hosts scanned books, some still in copyright.",
+  "url": "https://monoskop.org/"
+ },
+ {
+  "id": "mousse-magazine",
+  "desc": "Italian contemporary art magazine and publisher.",
+  "why": "Called a go-to resource. Suggested in the r/ContemporaryArt thread “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.",
+  "note": "Checked 9 Dec 2026: loads.",
+  "url": "https://www.moussemagazine.it/"
+ },
+ {
+  "id": "net-art-anthology",
+  "desc": "Rhizome's online exhibition of 100 key works of net art, with essays and restored versions of the works.",
+  "why": "Recommended for net art; one reader used it for a graduate thesis. Suggested in 2 lists, including “Digital art books and theory?” and “Which books on internet art and digital art are people reading in colleges in recent years?”.",
+  "note": "Checked 9 Dec 2026: loads; the project is finished.",
+  "url": "https://anthology.rhizome.org/"
+ },
+ {
+  "id": "neural-magazine",
+  "desc": "Italian magazine on media art and digital culture (sound art, net art, AI, hacking), in English and Italian.",
+  "why": "Suggested because it sometimes covers the aesthetics of electronics. Suggested in the r/ContemporaryArt thread “Books about aesthetic use of electronics?”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://neural.it/"
+ },
+ {
+  "id": "october-journal",
+  "desc": "Journal of art criticism and theory published by MIT Press, known for demanding writing on recent art.",
+  "why": "Recommended for theory of recent art, including sculpture and installation. Suggested in 2 lists, including “Sculpture/installation theory books?” and “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.",
+  "note": "Checked 9 Dec 2026: loads; newest issue listed was no. 188 (spring 2024). #TODO - check whether newer issues exist.",
+  "url": "https://direct.mit.edu/octo"
+ },
+ {
+  "id": "poetry-magazine",
+  "desc": "*Poetry* magazine, published by the Poetry Foundation in Chicago: new poems and essays, with an archive.",
+  "why": "Suggested for seeing who is writing now. Suggested in the r/ContemporaryArt thread “What books would you recommend for digging deeper into contemporary art theory + What books do you recommend that are not directly about art but can be a great inspiration?”.",
+  "note": "Checked 9 Dec 2026: loads.",
+  "url": "https://www.poetryfoundation.org/poetrymagazine"
+ },
+ {
+  "id": "public-art-online-project-management",
+  "desc": "Practical guide to project-managing a public art commission: the role, typical costs and a sample timetable. From Public Art Online, later run by ixia.",
+  "why": "Suggested as practical advice for public art commissions. Suggested in the r/ContemporaryArt thread “Immersive and interactive art resources”.",
+  "note": "Checked 9 Dec 2026: loads, but it is an archived page dated 2008.",
+  "url": "https://publicartonline.org.uk/resources/practicaladvice/commissioning/project_management.php.html"
+ },
+ {
+  "id": "radio-garden",
+  "desc": "Website and app for listening to live radio stations around the world by turning a globe.",
+  "why": "Suggested as a way to keep new input coming. Suggested in the r/ContemporaryArt thread “What books would you recommend for digging deeper into contemporary art theory + What books do you recommend that are not directly about art but can be a great inspiration?”.",
+  "note": "Checked 9 Dec 2026: loads (needs JavaScript).",
+  "url": "http://radio.garden/"
+ },
+ {
+  "id": "rhizome",
+  "desc": "Non-profit for digital and internet art: commissions, exhibitions, writing and digital preservation, including the Net Art Anthology.",
+  "why": "Recommended for digital and new media work. Suggested in 4 lists, including “What’re some good books to read if you want to start to get your bearings in the contemporary art world?” and “[Discussion] Contemporary Art News?”.",
+  "note": "Checked 9 Dec 2026: loads.",
+  "url": "https://rhizome.org/"
+ },
+ {
+  "id": "seesaw-app",
+  "desc": "Free iPhone app that maps current gallery shows in New York, Los Angeles, Berlin, London and Paris.",
+  "why": "Recommended for finding shows around New York. Suggested in the r/ContemporaryArt thread “Looking for book recommendations on NYC contemporary art”.",
+  "note": "Checked 9 Dec 2026: App Store listing loads.",
+  "url": "https://apps.apple.com/us/app/see-saw-gallery-guide/id791643418"
+ },
+ {
+  "id": "spike-magazine",
+  "desc": "Contemporary art magazine with offices in Berlin and Vienna: quarterly print issues plus articles and reviews online.",
+  "why": "Suggested as covering similar ground to a scathing critique, without being so scathing. Suggested in the r/ContemporaryArt thread “Looking for critiques of culture and art like this one guy (but aren't)...”.",
+  "note": "Checked 9 Dec 2026: active (issue 89).",
+  "url": "https://www.spikeartmagazine.com/"
+ },
+ {
+  "id": "stanford-encyclopedia-of-philosophy-art-conceptual-art-aesthetics",
+  "desc": "Free online encyclopedia of philosophy; its entries on conceptual art, aesthetics and the definition of art are careful introductions.",
+  "why": "Suggested as free reading, though not about particular artists. Suggested in the r/ContemporaryArt thread “Give me three books to read if I would like to get into/understand contemporary art?”.",
+  "note": "Checked 9 Dec 2026: the conceptual art entry loads.",
+  "url": "https://plato.stanford.edu/entries/conceptual-art/"
+ },
+ {
+  "id": "teju-coles-on-photography-column",
+  "desc": "Teju Cole's “On Photography” column for the *New York Times Magazine*, which looked closely at photographs and at the politics of seeing.",
+  "why": "Recommended because Cole is an excellent photography critic and a terrific writer. Suggested in the r/ContemporaryArt thread “Interesting recent books *about* photography?”.",
+  "note": "Cole wrote the column monthly from 2015 to 2019 ([Gagosian Quarterly](https://gagosian.com/quarterly/contributors/teju-cole)). #TODO - the New York Times page couldn't be checked automatically; open it by hand.",
+  "url": "https://www.nytimes.com/column/on-photography",
+  "title": "Teju Cole's “On Photography” column"
+ },
+ {
+  "id": "the-art-newspaper",
+  "desc": "International newspaper and website of art-world news, including museums and the market.",
+  "why": "Recommended as worth a subscription for the art market. Suggested in 4 lists, including “Books on the art market” and “[Discussion] Contemporary Art News?”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://www.theartnewspaper.com/"
+ },
+ {
+  "id": "the-baer-faxt",
+  "desc": "Weekly art market newsletter by the art adviser Josh Baer, for subscribers.",
+  "why": "Recommended for the art market, for readers based in New York. Suggested in the r/ContemporaryArt thread “Books on the art market”.",
+  "note": "Checked 9 Dec 2026: loads.",
+  "url": "https://thebaerfaxt.com/"
+ },
+ {
+  "id": "the-believer",
+  "desc": "Magazine of essays, interviews and reviews, known for long interviews with writers, musicians and artists.",
+  "why": "Called “the absolute best” for artist interviews, though many are with writers or musicians. Suggested in the r/ContemporaryArt thread “Art Magazine / Artist diaries”.",
+  "note": "Checked 9 Dec 2026: loads; newest issue listed was spring 2024. #TODO - check whether still publishing.",
+  "url": "https://www.thebeliever.net/"
+ },
+ {
+  "id": "the-jogging",
+  "desc": "Collaborative Tumblr where a group of artists, and anyone who submitted, posted quick image-based works; a key post-internet art project.",
+  "why": "Suggested as a collaborative artwork from the post-internet era. Suggested in the r/ContemporaryArt thread “Looking for critiques of culture and art like this one guy (but aren't)...”.",
+  "note": "Checked 9 Dec 2026: still online; newest posts seen are from 2014.",
+  "url": "https://www.tumblr.com/thejogging"
+ },
+ {
+  "id": "the-white-pube",
+  "desc": "Gabrielle de la Puente and Zarina Muhammad's art criticism site: reviews, essays, a podcast, books and a monthly grant for working-class creatives.",
+  "why": "Recommended for criticism with bite that is also fun. Suggested in 3 lists, including “looking for recommendations: non-theoretical art books” and “Good books for a complete newbie to contemporary art?”.",
+  "note": "Checked 9 Dec 2026: active.",
+  "url": "https://thewhitepube.co.uk/"
+ },
+ {
+  "id": "ubuweb-film",
+  "desc": "UbuWeb's free archive of avant-garde film and video art.",
+  "why": "Recommended for its large archive of video and film art. Suggested in 2 lists, including “Best books or websites for learning about video art?” and “BFA Freshers' Suggested Reading List: History & Theory of Visual Culture 2024”.",
+  "note": "#TODO - not checked: UbuWeb blocks automated access; open it by hand.",
+  "url": "https://www.ubuweb.com/film/"
+ },
+ {
+  "id": "uv-production-house",
+  "desc": "Online art project about truth, value and drop-shipping.",
+  "why": "Suggested alongside cultural critiques of art and the internet. Suggested in the r/ContemporaryArt thread “Looking for critiques of culture and art like this one guy (but aren't)...”.",
+  "note": "#TODO - not checked: the site blocks automated access and no other source was found; open it by hand and write a proper description.",
+  "url": "https://www.uvproductionhouse.com/"
+ },
+ {
+  "id": "wikiart",
+  "desc": "Online encyclopedia of art: a large searchable database of images of paintings, with artist biographies.",
+  "why": "Suggested as a place to spend time browsing. Suggested in the r/ContemporaryArt thread “I don’t have art degree. What should I read to compensate?”.",
+  "note": "Checked 9 Dec 2026: loads. Image quality and attributions vary.",
+  "url": "https://www.wikiart.org/"
+ },
+ {
+  "id": "tate-website",
+  "desc": "Tate's website, with free essays, the Art Terms glossary and short films about artists.",
+  "why": "Recommended for its essays, articles and videos on contemporary art. Suggested in 2 lists, including “What’re some good books to read if you want to start to get your bearings in the contemporary art world?” and “BFA Freshers' Suggested Reading List: History & Theory of Visual Culture 2024”.",
+  "note": "Checked 9 Dec 2026: loads (Art Terms glossary checked).",
+  "url": "https://www.tate.org.uk/"
+ }
+]

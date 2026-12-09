@@ -13,6 +13,8 @@ citation: "Ruskin, J. (2005) *On Art and Life*. New York: Penguin Books."
 bookshop: "https://uk.bookshop.org/a/18816/9780143036289"
 amazon: "https://www.amazon.co.uk/dp/0143036289?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL7986441W"
+lc_subjects:
+  - "Art"
 topics: []
 score: 0
 mentions: 1

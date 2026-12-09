@@ -13,6 +13,8 @@ citation: "Kaprow, A. (2003) *Essays on the Blurring of Art and Life*. Edited by
 bookshop: "https://uk.bookshop.org/a/18816/9780520240797"
 amazon: "https://www.amazon.co.uk/dp/0520240790?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL3923461W"
+lc_subjects:
+  - "Arts, American -- 20th century"
 topics: []
 score: 0
 mentions: 1

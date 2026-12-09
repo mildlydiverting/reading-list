@@ -4,7 +4,7 @@ title: "ArtAsiaPacific"
 creator: "ArtAsiaPacific"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://artasiapacific.com/"
@@ -28,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Hong Kong-based English-language magazine on contemporary art from Asia, the Pacific and the Middle East.
 
 ## Why it matters
 
+Called a go-to resource. Suggested in 2 lists, including “What’re some good books to read if you want to start to get your bearings in the contemporary art world?” and “list of online resources for contemporary art”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

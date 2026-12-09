@@ -13,6 +13,9 @@ citation: "Scott, W. (2021) *Wendy*. Montréal: Drawn and Quarterly."
 bookshop: "https://uk.bookshop.org/a/18816/9781770464841"
 amazon: "https://www.amazon.co.uk/dp/1770464840?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL25899470W"
+lc_subjects:
+  - "Artists"
+  - "Single women"
 topics:
   - "fiction"
   - "comics"

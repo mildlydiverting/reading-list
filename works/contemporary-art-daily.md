@@ -4,7 +4,7 @@ title: "Contemporary Art Daily"
 creator: "Contemporary Art Daily"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.contemporaryartdaily.com/"
@@ -31,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Website and newsletter that posts new exhibitions from galleries around the world, one show at a time, with an archive of past shows.
 
 ## Why it matters
 
+Recommended for seeing who is showing where. Suggested in 5 lists, including “Current Book Surveys of Contemporary Art?” and “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

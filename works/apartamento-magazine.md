@@ -4,7 +4,7 @@ title: "Apartamento"
 creator: "Apartamento"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Apartmento Magazine"
@@ -27,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Barcelona-based interiors magazine about everyday homes and the people who live in them, including many artists; it also publishes books.
 
 ## Why it matters
 
+Recommended for its look at artists' spaces and thinking. Suggested in the r/ContemporaryArt thread “Art Magazine / Artist diaries”.
 
 ## Notes
+
+Checked 9 Dec 2026: active (issue 38 out).
 
 ## Recommended in
 

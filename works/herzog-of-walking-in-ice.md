@@ -14,6 +14,10 @@ citation: "Herzog, W. (2015) *Of Walking in Ice: Munich-Paris, 23 November-14 De
 bookshop: "https://uk.bookshop.org/a/18816/9780816697328"
 amazon: "https://www.amazon.co.uk/dp/0816697329?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21094246W"
+lc_subjects:
+  - "Herzog, Werner, 1942- -- Travel -- Germany"
+  - "Herzog, Werner, 1942- -- Travel -- France"
+  - "Herzog, Werner, 1942- -- Diaries"
 topics: []
 score: 0
 mentions: 1

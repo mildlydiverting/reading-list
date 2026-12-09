@@ -13,6 +13,8 @@ citation: "Pepper, R. (ed.) (2021) *The Artist's Manual: The Definitive Art Sour
 bookshop: "https://uk.bookshop.org/a/18816/9780241555477"
 amazon: "https://www.amazon.co.uk/dp/0241555477?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780241555477"
+lc_subjects:
+  - "Art -- Technique"
 topics: []
 score: 0
 mentions: 1

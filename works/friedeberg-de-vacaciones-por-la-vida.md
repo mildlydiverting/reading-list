@@ -13,6 +13,9 @@ citation: "Friedeberg, P. (2011) *De vacaciones por la vida: memorias no autoriz
 bookshop: "https://uk.bookshop.org/a/18816/9786077663249"
 amazon: "https://www.amazon.co.uk/dp/6077663247?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL22732468W"
+lc_subjects:
+  - "Friedeberg, Pedro, 1937-"
+  - "Painters -- Mexico -- Biography"
 topics: []
 score: 0
 mentions: 1

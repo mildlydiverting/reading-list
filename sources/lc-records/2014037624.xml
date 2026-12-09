@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>mushroom at the end of the world</title>
+    <subTitle>on the possibility of life in capitalist ruins</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Tsing, Anna Lowenhaupt.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nju</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Princeton :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Princeton University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2015.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xii, 331 pages : illustrations ; 25 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Prologue: autumn aroma -- What's left? -- Arts of noticing -- Contamination as collaboration -- Some problems with scale -- Interlude: smelling -- After progress : salvage accumulation -- Working the edge "freedom" -- Open ticket, Oregon -- War stories -- What happened to the state? : two kinds of Asian Americans in translation -- Between the dollar and the yen -- From gifts to commodities and back -- Salvage rhythms : business in disturbance -- Interlude: tracking -- Disturbed beginnings : unintentional design -- The life of the forest : coming up among pines -- History -- Resurgence -- Serendipity -- Ruin in gaps and patches -- In science as translation -- Flying spores -- Interlude: dancing -- In the middle of things -- Matsutake crusaders -- Ordinary assets -- Anti-ending : some people I met along the way -- Spore trail: the further adventures of a mushroom -- Notes -- Index.</tableOfContents>
+  <note type="statement of responsibility">Anna Lowenhaupt Tsing.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Human ecology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Economic development</topic>
+    <topic>Environmental aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Environmental degradation</topic>
+  </subject>
+  <classification authority="lcc">GF21 .T76 2015</classification>
+  <classification authority="ddc" edition="23">330.1</classification>
+  <identifier type="isbn">9780691162751</identifier>
+  <identifier type="lccn">2014037624</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">141031</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607062207.4</recordChangeDate>
+    <recordIdentifier>18354671</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

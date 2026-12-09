@@ -4,7 +4,7 @@ title: "Spike"
 creator: "Spike"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Spike Magazine"
@@ -28,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Contemporary art magazine with offices in Berlin and Vienna: quarterly print issues plus articles and reviews online.
 
 ## Why it matters
 
+Suggested as covering similar ground to a scathing critique, without being so scathing. Suggested in the r/ContemporaryArt thread “Looking for critiques of culture and art like this one guy (but aren't)...”.
 
 ## Notes
+
+Checked 9 Dec 2026: active (issue 89).
 
 ## Recommended in
 

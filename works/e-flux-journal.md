@@ -4,9 +4,10 @@ title: "e-flux journal"
 creator: "e-flux"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.e-flux.com/journal/"
 topics:
   - "periodicals"
   - "theory"
@@ -33,11 +34,15 @@ topics_suggested:
 
 ## Description
 
+Journal of essays on art, theory and politics from e-flux, free to read online.
 
 ## Why it matters
 
+Recommended in many threads for terrific, free articles; also searchable for writing on VR and AR. Suggested in 9 lists, including “Give me three books to read if I would like to get into/understand contemporary art?” and “Book - article suggestion for Augment Reality - Mixed Reality (VR) in Contemporary art installations”.
 
 ## Notes
+
+Checked 9 Dec 2026: active (issue 167, November 2026).
 
 ## Recommended in
 

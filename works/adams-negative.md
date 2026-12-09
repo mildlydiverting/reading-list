@@ -13,6 +13,9 @@ citation: "Adams, A. (1981) *The Negative*. Boston: New York Graphic Society."
 bookshop: "https://uk.bookshop.org/a/18816/9780821211311"
 amazon: "https://www.amazon.co.uk/dp/0821211315?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL79155W"
+lc_subjects:
+  - "Zone system (Photography)"
+  - "Photography -- Negatives"
 topics: []
 score: 0
 mentions: 1

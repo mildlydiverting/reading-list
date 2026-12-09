@@ -4,9 +4,10 @@ title: "SeeSaw"
 creator: "SeeSaw"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://apps.apple.com/us/app/see-saw-gallery-guide/id791643418"
 topics:
   - "museums-and-galleries"
 score: 1
@@ -24,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Free iPhone app that maps current gallery shows in New York, Los Angeles, Berlin, London and Paris.
 
 ## Why it matters
 
+Recommended for finding shows around New York. Suggested in the r/ContemporaryArt thread “Looking for book recommendations on NYC contemporary art”.
 
 ## Notes
+
+Checked 9 Dec 2026: App Store listing loads.
 
 ## Recommended in
 

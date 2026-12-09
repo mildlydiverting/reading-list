@@ -13,6 +13,8 @@ citation: "Leski, K. (2016) *The Storm of Creativity*. Cambridge, MA: MIT Press.
 bookshop: "https://uk.bookshop.org/a/18816/9780262029940"
 amazon: "https://www.amazon.co.uk/dp/0262029944?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20020501W"
+lc_subjects:
+  - "Creative ability"
 topics:
   - "creativity"
 score: 1

@@ -14,6 +14,9 @@ citation: "Jonckheere, K. (2022) *A New History of Western Art: From Antiquity t
 bookshop: "https://uk.bookshop.org/a/18816/9780300267525"
 amazon: "https://www.amazon.co.uk/dp/0300267525?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL29313626W"
+lc_subjects:
+  - "Art, European"
+  - "Art and society -- Europe"
 topics: []
 score: 0
 mentions: 1

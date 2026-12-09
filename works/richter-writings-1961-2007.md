@@ -14,6 +14,10 @@ citation: "Richter, G. (2009) *Gerhard Richter: Writings 1961-2007*. Edited by D
 bookshop: "https://uk.bookshop.org/a/18816/9781933045948"
 amazon: "https://www.amazon.co.uk/dp/1933045949?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781933045948"
+lc_subjects:
+  - "Richter, Gerhard, 1932- -- Philosophy"
+  - "Richter, Gerhard, 1932- -- Interviews"
+  - "Artists -- Germany -- Interviews"
 topics: []
 score: 0
 mentions: 1

@@ -13,6 +13,9 @@ citation: "Jeffery-Poulter, S. (1991) *Peers, Queers, and Commons: The Struggle 
 bookshop: "https://uk.bookshop.org/a/18816/9780415057608"
 amazon: "https://www.amazon.co.uk/dp/0415057604?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL4479536W"
+lc_subjects:
+  - "Homosexuality -- Law and legislation -- Great Britain -- History"
+  - "Gay liberation movement -- Great Britain -- History"
 topics: []
 score: 0
 mentions: 1

@@ -4,7 +4,7 @@ title: "The Believer"
 creator: "The Believer"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Believer magazine"
@@ -28,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Magazine of essays, interviews and reviews, known for long interviews with writers, musicians and artists.
 
 ## Why it matters
 
+Called “the absolute best” for artist interviews, though many are with writers or musicians. Suggested in the r/ContemporaryArt thread “Art Magazine / Artist diaries”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads; newest issue listed was spring 2024. #TODO - check whether still publishing.
 
 ## Recommended in
 

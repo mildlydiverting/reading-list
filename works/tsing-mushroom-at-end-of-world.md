@@ -14,6 +14,10 @@ citation: "Tsing, A.L. (2021) *The Mushroom at the End of the World: On the Poss
 bookshop: "https://uk.bookshop.org/a/18816/9780691220550"
 amazon: "https://www.amazon.co.uk/dp/0691220557?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20015789W"
+lc_subjects:
+  - "Human ecology"
+  - "Economic development -- Environmental aspects"
+  - "Environmental degradation"
 topics: []
 score: 0
 mentions: 1

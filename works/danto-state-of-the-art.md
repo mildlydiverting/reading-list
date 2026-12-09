@@ -12,6 +12,9 @@ lccn: "86025193"
 citation: "Danto, A.C. (1987) *The State of the Art*. New York: Prentice Hall Press."
 amazon: "https://www.amazon.co.uk/dp/0137708688?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL546110W"
+lc_subjects:
+  - "Art, Modern -- 20th century"
+  - "Art"
 topics:
   - "criticism"
   - "essays"

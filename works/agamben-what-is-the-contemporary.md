@@ -13,6 +13,12 @@ citation: "Agamben, G. (2009) 'What is the contemporary?', in *\"What Is an Appa
 bookshop: "https://uk.bookshop.org/a/18816/9780804762298"
 amazon: "https://www.amazon.co.uk/dp/0804762295?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL61528W"
+lc_subjects:
+  - "Foucault, Michel, 1926-1984"
+  - "Power (Philosophy)"
+  - "Knowledge, Theory of"
+  - "Friendship"
+  - "Contemporary, The"
 topics:
   - "theory"
   - "essays"

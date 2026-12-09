@@ -13,6 +13,9 @@ citation: "Barnbaum, B. (2017) *The Art of Photography: A Personal Approach to A
 bookshop: "https://uk.bookshop.org/a/18816/9781681982106"
 amazon: "https://www.amazon.co.uk/dp/1681982102?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19750940W"
+lc_subjects:
+  - "Photography, Artistic"
+  - "Photography"
 topics: []
 score: 0
 mentions: 1

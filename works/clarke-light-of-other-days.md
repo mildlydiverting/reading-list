@@ -13,6 +13,8 @@ citation: "Clarke, A.C. and Baxter, S. (2000) *The Light of Other Days*. New Yor
 bookshop: "https://uk.bookshop.org/a/18816/9780008134556"
 amazon: "https://www.amazon.co.uk/dp/0008134553?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL14912493W"
+lc_subjects:
+  - "Quantum theory -- Fiction"
 topics:
   - "fiction"
   - "art-and-technology"

@@ -4,7 +4,7 @@ title: "Tate website essays"
 creator: "Tate"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.tate.org.uk/"
@@ -29,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Tate's website, with free essays, the Art Terms glossary and short films about artists.
 
 ## Why it matters
 
+Recommended for its essays, articles and videos on contemporary art. Suggested in 2 lists, including “What’re some good books to read if you want to start to get your bearings in the contemporary art world?” and “BFA Freshers' Suggested Reading List: History & Theory of Visual Culture 2024”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads (Art Terms glossary checked).
 
 ## Recommended in
 

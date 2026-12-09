@@ -15,6 +15,8 @@ citation: "Phaidon Editors (2023) *Vitamin C+: Collage in Contemporary Art*. Int
 bookshop: "https://uk.bookshop.org/a/18816/9781838665579"
 amazon: "https://www.amazon.co.uk/dp/1838665579?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL29326331W"
+lc_subjects:
+  - "Collage -- 21st century -- Themes, motives"
 topics: []
 score: 0
 mentions: 1

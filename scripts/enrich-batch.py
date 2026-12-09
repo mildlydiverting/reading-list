@@ -2,7 +2,7 @@
 
     python3 scripts/enrich-batch.py data/enrichment/<batch>.json
 
-Each record: id, and any of title, creator, year, isbn, lccn, citation,
+Each record: id, and any of title, creator, year, isbn, lccn, citation, url,
 aliases (list), desc, why, note (#TODO line). Sets status to enriched and
 builds the Bookshop.org, Amazon UK and Open Library links from the ISBN.
 Run scripts/build.py afterwards.
@@ -20,7 +20,7 @@ for b in batch:
     p=R+'works/'+b['id']+'.md'
     t=open(p,encoding='utf-8').read(); fm,body=rl.parse_frontmatter(t)
     old=fm.get('title')
-    for k in ('title','creator','year','isbn','lccn','citation'):
+    for k in ('title','creator','year','isbn','lccn','citation','url'):
         if b.get(k) not in (None,''): fm[k]=b[k]
     al=list(fm.get('aliases') or [])
     for a in b.get('aliases',[])+([old] if old and old!=fm['title'] else []):

@@ -4,7 +4,7 @@ title: "Project management for public art"
 creator: "Public Art Online"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://publicartonline.org.uk/resources/practicaladvice/commissioning/project_management.php.html"
@@ -27,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Practical guide to project-managing a public art commission: the role, typical costs and a sample timetable. From Public Art Online, later run by ixia.
 
 ## Why it matters
 
+Suggested as practical advice for public art commissions. Suggested in the r/ContemporaryArt thread “Immersive and interactive art resources”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads, but it is an archived page dated 2008.
 
 ## Recommended in
 

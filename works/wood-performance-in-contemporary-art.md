@@ -13,6 +13,15 @@ citation: "Wood, C. (2018) *Performance in Contemporary Art*. London: Tate Publi
 bookshop: "https://uk.bookshop.org/a/18816/9781849763110"
 amazon: "https://www.amazon.co.uk/dp/1849763119?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21124571W"
+lc_subjects:
+  - "Performance art -- 20th century"
+  - "Performance art -- 21st century"
+  - "Performance artists -- 20th century"
+  - "Performance artists -- 21st century"
+  - "Artists and theater -- History -- 20th century"
+  - "Artists and theater -- History -- 21st century"
+  - "Arts, Modern -- 20th century"
+  - "Arts, Modern -- 21st century"
 topics: []
 score: 0
 mentions: 2

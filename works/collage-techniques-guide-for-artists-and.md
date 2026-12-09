@@ -13,6 +13,9 @@ citation: "Brommer, G.F. (1994) *Collage Techniques: A Guide for Artists and Ill
 bookshop: "https://uk.bookshop.org/a/18816/9780823006557"
 amazon: "https://www.amazon.co.uk/dp/0823006557?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2022938W"
+lc_subjects:
+  - "Collage -- Technique"
+  - "Artists' materials"
 topics: []
 score: 0
 mentions: 1

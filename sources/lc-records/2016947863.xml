@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>To laugh that we may not weep</title>
+    <subTitle>the life &amp; times of Art Young</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Life and times of Art Young</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Bray, Glenn,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Young, Frank,</namePart>
+    <namePart type="date">1963-</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Spiegelman, Art,</namePart>
+    <role>
+      <roleTerm type="text">writer of introduction</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Comics (Graphic works)</genre>
+  <genre authority="fast">Criticism, interpretation, etc.</genre>
+  <genre authority="lcgft">Comics (Graphic works)</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">wau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>First edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Seattle :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Fantagraphics Books,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>381 pages : illustrations (some color) ; 32 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Art Young was one of the most renowned and incendiary political cartoonists in the first half of the 20th century. And far more--an illustrator for magazines such as The Saturday Evening Post and Colliers, a magazine publisher, a New York State Senatorial candidate on the Socialist ticket, and perhaps the only cartoonist to be tried under the Espionage Act for sedition. He made his reputation appearing in The Masses on a regular basis using lyrical, vibrant graphics and a deep appreciation of mankind's inherent folly to create powerful political cartoons. To Laugh That We May Not Weep is a sweeping career retrospective, reprinting--often for the first time in 60 or 70 years--over 800 of Young's timeless, charming, and devastating cartoons and illustrations, many reproduced from original artwork, to create a fresh new portrait of this towering figure in the worlds of cartooning and politics. With essays by Art Spiegelman, Justin Green, Art Young biographer Marc Moorash, Anthony Mourek, and Glenn Bray, with a biographical overview of Young's life and work by Frank M. Young, To Laugh That We May Weep is a long-awaited tribute to one of the great lost cartoonists whose work is as relevant in the 21st century as it was in its own time."--Amazon.com.</abstract>
+  <tableOfContents type="Contents">Introduction / Art Spiegelman -- The life &amp; times / Frank M. Young -- Politics &amp; personalities / Anthony Mourek, Valerie Higgins -- Social commentaries -- The masses / Marc Moorash -- Gags -- Fantasy &amp; musings -- Complexes -- Good morning / Marc Moorash -- Quotation cartoons -- Ephemera -- Art Young on art -- On religion -- Types &amp; portraits -- Approaching Young's treescapes / Justin Green -- Art Young's infernos / Glenn Bray -- Political miscellaneous -- Art Young on Art Young -- Argosy essay &amp; images / Judith Lowry -- Epilogue &amp; thank you / Laura Ten Eyck.</tableOfContents>
+  <note type="statement of responsibility">edited by Glenn Bray &amp; Frank M. Young ; introduction by Art Spiegelman.</note>
+  <note type="bibliography">Includes bibliographical references (page 381).</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Young, Art,</namePart>
+      <namePart type="date">1866-1943</namePart>
+    </name>
+    <topic>History and criticism</topic>
+  </subject>
+  <subject authority="fast">
+    <name type="personal">
+      <namePart>Young, Art,</namePart>
+      <namePart type="date">1866-1943</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Caricatures and cartoons</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>American wit and humor, Pictorial</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00807464">
+    <topic>American wit and humor, Pictorial</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00847532">
+    <topic>Caricatures and cartoons</topic>
+  </subject>
+  <classification authority="lcc">NC1429.Y84 L38 2017</classification>
+  <identifier type="isbn">160699994X</identifier>
+  <identifier type="isbn">9781606999943</identifier>
+  <identifier type="lccn">2016947863</identifier>
+  <identifier type="oclc">951925790</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDXCP</recordContentSource>
+    <recordCreationDate encoding="marc">160714</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607071828.5</recordChangeDate>
+    <recordIdentifier>19176789</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

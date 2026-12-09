@@ -4,7 +4,7 @@ title: "Mousse"
 creator: "Mousse"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Mousse magazine"
@@ -27,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Italian contemporary art magazine and publisher.
 
 ## Why it matters
 
+Called a go-to resource. Suggested in the r/ContemporaryArt thread “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads.
 
 ## Recommended in
 

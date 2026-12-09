@@ -15,6 +15,9 @@ citation: "Kennedy, G.N. (2012) *The Last Art College: Nova Scotia College of Ar
 bookshop: "https://uk.bookshop.org/a/18816/9780262016902"
 amazon: "https://www.amazon.co.uk/dp/0262016907?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL15952250W"
+lc_subjects:
+  - "Nova Scotia College of Art and Design -- History"
+  - "Art -- Study and teaching (Higher) -- Nova Scotia -- Halifax"
 topics:
   - "art-education"
   - "conceptual-art"

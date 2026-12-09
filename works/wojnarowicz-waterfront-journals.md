@@ -13,6 +13,11 @@ citation: "Wojnarowicz, D. (1996) *The Waterfront Journals*. Edited by A. Schold
 bookshop: "https://uk.bookshop.org/a/18816/9780802115850"
 amazon: "https://www.amazon.co.uk/dp/0802115853?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1909104W"
+lc_subjects:
+  - "Gay men -- Fiction"
+  - "Character sketches"
+  - "Monologues"
+  - "United States -- Social life and customs -- 20th century -- Fiction"
 topics: []
 score: 0
 mentions: 1

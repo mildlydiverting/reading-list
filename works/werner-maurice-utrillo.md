@@ -13,6 +13,8 @@ citation: "Werner, A. (1981) *Maurice Utrillo*. New York: H.N. Abrams."
 bookshop: "https://uk.bookshop.org/a/18816/9780810917255"
 amazon: "https://www.amazon.co.uk/dp/0810917254?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL6263585W"
+lc_subjects:
+  - "Utrillo, Maurice, 1883-1955"
 topics: []
 score: 0
 mentions: 1

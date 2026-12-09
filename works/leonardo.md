@@ -4,9 +4,10 @@ title: "Leonardo (journal) archive"
 creator: "MIT Press"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://leonardo.info/"
 topics:
   - "periodicals"
   - "art-and-technology"
@@ -27,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Journal of art, science and technology from Leonardo/ISAST, published with MIT Press; also a book series, reviews and a podcast.
 
 ## Why it matters
 
+Recommended for “more info than you can read” by leading practitioners of interactive and video art. Suggested in the r/ContemporaryArt thread “Books/essays on interactive video art?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

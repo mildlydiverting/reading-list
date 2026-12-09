@@ -4,9 +4,10 @@ title: "k-punk blog"
 creator: "Mark Fisher"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://k-punk.org/"
 topics:
   - "theory"
   - "culture-and-society"
@@ -27,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Mark Fisher's blog on music, film, politics and theory, later collected as the book *k-punk*.
 
 ## Why it matters
 
+Called a hidden gem. Suggested in the r/ContemporaryArt thread “I don’t have art degree. What should I read to compensate?”.
 
 ## Notes
+
+Checked 9 Dec 2026: k-punk.org loads but seems to be a copy kept by someone else (posts 2003–2015). Fisher's original address, k-punk.abstractdynamics.org, didn't answer. #TODO - choose which link to keep.
 
 ## Recommended in
 

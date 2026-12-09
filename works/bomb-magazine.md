@@ -4,7 +4,7 @@ title: "BOMB Magazine"
 creator: "BOMB"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Bomb Magazine"
@@ -29,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Non-profit magazine known for conversations between artists, writers and other practitioners across disciplines.
 
 ## Why it matters
 
+Recommended for long artist-to-artist interviews “that aren't just PR fluff”. Suggested in 3 lists, including “Art Magazine / Artist diaries” and “[Discussion] Contemporary Art News?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

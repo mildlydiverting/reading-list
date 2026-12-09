@@ -4,7 +4,7 @@ title: "The Baer Faxt"
 creator: "Josh Baer"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://thebaerfaxt.com/"
@@ -25,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Weekly art market newsletter by the art adviser Josh Baer, for subscribers.
 
 ## Why it matters
 
+Recommended for the art market, for readers based in New York. Suggested in the r/ContemporaryArt thread “Books on the art market”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads.
 
 ## Recommended in
 

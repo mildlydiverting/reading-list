@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Akademie X</title>
+    <subTitle>lessons in art + life</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Morrill, Rebecca,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2015</dateIssued>
+    <copyrightDate encoding="marc">2015</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2015]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>352 pages : illustrations (some color) ; 29 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Akademie X is an art school without walls. Unrestricted by geography and open to all, it brings together the finest faculty of arts educators from across the globe ... Its tutors have the freedom to instruct and guide according to their individual style, revealing wisdom drawn from their own experiences or setting structured assignments and tasks. They inspire creativity by presenting examples of their work, while their resources lists offer stimulating guidance for self-directed study. Akademie X's educational philosophy is that, above all, students need preparation for professional life--in practical, financial and ideological terms. Here, they can become fully prepared for the real business of being an artist in the fast-changing environment of the contemporary art world"-- Source other than Library of Congress.</abstract>
+  <tableOfContents type="Contents">An artist's life manifesto / Marina Abramović -- Notes for an introductory lecture / Walead Beshty -- Moonbows do exist / Sanford Biggers -- Taking to the streets / Dara Birnbaum -- Self-expression / Carol Bove -- Conversations with future colleagues / Tania Bruguera -- New York City scavenger hunt / Mark Dion -- Love letter from us / Ólafur Elíasson -- Some thoughts on agency and activity outside of the commercial system / Harrell Fletcher -- Advice for young artists / Charles Gaines -- Art school as a psychodrama--a lot of things to think about / Liam Gillick -- Expanding the terms of reality / Piero Golia -- Me and Marcuse / Michelle Grabner -- Arts schools at their best and worst / Dan Graham -- The artist as a link among other links / Katharina Grosse -- Art school can be ... / Joan Jonas -- In mid-air / Miranda July -- Art school / Chris Kraus -- Paying attention / Thomas Lawson -- Peaks and valleys / Dinh Q. Lê -- Through their voices / Won Ju Lim -- Thirteen notes on film-making / Jonas Mekas -- Recollections, declarations and ten suggestions / Carrie Moyer -- Living art / Wangechi Mutu -- One flew over the puppy mill / Bob Nickas -- Letters/reminders/lessons / Raqs Media Collective -- Questions and answers / Neo Rauch -- Art is not just experience / Tim Rollins -- Tips for a future generation / Michael Smith -- Art education--a contradiction in terms / John Stezaker -- A redactive pedagogy (letter from the field) / Stephanie Syjuco -- From metaphysics to economics; from multiplicities to negotiations / Shirley Tse -- In Pittsburgh / James Welling -- Becoming forward about coming out backwards / Richard Wentworth -- No plexiglas, no electricity, no humour; or love is colder than death / Christopher Williams -- Art, design and education / Krzysztof Wodiczko.</tableOfContents>
+  <note type="statement of responsibility">project editor, Rebecca Morrill.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="gnd">
+    <name type="personal">
+      <namePart>Abramović, Marina,</namePart>
+      <namePart type="date">1946-</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <topic>Vocational guidance</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Artists' writings</topic>
+  </subject>
+  <subject authority="sao">
+    <topic>Konstundervisning</topic>
+  </subject>
+  <classification authority="lcc">NX163 .A53 2015</classification>
+  <classification authority="ddc" edition="23">709.05</classification>
+  <identifier type="isbn">9780714867366</identifier>
+  <identifier type="isbn">0714867365</identifier>
+  <identifier type="lccn">2015478252</identifier>
+  <identifier type="oclc">890178451</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">https://www.loc.gov/catdir/enhancements/fy1702/2015478252-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">https://www.loc.gov/catdir/enhancements/fy1702/2015478252-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">161011</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607073003.3</recordChangeDate>
+    <recordIdentifier>19332678</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

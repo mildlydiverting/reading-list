@@ -13,6 +13,12 @@ citation: "Shore, S. (2007) *The Nature of Photographs*. London: Phaidon."
 bookshop: "https://uk.bookshop.org/a/18816/9780714859040"
 amazon: "https://www.amazon.co.uk/dp/0714859044?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2673843W"
+lc_subjects:
+  - "Photography"
+  - "Photography -- Philosophy"
+  - "Photography -- Themes, motives"
+  - "Photographic criticism"
+  - "Photography, Artistic"
 topics:
   - "photography"
   - "introduction"

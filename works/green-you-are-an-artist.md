@@ -13,6 +13,9 @@ citation: "Green, S.U. (2020) *You Are an Artist: Assignments to Spark Creation*
 bookshop: "https://uk.bookshop.org/a/18816/9780143134091"
 amazon: "https://www.amazon.co.uk/dp/0143134094?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20685946W"
+lc_subjects:
+  - "Art -- Technique"
+  - "Art -- Problems, exercises, etc"
 topics:
   - "studio-practice"
   - "art-education"

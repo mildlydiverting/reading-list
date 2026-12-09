@@ -13,6 +13,9 @@ citation: "Stallabrass, J. (2020) *Contemporary Art: A Very Short Introduction*.
 bookshop: "https://uk.bookshop.org/a/18816/9780198826620"
 amazon: "https://www.amazon.co.uk/dp/0198826621?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2981758W"
+lc_subjects:
+  - "Art, Modern -- 21st century"
+  - "Art, Modern -- 20th century"
 topics: []
 score: 0
 mentions: 1

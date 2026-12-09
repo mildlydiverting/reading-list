@@ -15,6 +15,9 @@ citation: "Dexter, E. (2016) *Vitamin D: New Perspectives in Drawing*. London: P
 bookshop: "https://uk.bookshop.org/a/18816/9780714857138"
 amazon: "https://www.amazon.co.uk/dp/0714857130?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL8369890W"
+lc_subjects:
+  - "Drawing -- 21st century"
+  - "Drawing -- 20th century"
 topics: []
 score: 0
 mentions: 1

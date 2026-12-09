@@ -13,6 +13,12 @@ citation: "Miller, H. (1983) *Tropic of Cancer*. New York: Modern Library."
 bookshop: "https://uk.bookshop.org/a/18816/9780141399133"
 amazon: "https://www.amazon.co.uk/dp/0141399139?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL261866W"
+lc_subjects:
+  - "Americans -- France -- Fiction"
+  - "Bohemianism -- Fiction"
+  - "Sex customs -- Fiction"
+  - "Authorship -- Fiction"
+  - "Paris (France) -- Fiction"
 topics:
   - "fiction"
 score: 1

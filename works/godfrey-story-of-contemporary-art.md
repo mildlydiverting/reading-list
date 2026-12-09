@@ -13,6 +13,9 @@ citation: "Godfrey, T. (2024) *The Story of Contemporary Art*. London: Thames & 
 bookshop: "https://uk.bookshop.org/a/18816/9780500297605"
 amazon: "https://www.amazon.co.uk/dp/0500297606?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780500297605"
+lc_subjects:
+  - "Art, Modern -- 20th century -- History"
+  - "Art, Modern -- 21st century -- History"
 topics: []
 score: 0
 mentions: 1

@@ -4,7 +4,7 @@ title: "UV Production House"
 creator: "Brad Troemel and Joshua Citarella"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.uvproductionhouse.com/"
@@ -27,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Online art project about truth, value and drop-shipping.
 
 ## Why it matters
 
+Suggested alongside cultural critiques of art and the internet. Suggested in the r/ContemporaryArt thread “Looking for critiques of culture and art like this one guy (but aren't)...”.
 
 ## Notes
+
+#TODO - not checked: the site blocks automated access and no other source was found; open it by hand and write a proper description.
 
 ## Recommended in
 

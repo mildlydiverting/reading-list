@@ -13,6 +13,8 @@ citation: "Abe, K. (1991) *The Woman in the Dunes*. Translated by E.D. Saunders.
 bookshop: "https://uk.bookshop.org/a/18816/9780679733782"
 amazon: "https://www.amazon.co.uk/dp/0679733787?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL43573244W"
+lc_subjects:
+  - "Psychological fiction, Japanese"
 topics: []
 score: 0
 mentions: 1

@@ -4,7 +4,7 @@ title: "Femme Art Review"
 creator: "Femme Art Review"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://femmeartreview.com/"
@@ -28,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+Online magazine that gives space to women and LGBTQ+ writers and artists, with reviews, features and interviews.
 
 ## Why it matters
 
+Recommended for its interviews. Suggested in the r/ContemporaryArt thread “Art Magazine / Artist diaries”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

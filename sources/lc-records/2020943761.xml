@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Contemporary art</title>
+    <subTitle>a very short introduction</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Stallabrass, Julian,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2020</dateIssued>
+    <copyrightDate encoding="marc">2020</copyrightDate>
+    <issuance>monographic</issuance>
+    <edition>Second edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Oxford :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Oxford University Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2020.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxiii, 170 pages : illustrations (black and white) ; 18 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"In this Very Short Introduction Julian Stallabrass gives a clear view on the diverse and rapidly moving scene of contemporary art. Exploring art's striking globalisation from the 1990s onwards, he analyses how new regions and nations, such as China, have leapt into astonishing prominence, over-turning the old Euro-American dominance on aesthetics. Showing how contemporary art has drawn closer to fashion and the luxury goods market as artists have become accomplished marketers of their work, Stallabrass discusses the reinvention of artists as brands. This new edition also considers how once powerful art criticism has mutated into a critical and performative writing at which many artists excel. Above all, behind the insistent rhetoric of freedom and ambiguity in art, Stallabrass explores how big business and the super-rich have replaced the state as the primary movers of the contemporary art scene, especially since the financial crisis, and become a powerful new influence over the art world."--Publisher description.</abstract>
+  <tableOfContents type="Contents">A zone of freedom? -- New world order -- Consuming culture -- Uses and prices of art -- The end of the end of History -- Fracture.</tableOfContents>
+  <note type="statement of responsibility">Julian Stallabrass.</note>
+  <note>A previous edition published as Art incorporated. 2004.</note>
+  <note>"Fully updated new edition"--Page one of cover.</note>
+  <note type="bibliography">Includes bibliographical references (pages 149-159) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>21st century</temporal>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art</topic>
+    <temporal>21e siècle</temporal>
+  </subject>
+  <subject authority="rvm">
+    <topic>Art</topic>
+    <temporal>20e siècle</temporal>
+  </subject>
+  <classification authority="lcc">N6490 .S7282 2020</classification>
+  <classification authority="ddc" edition="23">709.05</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Very short introductions</title>
+      <partNumber>146</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780198826620</identifier>
+  <identifier type="isbn">0198826621</identifier>
+  <identifier type="lccn">2020943761</identifier>
+  <identifier type="oclc">1231206238</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">200806</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607102645.2</recordChangeDate>
+    <recordIdentifier>21655362</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

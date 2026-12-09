@@ -13,6 +13,9 @@ citation: "Block, H. (1993) *Herblock: A Cartoonist's Life*. New York: Macmillan
 bookshop: "https://uk.bookshop.org/a/18816/9780025118959"
 amazon: "https://www.amazon.co.uk/dp/0025118951?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2968113W"
+lc_subjects:
+  - "Block, Herbert, 1909-2001"
+  - "Cartoonists -- United States -- Biography"
 topics: []
 score: 0
 mentions: 1

@@ -13,6 +13,9 @@ citation: "Galton, J. (2017) *The Encyclopedia of Oil Techniques*. New edn."
 bookshop: "https://uk.bookshop.org/a/18816/9781782215950"
 amazon: "https://www.amazon.co.uk/dp/1782215956?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19739705W"
+lc_subjects:
+  - "Painting -- Technique"
+  - "Painting -- Themes, motives"
 topics: []
 score: 0
 mentions: 1

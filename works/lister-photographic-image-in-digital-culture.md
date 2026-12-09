@@ -13,6 +13,12 @@ citation: "Lister, M. (ed.) (2013) *The Photographic Image in Digital Culture*. 
 bookshop: "https://uk.bookshop.org/a/18816/9780415535274"
 amazon: "https://www.amazon.co.uk/dp/0415535271?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL18289739W"
+lc_subjects:
+  - "Photography -- Social aspects"
+  - "Images, Photographic"
+  - "Photography -- Philosophy"
+  - "Mass media and the arts"
+  - "Popular culture -- History -- 20th century"
 topics:
   - "photography"
   - "digital-art"

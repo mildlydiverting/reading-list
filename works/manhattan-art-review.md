@@ -4,9 +4,10 @@ title: "Manhattan Art Review"
 creator: "Manhattan Art Review"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://tmar.nfshost.com/"
 topics:
   - "criticism"
   - "painting"
@@ -25,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+Sean Tatol's art criticism site, known for very short, opinionated reviews of New York gallery shows with star ratings, plus longer essays.
 
 ## Why it matters
 
+Recommended for its round-ups of current New York shows and as a guide to how painting is talked about now. Suggested in the r/ContemporaryArt thread “Book Rec”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads. Also on Substack: manhattanartreview.substack.com.
 
 ## Recommended in
 

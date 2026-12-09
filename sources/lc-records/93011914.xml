@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Speaking of sex</title>
+    <subTitle>the limits of language</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Grey, Antony,</namePart>
+    <namePart type="date">1927-2010</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cassell</namePart>
+    </agent>
+    <dateIssued>1993</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>viii, 144 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Antony Grey.</note>
+  <note type="bibliography">Includes bibliographical references (p. [139]-144).</note>
+  <subject authority="lcsh">
+    <topic>Language and languages</topic>
+    <topic>Sex differences</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Interpersonal relations</topic>
+  </subject>
+  <classification authority="lcc">P120.S48 G75 1993</classification>
+  <classification authority="ddc" edition="20">306.4/4</classification>
+  <identifier type="isbn">0304326968 :</identifier>
+  <identifier type="isbn">0304326984 (pbk.) :</identifier>
+  <identifier type="isbn">9780304326969</identifier>
+  <identifier type="isbn">9780304326983</identifier>
+  <identifier type="lccn">93011914</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930723</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607031744.9</recordChangeDate>
+    <recordIdentifier>1578088</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

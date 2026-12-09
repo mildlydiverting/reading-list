@@ -4,9 +4,10 @@ title: "UbuWeb Film"
 creator: "ubuweb.com/film"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.ubuweb.com/film/"
 topics:
   - "video-art"
   - "moving-image"
@@ -29,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+UbuWeb's free archive of avant-garde film and video art.
 
 ## Why it matters
 
+Recommended for its large archive of video and film art. Suggested in 2 lists, including “Best books or websites for learning about video art?” and “BFA Freshers' Suggested Reading List: History & Theory of Visual Culture 2024”.
 
 ## Notes
+
+#TODO - not checked: UbuWeb blocks automated access; open it by hand.
 
 ## Recommended in
 

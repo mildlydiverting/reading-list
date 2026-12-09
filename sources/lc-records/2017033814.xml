@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>expulsion of the Other</title>
+    <subTitle>society, perception and communication today</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Han, Byung-Chul,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>English edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Cambridge, UK :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Medford, MA, USA : Polity Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2018]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>90 pages ; 21 cm</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The terror of the same -- The violence of the global and terrorism -- The terror of authenticity -- Anxiety -- Thresholds -- Alienation -- Counter-body -- Gaze -- Voice -- The language of the Other -- The thinking of the Other -- Listening.</tableOfContents>
+  <note type="statement of responsibility">Byung-Chul Han ; translataed by Wieland Hoban.</note>
+  <note type="bibliography">Includes bibliographical references (pages 79-90).</note>
+  <subject authority="lcsh">
+    <topic>Fear</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Other (Philosophy)</topic>
+  </subject>
+  <classification authority="lcc">HM1071 .H36 2018</classification>
+  <classification authority="ddc" edition="23">302/.17</classification>
+  <relatedItem displayLabel="Online version:" otherType="Online version:" type="otherFormat">
+    <titleInfo>
+      <title>Expulsion of the other</title>
+    </titleInfo>
+    <originInfo>
+      <publisher>Cambridge, UK : Medford, MA, USA : Polity Press, [2018]</publisher>
+      <edition>English edition.</edition>
+    </originInfo>
+    <identifier type="isbn">9781509523092</identifier>
+    <identifier type="local">(DLC) 2017036604</identifier>
+    <name>
+      <namePart>Han, Byung-Chul, author.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9781509523061</identifier>
+  <identifier type="isbn">9781509523054</identifier>
+  <identifier type="lccn">2017033814</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">170729</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607080923.7</recordChangeDate>
+    <recordIdentifier>19853833</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

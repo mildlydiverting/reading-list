@@ -13,6 +13,9 @@ citation: "Redon, O. (1986) *To Myself: Notes on Life, Art, and Artists*. New Yo
 bookshop: "https://uk.bookshop.org/a/18816/9780807611463"
 amazon: "https://www.amazon.co.uk/dp/0807611468?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL578556W"
+lc_subjects:
+  - "Redon, Odilon, 1840-1916"
+  - "Painters -- France -- Biography"
 topics: []
 score: 0
 mentions: 1

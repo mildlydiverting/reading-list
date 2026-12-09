@@ -13,6 +13,10 @@ citation: "Gompertz, W. (2012) *What Are You Looking At? The Surprising, Shockin
 bookshop: "https://uk.bookshop.org/a/18816/9780241965993"
 amazon: "https://www.amazon.co.uk/dp/0241965993?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL16769265W"
+lc_subjects:
+  - "Art movements"
+  - "Art, Modern -- 19th century"
+  - "Art, Modern -- 20th century"
 topics:
   - "introduction"
   - "survey"

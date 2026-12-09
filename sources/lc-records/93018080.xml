@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Essays on the blurring of art and life</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kaprow, Allan.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Kelley, Jeff.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">cau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1993</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Berkeley</placeTerm>
+    </place>
+    <agent>
+      <namePart>University of California Press</namePart>
+    </agent>
+    <dateIssued>c1993</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxvi, 258 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Allan Kaprow ; edited by Jeff Kelley.</note>
+  <note type="bibliography">Includes bibliographical references (p. 243-246) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">n-us---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Arts, American</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">NX504 .K36 1993</classification>
+  <classification authority="ddc" edition="20">700/.973/09045</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Lannan series of contemporary art criticism</title>
+      <partNumber>3</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0520070666</identifier>
+  <identifier type="isbn">9780520070660</identifier>
+  <identifier type="lccn">93018080</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0641/93018080-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0735/93018080-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">930113</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607160653.3</recordChangeDate>
+    <recordIdentifier>3941940</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>To myself</title>
+    <subTitle>notes on life, art, and artists</subTitle>
+  </titleInfo>
+  <titleInfo nameTitleGroup="1" type="uniform">
+    <title>A soi-même. English</title>
+  </titleInfo>
+  <name nameTitleGroup="1" type="personal" usage="primary">
+    <namePart>Redon, Odilon,</namePart>
+    <namePart type="date">1840-1916</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>G. Braziller</namePart>
+    </agent>
+    <dateIssued>1986</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">fre</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>154 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">by Odilon Redon ; translated from the French by Mira Jacob and Jeanne L. Wasserman.</note>
+  <note>Translation of: A soi-même.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Redon, Odilon,</namePart>
+      <namePart type="date">1840-1916</namePart>
+    </name>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Painters</topic>
+    <geographic>France</geographic>
+    <topic>Biography</topic>
+  </subject>
+  <classification authority="lcc">ND553.R35 A2 1986</classification>
+  <classification authority="ddc" edition="19">760/.092/4 B</classification>
+  <identifier type="isbn">080761145X</identifier>
+  <identifier type="isbn">0807611468</identifier>
+  <identifier type="isbn">9780807611463</identifier>
+  <identifier type="lccn">85026788</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">851023</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607174816.7</recordChangeDate>
+    <recordIdentifier>498927</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

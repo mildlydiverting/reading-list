@@ -12,6 +12,10 @@ lccn: "2010042115"
 citation: "Leonard, Z. (2010) *You See I Am Here After All*. New York: Dia Art Foundation."
 amazon: "https://www.amazon.co.uk/dp/0300151683?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL15522129W"
+lc_subjects:
+  - "Leonard, Zoe -- Exhibitions"
+  - "Postcards in art -- Exhibitions"
+  - "Niagara Falls (N.Y. and Ont.) -- In art -- Exhibitions"
 topics:
   - "photography"
 score: 1

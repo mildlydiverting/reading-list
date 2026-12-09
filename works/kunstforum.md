@@ -4,7 +4,7 @@ title: "Kunstforum International"
 creator: "Kunstforum"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Kunstforum"
@@ -26,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+German-language art magazine published in themed volumes, with an online archive of its texts and images.
 
 ## Why it matters
 
+The magazine the thread's starter wanted an English equivalent of. Suggested in the r/ContemporaryArt thread “Books or magazines like Kunstforum in english”.
 
 ## Notes
+
+Checked 9 Dec 2026: active (volume 277).
 
 ## Recommended in
 

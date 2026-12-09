@@ -13,6 +13,9 @@ citation: "Dalí, S. (1993) *The Secret Life of Salvador Dalí*. Translated by H
 bookshop: "https://uk.bookshop.org/a/18816/9780486274546"
 amazon: "https://www.amazon.co.uk/dp/0486274543?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL59660W"
+lc_subjects:
+  - "Dalí, Salvador, 1904-1989"
+  - "Painters -- Spain -- Biography"
 topics:
   - "artists-writings"
 score: 1

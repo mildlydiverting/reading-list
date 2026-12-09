@@ -4,9 +4,10 @@ title: "The White Pube"
 creator: "thewhitepube.co.uk"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://thewhitepube.co.uk/"
 topics:
   - "criticism"
 score: 3
@@ -27,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Gabrielle de la Puente and Zarina Muhammad's art criticism site: reviews, essays, a podcast, books and a monthly grant for working-class creatives.
 
 ## Why it matters
 
+Recommended for criticism with bite that is also fun. Suggested in 3 lists, including “looking for recommendations: non-theoretical art books” and “Good books for a complete newbie to contemporary art?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

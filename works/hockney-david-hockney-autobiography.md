@@ -16,6 +16,7 @@ lccn: "2026939166"
 citation: "Hockney, D. (2026) *David Hockney by David Hockney*. New York: Thames & Hudson."
 bookshop: "https://uk.bookshop.org/a/18816/9780500031476"
 amazon: "https://www.amazon.co.uk/dp/0500031479?tag=mildlydiverti-21"
+lc_subjects: []
 topics:
   - "artists-writings"
   - "painting"

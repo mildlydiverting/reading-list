@@ -4,9 +4,10 @@ title: "Net Art Anthology"
 creator: "Rhizome"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://anthology.rhizome.org/"
 topics:
   - "internet-art"
 score: 2
@@ -27,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Rhizome's online exhibition of 100 key works of net art, with essays and restored versions of the works.
 
 ## Why it matters
 
+Recommended for net art; one reader used it for a graduate thesis. Suggested in 2 lists, including “Digital art books and theory?” and “Which books on internet art and digital art are people reading in colleges in recent years?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads; the project is finished.
 
 ## Recommended in
 

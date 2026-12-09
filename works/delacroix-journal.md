@@ -10,6 +10,7 @@ aliases:
   - "The Journal of Eugene Delacroix"
 lccn: "48006089"
 openlibrary: "https://openlibrary.org/works/OL781921W"
+lc_subjects: []
 topics: []
 score: 0
 mentions: 1

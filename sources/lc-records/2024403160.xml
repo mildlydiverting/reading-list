@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>whole picture</title>
+    <subTitle>the colonial story of the art in our museums &amp; why we need to talk about it</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Colonial story of the art in our museums &amp; why we need to talk about it</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Colonial story of the art in our museums and why we need to talk about it</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Procter, Alice</namePart>
+    <namePart type="termsOfAddress">(Art historian),</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <nameIdentifier>https://id.oclc.org/worldcat/entity/E39PCjtv8RBQMvqmppd6wrjHYd</nameIdentifier>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2021</dateIssued>
+    <copyrightDate encoding="marc">2021</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Cassell,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2021.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>319 pages ; 20 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">Should museums be made to give back their marbles? Is it even possible to 'decolonize' our galleries? Must Rhodes fall? How to deal with the colonial history of art in museums and monuments in the public realm is a thorny issue that we are only just beginning to address. Alice Procter, creator of the Uncomfortable Art Tours, provides a manual for deconstructing everything you thought you knew about art history and tells the stories that have been left out of the canon. The book is divided into four chronological sections, named after four different kinds of art space : The Palace, The Classroom, The Memorial and The Playground. Each section tackles the fascinating, enlightening and often shocking stories of a selection of art pieces, including the propaganda painting the East India Company used to justify its rule in India ; the tattooed Maori skulls collected as 'art objects' by Europeans ; and works by contemporary artists who are taking on colonial history in their work and activism today. The Whole Picture is a much-needed provocation to look more critically at the accepted narratives about art, and rethink and disrupt the way we interact with the museums and galleries that display it.</abstract>
+  <tableOfContents type="Contents">Part I. The palace -- 1. Vases &amp; attitudes -- 2. The sarcophagus -- 3. Pitt's diamond -- 4. An offering -- 5. Forged relics -- Part II. The classroom -- 6. The kangaroo &amp; the dingo -- 7. Mai -- 8. The tiger of Mysore -- 9. Abolitionists -- 10. England's greatness -- 11. The shield -- Part III. The memorial -- 12. A Haida carving -- 13. Mokomokai -- 14. Mining the museum -- 15. Human zoos -- 16. The coffin -- Part IV. The playground -- 17. Museum highlights -- 18. Crowd control -- 19. The ship -- 20. Sugar baby -- 21. Change the date -- 22. Return -- Conclusion -- Endnotes -- Bibliography -- Picture credits -- Index -- Acknowledgements.</tableOfContents>
+  <note type="statement of responsibility">Alice Procter.</note>
+  <note>Originally published: 2020.</note>
+  <note type="bibliography">Includes bibliographical references (pages 296-305) and index.</note>
+  <subject>
+    <geographicCode authority="marcgac">e-uk---</geographicCode>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art museums</topic>
+    <topic>Exhibitions</topic>
+    <topic>Moral and ethical aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art museums</topic>
+    <topic>Acquisitions</topic>
+    <topic>Moral and ethical aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Museum exhibits</topic>
+    <topic>Moral and ethical aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Cultural property</topic>
+    <topic>Repatriation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Human remains (Archaeology)</topic>
+    <topic>Repatriation</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art, Colonial</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Museums</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Art, Colonial</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>British colonies</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Cultural policy</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Cultural property</topic>
+    <topic>Repatriation</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Human remains (Archaeology)</topic>
+    <topic>Repatriation</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Museum exhibits</topic>
+  </subject>
+  <subject authority="fast">
+    <geographic>Great Britain</geographic>
+  </subject>
+  <classification authority="lcc">AM7 .P75 2021</classification>
+  <classification authority="ddc" edition="23">306.470941</classification>
+  <identifier type="isbn">9781788402453</identifier>
+  <identifier type="lccn">2024403160</identifier>
+  <identifier type="oclc">1233302559</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">241104</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131720.9</recordChangeDate>
+    <recordIdentifier>23913199</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

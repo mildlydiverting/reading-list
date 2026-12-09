@@ -12,6 +12,9 @@ lccn: "74012680"
 citation: "Chicago, J. (1975) *Through the Flower: My Struggle as a Woman Artist*. Garden City, NY: Doubleday."
 amazon: "https://www.amazon.co.uk/dp/0385097824?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL71798W"
+lc_subjects:
+  - "Chicago, Judy, 1939-"
+  - "Painters -- United States -- Biography"
 topics:
   - "feminist"
   - "artists-writings"

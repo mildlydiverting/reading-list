@@ -13,6 +13,12 @@ citation: "Carrington, D. (1970) *Carrington: Letters and Extracts from Her Diar
 bookshop: "https://uk.bookshop.org/a/18816/9780224619547"
 amazon: "https://www.amazon.co.uk/dp/0224619543?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL6530110W"
+lc_subjects:
+  - "Carrington, Dora de Houghton, 1893-1932"
+  - "Carrington, Dora de Houghton, 1893-1932 -- Correspondence"
+  - "Carrington, Dora de Houghton, 1893-1932 -- Diaries"
+  - "Women artists -- Great Britain -- Correspondence"
+  - "Women artists -- Great Britain -- Diaries"
 topics: []
 score: 0
 mentions: 1

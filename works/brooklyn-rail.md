@@ -4,7 +4,7 @@ title: "The Brooklyn Rail"
 creator: "The Brooklyn Rail"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Brooklyn Rail"
@@ -30,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Free journal of visual art, culture and politics centred on New York, with reviews, essays and long interviews, in print and online.
 
 ## Why it matters
 
+Called assumed reading. Suggested in 3 lists, including “What’re some good books to read if you want to start to get your bearings in the contemporary art world?” and “Where do you find out what's happening in the contemporary art world?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active (December/January 2026–27 issue).
 
 ## Recommended in
 

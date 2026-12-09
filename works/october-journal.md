@@ -4,7 +4,7 @@ title: "October"
 creator: "MIT Press"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "October journal"
@@ -31,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Journal of art criticism and theory published by MIT Press, known for demanding writing on recent art.
 
 ## Why it matters
 
+Recommended for theory of recent art, including sculpture and installation. Suggested in 2 lists, including “Sculpture/installation theory books?” and “What’re some good books to read if you want to start to get your bearings in the contemporary art world?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads; newest issue listed was no. 188 (spring 2024). #TODO - check whether newer issues exist.
 
 ## Recommended in
 

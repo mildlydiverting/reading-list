@@ -4,7 +4,7 @@ title: "ArtProf"
 creator: "ArtProf.org"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://artprof.org/"
@@ -27,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Art education site for self-taught artists and students: free tutorials and videos, plus paid critiques, mentoring and a members' club.
 
 ## Why it matters
 
+Recommended for its videos; the commenter suggested asking questions under the newest one. Suggested in the r/ContemporaryArt thread “Immersive and interactive art resources”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

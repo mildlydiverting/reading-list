@@ -4,7 +4,7 @@ title: "AAAARG"
 creator: "aaaaarg.fail"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 topics:
@@ -25,11 +25,15 @@ topics_suggested:
 
 ## Description
 
+Shadow library of art, theory and philosophy texts uploaded and shared by its users; you need an account to use it.
 
 ## Why it matters
 
+Recommended for digital art books and theory. Suggested in the r/ContemporaryArt thread “Digital art books and theory?”.
 
 ## Notes
+
+#TODO - not checked: the site didn't answer an automated check on 9 Dec. It hosts uploaded copies of books, so decide whether to link it.
 
 ## Recommended in
 

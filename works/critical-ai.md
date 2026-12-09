@@ -4,9 +4,10 @@ title: "Critical AI (journal)"
 creator: "Rutgers / Duke University Press"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://criticalai.org/"
 topics:
   - "artificial-intelligence"
   - "periodicals"
@@ -25,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+Interdisciplinary journal on artificial intelligence from the humanities, social sciences and arts, based at Rutgers and published with Duke University Press; it also runs a blog and teaching resources.
 
 ## Why it matters
 
+Suggested as a scholarly journal on AI. Suggested in the r/ContemporaryArt thread “Can anyone recommend genuinely interesting and original books about AI / ML?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

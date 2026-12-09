@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>craftsman</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Sennett, Richard,</namePart>
+    <namePart type="date">1943-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ctu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2008</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New Haven</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yale University Press</namePart>
+    </agent>
+    <dateIssued>c2008</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>326 p. ; 25 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Prologue : man as his own maker -- Craftsmen -- The troubled craftsman -- The workshop -- Machines -- Material consciousness -- Craft -- The hand -- Expressive instructions -- Arousing tools -- Resistance and ambiguity -- Craftsmanship -- Quality-driven work -- Ability -- Conclusion : the philosophical workshop.</tableOfContents>
+  <note type="statement of responsibility">Richard Sennett.</note>
+  <note type="bibliography">Includes bibliographical references (p. [297]-315) and index.</note>
+  <subject authority="lcsh">
+    <topic>Work</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Work</topic>
+    <topic>Moral and ethical aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Motivation (Psychology)</topic>
+  </subject>
+  <classification authority="lcc">BJ1498 .S46 2008</classification>
+  <classification authority="ddc" edition="22">601</classification>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/toc/ecip0726/2007036415.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0833/2007036415-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0833/2007036415-d.html</url>
+  </location>
+  <identifier type="isbn">9780300119091</identifier>
+  <identifier type="isbn">0300119097</identifier>
+  <identifier type="lccn">2007036415</identifier>
+  <identifier type="oclc">171287612</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0833/2007036415-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0833/2007036415-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">070910</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607021939.4</recordChangeDate>
+    <recordIdentifier>15001675</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

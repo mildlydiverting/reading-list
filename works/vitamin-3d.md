@@ -14,6 +14,11 @@ lccn: "2010280837"
 citation: "Phaidon Press (2009) *Vitamin 3-D: New Perspectives in Sculpture and Installation*. London: Phaidon."
 amazon: "https://www.amazon.co.uk/dp/071484974X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL17385755W"
+lc_subjects:
+  - "Sculpture, Modern -- 21st century -- Catalogs"
+  - "Installations (Art) -- 21st century -- Catalogs"
+  - "Sculpture, Modern -- 21st century -- Pictorial works"
+  - "Installations (Art) -- 21st century -- Pictorial works"
 topics:
   - "sculpture"
   - "installation-art"

@@ -13,6 +13,7 @@ citation: "Baldinger, T. and Böse, T.R. (2021) *Everything for Art: How to Be a
 bookshop: "https://uk.bookshop.org/a/18816/9783949037047"
 amazon: "https://www.amazon.co.uk/dp/3949037047?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9783949037047"
+lc_subjects: []
 topics: []
 score: 0
 mentions: 1

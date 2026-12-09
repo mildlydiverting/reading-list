@@ -2,6 +2,13 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-09 (afternoon) — websites; Bookshop link checker
+
+- New `scripts/check-bookshop.py`: checks every Bookshop.org link slowly (random 10–30 s gaps, 2–5 min breaks every 15–30 requests), backs off on 429, stops if blocked, saves after each link to `outputs/bookshop-check.csv` so it can resume. Tested against a fake local server only (no internet here). Bookshop refused it with 403 on Kim's Mac, so added `--browser`: writes a script to paste into a uk.bookshop.org tab's console (tested in Node with a fake fetch).
+- Enriched all 56 remaining websites (`2026-12-09-websites-02.json`); every link opened on 9 Dec except AAAARG, UbuWeb Film, UV Production House and the NYT column page (blocked automated access; `#TODO` on each). `enrich-batch.py` now sets `url` too.
+- Flagged: four sites that may have stopped publishing, *Art Reboot* filed as a website but is a book, k-punk.org is a mirror. See HANDOVER.
+- Ran `build.py`: no problems; TODO.md 100 items. Not committed.
+
 ## 2026-12-09 (night, later) — the last 43 artists
 
 - Committed the uncommitted 9 Dec import first, at Kim's request (one commit, not pushed).

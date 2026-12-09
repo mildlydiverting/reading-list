@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>negative</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Adams, Ansel,</namePart>
+    <namePart type="date">1902-1984</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Baker, Robert,</namePart>
+    <namePart type="date">1945-2009</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">1981</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Boston</placeTerm>
+    </place>
+    <agent>
+      <namePart>New York Graphic Society</namePart>
+    </agent>
+    <dateIssued>c1981</dateIssued>
+    <edition>1st ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xiii, 272 p. : ill. ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Ansel Adams with the collaboration of Robert Baker.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Zone system (Photography)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>Negatives</topic>
+  </subject>
+  <classification authority="lcc">TR145 .A38 Bk 2</classification>
+  <classification authority="lcc">TR591</classification>
+  <classification authority="ddc" edition="19">770 s 770/.28</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>New Ansel Adams photography series</title>
+      <partNumber>book 2</partNumber>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Adams, Ansel,</namePart>
+      <namePart type="date">1902-1984</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">0821211315 :</identifier>
+  <identifier type="isbn">9780821211311</identifier>
+  <identifier type="lccn">81016808</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">830825</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607163755.8</recordChangeDate>
+    <recordIdentifier>426427</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

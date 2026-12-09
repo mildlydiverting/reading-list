@@ -4,9 +4,10 @@ title: "Are.na"
 creator: "are.na"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.are.na/"
 topics:
   - "digital-art"
 score: 1
@@ -26,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Platform for saving images, links and texts into collections (channels) and connecting them, alone or with others. Popular with artists and designers as a calmer alternative to social media.
 
 ## Why it matters
 
+Suggested as a place to turn a reading list into a shared board. Suggested in the r/ContemporaryArt thread “I don’t have art degree. What should I read to compensate?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

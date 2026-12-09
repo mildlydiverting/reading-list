@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Vitamin C+</title>
+    <subTitle>collage in contemporary art</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Collage in contemporary art</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Etgar, Yuval,</namePart>
+    <role>
+      <roleTerm type="text">writer of introduction</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">biography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="lcgft">Biographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <copyrightDate encoding="marc">2023</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">London :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Phaidon Press Limited,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>303 pages : illustrations ; 30 cm</extent>
+  </physicalDescription>
+  <abstract>Collage is an artistic language comprising found images, fragmentary forms, and unexpected juxtapositions. While it first gained status as high art in the early twentieth century, the past decade has seen a fresh explosion of artists using this dynamic and experimental approach to image making.  Organised in an A-Z sequence by artist, the book features both well-known collagists including Njideka Akunyili Crosby; Ellen Gallagher; Peter Kennard; Linder, Christian Marclay; Wangechi Mutu; Deborah Roberts; Martha Rosler; and Mickalene Thomas, and a plethora of lesser-known names deserving of greater attention. Taking a broad definition from analog cut-and-paste compositions and photomontages to digital composed imagery and animations Vitamin C+ showcases 108 living artists who employ collage as a central part of their visual-art practice, as selected by 69 leading experts, including museum directors, curators, critics, and collectors. The survey also features an engaging and informative introduction by Yuval Etgar, an internationally renowned expert in the area.  The 69 expert nominators include: Cecilia Alemani; Iwona Blazwick; David Campany; Raphael Chikukwa; Patrick Elliott; Max Hollein; Hettie Judah; Christine Macel; Roxana Marcoci; Duro Olowu; Scott Rothkopf; Russell Tovey; Zoe Whitley; and Heidi Zuckerman.</abstract>
+  <tableOfContents type="Partial contents">Sarah Abu Abdallah -- Derrick Adams -- Ibrahim Ahmed -- Njideka Akunyili Crosby -- Tariq Alvi -- Kader Attia -- Sammy Baloji -- Allan Bealy -- April Bey -- Lucas Blalock -- Iñaki Bonillas -- Mohamed Bourouissa -- Adam Broomberg -- Muhanned Cader -- Davide Cascio -- Nicholas Cheveldave -- Sara Cwynar -- Bady Dalloul -- Samit Das -- Dexter Davis -- Godfried Donkor -- Ipek Duben -- Mandy El-Sayegh -- Haris Epaminonda -- Noémie Goudal -- Hazem Harb -- Arturo Herrera -- Sheree Hovsepian -- Kahlil Robert Irving -- Clotilde Jiménez -- Aaron Jones -- Harri Kalha -- Gülsün Karamustafa -- Irini Karayannopoulou -- Radhika Khimji -- Yashua Klos -- Jakob Kolding -- Nico Krijno -- Moshekwa Langa -- Dionne Lee -- Rachel Libeskind -- Linder -- Mary Lum -- David Maljkovic -- Christian Marclay -- Neo Matloga -- Rami Maymon -- Wangechi Mutu -- Yamini Nayar -- Rashaad Newsome -- Sam Nhlengethwa -- Zohra Opoku -- Frida Orupabo -- Paulo Nimer Pjota -- David Plunkert -- Ventura Profana -- Walid Raad -- Tabita Rezaire -- Antonio Roberts -- Anastasia Samoylova -- Gabriella Sanchez -- Cherelle Sappleton -- Raymond Saunders -- Gerda Scheepers -- Tschabalala Self -- Marinella Senatore -- Afrah Shafiq -- Dee Shapiro -- Erin Shirreff -- Lorna Simpson -- Nyugen E. Smith -- Eva Stenram -- Dirk Stewen -- John Stezaker -- Sitaara Stodel -- Mickalene Thomas -- Surajate Tongchua -- Sara Vanderbeek -- Maya Varadaraj -- Sara Vattano -- Francesco Vezzoli -- Kara Walker -- Kandis Williams -- Carmen Winant -- Anita Witek -- Guanyu Xu -- Billie Zangewa -- Elizabeth Zvonar.</tableOfContents>
+  <note type="statement of responsibility">introduction by Yuval Etgar.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Collage</topic>
+    <temporal>21st century</temporal>
+    <topic>Themes, motives</topic>
+  </subject>
+  <classification authority="lcc">N6498.C65 V58 2023</classification>
+  <classification authority="ddc" edition="23">702.812</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Vitamin</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781838665579</identifier>
+  <identifier type="isbn">1838665579</identifier>
+  <identifier type="lccn">2023300038</identifier>
+  <identifier type="oclc">1371813685</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">230703</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607122537.4</recordChangeDate>
+    <recordIdentifier>23213718</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

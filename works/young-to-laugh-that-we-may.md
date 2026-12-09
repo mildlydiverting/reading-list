@@ -13,6 +13,10 @@ citation: "Bray, G. and Young, F. (eds) (2017) *To Laugh That We May Not Weep: T
 bookshop: "https://uk.bookshop.org/a/18816/9781606999943"
 amazon: "https://www.amazon.co.uk/dp/160699994X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781606999943"
+lc_subjects:
+  - "Young, Art, 1866-1943 -- History and criticism"
+  - "Caricatures and cartoons"
+  - "American wit and humor, Pictorial"
 topics: []
 score: 0
 mentions: 1

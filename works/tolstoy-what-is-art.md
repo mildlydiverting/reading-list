@@ -13,6 +13,9 @@ citation: "Tolstoy, L. (1995) *What Is Art?* Translated by R. Pevear and L. Volo
 bookshop: "https://uk.bookshop.org/a/18816/9780140446425"
 amazon: "https://www.amazon.co.uk/dp/0140446427?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL15236125W"
+lc_subjects:
+  - "Arts -- Philosophy"
+  - "Arts and morals"
 topics:
   - "theory"
 score: 1

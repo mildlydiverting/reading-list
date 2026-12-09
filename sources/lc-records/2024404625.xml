@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Artist's drawing techniques</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Philpott, Lucy,</namePart>
+    <role>
+      <roleTerm type="text">editor</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">Instructional and educational works.</genre>
+  <genre authority="lcgft">Instructional and educational works.</genre>
+  <genre authority="rvmgf">Matériel d'éducation et de formation.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2023</dateIssued>
+    <issuance>monographic</issuance>
+    <edition>Second edition.</edition>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York, NY :</placeTerm>
+    </place>
+    <agent>
+      <namePart>DK Publishing,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2023.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>303 pages : illustrations (chiefly color) ; 27 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Master more than 80 drawing techniques with step-by-step workshops and advice from professional artists. Kickstart your creativity and create a masterpiece with step-by-step workshops and advice from professional artists. Whether you want to try your hand at drawing for the first time or fine-tune your artistic skills, Artist's Drawing Techniques is for you. Learn how to work with charcoal, pen, and pastels and discover everything you need to know about tone, colour, texture, line-work, and composition with detailed advice for beginner, intermediate, and advanced artists. Fully illustrated, step-by-step workshops from professional artists guide you through more than 80 drawing techniques including cross-hatching, stippling, blending, and masking. All techniques are accompanied by inspiring exercises and projects to try at home to help you develop your skills, discover your own style, and grow as an artist. Master every aspect of drawing with this essential guide, from choosing a subject to mounting your first piece. Whatever your level of expertise, you can learn to draw with confidence - and perhaps create a masterpiece (or two) along the way"--Publisher's description.</abstract>
+  <tableOfContents type="Contents">The basics -- Pencil -- Charcoal -- Pen and ink -- Colored pencil -- Pastel.</tableOfContents>
+  <targetAudience authority="marctarget">adult</targetAudience>
+  <note type="statement of responsibility">project editor, Lucy Philpott.</note>
+  <note>Includes index.</note>
+  <subject authority="lcsh">
+    <topic>Drawing</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="rvm">
+    <topic>Dessin</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / Techniques / Drawing</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / Techniques / Pen &amp; Ink Drawing</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / Techniques / Pencil Drawing</topic>
+  </subject>
+  <subject authority="eflch">
+    <topic>Art and Design</topic>
+  </subject>
+  <subject authority="fast">
+    <topic>Drawing</topic>
+    <topic>Technique</topic>
+  </subject>
+  <subject authority="ukslc">
+    <topic>Art and Design</topic>
+  </subject>
+  <classification authority="lcc">NC730 .A77 2023</classification>
+  <classification authority="ddc" edition="23/eng/20230216">741.2</classification>
+  <relatedItem displayLabel="ebook version :" otherType="ebook version :" type="otherFormat">
+    <identifier type="isbn">9780241650509</identifier>
+  </relatedItem>
+  <identifier type="isbn">074408847X</identifier>
+  <identifier type="isbn">9780744088472</identifier>
+  <identifier type="isbn">0241636256</identifier>
+  <identifier type="isbn">9780241636251</identifier>
+  <identifier invalid="yes" type="isbn">9780241650509</identifier>
+  <identifier type="lccn">2024404625</identifier>
+  <identifier type="oclc">1351186329</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">240823</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607131202.1</recordChangeDate>
+    <recordIdentifier>23836505</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

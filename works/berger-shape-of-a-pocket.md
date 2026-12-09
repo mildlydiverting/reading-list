@@ -13,6 +13,8 @@ citation: "Berger, J. (2001) *The Shape of a Pocket*. New York: Pantheon Books."
 bookshop: "https://uk.bookshop.org/a/18816/9780747558101"
 amazon: "https://www.amazon.co.uk/dp/0747558108?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1980224W"
+lc_subjects:
+  - "Art -- Themes, motives"
 topics:
   - "criticism"
   - "essays"

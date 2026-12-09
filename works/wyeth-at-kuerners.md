@@ -11,6 +11,11 @@ isbn: "9780395219904"
 lccn: "76006171"
 citation: "Wyeth, A. (1976) *Wyeth at Kuerners*. Boston: Houghton Mifflin."
 amazon: "https://www.amazon.co.uk/dp/0395219906?tag=mildlydiverti-21"
+lc_subjects:
+  - "Wyeth, Andrew, 1917-2009"
+  - "Kuerner, Karl, 1898- -- Portraits"
+  - "Kuerner, Anna -- Portraits"
+  - "Farm life in art"
 topics:
   - "painting"
   - "drawing"

@@ -12,6 +12,9 @@ lccn: "2021458235"
 citation: "Euba, J.M. (2021) *Vulnerario*. Bilbao: Caniche."
 amazon: "https://www.amazon.co.uk/dp/8412322436?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL32120911W"
+lc_subjects:
+  - "Art -- Philosophy"
+  - "Creation (Literary, artistic, etc.)"
 topics:
   - "artists-writings"
 score: 1

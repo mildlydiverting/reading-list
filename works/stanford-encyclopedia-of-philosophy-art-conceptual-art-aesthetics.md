@@ -4,9 +4,10 @@ title: "Stanford Encyclopedia of Philosophy: Art, Conceptual Art, Aesthetics"
 creator: "SEP"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://plato.stanford.edu/entries/conceptual-art/"
 topics:
   - "theory"
 score: 2
@@ -25,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+Free online encyclopedia of philosophy; its entries on conceptual art, aesthetics and the definition of art are careful introductions.
 
 ## Why it matters
 
+Suggested as free reading, though not about particular artists. Suggested in the r/ContemporaryArt thread “Give me three books to read if I would like to get into/understand contemporary art?”.
 
 ## Notes
+
+Checked 9 Dec 2026: the conceptual art entry loads.
 
 ## Recommended in
 

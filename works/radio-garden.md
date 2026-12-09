@@ -4,7 +4,7 @@ title: "Radio Garden"
 creator: "radio.garden"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "http://radio.garden/"
@@ -25,11 +25,15 @@ topics_suggested:
 
 ## Description
 
+Website and app for listening to live radio stations around the world by turning a globe.
 
 ## Why it matters
 
+Suggested as a way to keep new input coming. Suggested in the r/ContemporaryArt thread “What books would you recommend for digging deeper into contemporary art theory + What books do you recommend that are not directly about art but can be a great inspiration?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads (needs JavaScript).
 
 ## Recommended in
 

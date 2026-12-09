@@ -4,7 +4,7 @@ title: "Juxtapoz"
 creator: "Juxtapoz"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.juxtapoz.com/"
@@ -28,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Art magazine on street art, graffiti, illustration and figurative painting, with interviews and studio visits.
 
 ## Why it matters
 
+Recommended for its interviews showing artists' studios and process. Suggested in 2 lists, including “Art Magazine / Artist diaries” and “Where do you find out what's happening in the contemporary art world?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads, but calls itself a read-only archive; newest post seen was May 2026. #TODO - check whether Juxtapoz has stopped publishing.
 
 ## Recommended in
 

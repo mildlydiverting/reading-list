@@ -4,9 +4,10 @@ title: "Neural magazine"
 creator: "neural.it"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://neural.it/"
 topics:
   - "periodicals"
   - "electronic-art"
@@ -25,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+Italian magazine on media art and digital culture (sound art, net art, AI, hacking), in English and Italian.
 
 ## Why it matters
 
+Suggested because it sometimes covers the aesthetics of electronics. Suggested in the r/ContemporaryArt thread “Books about aesthetic use of electronics?”.
 
 ## Notes
+
+Checked 9 Dec 2026: active.
 
 ## Recommended in
 

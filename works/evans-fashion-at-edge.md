@@ -13,6 +13,11 @@ citation: "Evans, C. (2003) *Fashion at the Edge: Spectacle, Modernity and Death
 bookshop: "https://uk.bookshop.org/a/18816/9780300101386"
 amazon: "https://www.amazon.co.uk/dp/0300101384?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL9100332W"
+lc_subjects:
+  - "Fashion -- History"
+  - "Fashion design -- History"
+  - "Fashion -- Social aspects"
+  - "Fashion design -- Social aspects"
 topics: []
 score: 0
 mentions: 1

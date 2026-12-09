@@ -4,7 +4,7 @@ title: "Rhizome"
 creator: "Rhizome"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://rhizome.org/"
@@ -31,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Non-profit for digital and internet art: commissions, exhibitions, writing and digital preservation, including the Net Art Anthology.
 
 ## Why it matters
 
+Recommended for digital and new media work. Suggested in 4 lists, including “What’re some good books to read if you want to start to get your bearings in the contemporary art world?” and “[Discussion] Contemporary Art News?”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads.
 
 ## Recommended in
 

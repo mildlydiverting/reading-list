@@ -13,6 +13,11 @@ citation: "Peiffer, P. (2023) *The Slip: The New York City Street That Changed A
 bookshop: "https://uk.bookshop.org/a/18816/9780063097209"
 amazon: "https://www.amazon.co.uk/dp/0063097206?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL31098976W"
+lc_subjects:
+  - "Artists -- United States -- Biography"
+  - "Artists' studios -- New York (State) -- New York -- History -- 20th century"
+  - "Coenties Slip (New York, N.Y.) -- Social life and customs -- 20th century"
+  - "New York (N.Y.) -- Social life and customs"
 topics:
   - "biography"
   - "art-world"

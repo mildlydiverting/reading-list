@@ -4,7 +4,7 @@ title: "British Journal of Photography"
 creator: "British Journal of Photography"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.1854.photography/"
@@ -26,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+Photography magazine with features on contemporary photographers, a print edition and open calls; 1854.photography is its website.
 
 ## Why it matters
 
+Recommended for current avant-garde photography. Suggested in the r/ContemporaryArt thread “Book suggestion for post modern/avante garde photography”.
 
 ## Notes
+
+Checked 9 Dec 2026: loads.
 
 ## Recommended in
 
