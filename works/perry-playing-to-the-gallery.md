@@ -16,17 +16,20 @@ topics:
   - "art-world"
   - "introduction"
 score: 4
-mentions: 4
+mentions: 5
 agreements: 0
-lists: 4
+lists: 5
 platforms:
+  - "goodreads"
   - "instagram"
   - "reddit"
 venues:
+  - "goodreads"
   - "instagram-candace-hicks"
   - "r-contemporaryart"
 topics_suggested:
   - "art-market"
+  - "artists-writings"
   - "museums-and-galleries"
   - "professional-practice"
 ---
@@ -50,4 +53,5 @@ An accessible, funny way into the contemporary art world for newcomers. Written 
 - Very easy read with lovely illustrations. (chippobarkus, [Contemporary Art books](https://www.reddit.com/r/ContemporaryArt/comments/4mpazj/contemporary_art_books/), 2016)
 - Very easy and enjoyable. (workingbutnotclassy, [good new books on contemporary art, art market, art world, museums, etc?](https://www.reddit.com/r/ContemporaryArt/comments/1kz7m9s/good_new_books_on_contemporary_art_art_market_art/), 2025)
 - Lectures by artists, such as these, are worth listening to. (charlottes_arts, [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
+- Listed. ([Top Artist's Writings, Diaries & Autobiographies](https://www.goodreads.com/list/show/144512.Top_Artist_s_Writings_Diaries_Autobiographies), 2020)
 <!-- /build:mentions -->

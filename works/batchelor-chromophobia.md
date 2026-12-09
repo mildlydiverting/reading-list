@@ -17,12 +17,14 @@ topics:
   - "essays"
   - "colour"
 score: 3
-mentions: 3
+mentions: 4
 agreements: 0
-lists: 3
+lists: 4
 platforms:
+  - "gallery"
   - "reddit"
 venues:
+  - "modern-art-oxford"
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
@@ -47,4 +49,5 @@ A lively, readable account of why colour has been sidelined in art and design. P
 - "If you want to get into the paint". (FortuneSignificant55, [I don’t have art degree. What should I read to compensate?](https://www.reddit.com/r/ContemporaryArt/comments/1nto5hz/i_dont_have_art_degree_what_should_i_read_to/), 2025)
 - Must-read for "reading" contemporary painting. ([deleted], [Book Rec](https://www.reddit.com/r/ContemporaryArt/comments/1jieomp/book_rec/), 2025)
 - Helped them bring colour into their work. (LazzyAssed, [what are your favorite art books? what are they about? why are they your favorite?](https://www.reddit.com/r/ContemporaryArt/comments/1hhq0j0/what_are_your_favorite_art_books_what_are_they/), 2024)
+- Listed. ([Reading and viewing list for Tender Grounds](https://www.modernartoxford.org.uk/blog/reading-and-viewing-list-for-tender-grounds), section “Jamie Bragg: reading”, 2024)
 <!-- /build:mentions -->

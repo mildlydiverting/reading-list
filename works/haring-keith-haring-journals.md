@@ -16,12 +16,14 @@ topics:
   - "artists-writings"
   - "queer"
 score: 5
-mentions: 3
+mentions: 4
 agreements: 2
-lists: 3
+lists: 4
 platforms:
+  - "goodreads"
   - "reddit"
 venues:
+  - "goodreads"
   - "r-contemporaryart"
 topics_suggested:
   - "biography"
@@ -46,4 +48,5 @@ A rare first-hand record of an artist's thinking as it happens, and of 1980s dow
 - "Nice diaries". (wilmerwolfgang, [Any recommended books for getting a career started as a contemporary artist?](https://www.reddit.com/r/ContemporaryArt/comments/aeynvx/any_recommended_books_for_getting_a_career/), 2019)
 - OP enjoyed it. (OP (in question) (also travess, dinosaur_astronaut), [What are your favorite books on an artist’s biography?](https://www.reddit.com/r/ContemporaryArt/comments/amyuyt/what_are_your_favorite_books_on_an_artists/), 2019)
 - Artists writing about their own work. (pasta_frola, [What are your favorite books/essays where artists are writing about their own work?](https://www.reddit.com/r/ContemporaryArt/comments/al0w5d/what_are_your_favorite_booksessays_where_artists/), 2019)
+- Listed. ([Top Artist's Writings, Diaries & Autobiographies](https://www.goodreads.com/list/show/144512.Top_Artist_s_Writings_Diaries_Autobiographies), 2020)
 <!-- /build:mentions -->

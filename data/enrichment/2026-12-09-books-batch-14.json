@@ -1,0 +1,196 @@
+[
+ {
+  "id": "jonckheere-new-history-of-western-art",
+  "year": 2022,
+  "isbn": "9780300267525",
+  "lccn": "2022937865",
+  "ol": "OL29313626W",
+  "citation": "Jonckheere, K. (2022) *A New History of Western Art: From Antiquity to the Present Day*. New Haven: Yale University Press.",
+  "desc": "A single-volume survey of western art by a Belgian art historian, which rethinks the canon set by Gombrich and asks how and why art has changed.",
+  "why": "Offered by a guide for self-taught artists as a fresher alternative to The Story of Art."
+ },
+ {
+  "id": "modern-art-history-from-impressionism-to-today",
+  "creator": "Hans Werner Holzwarth (ed.)",
+  "year": 2011,
+  "isbn": "9783836573238",
+  "ol": "OL20478680W",
+  "citation": "Holzwarth, H.W. (ed.) (2018) *Modern Art: A History from Impressionism to Today*. Cologne: Taschen.",
+  "desc": "A large, heavily illustrated Taschen survey of art from Impressionism in the 1860s to the present, year by year.",
+  "why": "One of two overviews of modern and contemporary art in a guide for self-taught artists.",
+  "note": "#TODO - publisher and year of this ISBN are from Google Books; check against a fuller record."
+ },
+ {
+  "id": "pepper-artists-manual",
+  "year": 2021,
+  "isbn": "9780241555477",
+  "lccn": "2022286089",
+  "citation": "Pepper, R. (ed.) (2021) *The Artist's Manual: The Definitive Art Sourcebook: Media, Materials, Tools, and Techniques*. London: Dorling Kindersley.",
+  "desc": "A DK reference book covering the materials, tools and techniques of drawing, painting, printmaking and more, step by step.",
+  "why": "Picked by a guide for self-taught artists as a rare all-in-one technical reference for the studio."
+ },
+ {
+  "id": "akademie-x-lessons-in-art-and-life",
+  "title": "Akademie X: Lessons in Art + Life",
+  "creator": "Rebecca Morrill (ed.)",
+  "year": 2015,
+  "isbn": "9780714867366",
+  "lccn": "2015478252",
+  "ol": "OL20007003W",
+  "citation": "Morrill, R. (ed.) (2015) *Akademie X: Lessons in Art + Life*. London: Phaidon.",
+  "desc": "An 'art school in a book': artists and teachers, including Marina Abramović, Olafur Eliasson and Dan Graham, each give a lesson, with exercises and advice.",
+  "why": "Suggested by a guide for self-taught artists as a way to get some of the art-school experience in print."
+ },
+ {
+  "id": "encyclopedia-of-oil-techniques",
+  "creator": "Jeremy Galton",
+  "year": 1991,
+  "isbn": "9781782215950",
+  "lccn": "2017471439",
+  "ol": "OL19739705W",
+  "citation": "Galton, J. (2017) *The Encyclopedia of Oil Techniques*. New edn.",
+  "desc": "A visual directory of oil painting techniques, from preparing grounds to glazing and impasto, with step-by-step demonstrations.",
+  "why": "The oil painting manual in a guide for self-taught artists.",
+  "note": "#TODO - publisher and place not in the record; `year` is the first edition (1991, as The Encyclopedia of Oil Painting Techniques)."
+ },
+ {
+  "id": "acrylics-techniques-and-tutorials-for-the",
+  "creator": "Adrian Burrows",
+  "year": 2018,
+  "isbn": "9781784944063",
+  "ol": "OL19761322W",
+  "citation": "Burrows, A. (2018) *Acrylics: Techniques and Tutorials for the Complete Beginner*.",
+  "desc": "A beginner's guide to painting with acrylics: materials, basic techniques and simple projects.",
+  "why": "The acrylic painting manual in a guide for self-taught artists.",
+  "note": "#TODO - publisher and place not in the record; matched by title, so check it is the book the guide meant."
+ },
+ {
+  "id": "artists-drawing-techniques",
+  "creator": "DK",
+  "year": 2017,
+  "isbn": "9780241650509",
+  "lccn": "2024404625",
+  "ol": "OL19745235W",
+  "citation": "Philpott, L. (ed.) (2023) *Artist's Drawing Techniques*. 2nd edn. London: Dorling Kindersley.",
+  "desc": "A DK guide to drawing materials and methods, from pencil and charcoal to ink, with step-by-step exercises.",
+  "why": "The drawing manual in a guide for self-taught artists.",
+  "note": "#TODO - the LC record for the 2nd edition is the US (New York) printing; this ISBN is the UK one. First edition 2017."
+ },
+ {
+  "id": "printmaking-complete-guide-to-materials-and",
+  "title": "Printmaking: A Complete Guide to Materials & Processes",
+  "creator": "Beth Grabowski and Bill Fick",
+  "year": 2009,
+  "isbn": "9781786274403",
+  "lccn": "2010278365",
+  "ol": "OL20021104W",
+  "citation": "Grabowski, B. and Fick, B. (2015) *Printmaking: A Complete Guide to Materials & Processes*.",
+  "desc": "A thorough guide to relief, intaglio, lithography, screenprint and monotype, covering materials, health and safety and the work of contemporary printmakers.",
+  "why": "The printmaking manual in a guide for self-taught artists.",
+  "note": "#TODO - publisher and place of this ISBN not in the record (first edition: Laurence King, 2009, per LC)."
+ },
+ {
+  "id": "collage-techniques-guide-for-artists-and",
+  "creator": "Gerald F. Brommer",
+  "year": 1994,
+  "isbn": "9780823006557",
+  "lccn": "94007775",
+  "ol": "OL2022938W",
+  "citation": "Brommer, G.F. (1994) *Collage Techniques: A Guide for Artists and Illustrators*. New York: Watson-Guptill.",
+  "desc": "A practical guide to collage, from paper and found materials to mixed media, by an American art teacher.",
+  "why": "The collage manual in a guide for self-taught artists."
+ },
+ {
+  "id": "sculpture-technique-form-content",
+  "creator": "Arthur Williams",
+  "year": 1989,
+  "isbn": "9780871922779",
+  "lccn": "93074648",
+  "ol": "OL1505709W",
+  "citation": "Williams, A. (1995) *Sculpture: Technique, Form, Content*. Rev. edn. Worcester, MA: Davis Publications.",
+  "desc": "A textbook on making sculpture: modelling, carving, casting and construction, set against examples from art history.",
+  "why": "The sculpture manual in a guide for self-taught artists."
+ },
+ {
+  "id": "art-of-photography",
+  "creator": "Bruce Barnbaum",
+  "year": 1994,
+  "isbn": "9781681982106",
+  "lccn": "2016950247",
+  "ol": "OL19750940W",
+  "citation": "Barnbaum, B. (2017) *The Art of Photography: A Personal Approach to Artistic Expression*. 2nd edn.",
+  "desc": "A landscape photographer's guide to seeing, composition, light and printing, written for photographers who want to make personal work.",
+  "why": "The photography manual in a guide for self-taught artists.",
+  "note": "#TODO - publisher and place not in the record."
+ },
+ {
+  "id": "godfrey-painting-today",
+  "year": 2009,
+  "isbn": "9780714846316",
+  "lccn": "2010281509",
+  "ol": "OL15539235W",
+  "citation": "Godfrey, T. (2009) *Painting Today*. London: Phaidon.",
+  "desc": "A survey of painting from the 1970s to the 2000s, by theme: abstraction, the figure, photography, politics and more, with many artists' examples.",
+  "why": "A broad view of painting after its supposed 'death', recommended in a guide for self-taught artists."
+ },
+ {
+  "id": "dexter-vitamin-d",
+  "year": 2005,
+  "isbn": "9780714857138",
+  "lccn": "2016448442",
+  "ol": "OL8369890W",
+  "citation": "Dexter, E. (2016) *Vitamin D: New Perspectives in Drawing*. London: Phaidon.",
+  "desc": "Phaidon's survey of artists who made drawing central to their work around the turn of the century, each chosen by a critic or curator.",
+  "why": "Part of Phaidon's Vitamin series on current art by medium; recommended in a guide for self-taught artists."
+ },
+ {
+  "id": "vitamin-ph",
+  "creator": "Phaidon",
+  "year": 2006,
+  "ol": "OL17493239W",
+  "desc": "Phaidon's survey of contemporary photographers, each introduced by a critic or curator, with an essay by T. J. Demos.",
+  "why": "Part of Phaidon's Vitamin series on current art by medium; recommended in a guide for self-taught artists.",
+  "note": "#TODO - no ISBN confirmed in a catalogue."
+ },
+ {
+  "id": "vitamin-cplus",
+  "creator": "Phaidon; Yuval Etgar (intro.)",
+  "year": 2023,
+  "isbn": "9781838665579",
+  "lccn": "2023300038",
+  "ol": "OL29326331W",
+  "citation": "Phaidon Editors (2023) *Vitamin C+: Collage in Contemporary Art*. Introduction by Y. Etgar. London: Phaidon.",
+  "desc": "Phaidon's survey of artists working with collage today, chosen by curators and critics, with an introduction by Yuval Etgar.",
+  "why": "Part of Phaidon's Vitamin series; recommended in a guide for self-taught artists."
+ },
+ {
+  "id": "london-video-art",
+  "year": 2020,
+  "isbn": "9780714877594",
+  "lccn": "2020303465",
+  "ol": "OL20746222W",
+  "citation": "London, B. (2020) *Video/Art: The First Fifty Years*. London: Phaidon.",
+  "desc": "A history of video art from the 1960s by the curator Barbara London, mixing art history with her own encounters with the artists.",
+  "why": "A first-hand overview of video art, recommended in a guide for self-taught artists."
+ },
+ {
+  "id": "everything-for-art-how-to-be-a-successful",
+  "creator": "Timon R. Böse and T. Baldinger",
+  "year": 2021,
+  "isbn": "9783949037047",
+  "lccn": "2022301833",
+  "citation": "Baldinger, T. and Böse, T.R. (2021) *Everything for Art: How to Be a Successful Artist*. Berlin: Timon R. Böse Onlineverlag.",
+  "desc": "A self-published career guide for artists from Germany, covering self-promotion, galleries and selling.",
+  "why": "The top career pick of the guide for self-taught artists that lists it; note that guide uses affiliate links."
+ },
+ {
+  "id": "resch-how-to-become-successful-artist",
+  "year": 2021,
+  "isbn": "9781838662424",
+  "lccn": "2022275548",
+  "ol": "OL25767469W",
+  "citation": "Resch, M. (2021) *How to Become a Successful Artist*. London: Phaidon.",
+  "desc": "A business-minded guide to building an art career, by a data-focused writer on the art market: networks, galleries, collectors and selling.",
+  "why": "A well-known, much-debated career guide, recommended in a guide for self-taught artists."
+ }
+]

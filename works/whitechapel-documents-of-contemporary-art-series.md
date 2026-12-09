@@ -13,13 +13,15 @@ topics:
   - "artists-writings"
   - "theory"
 score: 7
-mentions: 5
+mentions: 6
 agreements: 2
-lists: 5
+lists: 6
 platforms:
   - "reddit"
+  - "syllabus"
 venues:
   - "r-contemporaryart"
+  - "ruskin-school-of-art"
 topics_suggested:
   - "art-education"
   - "introduction"
@@ -44,4 +46,5 @@ topics_suggested:
 - Recommended series. (mildlydiverting, [Recommended reading to prepare for studio MFA programs?](https://www.reddit.com/r/ContemporaryArt/comments/1jcs4nl/comment/mi8mdcd/), 2025)
 - Almost a primary source for artists, by theme; best after some 20th-century background. (sincere_placebo (also professionaleisure, sylviecerise), [Contemporary Art books](https://www.reddit.com/r/ContemporaryArt/comments/4mpazj/contemporary_art_books/), 2016)
 - Anthologies by idiom: Queer, Appropriation, The Gothic, The Archive... ([deleted], [What’re some good books to read if you want to start to get your bearings in the contemporary art world?](https://www.reddit.com/r/ContemporaryArt/comments/csb21d/whatre_some_good_books_to_read_if_you_want_to/), 2019)
+- Pick one work or theme and explore it in depth. ([BFA Freshers' Suggested Reading List: History & Theory of Visual Culture 2024](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2024.pdf), section “Series”, 2024)
 <!-- /build:mentions -->

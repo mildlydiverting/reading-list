@@ -24,15 +24,17 @@ topics:
   - "studio-practice"
   - "creativity"
 score: 5
-mentions: 3
+mentions: 4
 agreements: 2
-lists: 3
+lists: 4
 platforms:
   - "instagram"
+  - "institution"
   - "reddit"
 venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
+  - "royal-academy"
 topics_suggested:
   - "introduction"
 ---
@@ -55,4 +57,5 @@ A widely loved book for artists at any level. Practical and reassuring rather th
 - Rereading it; makes OP feel the choice to make art was right. (OP (in question), [Books that speak to your artist soul](https://www.reddit.com/r/ContemporaryArt/comments/1blz4yp/books_that_speak_to_your_artist_soul/), 2024)
 - For a newcomer. (LifeandLimb, [Good books for a complete newbie to contemporary art?](https://www.reddit.com/r/ContemporaryArt/comments/aycc56/good_books_for_a_complete_newbie_to_contemporary/), 2019)
 - On Candace Hicks's list of suggestions; a commenter says it rightly comes first. (candacehicksart (compiled list) (also jb_knibbs, theminomenon), [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
+- Chosen by Sofía Clausse: helps with the self-criticism that comes up in the studio. ([12 books to influence creativity, picked by RA Schools students](https://www.royalacademy.org.uk/article/ra-schools-students-on-books-premiums-2020), 2019)
 <!-- /build:mentions -->

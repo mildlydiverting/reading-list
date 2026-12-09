@@ -1,0 +1,107 @@
+[
+ {
+  "id": "bailey-many-hands-make-quilt",
+  "creator": "Jess Bailey",
+  "year": 2021,
+  "isbn": "9781916323483",
+  "ol": "OL44931929W",
+  "citation": "Bailey, J. (2021) *Many Hands Make a Quilt: Short Histories of Radical Quilting*. Common Threads Press.",
+  "desc": "A short illustrated book of histories of radical quilting: quilts made by groups for protest, memory and community.",
+  "why": "On the reading list of an artist in Modern Art Oxford's Tender Grounds, who works with community quilting.",
+  "note": "#TODO - place of publication not in the record."
+ },
+ {
+  "id": "gaian-twenty-eight",
+  "title": "Twenty-Eight: Stories from the Section 28 Generation",
+  "creator": "Kestral Gaian (ed.)",
+  "year": 2023,
+  "isbn": "9781915893000",
+  "ol": "OL41898658W",
+  "citation": "Gaian, K. (ed.) (2023) *Twenty-Eight: Stories from the Section 28 Generation*. Reconnecting Rainbows Press.",
+  "desc": "An anthology of personal stories from LGBTQ+ people who grew up under Section 28, the 1988 law that banned the 'promotion' of homosexuality in British schools.",
+  "why": "First-hand accounts of a recent episode of British queer history. On a Tender Grounds artist's reading list.",
+  "note": "#TODO - place of publication not in the record; check whether Gaian is editor or author."
+ },
+ {
+  "id": "jeffery-poulter-peers-queers-and-commons",
+  "creator": "Stephen Jeffery-Poulter",
+  "year": 1991,
+  "isbn": "9780415057608",
+  "lccn": "90047734",
+  "ol": "OL4479536W",
+  "citation": "Jeffery-Poulter, S. (1991) *Peers, Queers, and Commons: The Struggle for Gay Law Reform from 1950 to the Present*. London: Routledge.",
+  "desc": "A political history of how British law on homosexuality changed from the 1950s to 1990, through Parliament, campaigns and the press.",
+  "why": "Background history for queer art in Britain. On a Tender Grounds artist's reading list."
+ },
+ {
+  "id": "grey-speaking-of-sex",
+  "creator": "Antony Grey",
+  "year": 1993,
+  "isbn": "9780304326983",
+  "lccn": "93011914",
+  "ol": "OL1740272W",
+  "citation": "Grey, A. (1993) *Speaking of Sex: The Limits of Language*. London: Cassell.",
+  "desc": "A long-time British gay rights campaigner looks at how the words we use about sex and sexuality shape and limit what can be said and understood.",
+  "why": "On language, sexuality and the law. On a Tender Grounds artist's reading list."
+ },
+ {
+  "id": "koerner-monstrance",
+  "year": 2009,
+  "desc": "Listed by Jamie Bragg (Ruskin School of Art) on the Tender Grounds reading list as Koerner, J. L. (2009) *Monstrance*.",
+  "why": "Joseph Leo Koerner is an art historian of northern Renaissance art and religion.",
+  "note": "#TODO - needs you: no catalogue record found for a book called Monstrance by Koerner; it may be an essay or catalogue text. Check what is meant."
+ },
+ {
+  "id": "tschumi-architecture-and-disjunction",
+  "year": 1994,
+  "isbn": "9780262700603",
+  "lccn": "93045683",
+  "ol": "OL1727574W",
+  "citation": "Tschumi, B. (1996) *Architecture and Disjunction*. Cambridge, MA: MIT Press.",
+  "desc": "Essays from the 1970s and 80s by the architect of Parc de la Villette. He argues that architecture is made by the events and movements that happen in it, not only by space and form.",
+  "why": "A key text of theory-driven architecture, useful for artists working with space, bodies and violence in buildings. On a Tender Grounds reading list."
+ },
+ {
+  "id": "han-expulsion-of-other",
+  "year": 2016,
+  "isbn": "9781509523061",
+  "lccn": "2017033814",
+  "ol": "OL20586482W",
+  "citation": "Han, B.-C. (2018) *The Expulsion of the Other: Society, Perception and Communication Today*. Translated by W. Hoban. Cambridge: Polity.",
+  "desc": "A short essay by the Korean-German philosopher arguing that digital culture and neoliberalism replace real difference with 'the hell of the same', and what that does to perception and communication.",
+  "why": "Han's short books are widely read in art schools. On a Tender Grounds reading list.",
+  "note": "#TODO - `year` is the German original (2016); the English translation is 2018."
+ },
+ {
+  "id": "evans-fashion-at-edge",
+  "year": 2003,
+  "isbn": "9780300101386",
+  "lccn": "2003005825",
+  "ol": "OL9100332W",
+  "citation": "Evans, C. (2003) *Fashion at the Edge: Spectacle, Modernity and Deathliness*. New Haven: Yale University Press.",
+  "desc": "A fashion historian reads the dark, theatrical fashion of the 1990s (Alexander McQueen, Martin Margiela, Hussein Chalayan and others) through ideas of trauma, death and the uncanny.",
+  "why": "A model of how to write about fashion as culture and art. On a Tender Grounds reading list."
+ },
+ {
+  "id": "bois-formless",
+  "year": 1997,
+  "isbn": "9780942299434",
+  "lccn": "96049170",
+  "ol": "OL1978332W",
+  "citation": "Bois, Y.-A. and Krauss, R.E. (1997) *Formless: A User's Guide*. New York: Zone Books.",
+  "desc": "Written with an exhibition at the Centre Pompidou, an A–Z of operations drawn from Georges Bataille's idea of the informe, used to reread modern art against form and purity.",
+  "why": "An influential alternative history of modernism by two October critics. On a Tender Grounds reading list."
+ },
+ {
+  "id": "goldin-love-sex-art-and-death",
+  "desc": "A conversation recorded in September 1990 between the photographer Nan Goldin and the artist and writer David Wojnarowicz, about love, sex, art and death during the AIDS crisis.",
+  "why": "A frank record of two friends at the centre of New York's art world in the AIDS years. On a Tender Grounds artist's reading list.",
+  "note": "Source: the Modern Art Oxford list gives Aperture no. 137 (1994), pp. 56-69. #TODO - check the citation against Aperture's archive."
+ },
+ {
+  "id": "bataille-abjection-and-miserable-forms",
+  "desc": "A short essay by Georges Bataille on abjection: what a society excludes and treats as filth, and the 'miserable forms' of people pushed out.",
+  "why": "A source for ideas of the abject that shaped art from the 1990s on. On a Tender Grounds reading list.",
+  "note": "Source: the Modern Art Oxford list gives it as in More & Less (1993). #TODO - check the citation."
+ }
+]

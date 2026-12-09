@@ -1,0 +1,176 @@
+[
+ {
+  "id": "beatty-sellout",
+  "title": "The Sellout",
+  "year": 2015,
+  "isbn": "9781786070166",
+  "lccn": "2014027451",
+  "ol": "OL17616758W",
+  "citation": "Beatty, P. (2016) *The Sellout*. London: Oneworld Publications.",
+  "desc": "A satirical novel in which a young Black man from a farming enclave of Los Angeles tries to bring back slavery and segregation, and ends up before the Supreme Court. It won the Man Booker Prize in 2016.",
+  "why": "A sharp, very funny book about race in America. An RA Schools student chose it as a lesson in using humour in art."
+ },
+ {
+  "id": "morrison-origin-of-others",
+  "year": 2017,
+  "isbn": "9780674976450",
+  "lccn": "2017019077",
+  "ol": "OL17923979W",
+  "citation": "Morrison, T. (2017) *The Origin of Others*. Cambridge, MA: Harvard University Press.",
+  "desc": "Toni Morrison's Norton Lectures, on how people and societies make someone into an 'other', and what that does to both sides. She draws on literature, history and her own novels.",
+  "why": "A short, clear book on race, belonging and representation, useful for any artist thinking about who gets depicted and how."
+ },
+ {
+  "id": "abe-woman-in-dunes",
+  "year": 1962,
+  "isbn": "9780679733782",
+  "lccn": "90050625",
+  "ol": "OL43573244W",
+  "citation": "Abe, K. (1991) *The Woman in the Dunes*. Translated by E.D. Saunders. New York: Vintage Books.",
+  "desc": "A Japanese novel about an insect collector who is trapped by villagers in a sandpit with a woman, and must shovel sand every day to keep the house from being buried. First published in 1962; filmed by Hiroshi Teshigahara in 1964.",
+  "why": "An existential fable about entrapment and adapting to strange conditions, chosen by an RA Schools student as a picture of 'the feeling of our time'.",
+  "note": "#TODO - `year` is the Japanese first edition (1962); the English translation came out in 1964."
+ },
+ {
+  "id": "wood-performance-in-contemporary-art",
+  "year": 2018,
+  "isbn": "9781849763110",
+  "lccn": "2022304842",
+  "ol": "OL21124571W",
+  "citation": "Wood, C. (2018) *Performance in Contemporary Art*. London: Tate Publishing.",
+  "desc": "A history of performance in the visual arts by a Tate curator, in three parts: 'I' (the artist's body), 'We' (social relations) and 'It' (objects and things).",
+  "why": "A recent, well-illustrated overview of performance art. Recommended by both an RA Schools student and a guide for self-taught artists."
+ },
+ {
+  "id": "sennett-craftsman",
+  "year": 2008,
+  "isbn": "9780300119091",
+  "lccn": "2007036415",
+  "ol": "OL1870880W",
+  "citation": "Sennett, R. (2008) *The Craftsman*. New Haven: Yale University Press.",
+  "desc": "A sociologist argues that craftsmanship, the desire to do a job well for its own sake, runs through all kinds of work, from carpentry to computer programming. He looks at how skill grows through practice, tools and materials.",
+  "why": "A key text on making, skill and thinking through the hands. Useful for artists who work closely with materials and process."
+ },
+ {
+  "id": "agee-let-us-now-praise-famous",
+  "year": 1941,
+  "lccn": "41013770",
+  "ol": "OL116335W",
+  "desc": "James Agee's account of three white tenant-farming families in Alabama in 1936, with photographs by Walker Evans. It began as a magazine commission and became a long, self-questioning book about how to write about other people's lives.",
+  "why": "A landmark of documentary writing and photography, and of the ethics of representing people with less power than the author.",
+  "note": "#TODO - no in-print edition confirmed in a catalogue, so no ISBN or shop links yet."
+ },
+ {
+  "id": "armfield-salt-slow",
+  "year": 2019,
+  "isbn": "9781529012569",
+  "lccn": "2019452177",
+  "ol": "OL20831165W",
+  "citation": "Armfield, J. (2019) *Salt Slow: Stories*. London: Picador.",
+  "desc": "A debut collection of short stories in which bodies change and the ordinary tips into horror: a city stops sleeping, lovers turn to stone. Women and girls are at the centre of most of them.",
+  "why": "Chosen by an RA Schools sculptor for how it mixes reality, monstrosity and humour, a model for building strange worlds in art."
+ },
+ {
+  "id": "herzog-of-walking-in-ice",
+  "year": 1978,
+  "isbn": "9780816697328",
+  "lccn": "2014040586",
+  "ol": "OL21094246W",
+  "citation": "Herzog, W. (2015) *Of Walking in Ice: Munich-Paris, 23 November-14 December 1974*. Minneapolis: University of Minnesota Press.",
+  "desc": "The film-maker's diary of walking from Munich to Paris in winter 1974, in the belief that his sick friend Lotte Eisner would live if he came on foot. Short, odd and often funny.",
+  "why": "A cult book about walking, faith and attention, chosen by an RA Schools student for its attitude and atmosphere."
+ },
+ {
+  "id": "barthes-fashion-system",
+  "year": 1967,
+  "isbn": "9780520071773",
+  "lccn": "90011009",
+  "ol": "OL10445944W",
+  "citation": "Barthes, R. (1990) *The Fashion System*. Translated by M. Ward and R. Howard. Berkeley: University of California Press.",
+  "desc": "Barthes applies semiology to the language fashion magazines use to describe clothes, treating 'written fashion' as a system of signs.",
+  "why": "A demanding but influential study of how images and words make meaning. An RA Schools painter used it to think about text, image and colour as a system."
+ },
+ {
+  "id": "coomaraswamy-figures-of-speech-or-figures",
+  "year": 1946,
+  "isbn": "9781933316345",
+  "lccn": "97908434",
+  "ol": "OL1043753W",
+  "citation": "Coomaraswamy, A.K. (2007) *Figures of Speech or Figures of Thought? The Traditional View of Art*. Revised edn. Bloomington: World Wisdom.",
+  "desc": "Essays on art in traditional cultures, from medieval Europe to India, arguing that art once served knowledge and use rather than self-expression.",
+  "why": "A counterweight to modern ideas of originality. An RA Schools photographer credits it with deepening her respect for craft and tradition."
+ },
+ {
+  "id": "chambers-black-artists-in-british-art",
+  "year": 2014,
+  "isbn": "9781780762722",
+  "ol": "OL17450890W",
+  "citation": "Chambers, E. (2014) *Black Artists in British Art: A History from 1950 to the Present*. London: I.B. Tauris.",
+  "desc": "A history of Black artists in Britain from the Windrush generation to the present, by a curator and historian who took part in the BLK Art Group in the 1980s.",
+  "why": "The standard survey of its subject, on the Ruskin School's reading list for new students.",
+  "note": "#TODO - Open Library gives 2013 for this ISBN; Google Books 2014."
+ },
+ {
+  "id": "godfrey-story-of-contemporary-art",
+  "year": 2020,
+  "isbn": "9780500297605",
+  "lccn": "2019951474",
+  "ol": "",
+  "citation": "Godfrey, T. (2024) *The Story of Contemporary Art*. London: Thames & Hudson.",
+  "desc": "A history of art since the 1960s, organised by theme and decade, by a writer and teacher who has written widely on painting and conceptual art.",
+  "why": "A readable recent survey, on the Ruskin School's reading list for new students.",
+  "note": "#TODO - the ISBN is the Thames & Hudson edition the Ruskin list gives (Open Library dates it 2024); the MIT Press first edition (2020) has ISBN 9780262044103."
+ },
+ {
+  "id": "kalb-art-since-1980",
+  "title": "Art Since 1980: Charting the Contemporary",
+  "year": 2013,
+  "isbn": "9781780672809",
+  "lccn": "2013006663",
+  "ol": "OL21510794W",
+  "citation": "Kalb, P.R. (2014) *Art Since 1980: Charting the Contemporary*. London: Laurence King.",
+  "desc": "A textbook survey of art from 1980, arranged by theme: the market, identity, globalisation, technology and more.",
+  "why": "A clear framework for recent art, on the Ruskin School's reading list for new students."
+ },
+ {
+  "id": "lorde-masters-tools-will-never-dismantle",
+  "year": 2018,
+  "isbn": "9780241339725",
+  "citation": "Lorde, A. (2018) *The Master's Tools Will Never Dismantle the Master's House*. London: Penguin.",
+  "desc": "A short selection of Audre Lorde's essays and speeches from the 1970s and 80s, on race, gender, sexuality, anger and difference, in Penguin's Modern series.",
+  "why": "Core texts of Black feminist thought, much quoted in art and activism. On the Ruskin School's reading list for new students.",
+  "note": "#TODO - `year` is this selection's; the title essay dates from 1979 and appeared in Sister Outsider (1984)."
+ },
+ {
+  "id": "procter-whole-picture",
+  "year": 2020,
+  "isbn": "9781788402453",
+  "lccn": "2024403160",
+  "ol": "OL20744755W",
+  "citation": "Procter, A. (2021) *The Whole Picture: The Colonial Story of the Art in Our Museums and Why We Need to Talk About It*. London: Cassell.",
+  "desc": "An art historian who runs 'Uncomfortable Art Tours' shows how museum collections were shaped by empire, and how galleries tell or hide those stories.",
+  "why": "An accessible introduction to colonialism and the museum, on the Ruskin School's reading list for new students."
+ },
+ {
+  "id": "stallabrass-contemporary-art",
+  "title": "Contemporary Art: A Very Short Introduction",
+  "year": 2006,
+  "isbn": "9780198826620",
+  "lccn": "2020943761",
+  "ol": "OL2981758W",
+  "citation": "Stallabrass, J. (2020) *Contemporary Art: A Very Short Introduction*. 2nd edn. Oxford: Oxford University Press.",
+  "desc": "A short, critical look at the contemporary art world since 1989: globalisation, biennials, the market and the state.",
+  "why": "A pocket-sized critique of how money and power shape art. On the Ruskin School's reading list for new students."
+ },
+ {
+  "id": "tsing-mushroom-at-end-of-world",
+  "title": "The Mushroom at the End of the World: On the Possibility of Life in Capitalist Ruins",
+  "year": 2015,
+  "isbn": "9780691220550",
+  "lccn": "2014037624",
+  "ol": "OL20015789W",
+  "citation": "Tsing, A.L. (2021) *The Mushroom at the End of the World: On the Possibility of Life in Capitalist Ruins*. Princeton: Princeton University Press.",
+  "desc": "An anthropologist follows the matsutake mushroom, which grows in disturbed forests, through foragers, traders and scientists from Oregon to Japan, to ask how life goes on in damaged landscapes.",
+  "why": "A widely read text in art about ecology, precarity and collaboration between species. On the Ruskin School's reading list for new students."
+ }
+]

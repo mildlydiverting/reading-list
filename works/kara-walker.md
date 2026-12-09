@@ -18,15 +18,16 @@ topics:
   - "african-american-art"
   - "race"
   - "installation-art"
-score: 3
-mentions: 3
-agreements: 0
-lists: 3
+score: 6
+mentions: 5
+agreements: 1
+lists: 5
 platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
 topics_suggested:
+  - "art-since-2000"
   - "black-studies"
   - "criticism"
   - "introduction"
@@ -52,4 +53,6 @@ Her work confronts slavery, race, sex and violence, and the romantic myths of th
 - Core Black artist of recent decades. (unavowabledrain, [Need reading list to offer better criticism for black artists](https://www.reddit.com/r/ContemporaryArt/comments/1ovmduz/need_reading_list_to_offer_better_criticism_for/), 2025)
 - Already in OP's collection. (OP (in question), [Librarian looking for books on African-American realist artists.](https://www.reddit.com/r/ContemporaryArt/comments/nn58dg/librarian_looking_for_books_on_africanamerican/), 2021)
 - On a list of 57 artists to know to understand contemporary art. (unavowabledrain, [How to get into contemporary art? (As an enjoyer)](https://www.reddit.com/r/ContemporaryArt/comments/1w5ega5/how_to_get_into_contemporary_art_as_an_enjoyer/), 2026)
+- Listed. (Donniefugazy, [Tell Me About Your Favorite Artist(s)!](https://www.reddit.com/r/ContemporaryArt/comments/4dszl6/tell_me_about_your_favorite_artists/), 2016)
+- Listed. (vitipan (also [deleted]), [Who are some of your favorite contemporary artists as of now?](https://www.reddit.com/r/ContemporaryArt/comments/1gamzu2/who_are_some_of_your_favorite_contemporary/), 2024)
 <!-- /build:mentions -->

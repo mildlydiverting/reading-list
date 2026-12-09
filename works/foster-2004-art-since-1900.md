@@ -30,14 +30,17 @@ topics:
   - "art-since-2000"
   - "theory"
 score: 8
-mentions: 6
+mentions: 7
 agreements: 2
-lists: 6
+lists: 7
 platforms:
+  - "publication"
   - "reddit"
 venues:
+  - "contemporary-art-issue"
   - "r-contemporaryart"
 topics_suggested:
+  - "art-education"
   - "introduction"
 ---
 
@@ -63,4 +66,5 @@ The standard academic survey for theory-informed art history. It models psychoan
 - Chronological; "a tome, but really good". (badniff, [Good books for a complete newbie to contemporary art?](https://www.reddit.com/r/ContemporaryArt/comments/aycc56/good_books_for_a_complete_newbie_to_contemporary/), 2019)
 - Overview of the history to now; another commenter calls it "heavy sledding" for non-academics. (WholePatience1388, [How to get into contemporary art? (As an enjoyer)](https://www.reddit.com/r/ContemporaryArt/comments/1w5ega5/how_to_get_into_contemporary_art_as_an_enjoyer/), 2026)
 - "A fascinating read for a textbook tome." (zoycobot, [what are your favorite art books? what are they about? why are they your favorite?](https://www.reddit.com/r/ContemporaryArt/comments/1hhq0j0/what_are_your_favorite_art_books_what_are_they/), 2024)
+- Art since 1900, year by year. ([Best Books for Self-Taught Artists: The Ultimate Guide](https://www.contemporaryartissue.com/the-ultimate-guide-to-the-best-books-for-self-taught-artists/), section “2. Modern and contemporary art”, 2023)
 <!-- /build:mentions -->

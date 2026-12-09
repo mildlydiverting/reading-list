@@ -6,10 +6,10 @@ For whoever picks this up next (person or model). Read `README.md` for the routi
 
 | | Count |
 | --- | --- |
-| Venues | 2: r/ContemporaryArt (Reddit) and Candace Hicks on Instagram, both scored |
-| Lists | 102 (101 Reddit threads, 1 Instagram post) |
-| Mentions | 1,354 |
-| Works | 1,025 |
+| Venues | 7: r/ContemporaryArt and Candace Hicks on Instagram (scored); Royal Academy, Ruskin School of Art, Modern Art Oxford, Contemporary Art Issue, Goodreads (not scored) |
+| Lists | 113 (107 Reddit threads, 1 Instagram post, 5 curated or ranked lists) |
+| Mentions | 1,793 |
+| Works | 1,351 (326 added 9 Dec, all `to enrich`) |
 | Enriched | All 556 books; all artists and writers (23 still have a `#TODO` for a fuller entry) |
 | To enrich | 163: websites 56, films 38, articles 32, organisations 25, podcasts 8, series 4 |
 | Topics | 68 agreed in `data/topics.csv`; applied to 1,022 works (3 have none); Topic filter on the page |
@@ -147,7 +147,7 @@ Look each book up with the Books and citations MCP (LC record first: it gives IS
    - Batch 7 and 8 notes: most are US editions with a `#TODO` asking for a UK print edition. Several have only an Open Library record (Poor Artists, Campany, Cotton, Dvořák and Parikka, Hershberger, Hickey's Pirates and Farmers, O'Connor, Weber, Martínez Celaya, Sybil Andrews), each flagged. For translations (Kristeva, Bachelard) `year` is the first English edition.
 3. **Enrich other types** via Wikidata (connector available): artists and writers (dates, nationality, description, Wikipedia/site, Getty ULAN id); films (year, director, where to watch); articles via Crossref (DOI); websites and organisations (URL, one line).
 4. ~~**Topics.**~~ Done 8 Dec (night): topics applied and Topic filter added; see LOG. Earlier notes: All 50 in `data/topics.csv` marked `agreed` (8 Dec). Claude drafted topics for every work (from description, LC subjects and list context, not just `topics_suggested`) into `review/topics-on-works-2026-12-08.md`, with a list of possible gaps in the topic list at the top. Kim edits that file; then run `python3 scripts/apply-topics.py review/topics-on-works-2026-12-08.md` (`--dry-run` first; works that already have topics are skipped unless `--replace`), then `build.py`. Tested on a copy: 1,009 works change, a re-run changes nothing, build is clean. Next after that: add a Topic filter to the page (data.json already carries topic labels; the filter will want ids and facets too).
-4a. **Curated lists:** Ruskin BFA 1994 and 2024, a gallery list, an RA list. Kim to drop them in `lists/_inbox/`.
+4a. **Curated lists:** Ruskin 2024, Modern Art Oxford, RA, Contemporary Art Issue and Goodreads done 9 Dec (see LOG). Still to come: Ruskin BFA 1994 (then set `edition_of` on `ruskin-school-of-art-2024`). 326 new works enriched 9 Dec except 43 artists with no Wikidata match (see LOG); next, find a web source for each of those.
 4b. **Home page** for mildlydiverting.github.io linking to each project (reading list, arena-toolkit).
 5. **UK editions** for the first 42 where one exists.
 6. Once the inbox routine has run once or twice, turn it into a saved skill ("process the reading list inbox").

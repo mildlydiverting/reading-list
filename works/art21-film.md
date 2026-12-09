@@ -12,10 +12,10 @@ topics:
   - "art-since-2000"
   - "introduction"
   - "documentary"
-score: 10
-mentions: 9
+score: 11
+mentions: 10
 agreements: 1
-lists: 9
+lists: 10
 platforms:
   - "instagram"
   - "reddit"
@@ -25,7 +25,10 @@ venues:
 topics_suggested:
   - "art-education"
   - "artists-writings"
+  - "criticism"
+  - "global-art"
   - "materials-and-process"
+  - "periodicals"
   - "professional-practice"
   - "theory"
 ---
@@ -52,4 +55,5 @@ topics_suggested:
 - A great place to start; "a staple". (cclax45 (also cumulus_humilis), [What's your favorite movie, book, etc about contemporary art?](https://www.reddit.com/r/ContemporaryArt/comments/46h7ep/whats_your_favorite_movie_book_etc_about/), 2016)
 - Explores contemporary art in an easy-to-understand way. (tsv1138, [the resrouce for Art thinking and Art theory.](https://www.reddit.com/r/ContemporaryArt/comments/1nmrgdo/the_resrouce_for_art_thinking_and_art_theory/), 2025)
 - A good intro library of art videos. (frapeters, [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
+- Listed. (captqueefheart, [list of online resources for contemporary art](https://www.reddit.com/r/ContemporaryArt/comments/1011tg7/list_of_online_resources_for_contemporary_art/), 2023)
 <!-- /build:mentions -->

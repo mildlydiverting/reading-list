@@ -23,15 +23,17 @@ topics:
   - "photography"
   - "theory"
 score: 6
-mentions: 5
+mentions: 6
 agreements: 1
-lists: 5
+lists: 6
 platforms:
   - "instagram"
   - "reddit"
+  - "syllabus"
 venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
+  - "ruskin-school-of-art"
 topics_suggested:
   - "art-education"
   - "criticism"
@@ -58,4 +60,5 @@ It introduced 'studium' and 'punctum' and the photograph's 'that-has-been'. It r
 - On OP's compiled photography list. (OP (in question), [I have compile recommendations of books about Photography. Id love to know if you know of any there's not in this list. Thanks.](https://www.reddit.com/r/ContemporaryArt/comments/1g0vlwh/i_have_compile_recommendations_of_books_about/), 2024)
 - Found useful. (unavowabledrain, [How to get into contemporary art? (As an enjoyer)](https://www.reddit.com/r/ContemporaryArt/comments/1w5ega5/how_to_get_into_contemporary_art_as_an_enjoyer/), 2026)
 - Listed. (bruceleehenry (also can_of_peach), [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
+- Vintage edition listed. ([BFA Freshers' Suggested Reading List: History & Theory of Visual Culture 2024](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2024.pdf), 2024)
 <!-- /build:mentions -->

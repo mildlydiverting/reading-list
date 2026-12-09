@@ -2,6 +2,25 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-09 (night) — enriched the new works
+
+- Books: all 66 new books and 2 articles enriched (`data/enrichment/2026-12-09-books-batch-12` to `-15.json`), checked against LC, Open Library and Google Books via the Books MCP; Open Library works links set by hand after `enrich-batch.py`. No ISBN for Agee, Delacroix, Leonardo and Vitamin Ph; Koerner's *Monstrance* has no catalogue record (needs Kim). Gaps marked `#TODO`.
+- People: 144 artists enriched from Wikidata (`2026-12-09-people-11.txt`, `-12.txt`; nationality, dates, ULAN, Wikipedia, site), with a Source line in each. Hilda Shen and Kirsten Deirup turned out to be real artists on Wikidata. Wikidata exact-label queries missed some people who are there (David Salle, Inka Essenhigh), so the 43 left may include more.
+- Websites: 62 enriched (`2026-12-09-websites-01.json`); each link checked on 9 Dec with WebFetch where possible, status in Notes. Defunct or stale: Daily Lazy (domain for sale), M-kos (maintenance page), Art F City (archive since 2021), Arts.Black (2021), Canadian Art (stopped 2021), This is tomorrow, Randian, MARCH. a-n now trades as Artists Now (link updated). No link and not checked: The Third Rail, Deformal, Art Handler, Tessarae Press, Collecteurs.
+- Other: A Brush With (podcast), 3 Modern Art Oxford videos, 3 organisations/quilts (`2026-12-09-other-01.json`).
+- Still `to enrich` from this import: 43 artists with no Wikidata match (need a web source each). Ran `build.py`: no problems; TODO.md 83 items.
+
+## 2026-12-09 — inbox: 6 Reddit threads and 5 curated lists
+
+- Six new r/ContemporaryArt threads: two on art news sources (6kmwck, kczmjv), one list of online resources (1011tg7) and three on favourite artists (8j8ytz, 4dszl6, 1gamzu2).
+- Five curated lists, all unscored, each with a new venue: RA Schools students' 12 books (`royal-academy-2019`), Ruskin BFA 2024 (`ruskin-school-of-art-2024`; `edition_of` left blank until the 1994 list comes in), Modern Art Oxford's Tender Grounds lists (`modern-art-oxford-2024`), Contemporary Art Issue's guide for self-taught artists (`contemporary-art-issue-2023`) and a Goodreads list of artists' writings (`goodreads-2020`). New platform value `goodreads`. Transcripts in `lists/<list_id>.md`; clips in `lists/_originals/`.
+- 439 mentions; 326 new work files (`status: to enrich`): 187 artists, 68 books, 62 websites, 3 organisations, 3 films, 2 articles, 1 podcast. Topics left empty on new works; list topics show as `topics_suggested`.
+- Names corrected from obvious misspellings, with the spelling used kept in `aliases` (e.g. Pipilotti Rist, Anselm Kiefer, Celeste Dupuy-Spencer, Daniel Crews-Chubb). Four names not identified, each with a `#TODO`: Sa Rom Yeoug, Hilda Shen, Kirsten Deirup, Mathew Ronay.
+- Matched James Kalm to the existing Loren Munk channel. Added aliases to 6 existing works. Vitamin D, Ph and C+ set to `vitamin-series` by hand.
+- Left out: a commenter's own Substack, the "Mellow" break app, "Instagram", r/memes, "Kyle", an unreadable handle, and the group show "Close" (Modern Art Oxford viewing list). Artworks and exhibitions on the Modern Art Oxford lists were filed under their artist, with the work named in the context.
+- Ran `build.py`: 1,351 works, 1,793 mentions, 113 lists from 7 venues; no problems. Obsidian clips moved to `_inbox/reading list/_done/`.
+- Earlier the same night: "mildlydiverting > tools and toys" breadcrumb added top left of the page (`site/index.html`, `site/styles.css`).
+
 ## 2026-12-08 (night) — topics on works and Topic filter
 
 - 50 draft topics agreed; 18 more added from Kim's answers to the gaps list (68 in all). New ids from Wikidata (AAT P1014, LCSH P244). `african-american-art` now in `african-and-diaspora-art`, `video-art` in `moving-image`.

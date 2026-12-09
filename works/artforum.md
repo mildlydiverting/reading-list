@@ -11,16 +11,18 @@ url: "https://www.artforum.com/"
 topics:
   - "periodicals"
   - "criticism"
-score: 5
-mentions: 4
-agreements: 1
-lists: 4
+score: 10
+mentions: 7
+agreements: 3
+lists: 7
 platforms:
   - "reddit"
 venues:
   - "r-contemporaryart"
 topics_suggested:
   - "art-since-2000"
+  - "art-world"
+  - "global-art"
   - "introduction"
   - "survey"
 ---
@@ -42,4 +44,7 @@ topics_suggested:
 - See who is being written about. (wayanonforthis, [Current Book Surveys of Contemporary Art?](https://www.reddit.com/r/ContemporaryArt/comments/6n2qwo/current_book_surveys_of_contemporary_art/), 2017)
 - Not books, but good starting points. (islingtonangel, [Good books for a complete newbie to contemporary art?](https://www.reddit.com/r/ContemporaryArt/comments/aycc56/good_books_for_a_complete_newbie_to_contemporary/), 2019)
 - Click through its worldwide gallery listings; and read its reviews city by city. (gutfounderedgal (also nervousminerva), [What’re some good books to read if you want to start to get your bearings in the contemporary art world?](https://www.reddit.com/r/ContemporaryArt/comments/csb21d/whatre_some_good_books_to_read_if_you_want_to/), 2019)
+- Listed. (modmuse91 (also callmesnake13), [[Discussion] Contemporary Art News?](https://www.reddit.com/r/ContemporaryArt/comments/6kmwck/discussion_contemporary_art_news/), 2017)
+- Listed. ([deleted] (also black_dangler), [Where do you find out what's happening in the contemporary art world?](https://www.reddit.com/r/ContemporaryArt/comments/kczmjv/where_do_you_find_out_whats_happening_in_the/), 2020)
+- Listed. (OP (in question), [list of online resources for contemporary art](https://www.reddit.com/r/ContemporaryArt/comments/1011tg7/list_of_online_resources_for_contemporary_art/), 2023)
 <!-- /build:mentions -->

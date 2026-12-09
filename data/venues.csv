@@ -1,3 +1,8 @@
 venue_id,name,platform,url,scored,description
 r-contemporaryart,r/ContemporaryArt,reddit,https://www.reddit.com/r/ContemporaryArt/,yes,Reddit community for contemporary art. Threads where people ask for and recommend reading.
 instagram-candace-hicks,Candace Hicks on Instagram,instagram,https://www.instagram.com/p/DgijT2GxmGa/,yes,"Artist Candace Hicks asked which books artists should read, and compiled the answers in a post. Scored at Kim's request (2026-12-08)."
+royal-academy,Royal Academy of Arts,institution,https://www.royalacademy.org.uk/,no,"The Royal Academy in London. Its RA Schools students chose books that shaped their practice, for RA Magazine."
+ruskin-school-of-art,"Ruskin School of Art, Oxford",syllabus,https://www.rsa.ox.ac.uk/,no,The University of Oxford's art school. Its suggested reading for students starting the Fine Art BFA.
+modern-art-oxford,Modern Art Oxford,gallery,https://www.modernartoxford.org.uk/,no,Public gallery in Oxford. Artists in its Platform Graduate Award show shared reading and viewing lists.
+contemporary-art-issue,Contemporary Art Issue,publication,https://www.contemporaryartissue.com/,no,Online platform with advice for artists. Its reading plan for self-taught artists; the links on its page are affiliate links.
+goodreads,Goodreads,goodreads,https://www.goodreads.com/,no,"Readers' lists on Goodreads, ranked by votes."
