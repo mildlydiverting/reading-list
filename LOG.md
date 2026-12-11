@@ -2,6 +2,16 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-11 — inbox: six Ruskin lists, UCA Fine Art, Warwick History of Art
+
+- Eight curated lists, all unscored. Ruskin BFA freshers' lists for 2019, 2020, 2021, 2022, 2023 and 2026 (`ruskin-school-of-art-<year>`; each `edition_of` the year before, 2026 → 2024). New venues: `uca` (University for the Creative Arts; a Talis export of 87 rows, no authors) and `university-of-warwick` (History of Art suggested reading, 11 books). Transcripts in `lists/<list_id>.md`; originals in `lists/_originals/` named by list id. The inbox is empty.
+- 176 mentions and 76 new work files (`status: to enrich`): 57 books, 7 films, 7 articles, 4 websites, 1 organisation. Library-list items with the same work in several rows (Ways of Seeing episodes 1 to 4, TateShots x5, Notes on Sculpture x3, the Space, Site, Intervention duplicate) are one mention each. The Joselit chapter is noted on Art Since 1900; 'The Crux of Minimalism' is filed under *The Return of the Real*.
+- UCA authors came from Open Library records found by ISBN (the export has none). Where the ISBN pulled a different edition's record, or the record looked muddled (Interdisciplinarity, The Lure of the Object, Decolonizing Nature, Running Fence book), the work has a `#TODO`.
+- Mapped to existing works: UbuWeb → `ubuweb-film` (as for Ruskin 2024; the lists mean the whole site); 'ArtNet' → `artnet-news` (`#TODO` in the mention: may mean the Artnet database).
+- Ruskin 2019 clip had lost its table layout; authors and titles were paired in alphabetical author order (matches the publishers). 2023 clip has the list only, no letter.
+- Ran `build.py`: 1,427 works, 1,969 mentions, 121 lists, 9 venues; no problems. Kim's uncommitted edit to `works/deformal.md` untouched. Not committed.
+- Later the same day: Ruskin 1994 list added from Kim's typed list (8 entries, no original file; compiler unknown). 5 new works (Barcsay, Bryson, Nead, Clark *The Nude*, and a Gombrich writer entry because no title was given). Edition chain now 1994 → 2019 → 2020 → 2021 → 2022 → 2023 → 2024 → 2026 (set 2019 and 2024 `edition_of`).
+
 ## 2026-12-09 (evening) — Bookshop link check results
 
 - Kim ran the browser version over all 469 links (`outputs/bookshop-check2.csv`): 415 ok, 39 dead, 15 "Failed to fetch".

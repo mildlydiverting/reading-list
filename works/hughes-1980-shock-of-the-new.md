@@ -24,15 +24,17 @@ topics:
   - "survey"
   - "introduction"
 score: 4
-mentions: 4
+mentions: 5
 agreements: 0
-lists: 4
+lists: 5
 platforms:
   - "instagram"
   - "reddit"
+  - "syllabus"
 venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
+  - "uca"
 topics_suggested:
   - "art-education"
   - "painting"
@@ -58,4 +60,5 @@ A classic critic's account of modernism's ambitions and failures, widely used as
 - Progress of modernism; parallels with architecture. (raziphel, [I don’t have art degree. What should I read to compensate?](https://www.reddit.com/r/ContemporaryArt/comments/1nto5hz/i_dont_have_art_degree_what_should_i_read_to/), 2025)
 - For a new painter. (askbeautifulquestion, [I am new to contemporary art and want to focus on painting, what are your recommended readings (essays, books, articles)?](https://www.reddit.com/r/ContemporaryArt/comments/ne6nyd/i_am_new_to_contemporary_art_and_want_to_focus_on/), 2021)
 - Listed. (jordan.wolfson, [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
+- Listed. ([Fine Art reading list (University for the Creative Arts)](https://rl.talis.com/3/uca/lists/5C522744-B8A1-68D5-E371-D350E275AE85.html?lang=en-GB), section “Recommended”, 2024)
 <!-- /build:mentions -->

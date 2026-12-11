@@ -30,15 +30,17 @@ topics:
   - "art-since-2000"
   - "theory"
 score: 8
-mentions: 7
+mentions: 8
 agreements: 2
-lists: 7
+lists: 8
 platforms:
   - "publication"
   - "reddit"
+  - "syllabus"
 venues:
   - "contemporary-art-issue"
   - "r-contemporaryart"
+  - "uca"
 topics_suggested:
   - "art-education"
   - "introduction"
@@ -67,4 +69,5 @@ The standard academic survey for theory-informed art history. It models psychoan
 - Overview of the history to now; another commenter calls it "heavy sledding" for non-academics. (WholePatience1388, [How to get into contemporary art? (As an enjoyer)](https://www.reddit.com/r/ContemporaryArt/comments/1w5ega5/how_to_get_into_contemporary_art_as_an_enjoyer/), 2026)
 - "A fascinating read for a textbook tome." (zoycobot, [what are your favorite art books? what are they about? why are they your favorite?](https://www.reddit.com/r/ContemporaryArt/comments/1hhq0j0/what_are_your_favorite_art_books_what_are_they/), 2024)
 - Art since 1900, year by year. ([Best Books for Self-Taught Artists: The Ultimate Guide](https://www.contemporaryartissue.com/the-ultimate-guide-to-the-best-books-for-self-taught-artists/), section “2. Modern and contemporary art”, 2023)
+- Also lists a chapter from this book: David Joselit, 'Globalization, Networks, and the Aggregate as Form' (the list spells him 'Joselt'). ([Fine Art reading list (University for the Creative Arts)](https://rl.talis.com/3/uca/lists/5C522744-B8A1-68D5-E371-D350E275AE85.html?lang=en-GB), section “Recommended”, 2024)
 <!-- /build:mentions -->

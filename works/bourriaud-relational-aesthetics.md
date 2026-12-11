@@ -16,14 +16,17 @@ topics:
   - "theory"
   - "essays"
 score: 6
-mentions: 3
+mentions: 4
 agreements: 3
-lists: 3
+lists: 4
 platforms:
   - "reddit"
+  - "syllabus"
 venues:
   - "r-contemporaryart"
-topics_suggested: []
+  - "uca"
+topics_suggested:
+  - "art-education"
 ---
 
 # Relational Aesthetics
@@ -44,4 +47,5 @@ Coined the term 'relational aesthetics' and shaped how participatory art was dis
 - Big for them at art school. (pomod, [Contemporary Art books](https://www.reddit.com/r/ContemporaryArt/comments/4mpazj/contemporary_art_books/), 2016)
 - Older, but worth reading. (pomod, [Could you suggest some essays/books to read on contemporary art?](https://www.reddit.com/r/ContemporaryArt/comments/3noyap/could_you_suggest_some_essaysbooks_to_read_on/), 2015)
 - OP is reading it; others call it great and inspiring, though some say it's dated. (OP (in question) (also pAAc_, chairhats, Art-and-Body), [Relational Art](https://www.reddit.com/r/ContemporaryArt/comments/1uhwtd3/relational_art/), 2026)
+- Listed. ([Fine Art reading list (University for the Creative Arts)](https://rl.talis.com/3/uca/lists/5C522744-B8A1-68D5-E371-D350E275AE85.html?lang=en-GB), section “Recommended”, 2024)
 <!-- /build:mentions -->

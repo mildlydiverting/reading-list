@@ -13,9 +13,9 @@ topics:
   - "artists-writings"
   - "theory"
 score: 7
-mentions: 6
+mentions: 11
 agreements: 2
-lists: 6
+lists: 11
 platforms:
   - "reddit"
   - "syllabus"
@@ -47,4 +47,9 @@ topics_suggested:
 - Almost a primary source for artists, by theme; best after some 20th-century background. (sincere_placebo (also professionaleisure, sylviecerise), [Contemporary Art books](https://www.reddit.com/r/ContemporaryArt/comments/4mpazj/contemporary_art_books/), 2016)
 - Anthologies by idiom: Queer, Appropriation, The Gothic, The Archive... ([deleted], [What’re some good books to read if you want to start to get your bearings in the contemporary art world?](https://www.reddit.com/r/ContemporaryArt/comments/csb21d/whatre_some_good_books_to_read_if_you_want_to/), 2019)
 - Pick one work or theme and explore it in depth. ([BFA Freshers' Suggested Reading List: History & Theory of Visual Culture 2024](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2024.pdf), section “Series”, 2024)
+- Pick one work or theme and explore it in depth. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2020](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2020.pdf), section “Series”, 2020)
+- Pick one work or theme and explore it in depth. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2021](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2021.pdf), section “Series”, 2021)
+- Pick one work or theme and explore it in depth. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2022](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2022.pdf), section “Series”, 2022)
+- Pick one work or theme and explore it in depth. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2023](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2023.pdf), section “Series”, 2023)
+- Pick one work or theme and explore it in depth. ([BFA (Fine Art) Freshers' Suggested Reading List, 2026](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2026.pdf), section “Series”, 2026)
 <!-- /build:mentions -->

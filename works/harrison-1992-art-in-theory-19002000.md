@@ -27,13 +27,15 @@ topics:
   - "artists-writings"
   - "art-education"
 score: 10
-mentions: 8
+mentions: 9
 agreements: 2
-lists: 8
+lists: 9
 platforms:
   - "reddit"
+  - "syllabus"
 venues:
   - "r-contemporaryart"
+  - "uca"
 topics_suggested:
   - "introduction"
   - "survey"
@@ -63,4 +65,5 @@ The core primary-source reader for modern and contemporary art theory, used on m
 - Looks imposing but readable in three-page entries; the 19th-century part is surprisingly good. ([deleted], [What are your favorite books/essays where artists are writing about their own work?](https://www.reddit.com/r/ContemporaryArt/comments/al0w5d/what_are_your_favorite_booksessays_where_artists/), 2019)
 - OP owns it: "a great book", artists' essays of the 20th century. (TouristWalking, [What books would you recommend for digging deeper into contemporary art theory + What books do you recommend that are not directly about art but can be a great inspiration?](https://www.reddit.com/r/ContemporaryArt/comments/uorb93/what_books_would_you_recommend_for_digging_deeper/), 2022)
 - Shelve it next to Theories and Documents. (tsv1138, [what are your favorite art books? what are they about? why are they your favorite?](https://www.reddit.com/r/ContemporaryArt/comments/1hhq0j0/what_are_your_favorite_art_books_what_are_they/), 2024)
+- Listed. ([Fine Art reading list (University for the Creative Arts)](https://rl.talis.com/3/uca/lists/5C522744-B8A1-68D5-E371-D350E275AE85.html?lang=en-GB), section “Recommended”, 2024)
 <!-- /build:mentions -->

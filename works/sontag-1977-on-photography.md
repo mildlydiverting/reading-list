@@ -25,15 +25,17 @@ topics:
   - "theory"
   - "essays"
 score: 8
-mentions: 5
+mentions: 6
 agreements: 3
-lists: 5
+lists: 6
 platforms:
   - "instagram"
   - "reddit"
+  - "syllabus"
 venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
+  - "ruskin-school-of-art"
 topics_suggested:
   - "art-education"
   - "introduction"
@@ -60,4 +62,5 @@ A founding text of photography theory. Its arguments about images as appropriati
 - On OP's compiled photography list. (OP (in question), [I have compile recommendations of books about Photography. Id love to know if you know of any there's not in this list. Thanks.](https://www.reddit.com/r/ContemporaryArt/comments/1g0vlwh/i_have_compile_recommendations_of_books_about/), 2024)
 - "You cannot go wrong" with Sontag's work. (javahello, [Looking for book suggestions!](https://www.reddit.com/r/ContemporaryArt/comments/hl5048/looking_for_book_suggestions/), 2020)
 - Listed. (cmferrigno (also lydgyur), [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
+- Penguin, 1979 edition listed. ([BFA (Fine Art) Freshers' Suggested Reading List, 2026](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2026.pdf), section “Books”, 2026)
 <!-- /build:mentions -->

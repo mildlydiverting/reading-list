@@ -12,14 +12,17 @@ topics:
   - "introduction"
   - "documentary"
 score: 5
-mentions: 4
+mentions: 5
 agreements: 1
-lists: 4
+lists: 5
 platforms:
   - "reddit"
+  - "syllabus"
 venues:
   - "r-contemporaryart"
+  - "uca"
 topics_suggested:
+  - "art-education"
   - "studio-practice"
 ---
 
@@ -40,4 +43,5 @@ topics_suggested:
 - Used in their contemporary art education as a jumping-off point. (cripple2493, [Books on Contemporary Art Practice](https://www.reddit.com/r/ContemporaryArt/comments/1ctnnl3/books_on_contemporary_art_practice/), 2024)
 - As pertinent now as in the 1970s; start with the series, on YouTube. "Both the book and show are amazing." (prustage (also turntable111), [What books would you recommend for digging deeper into contemporary art theory + What books do you recommend that are not directly about art but can be a great inspiration?](https://www.reddit.com/r/ContemporaryArt/comments/uorb93/what_books_would_you_recommend_for_digging_deeper/), 2022)
 - Both the book and the TV show. (tsv1138, [the resrouce for Art thinking and Art theory.](https://www.reddit.com/r/ContemporaryArt/comments/1nmrgdo/the_resrouce_for_art_thinking_and_art_theory/), 2025)
+- Episodes 1 to 4 listed (YouTube). ([Fine Art reading list (University for the Creative Arts)](https://rl.talis.com/3/uca/lists/5C522744-B8A1-68D5-E371-D350E275AE85.html?lang=en-GB), section “Recommended”, 2024)
 <!-- /build:mentions -->

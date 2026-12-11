@@ -25,14 +25,17 @@ topics:
   - "criticism"
   - "survey"
 score: 9
-mentions: 7
+mentions: 8
 agreements: 2
-lists: 6
+lists: 7
 platforms:
   - "reddit"
+  - "syllabus"
 venues:
   - "r-contemporaryart"
+  - "uca"
 topics_suggested:
+  - "art-education"
   - "art-since-2000"
   - "introduction"
   - "relational-art"
@@ -62,4 +65,5 @@ The key critical history of social practice. It challenges Bourriaud's relationa
 - Last contemporary art book OP read. (OP (in question), [Reading List for the Last Decade](https://www.reddit.com/r/ContemporaryArt/comments/1478o0u/reading_list_for_the_last_decade/), 2023)
 - Goes deep into the politics of contemporary practice. ([deleted], [Books on Contemporary Art Practice](https://www.reddit.com/r/ContemporaryArt/comments/1ctnnl3/books_on_contemporary_art_practice/), 2024)
 - Strongly recommended: broader social practice; "excellent recommendation". (joe_bibidi (also Chemical_Spray699), [Relational Art](https://www.reddit.com/r/ContemporaryArt/comments/1uhwtd3/relational_art/), 2026)
+- Listed. ([Fine Art reading list (University for the Creative Arts)](https://rl.talis.com/3/uca/lists/5C522744-B8A1-68D5-E371-D350E275AE85.html?lang=en-GB), section “Recommended”, 2024)
 <!-- /build:mentions -->

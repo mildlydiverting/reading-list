@@ -12,14 +12,17 @@ topics:
   - "periodicals"
   - "criticism"
 score: 10
-mentions: 7
+mentions: 8
 agreements: 3
-lists: 7
+lists: 8
 platforms:
   - "reddit"
+  - "syllabus"
 venues:
   - "r-contemporaryart"
+  - "ruskin-school-of-art"
 topics_suggested:
+  - "art-education"
   - "art-since-2000"
   - "art-world"
   - "global-art"
@@ -51,4 +54,5 @@ Checked 9 Dec 2026: active.
 - Listed. (modmuse91 (also callmesnake13), [[Discussion] Contemporary Art News?](https://www.reddit.com/r/ContemporaryArt/comments/6kmwck/discussion_contemporary_art_news/), 2017)
 - Listed. ([deleted] (also black_dangler), [Where do you find out what's happening in the contemporary art world?](https://www.reddit.com/r/ContemporaryArt/comments/kczmjv/where_do_you_find_out_whats_happening_in_the/), 2020)
 - Listed. (OP (in question), [list of online resources for contemporary art](https://www.reddit.com/r/ContemporaryArt/comments/1011tg7/list_of_online_resources_for_contemporary_art/), 2023)
+- Online edition of the US journal. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2019](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2019.pdf), section “Magazines and websites”, 2019)
 <!-- /build:mentions -->

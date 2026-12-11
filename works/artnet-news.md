@@ -12,14 +12,17 @@ aliases:
 url: "https://news.artnet.com/"
 topics: []
 score: 6
-mentions: 3
+mentions: 4
 agreements: 3
-lists: 3
+lists: 4
 platforms:
   - "reddit"
+  - "syllabus"
 venues:
   - "r-contemporaryart"
+  - "uca"
 topics_suggested:
+  - "art-education"
   - "art-world"
   - "criticism"
   - "global-art"
@@ -46,4 +49,5 @@ Well-known site; not fetched.
 - Art news site. (Groverdrive (also callmesnake13), [[Discussion] Contemporary Art News?](https://www.reddit.com/r/ContemporaryArt/comments/6kmwck/discussion_contemporary_art_news/), 2017)
 - Listed. ([deleted] (also black_dangler, GangGangMong), [Where do you find out what's happening in the contemporary art world?](https://www.reddit.com/r/ContemporaryArt/comments/kczmjv/where_do_you_find_out_whats_happening_in_the/), 2020)
 - Listed. (OP (in question), [list of online resources for contemporary art](https://www.reddit.com/r/ContemporaryArt/comments/1011tg7/list_of_online_resources_for_contemporary_art/), 2023)
+- Listed as 'ArtNet'. #TODO - may mean the Artnet database rather than Artnet News. ([Fine Art reading list (University for the Creative Arts)](https://rl.talis.com/3/uca/lists/5C522744-B8A1-68D5-E371-D350E275AE85.html?lang=en-GB), section “Recommended”, 2024)
 <!-- /build:mentions -->

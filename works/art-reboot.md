@@ -15,11 +15,11 @@ mentions: 1
 agreements: 0
 lists: 1
 platforms:
-  - reddit
+  - "reddit"
 venues:
-  - r-contemporaryart
+  - "r-contemporaryart"
 topics_suggested:
-  - introduction
+  - "introduction"
 ---
 
 # Art Reboot (Pavilion Gallery catalogue)

@@ -27,15 +27,17 @@ topics:
   - "essays"
   - "introduction"
 score: 19
-mentions: 11
+mentions: 12
 agreements: 8
-lists: 11
+lists: 12
 platforms:
   - "instagram"
   - "reddit"
+  - "syllabus"
 venues:
   - "instagram-candace-hicks"
   - "r-contemporaryart"
+  - "ruskin-school-of-art"
 topics_suggested:
   - "art-education"
   - "illustration"
@@ -69,4 +71,5 @@ Brought Marxist and feminist readings of images (via Walter Benjamin) to a mass 
 - Both the book and the TV show. (tsv1138, [the resrouce for Art thinking and Art theory.](https://www.reddit.com/r/ContemporaryArt/comments/1nmrgdo/the_resrouce_for_art_thinking_and_art_theory/), 2025)
 - Socialist art critique, still relevant; reread this year. (zoycobot (also v9Pv), [what are your favorite art books? what are they about? why are they your favorite?](https://www.reddit.com/r/ContemporaryArt/comments/1hhq0j0/what_are_your_favorite_art_books_what_are_they/), 2024)
 - Listed. (medicenhectorjimenezcastillo, [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
+- Penguin Modern Classics, ISBN 9780141035796. ([Ruskin BFA reading list, 1994 (from Kim's memory)](), section “Books”, 1994)
 <!-- /build:mentions -->

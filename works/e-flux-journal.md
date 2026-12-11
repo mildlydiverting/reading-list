@@ -12,9 +12,9 @@ topics:
   - "periodicals"
   - "theory"
 score: 10
-mentions: 9
+mentions: 15
 agreements: 2
-lists: 9
+lists: 15
 platforms:
   - "reddit"
   - "syllabus"
@@ -56,4 +56,10 @@ Checked 9 Dec 2026: active (issue 167, November 2026).
 - "Maybe too obvious." (lipavdome, [Where do you find out what's happening in the contemporary art world?](https://www.reddit.com/r/ContemporaryArt/comments/kczmjv/where_do_you_find_out_whats_happening_in_the/), 2020)
 - Listed. (OP (in question), [list of online resources for contemporary art](https://www.reddit.com/r/ContemporaryArt/comments/1011tg7/list_of_online_resources_for_contemporary_art/), 2023)
 - Worth reading. ([BFA Freshers' Suggested Reading List: History & Theory of Visual Culture 2024](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2024.pdf), section “Magazines and websites”, 2024)
+- Worth reading. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2019](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2019.pdf), section “Magazines and websites”, 2019)
+- Worth reading. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2020](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2020.pdf), section “Magazines and websites”, 2020)
+- Worth reading. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2021](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2021.pdf), section “Magazines and websites”, 2021)
+- Worth reading. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2022](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2022.pdf), section “Magazines and websites”, 2022)
+- Worth reading. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2023](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2023.pdf), section “Magazines and websites”, 2023)
+- Worth reading. ([BFA (Fine Art) Freshers' Suggested Reading List, 2026](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2026.pdf), section “Magazines and websites”, 2026)
 <!-- /build:mentions -->

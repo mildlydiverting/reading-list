@@ -23,9 +23,9 @@ topics:
   - "photography"
   - "theory"
 score: 6
-mentions: 6
+mentions: 13
 agreements: 1
-lists: 6
+lists: 13
 platforms:
   - "instagram"
   - "reddit"
@@ -61,4 +61,11 @@ It introduced 'studium' and 'punctum' and the photograph's 'that-has-been'. It r
 - Found useful. (unavowabledrain, [How to get into contemporary art? (As an enjoyer)](https://www.reddit.com/r/ContemporaryArt/comments/1w5ega5/how_to_get_into_contemporary_art_as_an_enjoyer/), 2026)
 - Listed. (bruceleehenry (also can_of_peach), [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
 - Vintage edition listed. ([BFA Freshers' Suggested Reading List: History & Theory of Visual Culture 2024](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2024.pdf), 2024)
+- Vintage edition listed. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2019](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2019.pdf), section “Books”, 2019)
+- Vintage edition listed. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2020](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2020.pdf), section “Books”, 2020)
+- Vintage edition listed. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2021](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2021.pdf), section “Books”, 2021)
+- Vintage edition listed. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2022](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2022.pdf), section “Books”, 2022)
+- Vintage edition listed. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2023](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2023.pdf), section “Books”, 2023)
+- Vintage, 1993 edition listed. ([BFA (Fine Art) Freshers' Suggested Reading List, 2026](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2026.pdf), section “Books”, 2026)
+- Vintage edition, ISBN 9780099225416. ([Ruskin BFA reading list, 1994 (from Kim's memory)](), section “Books”, 1994)
 <!-- /build:mentions -->

@@ -21,14 +21,18 @@ topics:
   - "survey"
   - "art-since-2000"
 score: 3
-mentions: 3
+mentions: 4
 agreements: 0
-lists: 3
+lists: 4
 platforms:
   - "reddit"
+  - "syllabus"
 venues:
   - "r-contemporaryart"
-topics_suggested: []
+  - "ruskin-school-of-art"
+topics_suggested:
+  - "art-education"
+  - "introduction"
 ---
 
 # The Photograph as Contemporary Art
@@ -49,4 +53,5 @@ The standard introduction to photography as contemporary art. Good for seeing ho
 - On OP's compiled photography list. (OP (in question), [I have compile recommendations of books about Photography. Id love to know if you know of any there's not in this list. Thanks.](https://www.reddit.com/r/ContemporaryArt/comments/1g0vlwh/i_have_compile_recommendations_of_books_about/), 2024)
 - Start here for an overview of art photography now; "has become a classic". (a_gursky, [Book suggestion for post modern/avante garde photography](https://www.reddit.com/r/ContemporaryArt/comments/nv5k5t/book_suggestion_for_post_modernavante_garde/), 2021)
 - Second read; thinks beyond documentary, though some claims are a stretch. (TLCD96, [what are your favorite art books? what are they about? why are they your favorite?](https://www.reddit.com/r/ContemporaryArt/comments/1hhq0j0/what_are_your_favorite_art_books_what_are_they/), 2024)
+- Thames & Hudson edition listed. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2019](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2019.pdf), section “Books”, 2019)
 <!-- /build:mentions -->

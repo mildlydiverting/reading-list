@@ -21,15 +21,17 @@ topics:
   - "survey"
   - "introduction"
 score: 2
-mentions: 3
+mentions: 4
 agreements: 0
-lists: 3
+lists: 4
 platforms:
   - "publication"
   - "reddit"
+  - "syllabus"
 venues:
   - "contemporary-art-issue"
   - "r-contemporaryart"
+  - "ruskin-school-of-art"
 topics_suggested:
   - "art-education"
   - "professional-practice"
@@ -53,4 +55,5 @@ The best-selling art history book ever. Its humanist, progress-based narrative i
 - "Know your history"; read a couple of pages a day. (wilmerwolfgang, [Any recommended books for getting a career started as a contemporary artist?](https://www.reddit.com/r/ContemporaryArt/comments/aeynvx/any_recommended_books_for_getting_a_career/), 2019)
 - Got them started on a lifelong love. (jnwakeling, [I don’t have art degree. What should I read to compensate?](https://www.reddit.com/r/ContemporaryArt/comments/1nto5hz/i_dont_have_art_degree_what_should_i_read_to/), 2025)
 - "The best overview publication on general art history." ([Best Books for Self-Taught Artists: The Ultimate Guide](https://www.contemporaryartissue.com/the-ultimate-guide-to-the-best-books-for-self-taught-artists/), section “1. Art history”, 2023)
+- The Story of Art, 16th edition, ISBN 9780714832470. ([Ruskin BFA reading list, 1994 (from Kim's memory)](), section “Books”, 1994)
 <!-- /build:mentions -->
