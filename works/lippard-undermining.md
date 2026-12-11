@@ -10,7 +10,6 @@ aliases: []
 isbn: "9781595586193"
 lccn: "2013039159"
 citation: "Lippard, L.R. (2013) *Undermining: A Wild Ride Through Land Use, Politics, and Art in the Changing West*. New York: The New Press."
-bookshop: "https://uk.bookshop.org/a/18816/9781595586193"
 amazon: "https://www.amazon.co.uk/dp/1595586199?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781595586193"
 lc_subjects:
@@ -42,6 +41,8 @@ Starting from gravel pits near her New Mexico home, Lippard writes about mining,
 Links land art and place to politics and economics. By one of the most influential writers on conceptual and feminist art.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9781595586193 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

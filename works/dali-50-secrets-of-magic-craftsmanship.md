@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780486271323"
 lccn: "91043350"
 citation: "Dalí, S. (1992) *50 Secrets of Magic Craftsmanship*. Translated by H.M. Chevalier. New York: Dover."
-bookshop: "https://uk.bookshop.org/a/18816/9780486271323"
 amazon: "https://www.amazon.co.uk/dp/0486271323?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780486271323"
 lc_subjects:
@@ -42,6 +41,8 @@ Dalí's eccentric manual of painting technique, mixing practical advice on mater
 Part autobiography, part treatise, part performance. Read for Dalí's views on craft as much as for usable tips.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780486271323 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

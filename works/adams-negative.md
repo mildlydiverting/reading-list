@@ -10,7 +10,7 @@ aliases: []
 isbn: "9780821211311"
 lccn: "81016808"
 citation: "Adams, A. (1981) *The Negative*. Boston: New York Graphic Society."
-bookshop: "https://uk.bookshop.org/a/18816/9780821211311"
+bookshop: "https://uk.bookshop.org/p/books/new-photo-series-2-negative-the-ansel-adams-photography-series-2-ansel-adams/e86e38b043fe567c?affiliate=18816"
 amazon: "https://www.amazon.co.uk/dp/0821211315?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL79155W"
 lc_subjects:
@@ -40,6 +40,8 @@ The second book in Ansel Adams's technical series on photography, on exposure an
 A classic technical manual by a master of black-and-white photography. On a Goodreads list of artists' own writings.
 
 ## Notes
+
+#TODO - Bookshop link (9 Dec, found by Kim) is to the "New Photo Series 2" edition, not the 1981 edition cited; find its ISBN (possibly the 1995 Little, Brown paperback, 9780821221860) and update isbn, citation and Amazon link to match.
 
 ## Recommended in
 

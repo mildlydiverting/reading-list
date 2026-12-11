@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780810917255"
 lccn: "80028233"
 citation: "Werner, A. (1981) *Maurice Utrillo*. New York: H.N. Abrams."
-bookshop: "https://uk.bookshop.org/a/18816/9780810917255"
 amazon: "https://www.amazon.co.uk/dp/0810917254?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL6263585W"
 lc_subjects:
@@ -39,6 +38,8 @@ An Abrams monograph on the painter Maurice Utrillo, known for his views of Montm
 Listed on a Goodreads list of artists' writings, though it is a monograph about Utrillo, not by him.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780810917255 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

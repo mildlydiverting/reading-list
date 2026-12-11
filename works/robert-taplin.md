@@ -40,6 +40,7 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 ## Notes
 
 - Source: Wikidata [Q21550131](https://www.wikidata.org/wiki/Q21550131) and [Museum of Non Visible Art](https://museumofnonvisibleart.com/interviews/robert-taplin/). Wikidata has one Robert Taplin: the sculptor with MTA Arts & Design work, which matches the New Haven sculptor's MTA commissions. #TODO - confirm this is the Robert Taplin the commenter meant (no context in the thread).
+- https://roberttaplin.com yup
 
 ## Recommended in
 

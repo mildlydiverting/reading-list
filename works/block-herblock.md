@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780025118959"
 lccn: "93010098"
 citation: "Block, H. (1993) *Herblock: A Cartoonist's Life*. New York: Macmillan."
-bookshop: "https://uk.bookshop.org/a/18816/9780025118959"
 amazon: "https://www.amazon.co.uk/dp/0025118951?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL2968113W"
 lc_subjects:
@@ -40,6 +39,8 @@ The autobiography of Herbert Block ('Herblock'), the Washington Post's political
 A cartoonist's view of American politics across the 20th century. On a Goodreads list of artists' own writings.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780025118959 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

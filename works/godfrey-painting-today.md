@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780714846316"
 lccn: "2010281509"
 citation: "Godfrey, T. (2009) *Painting Today*. London: Phaidon."
-bookshop: "https://uk.bookshop.org/a/18816/9780714846316"
 amazon: "https://www.amazon.co.uk/dp/0714846317?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL15539235W"
 lc_subjects:
@@ -41,6 +40,8 @@ A survey of painting from the 1970s to the 2000s, by theme: abstraction, the fig
 A broad view of painting after its supposed 'death', recommended in a guide for self-taught artists.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780714846316 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

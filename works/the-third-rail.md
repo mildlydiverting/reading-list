@@ -34,6 +34,7 @@ Suggested in the r/ContemporaryArt thread “Where do you find out what's happen
 ## Notes
 
 #TODO - no link given and not checked; identify which 'Third Rail' is meant.
+http://thirdrailquarterly.org/#information
 
 ## Recommended in
 

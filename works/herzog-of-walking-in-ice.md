@@ -11,7 +11,6 @@ aliases:
 isbn: "9780816697328"
 lccn: "2014040586"
 citation: "Herzog, W. (2015) *Of Walking in Ice: Munich-Paris, 23 November-14 December 1974*. Minneapolis: University of Minnesota Press."
-bookshop: "https://uk.bookshop.org/a/18816/9780816697328"
 amazon: "https://www.amazon.co.uk/dp/0816697329?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21094246W"
 lc_subjects:
@@ -43,6 +42,8 @@ The film-maker's diary of walking from Munich to Paris in winter 1974, in the be
 A cult book about walking, faith and attention, chosen by an RA Schools student for its attitude and atmosphere.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780816697328 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

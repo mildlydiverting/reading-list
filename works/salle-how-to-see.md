@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780393248135"
 lccn: "2016025215"
 citation: "Salle, D. (2016) *How to See: Looking, Talking, and Thinking about Art*. New York: W.W. Norton."
-bookshop: "https://uk.bookshop.org/a/18816/9780393248135"
 amazon: "https://www.amazon.co.uk/dp/0393248135?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20178740W"
 lc_subjects:
@@ -41,6 +40,8 @@ Essays by the painter David Salle on other artists, written to show how an artis
 Art criticism from inside the studio. On a Goodreads list of artists' own writings.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780393248135 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

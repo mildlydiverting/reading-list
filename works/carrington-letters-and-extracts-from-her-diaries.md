@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780224619547"
 lccn: "78546028"
 citation: "Carrington, D. (1970) *Carrington: Letters and Extracts from Her Diaries*. Edited by D. Garnett. London: Jonathan Cape."
-bookshop: "https://uk.bookshop.org/a/18816/9780224619547"
 amazon: "https://www.amazon.co.uk/dp/0224619543?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL6530110W"
 lc_subjects:
@@ -43,6 +42,8 @@ Letters and diary extracts by the painter Dora Carrington, chosen by David Garne
 A vivid source on a painter long overshadowed by her circle. On a Goodreads list of artists' own writings.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780224619547 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

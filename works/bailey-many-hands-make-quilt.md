@@ -9,7 +9,6 @@ checked: false
 aliases: []
 isbn: "9781916323483"
 citation: "Bailey, J. (2021) *Many Hands Make a Quilt: Short Histories of Radical Quilting*. Common Threads Press."
-bookshop: "https://uk.bookshop.org/a/18816/9781916323483"
 amazon: "https://www.amazon.co.uk/dp/1916323480?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL44931929W"
 topics: []
@@ -37,6 +36,7 @@ On the reading list of an artist in Modern Art Oxford's Tender Grounds, who work
 ## Notes
 
 #TODO - place of publication not in the record.
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9781916323483 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

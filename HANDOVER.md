@@ -18,6 +18,12 @@ For whoever picks this up next (person or model). Read `README.md` for the routi
 
 **The page is live at https://mildlydiverting.github.io/dt-readinglist/** and republishes itself on every push to `main` (GitHub Actions runs `build.py`). To check changes before pushing: `python3 scripts/build.py`, then `python3 -m http.server 8000 -d outputs/page` and open http://localhost:8000.
 
+## 2026-12-09 (evening): Bookshop link check done
+
+- Full run in `outputs/bookshop-check2.csv`. 36 dead links removed (note in each work); 2 replaced with checked editions; Adams *The Negative* has a `#TODO`.
+- Still to look at by hand: 15 links that gave "Failed to fetch" in the browser (probably a redirect the tab can't follow, so they may be fine): adams-why-people-photograph, brown-black-utopias, crawford-atlas-of-ai, dewey-art-as-experience, foster-exit-interview, hughes-nothing-if-not-critical, marx-capital, mccloud-understanding-comics, pater-2021-caps-lock, reinhardt-art-as-art, sloan-on-drawing-and-painting, tegmark-life-3-0, thompson-living-as-form, verhagen-practice, wilde-picture-of-dorian-gray.
+- *Salt Slow* and *Fashion at the Edge* changed ISBN, so `get-covers.sh` will want their new covers.
+
 ## 2026-12-09 (afternoon): websites and Bookshop checker
 
 - All 56 remaining websites enriched (`data/enrichment/2026-12-09-websites-02.json`). Each link opened with WebFetch on 9 Dec; status in Notes. `enrich-batch.py` now also takes `url`.

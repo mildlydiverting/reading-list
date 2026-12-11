@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780393311068"
 lccn: "93043718"
 citation: "May, R. (1994) *The Courage to Create*. New York: W.W. Norton."
-bookshop: "https://uk.bookshop.org/a/18816/9780393311068"
 amazon: "https://www.amazon.co.uk/dp/0393311066?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780393311068"
 lc_subjects:
@@ -42,6 +41,7 @@ A classic on why making art takes nerve.
 ## Notes
 
 - The year (1975) is from a Library of Congress record for the first edition
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780393311068 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

@@ -7,11 +7,11 @@ type: "book"
 status: "enriched"
 checked: false
 aliases: []
-isbn: "9780300101386"
+isbn: "9780300270952"
 lccn: "2003005825"
-citation: "Evans, C. (2003) *Fashion at the Edge: Spectacle, Modernity and Deathliness*. New Haven: Yale University Press."
-bookshop: "https://uk.bookshop.org/a/18816/9780300101386"
-amazon: "https://www.amazon.co.uk/dp/0300101384?tag=mildlydiverti-21"
+citation: "Evans, C. (2023) *Fashion at the Edge: Spectacle, Modernity and Deathliness*. New Haven: Yale University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780300270952"
+amazon: "https://www.amazon.co.uk/dp/030027095X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL9100332W"
 lc_subjects:
   - "Fashion -- History"
@@ -41,6 +41,8 @@ A fashion historian reads the dark, theatrical fashion of the 1990s (Alexander M
 A model of how to write about fashion as culture and art. On a Tender Grounds reading list.
 
 ## Notes
+
+- 9 Dec 2026: the 2003 edition (9780300101386) has no Bookshop page; now citing the 2023 Yale edition (checked on Open Library), as found on Bookshop by Kim.
 
 ## Recommended in
 

@@ -1,25 +1,25 @@
 ---
-id: "art-reboot"
-title: "Art Reboot (Pavilion Gallery catalogue)"
-creator: "Pavilion Gallery"
+id: art-reboot
+title: Art Reboot (Pavilion Gallery catalogue)
+creator: Pavilion Gallery
 year:
-type: "website"
-status: "enriched"
+type: book
+status: to enrich
 checked: false
 aliases: []
-url: "https://paviliongallery.com/catalogues/pavilion-summer-2022-4f5fj"
+url: https://paviliongallery.com/catalogues/pavilion-summer-2022-4f5fj
 topics:
-  - "museums-and-galleries"
+  - museums-and-galleries
 score: 1
 mentions: 1
 agreements: 0
 lists: 1
 platforms:
-  - "reddit"
+  - reddit
 venues:
-  - "r-contemporaryart"
+  - r-contemporaryart
 topics_suggested:
-  - "introduction"
+  - introduction
 ---
 
 # Art Reboot (Pavilion Gallery catalogue)
@@ -35,6 +35,22 @@ Linked as one of three books to read to get into contemporary art. Suggested in 
 ## Notes
 
 Checked 9 Dec 2026: on sale at Pavilion. #TODO - this is a book, not a website: change `type` to book and enrich it as one?
+
+BOOK - enrich as such.
+
+- Hardcover with full coloured images
+    
+- 140 pages
+    
+- 13 x 19.8 cm
+    
+- 2022
+    
+- English
+    
+- Copyright © 2022 OM Publishing
+    
+- ISBN: 978-9-6279-5647-1
 
 ## Recommended in
 

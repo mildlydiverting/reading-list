@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780871922779"
 lccn: "93074648"
 citation: "Williams, A. (1995) *Sculpture: Technique, Form, Content*. Rev. edn. Worcester, MA: Davis Publications."
-bookshop: "https://uk.bookshop.org/a/18816/9780871922779"
 amazon: "https://www.amazon.co.uk/dp/0871922770?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1505709W"
 lc_subjects:
@@ -40,6 +39,8 @@ A textbook on making sculpture: modelling, carving, casting and construction, se
 The sculpture manual in a guide for self-taught artists.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780871922779 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

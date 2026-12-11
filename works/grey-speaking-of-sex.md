@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780304326983"
 lccn: "93011914"
 citation: "Grey, A. (1993) *Speaking of Sex: The Limits of Language*. London: Cassell."
-bookshop: "https://uk.bookshop.org/a/18816/9780304326983"
 amazon: "https://www.amazon.co.uk/dp/0304326984?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1740272W"
 lc_subjects:
@@ -39,6 +38,8 @@ A long-time British gay rights campaigner looks at how the words we use about se
 On language, sexuality and the law. On a Tender Grounds artist's reading list.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780304326983 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

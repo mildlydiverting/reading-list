@@ -11,7 +11,6 @@ aliases:
 isbn: "9781786274403"
 lccn: "2010278365"
 citation: "Grabowski, B. and Fick, B. (2015) *Printmaking: A Complete Guide to Materials & Processes*."
-bookshop: "https://uk.bookshop.org/a/18816/9781786274403"
 amazon: "https://www.amazon.co.uk/dp/178627440X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20021104W"
 lc_subjects:
@@ -43,6 +42,7 @@ The printmaking manual in a guide for self-taught artists.
 ## Notes
 
 #TODO - publisher and place of this ISBN not in the record (first edition: Laurence King, 2009, per LC).
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9781786274403 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

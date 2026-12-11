@@ -2,6 +2,13 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-09 (evening) — Bookshop link check results
+
+- Kim ran the browser version over all 469 links (`outputs/bookshop-check2.csv`): 415 ok, 39 dead, 15 "Failed to fetch".
+- Dead links: new editions from Kim's Bookshop searches for *Salt Slow* (Picador 2020 pb) and *Fashion at the Edge* (Yale 2023), both checked on Open Library; isbn, citation, Bookshop and Amazon links updated. Adams *The Negative* now links to Kim's Bookshop page for a different edition, with a `#TODO` to find its ISBN. Kim's *Vitamin D3* link is a different book, so not used. The other 36 dead links removed (ISBN and Amazon kept), with a dated note in each work.
+- The 15 fetch failures were not judged; see HANDOVER.
+- Ran `build.py`: no problems; TODO.md 101 items. Not committed.
+
 ## 2026-12-09 (afternoon) — websites; Bookshop link checker
 
 - New `scripts/check-bookshop.py`: checks every Bookshop.org link slowly (random 10–30 s gaps, 2–5 min breaks every 15–30 requests), backs off on 429, stops if blocked, saves after each link to `outputs/bookshop-check.csv` so it can resume. Tested against a fake local server only (no internet here). Bookshop refused it with 403 on Kim's Mac, so added `--browser`: writes a script to paste into a uk.bookshop.org tab's console (tested in Node with a fake fetch).

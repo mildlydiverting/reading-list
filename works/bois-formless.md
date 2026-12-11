@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780942299434"
 lccn: "96049170"
 citation: "Bois, Y.-A. and Krauss, R.E. (1997) *Formless: A User's Guide*. New York: Zone Books."
-bookshop: "https://uk.bookshop.org/a/18816/9780942299434"
 amazon: "https://www.amazon.co.uk/dp/0942299434?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1978332W"
 lc_subjects:
@@ -39,6 +38,8 @@ Written with an exhibition at the Centre Pompidou, an A–Z of operations drawn 
 An influential alternative history of modernism by two October critics. On a Tender Grounds reading list.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780942299434 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

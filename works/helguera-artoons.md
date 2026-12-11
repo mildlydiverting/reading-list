@@ -9,7 +9,6 @@ checked: false
 aliases: []
 isbn: "9788416205233"
 citation: "Helguera, P. (2016) *Artoons*. Bilbao: Consonni."
-bookshop: "https://uk.bookshop.org/a/18816/9788416205233"
 amazon: "https://www.amazon.co.uk/dp/841620523X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL34758913W"
 topics: []
@@ -38,6 +37,7 @@ Gentle satire of the art world. On a Goodreads list of artists' own writings.
 ## Notes
 
 #TODO - several volumes exist; check which the list means. Place of publication is the publisher's home city.
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9788416205233 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

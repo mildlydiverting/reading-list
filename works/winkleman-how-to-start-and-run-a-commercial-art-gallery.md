@@ -10,7 +10,6 @@ aliases: []
 isbn: "9781621536567"
 lccn: "2018033592"
 citation: "Winkleman, E. and Hindle, P. (2018) *How to Start and Run a Commercial Art Gallery*. 2nd edn. New York: Allworth Press."
-bookshop: "https://uk.bookshop.org/a/18816/9781621536567"
 amazon: "https://www.amazon.co.uk/dp/1621536564?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781621536567"
 lc_subjects:
@@ -42,6 +41,8 @@ A New York dealer's handbook on opening and running a gallery: money, premises, 
 Shows how the gallery side of the art world actually works, which is useful for artists approaching dealers as well as would-be gallerists.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9781621536567 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

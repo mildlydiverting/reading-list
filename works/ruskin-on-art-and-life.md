@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780143036289"
 lccn: "2005047447"
 citation: "Ruskin, J. (2005) *On Art and Life*. New York: Penguin Books."
-bookshop: "https://uk.bookshop.org/a/18816/9780143036289"
 amazon: "https://www.amazon.co.uk/dp/0143036289?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL7986441W"
 lc_subjects:
@@ -41,6 +40,7 @@ A way into the Victorian critic who shaped ideas of craft and labour. On a Goodr
 ## Notes
 
 #TODO - `year` is the Penguin Great Ideas selection; a UK edition ISBN would be better.
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780143036289 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

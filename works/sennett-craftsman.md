@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780300119091"
 lccn: "2007036415"
 citation: "Sennett, R. (2008) *The Craftsman*. New Haven: Yale University Press."
-bookshop: "https://uk.bookshop.org/a/18816/9780300119091"
 amazon: "https://www.amazon.co.uk/dp/0300119097?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1870880W"
 lc_subjects:
@@ -42,6 +41,8 @@ A sociologist argues that craftsmanship, the desire to do a job well for its own
 A key text on making, skill and thinking through the hands. Useful for artists who work closely with materials and process.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780300119091 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

@@ -7,11 +7,11 @@ type: "book"
 status: "enriched"
 checked: false
 aliases: []
-isbn: "9781529012569"
+isbn: "9781529012590"
 lccn: "2019452177"
-citation: "Armfield, J. (2019) *Salt Slow: Stories*. London: Picador."
-bookshop: "https://uk.bookshop.org/a/18816/9781529012569"
-amazon: "https://www.amazon.co.uk/dp/1529012562?tag=mildlydiverti-21"
+citation: "Armfield, J. (2020) *Salt Slow*. London: Picador."
+bookshop: "https://uk.bookshop.org/a/18816/9781529012590"
+amazon: "https://www.amazon.co.uk/dp/1529012597?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20831165W"
 lc_subjects:
   - "Women -- Fiction"
@@ -40,6 +40,8 @@ A debut collection of short stories in which bodies change and the ordinary tips
 Chosen by an RA Schools sculptor for how it mixes reality, monstrosity and humour, a model for building strange worlds in art.
 
 ## Notes
+
+- 9 Dec 2026: the 2019 edition (9781529012569) has no Bookshop page; now citing the Picador 2020 paperback (checked on Open Library), as found on Bookshop by Kim.
 
 ## Recommended in
 

@@ -9,7 +9,6 @@ checked: false
 aliases: []
 isbn: "9780979076602"
 citation: "Helguera, P. (2007) *The Pablo Helguera Manual of Contemporary Art Style*. New York: Jorge Pinto Books."
-bookshop: "https://uk.bookshop.org/a/18816/9780979076602"
 amazon: "https://www.amazon.co.uk/dp/0979076609?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL8849324W"
 topics: []
@@ -36,6 +35,8 @@ A deadpan etiquette guide to the art world by the artist Pablo Helguera: how to 
 Satire that doubles as a guide to art-world manners. On a Goodreads list of artists' own writings.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780979076602 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

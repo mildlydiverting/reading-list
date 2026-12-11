@@ -34,7 +34,7 @@ A beginner's guide to painting with acrylics: materials, basic techniques and si
 
 ## Why it matters
 
-The acrylic painting manual in a guide for self-taught artists.
+A guide for self-taught artists.
 
 ## Notes
 

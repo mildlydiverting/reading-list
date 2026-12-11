@@ -10,7 +10,6 @@ aliases: []
 isbn: "9786077663249"
 lccn: "2012445953"
 citation: "Friedeberg, P. (2011) *De vacaciones por la vida: memorias no autorizadas del pintor Pedro Friedeberg*. Told to J.M. Cervantes. Mexico City: CONACULTA."
-bookshop: "https://uk.bookshop.org/a/18816/9786077663249"
 amazon: "https://www.amazon.co.uk/dp/6077663247?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL22732468W"
 lc_subjects:
@@ -40,6 +39,8 @@ topics_suggested:
 On a Goodreads list of artists' own writings.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9786077663249 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

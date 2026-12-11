@@ -30,7 +30,9 @@ topics_suggested:
 
 ## Notes
 
-#TODO - pick the right Dennis Scholl. Two candidates: the Berlin artist born in Hünfeld (Wikidata [Q59905786](https://www.wikidata.org/wiki/Q59905786); drawings and paintings, see [DSC Gallery](https://dscgallery.com/en/artists/34)) or the Miami collector and filmmaker who has shown ephemera-based art since 2023 (Wikidata [Q90695413](https://www.wikidata.org/wiki/Q90695413)). The comment lists figurative painters (Spiers, Kantarovsky, Lundy, Waliszewska), which fits the Berlin artist, but nothing in the thread settles it.
+#TODO - pick the right Dennis Scholl. Two candidates: the Berlin artist born in Hünfeld (Wikidata [Q59905786](https://www.wikidata.org/wiki/Q59905786); drawings and paintings, see [DSC Gallery](https://dscgallery.com/en/artists/34)) 
+
+https://dennisscholl.com
 
 ## Recommended in
 

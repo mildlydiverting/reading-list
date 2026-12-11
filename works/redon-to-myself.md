@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780807611463"
 lccn: "85026788"
 citation: "Redon, O. (1986) *To Myself: Notes on Life, Art, and Artists*. New York: George Braziller."
-bookshop: "https://uk.bookshop.org/a/18816/9780807611463"
 amazon: "https://www.amazon.co.uk/dp/0807611468?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL578556W"
 lc_subjects:
@@ -42,6 +41,7 @@ A rare inside view of Symbolism. On a Goodreads list of artists' own writings.
 ## Notes
 
 #TODO - `year` is this English edition's; the French À soi-même came out earlier.
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780807611463 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

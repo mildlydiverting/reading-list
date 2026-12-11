@@ -11,7 +11,6 @@ aliases:
 isbn: "9780452275041"
 lccn: "37009349"
 citation: "van Gogh, V. (1995) *Dear Theo: The Autobiography of Vincent van Gogh*. Edited by I. Stone and J. Stone. New York: Plume."
-bookshop: "https://uk.bookshop.org/a/18816/9780452275041"
 amazon: "https://www.amazon.co.uk/dp/0452275040?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL29296268W"
 lc_subjects:
@@ -42,6 +41,7 @@ For many readers the way in to van Gogh's letters. On a Goodreads list of artist
 ## Notes
 
 #TODO - the Goodreads list links a Romanian edition (Dragă Theo); check it is this selection. See also [[van-gogh-1914-letters-of-vincent-van-gogh]].
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780452275041 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780915220298"
 lccn: "77004798"
 citation: "Soyer, R. (1977) *Diary of an Artist*. Washington: New Republic Books."
-bookshop: "https://uk.bookshop.org/a/18816/9780915220298"
 amazon: "https://www.amazon.co.uk/dp/0915220296?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL5111120W"
 lc_subjects:
@@ -40,6 +39,8 @@ The diary of the New York realist painter Raphael Soyer, with portraits and note
 An intimate account of a figurative painter's life and circle. On a Goodreads list of artists' own writings.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780915220298 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

@@ -12,7 +12,6 @@ series:
 isbn: "9780714857138"
 lccn: "2016448442"
 citation: "Dexter, E. (2016) *Vitamin D: New Perspectives in Drawing*. London: Phaidon."
-bookshop: "https://uk.bookshop.org/a/18816/9780714857138"
 amazon: "https://www.amazon.co.uk/dp/0714857130?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL8369890W"
 lc_subjects:
@@ -43,6 +42,8 @@ Phaidon's survey of artists who made drawing central to their work around the tu
 Part of Phaidon's Vitamin series on current art by medium; recommended in a guide for self-taught artists.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780714857138 (404) (Kim found *Vitamin D3*, a different book, so not used). ISBN and Amazon link kept.
 
 ## Recommended in
 

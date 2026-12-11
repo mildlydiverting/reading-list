@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780375505713"
 lccn: "2001048696"
 citation: "Steinberg, S. and Buzzi, A. (2002) *Reflections and Shadows*. New York: Random House."
-bookshop: "https://uk.bookshop.org/a/18816/9780375505713"
 amazon: "https://www.amazon.co.uk/dp/0375505717?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL520313W"
 lc_subjects:
@@ -40,6 +39,8 @@ Short memoir pieces by the cartoonist and artist Saul Steinberg, drawn from conv
 A witty self-portrait by the New Yorker's great draughtsman. On a Goodreads list of artists' own writings.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780375505713 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

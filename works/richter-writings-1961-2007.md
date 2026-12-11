@@ -11,7 +11,6 @@ aliases:
 isbn: "9781933045948"
 lccn: "2009020855"
 citation: "Richter, G. (2009) *Gerhard Richter: Writings 1961-2007*. Edited by D. Elger and H.U. Obrist. New York: D.A.P./Distributed Art Publishers."
-bookshop: "https://uk.bookshop.org/a/18816/9781933045948"
 amazon: "https://www.amazon.co.uk/dp/1933045949?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781933045948"
 lc_subjects:
@@ -42,6 +41,8 @@ Gerhard Richter's notes, letters, interviews and statements over nearly fifty ye
 The essential source for one of the most important painters of his time. On a Goodreads list of artists' own writings.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9781933045948 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

@@ -11,7 +11,6 @@ aliases:
 isbn: "9780486244877"
 lccn: "82018318"
 citation: "Rodin, A. (1983) *Rodin on Art and Artists: Conversations with Paul Gsell*. New York: Dover Publications."
-bookshop: "https://uk.bookshop.org/a/18816/9780486244877"
 amazon: "https://www.amazon.co.uk/dp/0486244873?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL534099W"
 lc_subjects:
@@ -44,6 +43,7 @@ Rodin's ideas in his own words. On a Goodreads list of artists' own writings.
 ## Notes
 
 #TODO - add `year` of the first French edition (L'Art, with Paul Gsell).
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780486244877 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

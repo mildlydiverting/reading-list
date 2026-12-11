@@ -10,7 +10,6 @@ aliases: []
 isbn: "9781849763110"
 lccn: "2022304842"
 citation: "Wood, C. (2018) *Performance in Contemporary Art*. London: Tate Publishing."
-bookshop: "https://uk.bookshop.org/a/18816/9781849763110"
 amazon: "https://www.amazon.co.uk/dp/1849763119?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL21124571W"
 lc_subjects:
@@ -51,6 +50,8 @@ A history of performance in the visual arts by a Tate curator, in three parts: '
 A recent, well-illustrated overview of performance art. Recommended by both an RA Schools student and a guide for self-taught artists.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9781849763110 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

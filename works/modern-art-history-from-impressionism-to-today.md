@@ -9,7 +9,6 @@ checked: false
 aliases: []
 isbn: "9783836573238"
 citation: "Holzwarth, H.W. (ed.) (2018) *Modern Art: A History from Impressionism to Today*. Cologne: Taschen."
-bookshop: "https://uk.bookshop.org/a/18816/9783836573238"
 amazon: "https://www.amazon.co.uk/dp/3836573237?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20478680W"
 topics: []
@@ -39,6 +38,7 @@ One of two overviews of modern and contemporary art in a guide for self-taught a
 ## Notes
 
 #TODO - publisher and year of this ISBN are from Google Books; check against a fuller record.
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9783836573238 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

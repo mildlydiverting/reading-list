@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780486274546"
 lccn: "92036763"
 citation: "Dalí, S. (1993) *The Secret Life of Salvador Dalí*. Translated by H.M. Chevalier. New York: Dover."
-bookshop: "https://uk.bookshop.org/a/18816/9780486274546"
 amazon: "https://www.amazon.co.uk/dp/0486274543?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL59660W"
 lc_subjects:
@@ -42,6 +41,7 @@ Shows Dalí building his public persona on the page. A good source on the artist
 ## Notes
 
 - Translated by Haakon M. Chevalier (Library of Congress record). First published in English by Dial Press, 1942.
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780486274546 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

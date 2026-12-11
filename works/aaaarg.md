@@ -29,11 +29,13 @@ Shadow library of art, theory and philosophy texts uploaded and shared by its us
 
 ## Why it matters
 
-Recommended for digital art books and theory. Suggested in the r/ContemporaryArt thread “Digital art books and theory?”.
+Suggested in the r/ContemporaryArt thread “Digital art books and theory?”. [Closed in 2024](https://monoskop.org/AAAARG) 
 
 ## Notes
 
 #TODO - not checked: the site didn't answer an automated check on 9 Dec. It hosts uploaded copies of books, so decide whether to link it.
+https://monoskop.org/AAAARG
+https://www.reddit.com/r/AAAARG/
 
 ## Recommended in
 

@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780415057608"
 lccn: "90047734"
 citation: "Jeffery-Poulter, S. (1991) *Peers, Queers, and Commons: The Struggle for Gay Law Reform from 1950 to the Present*. London: Routledge."
-bookshop: "https://uk.bookshop.org/a/18816/9780415057608"
 amazon: "https://www.amazon.co.uk/dp/0415057604?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL4479536W"
 lc_subjects:
@@ -39,6 +38,8 @@ A political history of how British law on homosexuality changed from the 1950s t
 Background history for queer art in Britain. On a Tender Grounds artist's reading list.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780415057608 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

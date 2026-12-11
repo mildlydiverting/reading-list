@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780802115850"
 lccn: "95045735"
 citation: "Wojnarowicz, D. (1996) *The Waterfront Journals*. Edited by A. Scholder. New York: Grove Press."
-bookshop: "https://uk.bookshop.org/a/18816/9780802115850"
 amazon: "https://www.amazon.co.uk/dp/0802115853?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1909104W"
 lc_subjects:
@@ -42,6 +41,8 @@ Monologues David Wojnarowicz wrote from the voices of people he met on the road 
 Raw early writing by an artist central to the AIDS-era art world. On a Goodreads list of artists' own writings.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780802115850 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

@@ -10,7 +10,6 @@ aliases: []
 isbn: "9781933316345"
 lccn: "97908434"
 citation: "Coomaraswamy, A.K. (2007) *Figures of Speech or Figures of Thought? The Traditional View of Art*. Revised edn. Bloomington: World Wisdom."
-bookshop: "https://uk.bookshop.org/a/18816/9781933316345"
 amazon: "https://www.amazon.co.uk/dp/1933316349?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1043753W"
 lc_subjects:
@@ -41,6 +40,8 @@ Essays on art in traditional cultures, from medieval Europe to India, arguing th
 A counterweight to modern ideas of originality. An RA Schools photographer credits it with deepening her respect for craft and tradition.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9781933316345 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

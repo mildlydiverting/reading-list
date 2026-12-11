@@ -10,7 +10,6 @@ aliases: []
 isbn: "9780394553139"
 lccn: "87009651"
 citation: "Schnabel, J. (1987) *CVJ: Nicknames of Maitre D's & Other Excerpts from Life*. New York: Random House."
-bookshop: "https://uk.bookshop.org/a/18816/9780394553139"
 amazon: "https://www.amazon.co.uk/dp/0394553136?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL1741956W"
 lc_subjects:
@@ -41,6 +40,8 @@ The painter (and later film-maker) Julian Schnabel's early memoir, written at th
 A brash first-hand record of the 1980s New York art boom. Ranked second on a Goodreads list of artists' own writings.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780394553139 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 

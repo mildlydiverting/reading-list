@@ -40,6 +40,7 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 ## Notes
 
 - Source: Wikidata [Q55235714](https://www.wikidata.org/wiki/Q55235714). #TODO - Wikidata models this as a single person; check the details.
+yes, correct - is modelled as a fictional person (ie the assumed identity of the collective)
 
 ## Recommended in
 

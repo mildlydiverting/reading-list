@@ -10,7 +10,6 @@ aliases: []
 isbn: "9783949037047"
 lccn: "2022301833"
 citation: "Baldinger, T. and Böse, T.R. (2021) *Everything for Art: How to Be a Successful Artist*. Berlin: Timon R. Böse Onlineverlag."
-bookshop: "https://uk.bookshop.org/a/18816/9783949037047"
 amazon: "https://www.amazon.co.uk/dp/3949037047?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9783949037047"
 lc_subjects: []
@@ -39,6 +38,8 @@ A self-published career guide for artists from Germany, covering self-promotion,
 The top career pick of the guide for self-taught artists that lists it; note that guide uses affiliate links.
 
 ## Notes
+
+- 9 Dec 2026: Bookshop link removed: no Bookshop page for 9783949037047 (404). ISBN and Amazon link kept.
 
 ## Recommended in
 
