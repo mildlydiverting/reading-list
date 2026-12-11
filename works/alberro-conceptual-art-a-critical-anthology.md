@@ -2,11 +2,17 @@
 id: "alberro-conceptual-art-a-critical-anthology"
 title: "Conceptual Art: A Critical Anthology"
 creator: "Alexander Alberro and Blake Stimson (eds)"
-year:
+year: 1999
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780262511179"
+lccn: "98052388"
+citation: "Alberro, A. and Stimson, B. (eds) (2000) *Conceptual Art: A Critical Anthology*. Cambridge, MA: MIT Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780262511179"
+amazon: "https://www.amazon.co.uk/dp/0262511177?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780262511179"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+A large anthology of artists' statements and critical writing on Conceptual art, from LeWitt and Kosuth to Art & Language and later critics.
 
 ## Why it matters
 
+The main collection of source texts for Conceptual art. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 0262511177 (MIT Press, 2000).
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The LCCN is for the 1999 hardback (ISBN 9780262011730).
 
 ## Recommended in
 

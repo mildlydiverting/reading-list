@@ -2,11 +2,16 @@
 id: "porritt-radical-nature"
 title: "Radical Nature: Art and Architecture for a Changing Planet 1969–2009"
 creator: "Jonathon Porritt, Francesco Manacorda and Ariella Yedgar"
-year:
+year: 2009
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9783865606082"
+citation: "Porritt, J., Manacorda, F. and Yedgar, A. (2009) *Radical Nature: Art and Architecture for a Changing Planet 1969–2009*. London: Koenig Books."
+bookshop: "https://uk.bookshop.org/a/18816/9783865606082"
+amazon: "https://www.amazon.co.uk/dp/3865606083?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783865606082"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +29,15 @@ topics_suggested:
 
 ## Description
 
+The catalogue to a Barbican exhibition on art and architecture responding to nature and ecology from 1969 on.
 
 ## Why it matters
 
+A survey of environmental art across four decades. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9783865606082, Koenig Books, 2009.
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

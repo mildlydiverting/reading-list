@@ -2,11 +2,16 @@
 id: "welchman-institutional-critique-and-after"
 title: "Institutional Critique and After"
 creator: "John C. Welchman (ed.)"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9783905701654"
+citation: "Welchman, J.C. (ed.) (2006) *Institutional Critique and After*. Zurich: JRP|Ringier."
+bookshop: "https://uk.bookshop.org/a/18816/9783905701654"
+amazon: "https://www.amazon.co.uk/dp/3905701650?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783905701654"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +29,15 @@ topics_suggested:
 
 ## Description
 
+Papers from a symposium on institutional critique, with Andrea Fraser, Hans Haacke, Mike Kelley and others on art that questions museums and the art world.
 
 ## Why it matters
 
+A key source on art that turns on its own institutions. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9783905701654, JRP/Ringier, 2006.
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

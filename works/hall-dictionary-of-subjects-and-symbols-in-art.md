@@ -2,11 +2,17 @@
 id: "hall-dictionary-of-subjects-and-symbols-in-art"
 title: "Dictionary of Subjects and Symbols in Art"
 creator: "James Hall"
-year:
+year: 1974
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780719529849"
+lccn: "79313694"
+citation: "Hall, J. (1979) *Dictionary of Subjects and Symbols in Art*. Rev. edn. London: John Murray."
+bookshop: "https://uk.bookshop.org/a/18816/9780719529849"
+amazon: "https://www.amazon.co.uk/dp/0719529840?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780719529849"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,17 @@ topics_suggested:
 
 ## Description
 
+An A to Z of the saints, myths, attributes and symbols that turn up in Western painting and sculpture, so you can tell what a picture is of.
 
 ## Why it matters
 
+A long-standing reference for reading iconography in European art. On the Warwick History of Art list.
 
 ## Notes
 
-From the Warwick list: London: John Murray, 1991. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+From the Warwick list: London: John Murray, 1991.
+
+The Warwick list gives John Murray, 1991, which is not in the catalogues searched; the 1979 revised edition is cited. First published 1974 (LC 74006578).
 
 ## Recommended in
 

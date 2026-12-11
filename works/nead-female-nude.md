@@ -2,11 +2,17 @@
 id: "nead-female-nude"
 title: "The Female Nude: Art, Obscenity and Sexuality"
 creator: "Lynda Nead"
-year:
+year: 1992
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781032641751"
+lccn: "92010516"
+citation: "Nead, L. (2024) *The Female Nude: Art, Obscenity and Sexuality*. Abingdon: Routledge."
+bookshop: "https://uk.bookshop.org/a/18816/9781032641751"
+amazon: "https://www.amazon.co.uk/dp/1032641754?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781032641751"
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +30,17 @@ topics_suggested:
 
 ## Description
 
+Lynda Nead's study of how the female nude in Western art has been defined, framed and kept separate from the obscene.
 
 ## Why it matters
 
+A feminist classic on the nude and the politics of looking. On Kim's 1994 Ruskin list.
 
 ## Notes
 
-Ruskin 1994 note gives the Routledge edition, ISBN 9781032641751 (Open Library: Taylor & Francis, 2024). #TODO - first publication year (the book is older).
-#TODO - first publication year (the book is older).
-#TODO - enrich: description, why it matters, checked citation, links.
+Ruskin 1994 note gives the Routledge edition, ISBN 9781032641751 (Open Library: Taylor & Francis, 2024).
+
+First published 1992 (Routledge, ISBN 9780415026772). The citation is the 2024 Routledge reissue Kim lists. Place of publication is the publisher's home town, not from the record.
 
 ## Recommended in
 

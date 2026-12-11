@@ -2,11 +2,17 @@
 id: "coldstream-medieval-architecture"
 title: "Medieval Architecture"
 creator: "Nicola Coldstream"
-year:
+year: 2002
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780192842763"
+lccn: "2002283650"
+citation: "Coldstream, N. (2002) *Medieval Architecture*. Oxford: Oxford University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780192842763"
+amazon: "https://www.amazon.co.uk/dp/0192842765?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780192842763"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,15 @@ topics_suggested:
 
 ## Description
 
+An introduction to European medieval building, from Romanesque to late Gothic, covering patrons, masons and how cathedrals and castles were designed.
 
 ## Why it matters
 
+A readable survey for anyone studying medieval art. On the Warwick History of Art list. Part of the Oxford History of Art series.
 
 ## Notes
 
-From the Warwick list: Oxford University Press, 2002. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+From the Warwick list: Oxford University Press, 2002.
 
 ## Recommended in
 

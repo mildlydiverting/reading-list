@@ -2,11 +2,16 @@
 id: "odoherty-christo-running-fence"
 title: "Christo and Jeanne-Claude: Remembering the Running Fence"
 creator: "Brian O'Doherty"
-year:
+year: 2010
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780520266469"
+lccn: "2009053128"
+bookshop: "https://uk.bookshop.org/a/18816/9780520266469"
+amazon: "https://www.amazon.co.uk/dp/0520266463?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780520266469"
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +29,17 @@ topics_suggested:
 
 ## Description
 
+A book on Christo and Jeanne-Claude's Running Fence (1976), the 24-mile fabric fence across California, with essays and documentation.
 
 ## Why it matters
 
+Documents one of the best-known large-scale public works. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 9780520266469. Open Library lists Smithsonian American Art Museum, 2010.
-#TODO - confirm author and publisher.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The Library of Congress record lists Brian O'Doherty with Christo, Jeanne-Claude and Smithsonian contributors. #TODO - confirm the editor or author and the publisher for the citation.
 
 ## Recommended in
 

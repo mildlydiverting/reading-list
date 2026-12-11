@@ -2,11 +2,17 @@
 id: "panofsky-meaning-in-the-visual-arts"
 title: "Meaning in the Visual Arts"
 creator: "Erwin Panofsky"
-year:
+year: 1955
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780140136227"
+lccn: "55009754"
+citation: "Panofsky, E. (1993) *Meaning in the Visual Arts*. London: Penguin."
+bookshop: "https://uk.bookshop.org/a/18816/9780140136227"
+amazon: "https://www.amazon.co.uk/dp/0140136223?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780140136227"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,17 @@ topics_suggested:
 
 ## Description
 
+Essays by the art historian Erwin Panofsky, including his account of iconography and iconology: reading a picture's subject, then its deeper cultural meaning.
 
 ## Why it matters
 
+The classic source for the three-level method of interpreting images. On the Warwick History of Art list.
 
 ## Notes
 
-From the Warwick list: Penguin, 1993; first published 1955. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+From the Warwick list: Penguin, 1993; first published 1955.
+
+First published 1955 (LC 55009754). The Penguin 1993 edition is the one the Warwick list names.
 
 ## Recommended in
 

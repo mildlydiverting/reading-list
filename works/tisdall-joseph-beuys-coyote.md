@@ -2,11 +2,15 @@
 id: "tisdall-joseph-beuys-coyote"
 title: "Joseph Beuys: Coyote"
 creator: "Caroline Tisdall"
-year:
+year: 1976
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780500543689"
+bookshop: "https://uk.bookshop.org/a/18816/9780500543689"
+amazon: "https://www.amazon.co.uk/dp/0500543682?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500543689"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +28,17 @@ topics_suggested:
 
 ## Description
 
+Caroline Tisdall's illustrated account of Joseph Beuys's 1974 action I Like America and America Likes Me, in which he spent a week in a New York gallery with a coyote.
 
 ## Why it matters
 
+The key record of one of the most discussed performances in modern art. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 9780500543689. Google Books record (2008) names Caroline Tisdall and Joseph Beuys; first published 1976.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+First published 1976. #TODO - publisher and place for the citation (the catalogue records show German and other editions; the UCA ISBN is not matched).
 
 ## Recommended in
 

@@ -2,11 +2,16 @@
 id: "doherty-contemporary-art-from-studio-to-situation"
 title: "Contemporary Art: From Studio to Situation"
 creator: "Claire Doherty (ed.)"
-year:
+year: 2004
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781904772064"
+citation: "Doherty, C. (ed.) (2004) *Contemporary Art: From Studio to Situation*. London: Black Dog Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9781904772064"
+amazon: "https://www.amazon.co.uk/dp/1904772064?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781904772064"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +29,17 @@ topics_suggested:
 
 ## Description
 
+Essays and interviews on art made for particular places and situations rather than the studio and gallery.
 
 ## Why it matters
 
+A reader on site-specific and context-led practice. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 1904772064 (Black Dog, 2004).
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The catalogue record gives ISBN 1904772064; the 13-digit form is derived from it.
 
 ## Recommended in
 

@@ -2,13 +2,18 @@
 id: "steeds-exhibition"
 title: "Exhibition"
 creator: "Lucy Steeds (ed.)"
-year:
+year: 2014
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 series:
   - "whitechapel-documents-of-contemporary-art-series"
+isbn: "9780854882250"
+citation: "Steeds, L. (ed.) (2014) *Exhibition*. London: Whitechapel Gallery."
+bookshop: "https://uk.bookshop.org/a/18816/9780854882250"
+amazon: "https://www.amazon.co.uk/dp/0854882251?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780854882250"
 topics: []
 score: 0
 mentions: 1
@@ -26,14 +31,15 @@ topics_suggested:
 
 ## Description
 
+An anthology on exhibitions as an art form, with texts by curators, artists and critics, from the 1960s to now.
 
 ## Why it matters
 
+A source for the history and politics of showing art. In Whitechapel's Documents of Contemporary Art series. On the UCA Fine Art list.
 
 ## Notes
 
 Whitechapel: Documents of Contemporary Art. Open Library, ISBN 9780854882250, 2014.
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

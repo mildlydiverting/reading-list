@@ -2,11 +2,17 @@
 id: "bryson-looking-at-the-overlooked"
 title: "Looking at the Overlooked: Four Essays on Still Life Painting"
 creator: "Norman Bryson"
-year:
+year: 1990
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780948462061"
+lccn: "89024711"
+citation: "Bryson, N. (1990) *Looking at the Overlooked: Four Essays on Still Life Painting*. London: Reaktion Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780948462061"
+amazon: "https://www.amazon.co.uk/dp/094846206X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780948462061"
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +30,17 @@ topics_suggested:
 
 ## Description
 
+Four essays on still life painting, arguing that the genre's attention to the ordinary and the domestic says something its 'high' rivals do not.
 
 ## Why it matters
 
+The standard critical account of still life and what it leaves out of the picture. On Kim's 1994 Ruskin list.
 
 ## Notes
 
-Ruskin 1994 note gives ISBN 9780948462061 (Amazon UK 094846206X). Open Library returned ISBN 0948462078 (Reaktion, 1990) for the ISBN-10, so it may be another printing. #TODO - confirm the edition.
-#TODO - confirm the ISBN.
-#TODO - enrich: description, why it matters, checked citation, links.
+Ruskin 1994 note gives ISBN 9780948462061 (Amazon UK 094846206X). Open Library returned ISBN 0948462078 (Reaktion, 1990) for the ISBN-10, so it may be another printing. 
+
+Open Library gives Reaktion, 1990 under ISBN 0948462078; the ISBN here (9780948462061, from Kim's list and Google Books) is the one Kim gave. LC 89024711 is the Harvard University Press edition.
 
 ## Recommended in
 

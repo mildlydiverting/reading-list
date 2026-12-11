@@ -2,11 +2,17 @@
 id: "reilly-curatorial-activism"
 title: "Curatorial Activism: Towards an Ethics of Curating"
 creator: "Maura Reilly"
-year:
+year: 2018
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780500239704"
+lccn: "2017945427"
+citation: "Reilly, M. (2018) *Curatorial Activism: Towards an Ethics of Curating*. London: Thames & Hudson."
+bookshop: "https://uk.bookshop.org/a/18816/9780500239704"
+amazon: "https://www.amazon.co.uk/dp/0500239703?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500239704"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,15 @@ topics_suggested:
 
 ## Description
 
+Maura Reilly on curators who have worked to correct the exclusion of women and artists of colour from museums and galleries.
 
 ## Why it matters
 
+A recent text on curating as activism. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9780500239704, Thames & Hudson, 2018.
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "abramovic-the-artist-is-present"
 title: "Marina Abramović: The Artist Is Present"
 creator: "Arthur Danto, Chrissie Iles, Nancy Spector and Jovana Stokić"
-year:
+year: 2010
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780870707476"
+lccn: "2009940091"
+citation: "Danto, A., Iles, C., Spector, N. and Stokić, J. (2010) *Marina Abramović: The Artist Is Present*. New York: Museum of Modern Art."
+bookshop: "https://uk.bookshop.org/a/18816/9780870707476"
+amazon: "https://www.amazon.co.uk/dp/0870707477?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780870707476"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,15 @@ topics_suggested:
 
 ## Description
 
+The catalogue to Marina Abramović's 2010 retrospective at MoMA, including the performance in which she sat opposite visitors for three months.
 
 ## Why it matters
 
+Documents the retrospective that made performance art newsworthy. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9780870707476, Museum of Modern Art, 2010.
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

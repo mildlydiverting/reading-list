@@ -2,11 +2,17 @@
 id: "jones-self-image"
 title: "Self/Image: Technology, Representation, and the Contemporary Subject"
 creator: "Amelia Jones"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780415345217"
+lccn: "2006009663"
+citation: "Jones, A. (2006) *Self/Image: Technology, Representation and the Contemporary Subject*. London: Routledge."
+bookshop: "https://uk.bookshop.org/a/18816/9780415345217"
+amazon: "https://www.amazon.co.uk/dp/0415345219?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780415345217"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+Amelia Jones on how digital media, body art and visual culture shape our sense of self, with chapters on artists using the body and the screen.
 
 ## Why it matters
 
+Links body art and performance to technology and identity. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 9780415345224; Open Library holds ISBN 9780415345217 (Routledge, 2006).
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The UCA list gives ISBN 9780415345224; the catalogue ISBN 9780415345217 is used.
 
 ## Recommended in
 

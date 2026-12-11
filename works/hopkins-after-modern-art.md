@@ -2,11 +2,17 @@
 id: "hopkins-after-modern-art"
 title: "After Modern Art: 1945–2017"
 creator: "David Hopkins"
-year:
+year: 2000
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780199218455"
+lccn: "2018932147"
+citation: "Hopkins, D. (2018) *After Modern Art: 1945–2017*. 2nd edn. Oxford: Oxford University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780199218455"
+amazon: "https://www.amazon.co.uk/dp/0199218455?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780199218455"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,17 @@ topics_suggested:
 
 ## Description
 
+A survey of art since 1945, with the emphasis on the relationship between American and European art. The second edition brings the story up to 2017.
 
 ## Why it matters
 
+A compact route into post-war art by movement and argument. On the Ruskin 2019 list.
 
 ## Notes
 
-Oxford University Press per the Ruskin 2019 list. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+Oxford University Press per the Ruskin 2019 list.
+
+First edition (2000) was titled After Modern Art 1945–2000.
 
 ## Recommended in
 

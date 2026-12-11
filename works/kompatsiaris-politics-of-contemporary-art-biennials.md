@@ -2,11 +2,17 @@
 id: "kompatsiaris-politics-of-contemporary-art-biennials"
 title: "The Politics of Contemporary Art Biennials: Spectacles of Critique, Theory and Art"
 creator: "Panos Kompatsiaris"
-year:
+year: 2017
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781138184589"
+lccn: "2016044955"
+citation: "Kompatsiaris, P. (2017) *The Politics of Contemporary Art Biennials: Spectacles of Critique, Theory and Art*. Abingdon: Routledge."
+bookshop: "https://uk.bookshop.org/a/18816/9781138184589"
+amazon: "https://www.amazon.co.uk/dp/1138184586?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781138184589"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+A study of biennials as sites where art and politics meet, and how critique itself becomes part of the spectacle.
 
 ## Why it matters
 
+Critical reading on the biennial circuit. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9781317290834, Routledge, 2017.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The UCA list gives the ebook ISBN 9781317290834; the print ISBN is used. Place is the publisher's home town, not from the record.
 
 ## Recommended in
 

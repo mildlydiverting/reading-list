@@ -2,11 +2,17 @@
 id: "moran-interdisciplinarity"
 title: "Interdisciplinarity"
 creator: "Joe Moran"
-year:
+year: 2002
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780415251310"
+lccn: "2001049098"
+citation: "Moran, J. (2002) *Interdisciplinarity*. London: Routledge."
+bookshop: "https://uk.bookshop.org/a/18816/9780415251310"
+amazon: "https://www.amazon.co.uk/dp/0415251311?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780415251310"
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +30,17 @@ topics_suggested:
 
 ## Description
 
+A short introduction to what crossing academic disciplines means, how the idea developed and where it has been contested.
 
 ## Why it matters
 
+Background for anyone working between art and other fields. On the UCA Fine Art list. Part of the Routledge New Critical Idiom series.
 
 ## Notes
 
 UCA list ISBN 041525132X; Open Library returns ISBN 0415251311 (Routledge, 2002) for this ISBN.
-#TODO - confirm the ISBN.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The UCA list gives ISBN 041525132X; the catalogue ISBN 9780415251310 (LC 2001049098) is used.
 
 ## Recommended in
 

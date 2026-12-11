@@ -1,12 +1,18 @@
 ---
 id: "dean-place"
 title: "Place"
-creator: "Tacita Dean"
-year:
+creator: "Tacita Dean and Jeremy Millar"
+year: 2005
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780500930076"
+lccn: "2004112875"
+citation: "Dean, T. and Millar, J. (2005) *Place*. London: Thames & Hudson."
+bookshop: "https://uk.bookshop.org/a/18816/9780500930076"
+amazon: "https://www.amazon.co.uk/dp/0500930074?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500930076"
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +30,17 @@ topics_suggested:
 
 ## Description
 
+A book in the Art and Concept series on place in art, with artists' pieces and writing about location, memory and landscape.
 
 ## Why it matters
 
+A route into how contemporary artists treat place. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 0500930074 (Thames & Hudson, 2005). Open Library names Tacita Dean as author.
-#TODO - check whether Jeremy Millar is a co-author.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The UCA list gives ISBN 0500930074 (the same book, ISBN-10 form).
 
 ## Recommended in
 

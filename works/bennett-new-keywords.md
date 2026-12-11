@@ -2,11 +2,17 @@
 id: "bennett-new-keywords"
 title: "New Keywords: A Revised Vocabulary of Culture and Society"
 creator: "Tony Bennett, Lawrence Grossberg and Meaghan Morris"
-year:
+year: 2005
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780631225683"
+lccn: "2004029949"
+citation: "Bennett, T., Grossberg, L. and Morris, M. (eds) (2005) *New Keywords: A Revised Vocabulary of Culture and Society*. Malden, MA: Blackwell."
+bookshop: "https://uk.bookshop.org/a/18816/9780631225683"
+amazon: "https://www.amazon.co.uk/dp/0631225684?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780631225683"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+A dictionary of words that matter in cultural debate, such as art, commodity, ecology and globalisation, updating Raymond Williams's Keywords.
 
 ## Why it matters
 
+Helps you think about the vocabulary of art writing. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 9780631225690; Open Library holds ISBN 9780631225683 (Blackwell, 2005).
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The UCA list gives ISBN 9780631225690; the catalogue ISBN 9780631225683 is used.
 
 ## Recommended in
 

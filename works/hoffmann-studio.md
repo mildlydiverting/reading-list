@@ -1,14 +1,20 @@
 ---
 id: "hoffmann-studio"
 title: "The Studio"
-creator: "Jens Hoffmann"
-year:
+creator: "Jens Hoffmann (ed.)"
+year: 2012
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 series:
   - "whitechapel-documents-of-contemporary-art-series"
+isbn: "9780854881970"
+lccn: "2011032866"
+citation: "Hoffmann, J. (ed.) (2012) *The Studio*. London: Whitechapel Gallery."
+bookshop: "https://uk.bookshop.org/a/18816/9780854881970"
+amazon: "https://www.amazon.co.uk/dp/0854881972?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780854881970"
 topics: []
 score: 0
 mentions: 1
@@ -26,14 +32,17 @@ topics_suggested:
 
 ## Description
 
+An anthology on the artist's studio in contemporary art, mixing artists' statements, essays and interviews on where and how art is made.
 
 ## Why it matters
 
+A good way into debates about studio practice and what the studio means now. In Whitechapel's Documents of Contemporary Art series. On the UCA Fine Art list.
 
 ## Notes
 
 Whitechapel: Documents of Contemporary Art. Open Library, ISBN 9780854881970, Whitechapel Gallery, 2012.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+Also published by MIT Press (ISBN 9780262517614).
 
 ## Recommended in
 

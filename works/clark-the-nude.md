@@ -1,12 +1,18 @@
 ---
 id: "clark-the-nude"
-title: "The Nude: A Study in Ideal Form"
+title: "The Nude: A Study of Ideal Art"
 creator: "Kenneth Clark"
-year:
+year: 1956
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Nude: A Study in Ideal Form"
+isbn: "9780140173369"
+citation: "Clark, K. (1985) *The Nude: A Study of Ideal Art*. Harmondsworth: Penguin."
+bookshop: "https://uk.bookshop.org/a/18816/9780140173369"
+amazon: "https://www.amazon.co.uk/dp/0140173366?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780140173369"
 topics: []
 score: 0
 mentions: 1
@@ -20,18 +26,21 @@ topics_suggested:
   - "art-education"
 ---
 
-# The Nude: A Study in Ideal Form
+# The Nude: A Study of Ideal Art
 
 ## Description
 
+Kenneth Clark's history of the nude in Western art, separating the 'nude' (an ideal form) from the merely naked body.
 
 ## Why it matters
 
+A classic that later feminist writers such as Lynda Nead argued against. On Kim's 1994 Ruskin list.
 
 ## Notes
 
 Penguin, 1985 edition, ISBN 9780140173369, as given in the Ruskin 1994 list (Open Library title: 'The nude: a study of ideal art', Harmondsworth: Penguin, 1985).
-#TODO - enrich: description, why it matters, checked citation, links.
+
+Kim's list gives the subtitle as 'A Study in Ideal Form'; the Penguin 1985 catalogue record gives 'A Study of Ideal Art'. First published 1956.
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "bell-mirror-of-the-world"
 title: "Mirror of the World: A New History of Art"
 creator: "Julian Bell"
-year:
+year: 2007
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780500287545"
+lccn: "2007921453"
+citation: "Bell, J. (2010) *Mirror of the World: A New History of Art*. London: Thames & Hudson."
+bookshop: "https://uk.bookshop.org/a/18816/9780500287545"
+amazon: "https://www.amazon.co.uk/dp/0500287546?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500287545"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+A one-volume world history of art by the painter and critic Julian Bell, which follows themes and connections rather than a strict timeline.
 
 ## Why it matters
 
+A readable general history written by a practising artist. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9780500287545, Thames & Hudson, 2010.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+First published 2007 (LC 2007921453, ISBN 9780500238370). The paperback cited is the UCA list's ISBN.
 
 ## Recommended in
 

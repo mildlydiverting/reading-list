@@ -2,13 +2,19 @@
 id: "bishop-participation"
 title: "Participation"
 creator: "Claire Bishop (ed.)"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 series:
   - "whitechapel-documents-of-contemporary-art-series"
+isbn: "9780262524643"
+lccn: "2006044940"
+citation: "Bishop, C. (ed.) (2006) *Participation*. London: Whitechapel Gallery."
+bookshop: "https://uk.bookshop.org/a/18816/9780262524643"
+amazon: "https://www.amazon.co.uk/dp/0262524643?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780262524643"
 topics: []
 score: 0
 mentions: 1
@@ -26,14 +32,15 @@ topics_suggested:
 
 ## Description
 
+An anthology on participatory art, with texts by artists and theorists from the 1960s to the 2000s on audience involvement and collaboration.
 
 ## Why it matters
 
+The standard reader on participation. In Whitechapel's Documents of Contemporary Art series. On the UCA Fine Art list.
 
 ## Notes
 
 Whitechapel: Documents of Contemporary Art. UCA list ISBN 9780262524643 (Whitechapel / MIT Press, 2006).
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

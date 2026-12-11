@@ -2,11 +2,16 @@
 id: "correia-what-is-black-art"
 title: "What Is Black Art?"
 creator: "Alice Correia (ed.)"
-year:
+year: 2022
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780141998220"
+citation: "Correia, A. (ed.) (2022) *What Is Black Art?* London: Penguin."
+bookshop: "https://uk.bookshop.org/a/18816/9780141998220"
+amazon: "https://www.amazon.co.uk/dp/0141998229?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780141998220"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +30,15 @@ topics_suggested:
 
 ## Description
 
+A short Penguin anthology of writing on what 'Black art' has meant, edited by Alice Correia, with texts by artists and critics.
 
 ## Why it matters
 
+Gathers the arguments over the term itself, which is useful for anyone reading about Black British and diaspora art. On the Ruskin 2026 list.
 
 ## Notes
 
-Penguin, 2022 per the Ruskin 2026 list. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+Penguin, 2022 per the Ruskin 2026 list.
 
 ## Recommended in
 

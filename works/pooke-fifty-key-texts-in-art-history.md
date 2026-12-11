@@ -1,12 +1,18 @@
 ---
 id: "pooke-fifty-key-texts-in-art-history"
 title: "Fifty Key Texts in Art History"
-creator: "Grant Pooke"
-year:
+creator: "Grant Pooke and Diana Newall"
+year: 2012
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780415487054"
+lccn: "2011028404"
+citation: "Pooke, G. and Newall, D. (2012) *Fifty Key Texts in Art History*. London: Routledge."
+bookshop: "https://uk.bookshop.org/a/18816/9780415487054"
+amazon: "https://www.amazon.co.uk/dp/0415487056?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780415487054"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,15 @@ topics_suggested:
 
 ## Description
 
+Short summaries of fifty books and essays that shaped art history, from Vasari to recent critical theory.
 
 ## Why it matters
 
+A quick reader's guide to the discipline's main texts. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9780415487054, Routledge, 2012.
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

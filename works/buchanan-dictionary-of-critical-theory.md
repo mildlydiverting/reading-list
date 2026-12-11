@@ -2,11 +2,17 @@
 id: "buchanan-dictionary-of-critical-theory"
 title: "A Dictionary of Critical Theory"
 creator: "Ian Buchanan"
-year:
+year: 2010
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780198794790"
+lccn: "2017959943"
+citation: "Buchanan, I. (2018) *A Dictionary of Critical Theory*. 2nd edn. Oxford: Oxford University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780198794790"
+amazon: "https://www.amazon.co.uk/dp/0198794797?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780198794790"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+Short entries on key thinkers and terms in critical theory, from Adorno and Althusser to postcolonialism and queer theory.
 
 ## Why it matters
 
+A fast look-up when a reading assumes you know a theorist. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9780198794790, Oxford University Press, 2018.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+First edition 2010 (LC 2010923323).
 
 ## Recommended in
 

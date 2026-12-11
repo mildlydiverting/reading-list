@@ -25,14 +25,17 @@ topics_suggested:
 
 ## Description
 
+A survey of European architecture from the early Middle Ages onward by the historian Nikolaus Pevsner, in Penguin paperback.
 
 ## Why it matters
 
+A widely read starting point for architectural history. On the Warwick History of Art list.
 
 ## Notes
 
-From the Warwick list (spelled 'Niklaus'): Penguin, 1972. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+From the Warwick list (spelled 'Niklaus'): Penguin, 1972.
+
+#TODO - the Warwick list says 'An Introduction to European Architecture' (Penguin, 1972). The catalogues searched hold Pevsner's *An Outline of European Architecture* (Penguin, several printings) but not this title; probably the same book. Confirm, then add ISBN, year and citation.
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "barcsay-anatomy"
 title: "Anatomy for the Artist"
 creator: "Jenő Barcsay"
-year:
+year: 1955
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9789631329193"
+lccn: "95113441"
+citation: "Barcsay, J. (1993) *Anatomy for the Artist*. Budapest: Corvina."
+bookshop: "https://uk.bookshop.org/a/18816/9789631329193"
+amazon: "https://www.amazon.co.uk/dp/9631329194?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9789631329193"
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +30,17 @@ topics_suggested:
 
 ## Description
 
+A drawing manual by the Hungarian painter and teacher Jenő Barcsay, with detailed studies of bones, muscles and the body in action.
 
 ## Why it matters
 
+A staple of art-school anatomy teaching, still in print. On Kim's 1994 Ruskin list.
 
 ## Notes
 
-Listed in the Ruskin 1994 note as 'Anatomy for the Artist', ISBN 9789631329193. #TODO - check against a catalogue.
-#TODO - confirm title (Anatomy for the Artist?) and edition.
-#TODO - enrich: description, why it matters, checked citation, links.
+Listed in the Ruskin 1994 note as 'Anatomy for the Artist', ISBN 9789631329193. LC record 95113441 (Corvina, 1993) confirms the ISBN.
+
+Earliest catalogue record: LC 56000796 (1955); Hardcover.app lists 1953. #TODO - confirm the first publication year.
 
 ## Recommended in
 

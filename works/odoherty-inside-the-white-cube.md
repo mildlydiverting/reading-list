@@ -2,11 +2,17 @@
 id: "odoherty-inside-the-white-cube"
 title: "Inside the White Cube: The Ideology of the Gallery Space"
 creator: "Brian O'Doherty"
-year:
+year: 1986
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780520220409"
+lccn: "99042724"
+citation: "O'Doherty, B. (1999) *Inside the White Cube: The Ideology of the Gallery Space*. Expanded edn. Berkeley: University of California Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780520220409"
+amazon: "https://www.amazon.co.uk/dp/0520220404?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780520220409"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+Essays on how the white-walled gallery shapes the art in it, making the viewer an eye detached from time and the body.
 
 ## Why it matters
 
+The standard critique of the gallery as a neutral space. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9780520220409, University of California Press, 2000.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+First book edition 1986 (Lapis Press, LC 85081090); the essays first appeared in Artforum in 1976.
 
 ## Recommended in
 

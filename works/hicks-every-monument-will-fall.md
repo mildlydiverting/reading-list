@@ -2,11 +2,16 @@
 id: "hicks-every-monument-will-fall"
 title: "Every Monument Will Fall: A Story of Remembering and Forgetting"
 creator: "Dan Hicks"
-year:
+year: 2025
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781804940013"
+citation: "Hicks, D. (2025) *Every Monument Will Fall: A Story of Remembering and Forgetting*."
+bookshop: "https://uk.bookshop.org/a/18816/9781804940013"
+amazon: "https://www.amazon.co.uk/dp/1804940011?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781804940013"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+Dan Hicks, an archaeologist and museum curator, traces the history of statues, museums and the colonial collecting behind them, and what it means to let monuments fall.
 
 ## Why it matters
 
+A recent, widely discussed account of the politics of heritage and museums. On the Ruskin 2026 list (the list gives Penguin, 2026).
 
 ## Notes
 
-Penguin, 2026 per the Ruskin 2026 list. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+Penguin, 2026 per the Ruskin 2026 list.
+
+#TODO - publisher and place for the citation (the catalogue record gives only the year 2025; the Ruskin list gives Penguin, 2026, probably the paperback).
 
 ## Recommended in
 

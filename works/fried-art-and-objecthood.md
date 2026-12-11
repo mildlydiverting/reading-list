@@ -2,11 +2,17 @@
 id: "fried-art-and-objecthood"
 title: "Art and Objecthood: Essays and Reviews"
 creator: "Michael Fried"
-year:
+year: 1998
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780226263199"
+lccn: "97014836"
+citation: "Fried, M. (1998) *Art and Objecthood: Essays and Reviews*. Chicago: University of Chicago Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780226263199"
+amazon: "https://www.amazon.co.uk/dp/0226263193?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780226263199"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+Michael Fried's essays, including 'Art and Objecthood', his attack on Minimalism as theatrical, with his writing on Greenberg, Stella and others.
 
 ## Why it matters
 
+The most famous hostile critique of Minimalism, and a key text in 1960s criticism. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 0226263193; Open Library returns ISBN 0226263185 (University of Chicago Press, 1998).
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The UCA list gives ISBN 0226263193; the ISBN here is Google Books' record (cloth: 9780226263182, LC 97014836).
 
 ## Recommended in
 

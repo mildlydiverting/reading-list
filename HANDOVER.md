@@ -4,7 +4,7 @@ For whoever picks this up next (person or model). Read `README.md` for the routi
 
 ## 2026-12-11: Ruskin 2019 to 2023 and 2026, UCA, Warwick
 
-- Processed (see LOG). 76 new works are `to enrich`: books first (UCA ISBNs are in each work's Notes; Warwick and Ruskin books are from the lists only). Counts now: 1,427 works, 1,969 mentions, 121 lists, 9 venues.
+- Processed (see LOG). The 62 new books are enriched except Pevsner. Still `to enrich` from this import: 7 films, 7 articles, 4 websites, 2 organisations (the UCA export has no authors or links for them), plus Pevsner. Counts now: 1,427 works, 1,969 mentions, 121 lists, 9 venues.
 - Decisions for Kim: `edition_of` on `ruskin-school-of-art-2024` is still blank (the plan was 1994; the new lists would make it 2023). Ruskin 1994 has not arrived. UCA list URL supplied by Kim (the page could not be opened automatically, so not checked). Warwick's page is undated.
 - Check by eye: the Ruskin 2019 pairings (clip lost its table).
 

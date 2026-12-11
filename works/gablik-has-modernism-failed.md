@@ -2,11 +2,16 @@
 id: "gablik-has-modernism-failed"
 title: "Has Modernism Failed?"
 creator: "Suzi Gablik"
-year:
+year: 1984
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780500284841"
+citation: "Gablik, S. (2004) *Has Modernism Failed?* London: Thames & Hudson."
+bookshop: "https://uk.bookshop.org/a/18816/9780500284841"
+amazon: "https://www.amazon.co.uk/dp/0500284849?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500284841"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +29,17 @@ topics_suggested:
 
 ## Description
 
+An argument that modernism cut art off from community and meaning, and a call for art to reconnect with spiritual and social concerns.
 
 ## Why it matters
 
+A critique of modernism's isolation that fed later debates on socially engaged art. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9780500284841, Thames & Hudson, 2004.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+First published 1984.
 
 ## Recommended in
 

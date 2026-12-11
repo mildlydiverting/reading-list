@@ -2,11 +2,17 @@
 id: "baxandall-painting-and-experience-in-fifteenth-century-italy"
 title: "Painting and Experience in Fifteenth-Century Italy: A Primer in the Social History of Pictorial Style"
 creator: "Michael Baxandall"
-year:
+year: 1972
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780198173212"
+lccn: "73156125"
+citation: "Baxandall, M. (1972) *Painting and Experience in Fifteenth-Century Italy: A Primer in the Social History of Pictorial Style*. Oxford: Clarendon Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780198173212"
+amazon: "https://www.amazon.co.uk/dp/0198173210?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780198173212"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,15 @@ topics_suggested:
 
 ## Description
 
+A study of how the trade, religious life and daily habits of Renaissance Italy shaped what painters painted and what buyers saw in it.
 
 ## Why it matters
 
+Founded the social history of art and the idea of the 'period eye'. On the Warwick History of Art list.
 
 ## Notes
 
-From the Warwick list: Clarendon, 1972. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+From the Warwick list: Clarendon, 1972.
 
 ## Recommended in
 

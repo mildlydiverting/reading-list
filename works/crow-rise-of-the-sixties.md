@@ -2,11 +2,17 @@
 id: "crow-rise-of-the-sixties"
 title: "The Rise of the Sixties: American and European Art in the Era of Dissent, 1955–69"
 creator: "Thomas Crow"
-year:
+year: 1996
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780297835448"
+lccn: "95083025"
+citation: "Crow, T. (1996) *The Rise of the Sixties: American and European Art in the Era of Dissent, 1955–69*. London: Weidenfeld & Nicolson."
+bookshop: "https://uk.bookshop.org/a/18816/9780297835448"
+amazon: "https://www.amazon.co.uk/dp/0297835440?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780297835448"
 topics: []
 score: 0
 mentions: 2
@@ -26,14 +32,17 @@ topics_suggested:
 
 ## Description
 
+A short, well-illustrated history of art in the long 1960s, setting American Pop and Minimalism beside European work and the politics of the decade.
 
 ## Why it matters
 
+A standard student introduction to 1960s art as part of its social moment rather than a run of styles. On the Ruskin 2019 list and the UCA Fine Art list.
 
 ## Notes
 
 Catalogue record (Open Library, ISBN 0297835440) gives the title as 'Rise of the Sixties', Weidenfeld & Nicolson, 1996.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The LCCN is for the 1996 US edition (ISBN 9780810927315); the ISBN is the UK Weidenfeld & Nicolson edition.
 
 ## Recommended in
 

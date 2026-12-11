@@ -2,11 +2,17 @@
 id: "hatt-art-history-a-critical-introduction"
 title: "Art History: A Critical Introduction to its Methods"
 creator: "Michael Hatt and Charlotte Klonk"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780719069581"
+lccn: "2012452247"
+citation: "Hatt, M. and Klonk, C. (2006) *Art History: A Critical Introduction to its Methods*. Manchester: Manchester University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780719069581"
+amazon: "https://www.amazon.co.uk/dp/0719069580?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780719069581"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,15 @@ topics_suggested:
 
 ## Description
 
+A guide to the main methods used to study art, from connoisseurship and iconography to feminism and postcolonial approaches, each shown on example artworks.
 
 ## Why it matters
 
+A clear first map of the methods an art history degree uses. On the Warwick History of Art list.
 
 ## Notes
 
-From the Warwick list: Manchester University Press, 2006. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+From the Warwick list: Manchester University Press, 2006.
 
 ## Recommended in
 

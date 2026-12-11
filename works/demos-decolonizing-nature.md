@@ -2,11 +2,17 @@
 id: "demos-decolonizing-nature"
 title: "Decolonizing Nature: Contemporary Art and the Politics of Ecology"
 creator: "T. J. Demos"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9783956790942"
+lccn: "2016446354"
+citation: "Demos, T.J. (2016) *Decolonizing Nature: Contemporary Art and the Politics of Ecology*. Berlin: Sternberg Press."
+bookshop: "https://uk.bookshop.org/a/18816/9783956790942"
+amazon: "https://www.amazon.co.uk/dp/3956790944?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783956790942"
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +30,17 @@ topics_suggested:
 
 ## Description
 
+T. J. Demos on contemporary art that tackles climate change and environmental injustice, and how it links ecology to colonial and political history.
 
 ## Why it matters
 
+A leading text on art and the climate crisis. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 9783956790942. The Open Library record lists a mixed set of names and MIT Press as publisher.
-#TODO - confirm author and publisher (Sternberg Press?).
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The Library of Congress record names T. J. Demos as the author.
 
 ## Recommended in
 

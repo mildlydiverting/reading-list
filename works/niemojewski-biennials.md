@@ -2,11 +2,16 @@
 id: "niemojewski-biennials"
 title: "Biennials: The Exhibitions We Love to Hate"
 creator: "Rafal Niemojewski"
-year:
+year: 2020
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781848223936"
+citation: "Niemojewski, R. (2020) *Biennials: The Exhibitions We Love to Hate*. London: Lund Humphries."
+bookshop: "https://uk.bookshop.org/a/18816/9781848223936"
+amazon: "https://www.amazon.co.uk/dp/1848223935?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781848223936"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +29,15 @@ topics_suggested:
 
 ## Description
 
+A guide to the biennial: how these big recurring shows work, why they are criticised, and what they do for artists and cities.
 
 ## Why it matters
 
+An accessible overview of the biennial format. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9781848223936, Lund Humphries, 2020.
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

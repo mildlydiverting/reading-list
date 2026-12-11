@@ -2,11 +2,16 @@
 id: "meyer-what-was-contemporary-art"
 title: "What Was Contemporary Art?"
 creator: "Richard Meyer"
-year:
+year: 2013
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780262135085"
+citation: "Meyer, R. (2013) *What Was Contemporary Art?* Cambridge, MA: MIT Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780262135085"
+amazon: "https://www.amazon.co.uk/dp/0262135086?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780262135085"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +29,15 @@ topics_suggested:
 
 ## Description
 
+A history of the word 'contemporary' in art, from early 20th-century museums to the 1960s and after, and how it came to mean what it does.
 
 ## Why it matters
 
+Questions what we mean by 'contemporary art' at all. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9780262135085, MIT Press, 2013.
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

@@ -1,12 +1,18 @@
 ---
 id: "wood-modern-sculpture-reader"
 title: "Modern Sculpture Reader"
-creator: "Jon Wood"
-year:
+creator: "Jon Wood, David Hulks and Alex Potts (eds)"
+year: 2007
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781606061060"
+lccn: "2011945346"
+citation: "Wood, J., Hulks, D. and Potts, A. (eds) (2012) *Modern Sculpture Reader*. Los Angeles: Getty Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9781606061060"
+amazon: "https://www.amazon.co.uk/dp/1606061062?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781606061060"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+A collection of 20th-century writing on sculpture: artists' statements, criticism and theory from Rodin and Brancusi to the 1960s and later.
 
 ## Why it matters
 
+The best single source of primary texts on modern sculpture. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9781606061060, Getty, 2012.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+First edition 2007 (Henry Moore Institute, LC 2007532300, ISBN 9781905462001).
 
 ## Recommended in
 

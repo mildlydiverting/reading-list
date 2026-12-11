@@ -2,11 +2,17 @@
 id: "cheetham-landscape-into-eco-art"
 title: "Landscape into Eco Art: Articulations of Nature Since the '60s"
 creator: "Mark A. Cheetham"
-year:
+year: 2018
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780271080048"
+lccn: "2017041163"
+citation: "Cheetham, M.A. (2019) *Landscape into Eco Art: Articulations of Nature Since the '60s*. University Park, PA: Penn State University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780271080048"
+amazon: "https://www.amazon.co.uk/dp/0271080043?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780271080048"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+A history of how landscape art turned into eco art, from Land art and conceptual work to current environmental practice.
 
 ## Why it matters
 
+Connects landscape tradition and recent art about ecology. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9780271080048, Penn State University Press, 2018.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The LCCN is for the 2018 cloth edition (ISBN 9780271080031).
 
 ## Recommended in
 

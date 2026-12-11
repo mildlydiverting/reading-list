@@ -2,11 +2,17 @@
 id: "rodenbeck-radical-prototypes"
 title: "Radical Prototypes: Allan Kaprow and the Invention of Happenings"
 creator: "Judith F. Rodenbeck"
-year:
+year: 2011
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780262526128"
+lccn: "2010047630"
+citation: "Rodenbeck, J.F. (2014) *Radical Prototypes: Allan Kaprow and the Invention of Happenings*. Cambridge, MA: MIT Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780262526128"
+amazon: "https://www.amazon.co.uk/dp/0262526123?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780262526128"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+A study of how Allan Kaprow invented Happenings in the late 1950s, drawing on John Cage, Pollock and the changing idea of the art object.
 
 ## Why it matters
 
+The fullest history of how Happenings began. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9780262526128, MIT Press, 2014.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The LCCN is for the 2011 hardback (ISBN 9780262016209); the paperback is cited.
 
 ## Recommended in
 

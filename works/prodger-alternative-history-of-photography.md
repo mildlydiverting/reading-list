@@ -2,11 +2,17 @@
 id: "prodger-alternative-history-of-photography"
 title: "An Alternative History of Photography"
 creator: "Phillip Prodger"
-year:
+year: 2022
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9783791387826"
+lccn: "2022465039"
+citation: "Prodger, P. (2022) *An Alternative History of Photography*. Munich: Prestel."
+bookshop: "https://uk.bookshop.org/a/18816/9783791387826"
+amazon: "https://www.amazon.co.uk/dp/3791387820?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783791387826"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,15 @@ topics_suggested:
 
 ## Description
 
+A history of photography that looks at the overlooked: cameraless images, vernacular pictures and practices outside the standard canon.
 
 ## Why it matters
 
+A corrective to the usual list of famous photographers. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9783791387826, Prestel, 2022.
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

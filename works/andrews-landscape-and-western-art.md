@@ -2,11 +2,17 @@
 id: "andrews-landscape-and-western-art"
 title: "Landscape and Western Art"
 creator: "Malcolm Andrews"
-year:
+year: 1999
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780192100467"
+lccn: "00267839"
+citation: "Andrews, M. (1999) *Landscape and Western Art*. Oxford: Oxford University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780192100467"
+amazon: "https://www.amazon.co.uk/dp/0192100467?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780192100467"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,15 @@ topics_suggested:
 
 ## Description
 
+A history of landscape painting and the ideas of nature, ownership and beauty that went with it, from classical times to the 20th century.
 
 ## Why it matters
 
+Links landscape pictures to the way people have thought about land. On the Warwick History of Art list. Part of the Oxford History of Art series.
 
 ## Notes
 
-From the Warwick list: Oxford University Press, 1999. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+From the Warwick list: Oxford University Press, 1999.
 
 ## Recommended in
 

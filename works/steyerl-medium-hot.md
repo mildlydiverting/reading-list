@@ -2,11 +2,17 @@
 id: "steyerl-medium-hot"
 title: "Medium Hot: Images in the Age of Heat"
 creator: "Hito Steyerl"
-year:
+year: 2025
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781804298022"
+lccn: "2025001853"
+citation: "Steyerl, H. (2025) *Medium Hot: Images in the Age of Heat*. London: Verso."
+bookshop: "https://uk.bookshop.org/a/18816/9781804298022"
+amazon: "https://www.amazon.co.uk/dp/1804298026?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781804298022"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,15 @@ topics_suggested:
 
 ## Description
 
+Essays by the artist and writer Hito Steyerl on images, artificial intelligence and climate change, and what they cost to make and keep.
 
 ## Why it matters
 
+A current voice in image theory writing about the material footprint of digital pictures. On the Ruskin 2026 list.
 
 ## Notes
 
-Verso, 2025 per the Ruskin 2026 list. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+Verso, 2025 per the Ruskin 2026 list.
 
 ## Recommended in
 

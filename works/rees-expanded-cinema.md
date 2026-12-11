@@ -2,11 +2,17 @@
 id: "rees-expanded-cinema"
 title: "Expanded Cinema: Art, Performance, Film"
 creator: "A. L. Rees (ed.)"
-year:
+year: 2011
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781854379740"
+lccn: "2011924274"
+citation: "Rees, A.L. (ed.) (2011) *Expanded Cinema: Art, Performance, Film*. London: Tate Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9781854379740"
+amazon: "https://www.amazon.co.uk/dp/1854379747?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781854379740"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,15 @@ topics_suggested:
 
 ## Description
 
+A collection on expanded cinema: artists' film and moving image that goes beyond the screen into performance, installation and live projection.
 
 ## Why it matters
 
+A history of the live, physical side of artists' film. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9781854379740, Tate, 2011.
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "friedman-fluxus-reader"
 title: "The Fluxus Reader"
 creator: "Ken Friedman (ed.)"
-year:
+year: 1998
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780471978589"
+lccn: "99165403"
+citation: "Friedman, K. (ed.) (1998) *The Fluxus Reader*. Chichester: Academy Editions."
+bookshop: "https://uk.bookshop.org/a/18816/9780471978589"
+amazon: "https://www.amazon.co.uk/dp/0471978582?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780471978589"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,15 @@ topics_suggested:
 
 ## Description
 
+Essays on the Fluxus movement by the artists and scholars who knew it, with accounts of its events, scores and publications.
 
 ## Why it matters
 
+A key source on Fluxus's open, playful, anti-museum approach. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 0471978582 (Academy Editions, 1998).
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

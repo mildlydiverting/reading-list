@@ -2,11 +2,17 @@
 id: "preziosi-art-of-art-history"
 title: "The Art of Art History"
 creator: "Donald Preziosi"
-year:
+year: 1998
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780199229840"
+lccn: "2009921237"
+citation: "Preziosi, D. (ed.) (2009) *The Art of Art History: A Critical Anthology*. 2nd edn. Oxford: Oxford University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780199229840"
+amazon: "https://www.amazon.co.uk/dp/0199229848?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780199229840"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,17 @@ topics_suggested:
 
 ## Description
 
+An anthology of key texts on how art history is made, from Winckelmann and Kant to Foucault and Krauss, with short introductions.
 
 ## Why it matters
 
+Shows the arguments and methods behind the discipline in the writers' own words. On the Warwick History of Art list.
 
 ## Notes
 
-From the Warwick list: Oxford University Press, 2009. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+From the Warwick list: Oxford University Press, 2009.
+
+First edition 1998 (LC 98193489). The Warwick list gives Preziosi as author; the catalogue shows an anthology he edited.
 
 ## Recommended in
 

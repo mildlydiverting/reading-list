@@ -2,11 +2,17 @@
 id: "meyer-minimalism-art-and-polemics"
 title: "Minimalism: Art and Polemics in the Sixties"
 creator: "James Meyer"
-year:
+year: 2001
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780300105902"
+lccn: "00043972"
+citation: "Meyer, J. (2004) *Minimalism: Art and Polemics in the Sixties*. New Haven: Yale University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780300105902"
+amazon: "https://www.amazon.co.uk/dp/0300105908?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780300105902"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+A history of Minimalism in 1960s New York that follows the arguments and exhibitions as much as the objects.
 
 ## Why it matters
 
+Reads Minimalism through the debates that made it. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9780300105902, Yale University Press.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The LCCN is for the 2001 hardback (ISBN 9780300081558).
 
 ## Recommended in
 

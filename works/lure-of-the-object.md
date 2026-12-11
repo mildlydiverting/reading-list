@@ -1,12 +1,18 @@
 ---
 id: "lure-of-the-object"
 title: "The Lure of the Object"
-creator: "Clark Conference (2004)"
-year:
+creator: "Stephen W. Melville (ed.)"
+year: 2005
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780931102615"
+lccn: "2005049791"
+citation: "Melville, S.W. (ed.) (2005) *The Lure of the Object*. Williamstown, MA: Sterling and Francine Clark Art Institute."
+bookshop: "https://uk.bookshop.org/a/18816/9780931102615"
+amazon: "https://www.amazon.co.uk/dp/0931102618?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780931102615"
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +30,17 @@ topics_suggested:
 
 ## Description
 
+Essays from a 2004 conference at the Clark Art Institute on how artists and thinkers have been drawn to, and unsettled by, the object.
 
 ## Why it matters
 
+Philosophical writing on objects and art, from a major art-history conference. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 9780300103373; Open Library returns ISBN 0931102618 (Clark Art Institute, 2005, conference proceedings).
-#TODO - find the editor and confirm the edition.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The UCA list gives ISBN 9780300103373 (probably the Yale distribution of this volume).
 
 ## Recommended in
 

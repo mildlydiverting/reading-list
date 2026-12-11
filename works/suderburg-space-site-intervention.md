@@ -2,11 +2,17 @@
 id: "suderburg-space-site-intervention"
 title: "Space, Site, Intervention: Situating Installation Art"
 creator: "Erika Suderburg (ed.)"
-year:
+year: 2000
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780816631599"
+lccn: "99049155"
+citation: "Suderburg, E. (ed.) (2000) *Space, Site, Intervention: Situating Installation Art*. Minneapolis: University of Minnesota Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780816631599"
+amazon: "https://www.amazon.co.uk/dp/081663159X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780816631599"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+Essays on installation art and how it relates to place, architecture and the viewer's body.
 
 ## Why it matters
 
+A standard reader on installation. On the UCA Fine Art list, where a chapter is the seminar text.
 
 ## Notes
 
 UCA list ISBN 9780816631599 (University of Minnesota Press, 2000).
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The LCCN is for the cloth edition (ISBN 9780816631582).
 
 ## Recommended in
 

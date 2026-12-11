@@ -2,11 +2,17 @@
 id: "duchamp-writings-of-marcel-duchamp"
 title: "The Writings of Marcel Duchamp"
 creator: "Marcel Duchamp"
-year:
+year: 1973
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780306803413"
+lccn: "88032416"
+citation: "Duchamp, M. (1989) *The Writings of Marcel Duchamp*. Edited by M. Sanouillet and E. Peterson. New York: Da Capo Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780306803413"
+amazon: "https://www.amazon.co.uk/dp/0306803410?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780306803413"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+Duchamp's notes, essays and statements, including the short text 'The Creative Act'.
 
 ## Why it matters
 
+Primary reading for conceptual art, and the UCA list's essential text for one seminar. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 9780306803413 (Da Capo, 1989). The UCA note asks students to read the short essay 'The Creative Act'.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+First published 1973 as Salt Seller (Oxford University Press).
 
 ## Recommended in
 

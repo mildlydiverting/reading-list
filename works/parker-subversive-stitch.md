@@ -2,11 +2,17 @@
 id: "parker-subversive-stitch"
 title: "The Subversive Stitch: Embroidery and the Making of the Feminine"
 creator: "Rozsika Parker"
-year:
+year: 1984
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781848852839"
+lccn: "2011286307"
+citation: "Parker, R. (2010) *The Subversive Stitch: Embroidery and the Making of the Feminine*. London: I.B. Tauris."
+bookshop: "https://uk.bookshop.org/a/18816/9781848852839"
+amazon: "https://www.amazon.co.uk/dp/1848852835?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781848852839"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+A history of embroidery in Britain, and how stitching became tied to ideas of femininity and 'women's work' and was kept out of fine art.
 
 ## Why it matters
 
+A foundational feminist account of craft and textile art. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9781848852839, I.B. Tauris, 2010.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+First published 1984.
 
 ## Recommended in
 

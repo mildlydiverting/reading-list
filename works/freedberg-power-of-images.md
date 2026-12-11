@@ -2,11 +2,17 @@
 id: "freedberg-power-of-images"
 title: "The Power of Images: Studies in the History and Theory of Response"
 creator: "David Freedberg"
-year:
+year: 1989
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780226261447"
+lccn: "88027638"
+citation: "Freedberg, D. (1989) *The Power of Images: Studies in the History and Theory of Response*. Chicago: University of Chicago Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780226261447"
+amazon: "https://www.amazon.co.uk/dp/0226261441?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780226261447"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,15 @@ topics_suggested:
 
 ## Description
 
+A study of how people respond to images: why they kiss, mutilate, pray to and are aroused by pictures and statues, from antiquity to now.
 
 ## Why it matters
 
+Argues that art history has neglected the plain fact that images move people. On the Warwick History of Art list.
 
 ## Notes
 
-From the Warwick list: University of Chicago Press, 1989. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+From the Warwick list: University of Chicago Press, 1989.
 
 ## Recommended in
 

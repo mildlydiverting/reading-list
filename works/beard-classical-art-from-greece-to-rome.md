@@ -2,11 +2,17 @@
 id: "beard-classical-art-from-greece-to-rome"
 title: "Classical Art, from Greece to Rome"
 creator: "Mary Beard and John Henderson"
-year:
+year: 2001
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780192842374"
+lccn: "2001269631"
+citation: "Beard, M. and Henderson, J. (2001) *Classical Art: From Greece to Rome*. Oxford: Oxford University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780192842374"
+amazon: "https://www.amazon.co.uk/dp/0192842374?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780192842374"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,15 @@ topics_suggested:
 
 ## Description
 
+A short history of Greek and Roman art that asks how we came to see it as 'classical' and what the ancient viewers made of it.
 
 ## Why it matters
 
+Questions the standard story of classical art while explaining it. On the Warwick History of Art list. Part of the Oxford History of Art series.
 
 ## Notes
 
-From the Warwick list: Oxford University Press, 2001. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+From the Warwick list: Oxford University Press, 2001.
 
 ## Recommended in
 

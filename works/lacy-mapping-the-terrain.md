@@ -2,11 +2,17 @@
 id: "lacy-mapping-the-terrain"
 title: "Mapping the Terrain: New Genre Public Art"
 creator: "Suzanne Lacy (ed.)"
-year:
+year: 1995
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780941920308"
+lccn: "94035417"
+citation: "Lacy, S. (ed.) (1995) *Mapping the Terrain: New Genre Public Art*. Seattle: Bay Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780941920308"
+amazon: "https://www.amazon.co.uk/dp/0941920305?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780941920308"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +30,17 @@ topics_suggested:
 
 ## Description
 
+Essays and artists' accounts on 'new genre public art', which is socially engaged work made with and for communities.
 
 ## Why it matters
 
+The foundational book on socially engaged public art. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 0941920305 (Bay Press, 1995).
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The UCA list gives ISBN 0941920305 (the same book, ISBN-10 form); the 13-digit form is from the LC record.
 
 ## Recommended in
 

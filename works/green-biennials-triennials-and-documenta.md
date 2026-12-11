@@ -1,12 +1,19 @@
 ---
 id: "green-biennials-triennials-and-documenta"
-title: "Biennials, Triennials, and Documenta: The Exhibitions That Created Contemporary Art"
+title: "Biennials, Triennials, and documenta: The Exhibitions That Created Contemporary Art"
 creator: "Charles Green and Anthony Gardner"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Biennials, Triennials, and Documenta: The Exhibitions That Created Contemporary Art"
+isbn: "9781444336641"
+lccn: "2015038630"
+citation: "Green, C. and Gardner, A. (2016) *Biennials, Triennials, and documenta: The Exhibitions That Created Contemporary Art*. Chichester: Wiley-Blackwell."
+bookshop: "https://uk.bookshop.org/a/18816/9781444336641"
+amazon: "https://www.amazon.co.uk/dp/1444336649?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781444336641"
 topics: []
 score: 0
 mentions: 1
@@ -20,18 +27,21 @@ topics_suggested:
   - "art-education"
 ---
 
-# Biennials, Triennials, and Documenta: The Exhibitions That Created Contemporary Art
+# Biennials, Triennials, and documenta: The Exhibitions That Created Contemporary Art
 
 ## Description
 
+A history of the large international exhibitions that shaped contemporary art, and how they relate to globalisation.
 
 ## Why it matters
 
+The main history of biennials and documenta as a global system. On the UCA Fine Art list.
 
 ## Notes
 
 UCA list ISBN 9781444336658 (Wiley-Blackwell, 2016).
-#TODO - enrich: description, why it matters, checked citation, links.
+
+Place is the publisher's home town, not from the record.
 
 ## Recommended in
 

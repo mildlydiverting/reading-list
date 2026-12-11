@@ -2,6 +2,14 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-11 (evening) — enriched the new books
+
+- 61 of the 62 new books enriched from catalogue records (Library of Congress and Open Library via the Books MCP): batches `2026-12-11-books-batch-16.json` (19: Ruskin 2019 and 2026, Warwick, the 1994 list) and `-17.json` (42: UCA, plus Bryson and Clark). ISBNs, LCCNs, publishers and places come from the records; descriptions are in our own words.
+- Where the list's ISBN pulled a different edition's record, the catalogue ISBN is used and the difference is in Notes (Moran, Jones, Bennett, Fried, Cheetham, Kompatsiaris). *Decolonizing Nature* is by T. J. Demos (LC 2016446354). *The Lure of the Object* is edited by Stephen W. Melville.
+- Left `#TODO`: Hicks (publisher), Barcsay (first year), Tisdall (publisher), O'Doherty *Running Fence* (editor and publisher), Pevsner (still `to enrich`: the Warwick title matches no catalogue record; probably *An Outline of European Architecture*).
+- Places not in a record use the publisher's home town (marked in Notes). Not yet done: 7 films, 7 articles, 4 websites and 2 organisations from this import.
+- Ran `build.py`: no problems; TODO.md 142 items.
+
 ## 2026-12-11 — inbox: six Ruskin lists, UCA Fine Art, Warwick History of Art
 
 - Eight curated lists, all unscored. Ruskin BFA freshers' lists for 2019, 2020, 2021, 2022, 2023 and 2026 (`ruskin-school-of-art-<year>`; each `edition_of` the year before, 2026 → 2024). New venues: `uca` (University for the Creative Arts; a Talis export of 87 rows, no authors) and `university-of-warwick` (History of Art suggested reading, 11 books). Transcripts in `lists/<list_id>.md`; originals in `lists/_originals/` named by list id. The inbox is empty.

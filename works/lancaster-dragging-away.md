@@ -2,11 +2,16 @@
 id: "lancaster-dragging-away"
 title: "Dragging Away: Queer Abstraction in Contemporary Art"
 creator: "Lex Morgan Lancaster"
-year:
+year: 2022
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781478018674"
+citation: "Lancaster, L.M. (2022) *Dragging Away: Queer Abstraction in Contemporary Art*. Durham, NC: Duke University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781478018674"
+amazon: "https://www.amazon.co.uk/dp/1478018674?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781478018674"
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +29,15 @@ topics_suggested:
 
 ## Description
 
+A study of queer abstraction: how artists use abstract form, drag and obscurity to say what figurative art can't or won't.
 
 ## Why it matters
 
+A recent account of queer approaches to abstraction. On the UCA Fine Art list.
 
 ## Notes
 
 Open Library, ISBN 9781478018674, Duke University Press, 2022.
-#TODO - enrich: description, why it matters, checked citation, links.
 
 ## Recommended in
 

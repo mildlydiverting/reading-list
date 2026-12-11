@@ -2,11 +2,17 @@
 id: "gaiger-frameworks-for-modern-art"
 title: "Frameworks for Modern Art"
 creator: "Jason Gaiger (ed.)"
-year:
+year: 2003
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780300101409"
+lccn: "2003014470"
+citation: "Gaiger, J. (ed.) (2003) *Frameworks for Modern Art*. New Haven: Yale University Press in association with the Open University."
+bookshop: "https://uk.bookshop.org/a/18816/9780300101409"
+amazon: "https://www.amazon.co.uk/dp/0300101406?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780300101409"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,15 @@ topics_suggested:
 
 ## Description
 
+A collection of essays on modern art from Manet to the early 20th century, written for the Open University's Art of the Twentieth Century series and edited by Jason Gaiger.
 
 ## Why it matters
 
+Gaiger compiles the Ruskin freshers' lists, so this is his own course text on how modern art has been framed and explained. On the Ruskin 2019 list.
 
 ## Notes
 
-Yale University Press edition per the Ruskin 2019 list. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+Yale University Press edition per the Ruskin 2019 list.
 
 ## Recommended in
 

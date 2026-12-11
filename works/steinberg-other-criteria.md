@@ -2,11 +2,17 @@
 id: "steinberg-other-criteria"
 title: "Other Criteria: Confrontations with Twentieth-Century Art"
 creator: "Leo Steinberg"
-year:
+year: 1972
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780195015775"
+lccn: "72077502"
+citation: "Steinberg, L. (1972) *Other Criteria: Confrontations with Twentieth-Century Art*. New York: Oxford University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780195015775"
+amazon: "https://www.amazon.co.uk/dp/0195015770?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780195015775"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +31,17 @@ topics_suggested:
 
 ## Description
 
+Essays by Leo Steinberg on Rauschenberg, Johns, Picasso, de Kooning and others, including the essay that coined the 'flatbed picture plane'.
 
 ## Why it matters
 
+Criticism that responds closely to the work in front of it, and helped shape how post-war American art was read. On the Warwick History of Art list.
 
 ## Notes
 
-From the Warwick list: Oxford University Press, 1972. Not yet checked against a catalogue.
-#TODO - enrich: description, why it matters, checked citation, links.
+From the Warwick list: Oxford University Press, 1972.
+
+The Warwick list gives Oxford: Oxford University Press, 1972; the catalogue place is New York.
 
 ## Recommended in
 
