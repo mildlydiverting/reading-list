@@ -2,11 +2,12 @@
 id: "buchloh-conceptual-art-1962-1969"
 title: "Conceptual Art 1962–1969: From the Aesthetic of Administration to the Critique of Institutions"
 creator: "Benjamin H. D. Buchloh"
-year:
+year: 1990
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Buchloh, B.H.D. (1990) 'Conceptual art 1962–1969: from the aesthetic of administration to the critique of institutions', *October*, 55, pp. 105–143."
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +25,16 @@ topics_suggested:
 
 ## Description
 
+Buchloh reads Conceptual art as a break with the painted or sculpted object, and argues that its use of administrative and bureaucratic forms turned into a critique of art's institutions.
 
 ## Why it matters
 
+A much-cited, and much-contested, history of Conceptual art. Joseph Kosuth and Seth Siegelaub replied to it in a later issue of October. On the UCA Fine Art list.
 
 ## Notes
 
-In October. The UCA list gives no author;
-#TODO - confirm the author and issue.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+October 55 (Winter 1990), pp. 105–143. First appeared in French in L'art conceptuel, une perspective (Paris, 1989). The UCA list gave no author; the author is confirmed by the October reference on Monoskop and a library record.
 
 ## Recommended in
 

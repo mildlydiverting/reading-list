@@ -2,11 +2,12 @@
 id: "morris-notes-on-sculpture"
 title: "Notes on Sculpture (Parts 1, 2 and 3)"
 creator: "Robert Morris"
-year:
+year: 1966
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Morris, R. (1966) 'Notes on sculpture', *Artforum*, 4(6), pp. 42–44. Part 2 in *Artforum*, 5(2), October 1966, pp. 20–23. Part 3 in *Artforum*, June 1967."
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +25,18 @@ topics_suggested:
 
 ## Description
 
+A series of essays in which Robert Morris sets out how Minimalist objects work: through gestalt, scale, and the viewer's physical relation to them in a room.
 
 ## Why it matters
 
+A core text for Minimalism and for thinking about sculpture as an experience in space. On the UCA Fine Art list (Parts 1–3).
 
 ## Notes
 
 The UCA list gives three Artforum International web pages and no author. Author from the series title;
 #TODO - confirm and add the links.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+Part 1: Artforum 4(6), February 1966, pp. 42–44. Part 2: Artforum 5(2), October 1966, pp. 20–23. Part 3: Artforum, June 1967 (issue and page numbers not checked). Parts 1 and 2 are reprinted in Battcock (ed.) Minimal Art: A Critical Anthology (1968). #TODO - volume, issue and pages for Part 3.
 
 ## Recommended in
 

@@ -1,12 +1,14 @@
 ---
 id: "artreview-biennale-at-the-end-of-globalisation"
 title: "The Biennale at the End of Globalisation (ArtReview)"
-creator: ""
-year:
+creator: "J. J. Charlesworth"
+year: 2024
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://artreview.com/the-biennale-at-the-end-of-globalisation/"
+citation: "Charlesworth, J.J. (2024) 'The Biennale at the End of Globalisation', *ArtReview*, 3 April. Available at: https://artreview.com/the-biennale-at-the-end-of-globalisation/"
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +26,17 @@ topics_suggested:
 
 ## Description
 
+Charlesworth asks where the contemporary art biennial goes next as the globalisation that shaped it begins to unravel, tracing how the Venice Biennale changed from the 1970s on.
 
 ## Why it matters
 
+A short, recent critical view of the biennial as a form, which pairs with the UCA list's books on biennials. Marked Essential on the UCA Fine Art list.
 
 ## Notes
 
 Marked Essential in the UCA list.
-#TODO - add the link and author.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+Published online 3 April 2024 in ArtReview's Features section; the print issue was not stated on the page.
 
 ## Recommended in
 

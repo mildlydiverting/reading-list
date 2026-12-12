@@ -2,11 +2,13 @@
 id: "krauss-sculpture-in-the-expanded-field"
 title: "Sculpture in the Expanded Field"
 creator: "Rosalind Krauss"
-year:
+year: 1979
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.jstor.org/stable/778224"
+citation: "Krauss, R. (1979) 'Sculpture in the expanded field', *October*, 8, pp. 30–44."
 topics:
   - "sculpture"
   - "installation-art"
@@ -30,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Krauss argues that 'sculpture' had stretched to cover earthworks, corridors and site-based work, and maps the new possibilities as a structural 'expanded field' between landscape, architecture, site and not-landscape.
 
 ## Why it matters
 
+The standard reference for how sculpture was redefined after Minimalism and Land art. On the UCA Fine Art list and in earlier Reddit threads.
 
 ## Notes
+
+October 8 (Spring 1979), pp. 30–44, MIT Press. The JSTOR stable URL is from a copy of the article's front page; JSTOR needs a login.
 
 ## Recommended in
 
