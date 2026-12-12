@@ -36,7 +36,7 @@ Suggested in the r/ContemporaryArt thread “Where do you find out what's happen
 #TODO - no link given; not checked.
 
 https://www.instagram.com/deformal_/?googsrc=ai-uk
-https://www.deformal.com 404s
+https://www.deformal.com 
 
 ## Recommended in
 
