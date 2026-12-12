@@ -1,12 +1,14 @@
 ---
 id: "christo-valley-curtain-film"
 title: "Christo's Valley Curtain (film)"
-creator: ""
-year:
+creator: "Albert Maysles, David Maysles and Ellen Giffard"
+year: 1974
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.criterionchannel.com/christo-s-valley-curtain"
+citation: "Maysles, A., Maysles, D. and Giffard, E. (dirs) (1974) *Christo's Valley Curtain* [Film]. USA: Maysles Films."
 topics: []
 score: 0
 mentions: 1
@@ -24,14 +26,16 @@ topics_suggested:
 
 ## Description
 
+A 28-minute documentary on the hanging of Christo and Jeanne-Claude's orange curtain across a valley in Colorado.
 
 ## Why it matters
 
+The first of the Maysles brothers' films with Christo and Jeanne-Claude. It was nominated for an Academy Award. On the UCA Fine Art list.
 
 ## Notes
 
-#TODO - identify director and year.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+Criterion Channel (a subscription service) and Wikipedia credit Giffard as co-director; TCM lists Ellen Hovde and a 1973 date. The Criterion page is the link.
 
 ## Recommended in
 

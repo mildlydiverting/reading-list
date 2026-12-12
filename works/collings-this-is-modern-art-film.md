@@ -2,11 +2,12 @@
 id: "collings-this-is-modern-art-film"
 title: "This Is Modern Art"
 creator: "Matthew Collings"
-year:
+year: 1999
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Collings, M. (presenter) (1999) *This Is Modern Art* [TV series]. London: Channel 4."
 topics:
   - "introduction"
   - "art-world"
@@ -29,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A six-part Channel 4 series in which Matthew Collings talks through modern art, covering genius, shock, beauty, emptiness and jokes, in a dry, informal style.
 
 ## Why it matters
 
+A light, funny way into modern and contemporary art for newcomers. It won a BAFTA in 2000. On the UCA Fine Art list and in several Reddit threads.
 
 ## Notes
+
+Broadcast 6 June to 11 July 1999. Episodes: I Am a Genius; Shock! Horror!; Lovely Lovely; Nothing Matters; Hollow Laughter; The Shock of the Now. Collings also wrote a book of the same name (Weidenfeld & Nicolson, 2000). #TODO - find a legal viewing link; people mention YouTube.
 
 ## Recommended in
 

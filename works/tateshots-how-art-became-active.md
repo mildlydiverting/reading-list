@@ -2,11 +2,13 @@
 id: "tateshots-how-art-became-active"
 title: "How Art Became Active (TateShots)"
 creator: "Tate"
-year:
+year: 2018
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.tate.org.uk/art/art-terms/p/performance-art/performance-and-protest-can-art-change-society-how-art-became-active-ep-5-5"
+citation: "Tate (2018) *How Art Became Active* [Online video series]. Presented by J. Klein. London: Tate."
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +26,17 @@ topics_suggested:
 
 ## Description
 
+Five short films from Tate in which the art historian Jacky Klein looks at ways performance appears inside and outside the museum.
 
 ## Why it matters
 
+A short, free introduction to performance art, from dance in museums to protest. All five episodes are on the UCA Fine Art list.
 
 ## Notes
 
 Five episodes on YouTube: Why Dance in a Museum?; Can My Body Be Art?; Can an Object be a Performance?; Does Performance Art Need to be Experienced Live?; Performance and Protest: Can Art Change Society?
-#TODO - add the link.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+Episode pages on tate.org.uk: [1 Why Dance in a Museum?] (not checked), [2 Can My Body Be Art?](https://www.tate.org.uk/art/art-terms/p/performance-art/can-my-body-be-art-how-art-became-active-ep-2-5), [3 Can an Object be a Performance?](https://www.tate.org.uk/art/art-terms/p/performance-art/can-object-be-performance-how-art-became-active-ep-3-5), [4 Does Performance Art Need to be Experienced Live?](https://www.tate.org.uk/art/art-terms/p/performance-art/performance-experienced-live-how-art-became-active-ep-4-5), [5 Performance and Protest](https://www.tate.org.uk/art/art-terms/p/performance-art/performance-and-protest-can-art-change-society-how-art-became-active-ep-5-5). Episode 5 is dated 25 May 2018. #TODO - find the page for episode 1.
 
 ## Recommended in
 

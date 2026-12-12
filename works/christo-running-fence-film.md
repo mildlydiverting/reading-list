@@ -1,12 +1,14 @@
 ---
 id: "christo-running-fence-film"
 title: "Running Fence (film)"
-creator: ""
-year:
+creator: "Albert Maysles, David Maysles and Charlotte Zwerin"
+year: 1978
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.criterionchannel.com/running-fence"
+citation: "Maysles, A., Maysles, D. and Zwerin, C. (dirs) (1978) *Running Fence* [Film]. USA: Maysles Films."
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +26,17 @@ topics_suggested:
 
 ## Description
 
+A 58-minute documentary on the four-year struggle to build Christo and Jeanne-Claude's 24-mile white fabric fence across northern California.
 
 ## Why it matters
 
+Shows the public meetings, negotiations and labour behind a large temporary artwork. On the UCA Fine Art list alongside the book on the project.
 
 ## Notes
 
 UCA lists it with the Christo films.
-#TODO - identify director and year.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+Criterion Channel (a subscription service) dates it 1977; Harvard Film Archive, TCM and IMDb say 1978.
 
 ## Recommended in
 

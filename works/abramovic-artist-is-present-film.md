@@ -1,12 +1,13 @@
 ---
 id: "abramovic-artist-is-present-film"
 title: "Marina Abramović: The Artist Is Present (film)"
-creator: ""
-year:
+creator: "Matthew Akers and Jeff Dupre"
+year: 2012
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Akers, M. and Dupre, J. (dirs) (2012) *Marina Abramović: The Artist Is Present* [Film]. USA: HBO Documentary Films."
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +25,17 @@ topics_suggested:
 
 ## Description
 
+A documentary following Marina Abramović as she prepares her 2010 retrospective at the Museum of Modern Art, including the performance in which she sat opposite visitors.
 
 ## Why it matters
 
+A good way to see what performance art looks like when a museum takes it on. Pairs with the exhibition catalogue on the UCA Fine Art list.
 
 ## Notes
 
 UCA says: available on DVD or online via Kanopy.
-#TODO - director and year.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+106 minutes. Premiered at Sundance in January 2012; some festival listings date it 2011. UCA says it is available on DVD or online via Kanopy. #TODO - add a link (Kanopy needs a library login).
 
 ## Recommended in
 

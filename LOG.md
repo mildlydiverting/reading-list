@@ -9,6 +9,7 @@ Newest first. One entry per working session.
 - Left `#TODO`: Hicks (publisher), Barcsay (first year), Tisdall (publisher), O'Doherty *Running Fence* (editor and publisher), Pevsner (still `to enrich`: the Warwick title matches no catalogue record; probably *An Outline of European Architecture*).
 - Places not in a record use the publisher's home town (marked in Notes). Not yet done: 7 films, 7 articles, 4 websites and 2 organisations from this import.
 - Ran `build.py`: no problems; TODO.md 142 items.
+- Batch 19 (`2026-12-11-films-batch-19.json`): six UCA/Reddit films enriched (Abramović, Valley Curtain, Running Fence, This Is Modern Art, Ways of Seeing, TateShots). Not found: Film Montage, Concepts and Problems lecturer, the Christo 5-film DVD.
 - Batch 18 (`2026-12-11-articles-batch-18.json`): four UCA articles enriched (Krauss, Buchloh, Morris, Charlesworth in ArtReview). Still `to enrich` from this import: 3 UCA articles with unfound authors (Throwing Like a Girl chapter, October "What's Intangible…", Art Documentation "Outside the Boundaries"), the Sculpture Journal article, Nochlin, the 7 films, 3 websites, ICA, the two series, Pevsner.
 
 ## 2026-12-11 — inbox: six Ruskin lists, UCA Fine Art, Warwick History of Art

@@ -1,12 +1,13 @@
 ---
 id: "berger-ways-of-seeing-film"
 title: "Ways of Seeing (BBC TV series)"
-creator: "John Berger"
-year:
+creator: "John Berger and Mike Dibb"
+year: 1972
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Dibb, M. (dir.) (1972) *Ways of Seeing* [TV series]. Presented by J. Berger. London: BBC Two."
 topics:
   - "theory"
   - "introduction"
@@ -30,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Four 30-minute films in which John Berger asks how reproduction, the nude, ownership and advertising change the way we look at art.
 
 ## Why it matters
 
+A cornerstone of art-school looking and thinking, and a good counterweight to Kenneth Clark's Civilisation. Recommended in several Reddit threads and by UCA, who list episodes 1 to 4.
 
 ## Notes
+
+Broadcast on BBC Two, January 1972. Written and presented by Berger, produced and directed by Mike Dibb. The book of the same name (Penguin, 1972) is a separate work in this list. #TODO - a legal viewing link; Reddit threads point to YouTube.
 
 ## Recommended in
 
