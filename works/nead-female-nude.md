@@ -13,6 +13,9 @@ citation: "Nead, L. (2024) *The Female Nude: Art, Obscenity and Sexuality*. Abin
 bookshop: "https://uk.bookshop.org/a/18816/9781032641751"
 amazon: "https://www.amazon.co.uk/dp/1032641754?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781032641751"
+lc_subjects:
+  - "Female nude in art"
+  - "Sex in art"
 topics: []
 score: 0
 mentions: 1

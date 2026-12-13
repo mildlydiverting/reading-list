@@ -7,7 +7,7 @@ type: "website"
 status: "enriched"
 checked: false
 aliases: []
-url: "http://www.m-kos.net/"
+url: ""
 topics: []
 score: 1
 mentions: 1
@@ -34,7 +34,9 @@ Suggested in the r/ContemporaryArt thread “[Discussion] Contemporary Art News?
 
 ## Notes
 
-#TODO - checked 9 Dec 2026: the site shows only a maintenance page.
+Old address: http://www.m-kos.net/ (showed only a maintenance page on 9 Dec 2026).
+
+Site is gone (agreed with Kim, 13 December 2026).
 
 ## Recommended in
 

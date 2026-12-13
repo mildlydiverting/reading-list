@@ -13,6 +13,8 @@ citation: "Buchanan, I. (2018) *A Dictionary of Critical Theory*. 2nd edn. Oxfor
 bookshop: "https://uk.bookshop.org/a/18816/9780198794790"
 amazon: "https://www.amazon.co.uk/dp/0198794797?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780198794790"
+lc_subjects:
+  - "Critical theory -- Dictionaries"
 topics: []
 score: 0
 mentions: 1

@@ -36,7 +36,9 @@ Called “the absolute best” for artist interviews, though many are with write
 
 ## Notes
 
-Checked 9 Dec 2026: loads; newest issue listed was spring 2024. #TODO - check whether still publishing.
+Checked 9 Dec 2026: loads; newest issue listed was spring 2024.
+
+13 December 2026: still publishing; [issue 155 is dated autumn 2026](https://atomicbooks.com/products/believer-magazine-1).
 
 ## Recommended in
 

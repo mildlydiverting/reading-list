@@ -13,6 +13,8 @@ citation: "Melville, S.W. (ed.) (2005) *The Lure of the Object*. Williamstown, M
 bookshop: "https://uk.bookshop.org/a/18816/9780931102615"
 amazon: "https://www.amazon.co.uk/dp/0931102618?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780931102615"
+lc_subjects:
+  - "Masterpiece, Artistic -- Congresses"
 topics: []
 score: 0
 mentions: 1

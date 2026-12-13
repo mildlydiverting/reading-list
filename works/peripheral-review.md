@@ -28,7 +28,7 @@ topics_suggested:
 
 ## Description
 
-Online publication of interviews and essays on art and culture.
+Canadian platform for art writing, founded in Vancouver in 2016 by Lauren Lavery and Adriana Lademann. It publishes reviews of emerging artists and spaces, and print collections.
 
 ## Why it matters
 
@@ -36,7 +36,7 @@ Suggested in the r/ContemporaryArt thread “list of online resources for contem
 
 ## Notes
 
-#TODO - checked 9 Dec 2026: the page gives no name, base or dates.
+13 December 2026: founders and base from [Independent Curators International](https://curatorsintl.org/collaborators/7794-peripheral-review).
 
 ## Recommended in
 

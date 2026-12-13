@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Landscape and western art</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Andrews, Malcolm,</namePart>
+    <namePart type="date">1942-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Oxford</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Oxford University Press</namePart>
+    </agent>
+    <dateIssued>1999</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>vii, 248 p. : ill. (some col.) ; 25 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Malcolm Andrews.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Landscapes in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Landscapes</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Nature (Aesthetics)</topic>
+  </subject>
+  <classification authority="lcc">N8213 .A53 1999</classification>
+  <classification authority="ddc" edition="21">758/.1/091821</classification>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0608/00267839-d.html</url>
+  </location>
+  <location>
+    <url displayLabel="Table of contents only" usage="primary display">http://www.loc.gov/catdir/enhancements/fy0608/00267839-t.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0726/00267839-b.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Oxford history of art</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0192100467</identifier>
+  <identifier type="isbn">0192842331</identifier>
+  <identifier type="isbn">9780192100467</identifier>
+  <identifier type="isbn">9780192842336</identifier>
+  <identifier type="lccn">00267839</identifier>
+  <identifier type="oclc">42913016</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0608/00267839-d.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0726/00267839-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UKM</recordContentSource>
+    <recordCreationDate encoding="marc">000722</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606182941.8</recordChangeDate>
+    <recordIdentifier>12116498</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

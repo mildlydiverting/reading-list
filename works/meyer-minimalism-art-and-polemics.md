@@ -13,6 +13,9 @@ citation: "Meyer, J. (2004) *Minimalism: Art and Polemics in the Sixties*. New H
 bookshop: "https://uk.bookshop.org/a/18816/9780300105902"
 amazon: "https://www.amazon.co.uk/dp/0300105908?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780300105902"
+lc_subjects:
+  - "Minimal art -- United States"
+  - "Art, American -- 20th century"
 topics: []
 score: 0
 mentions: 1

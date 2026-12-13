@@ -7,11 +7,11 @@ type: "book"
 status: "enriched"
 checked: false
 aliases: []
-isbn: "9781804940013"
-citation: "Hicks, D. (2025) *Every Monument Will Fall: A Story of Remembering and Forgetting*."
-bookshop: "https://uk.bookshop.org/a/18816/9781804940013"
-amazon: "https://www.amazon.co.uk/dp/1804940011?tag=mildlydiverti-21"
-openlibrary: "https://openlibrary.org/isbn/9781804940013"
+isbn: "9781804950005"
+citation: "Hicks, D. (2026) *Every Monument Will Fall: A Story of Remembering and Forgetting*. Penguin."
+bookshop: "https://uk.bookshop.org/a/18816/9781804950005"
+amazon: "https://www.amazon.co.uk/dp/1804950009?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781804950005"
 topics: []
 score: 0
 mentions: 1
@@ -40,7 +40,7 @@ A recent, widely discussed account of the politics of heritage and museums. On t
 
 Penguin, 2026 per the Ruskin 2026 list.
 
-#TODO - publisher and place for the citation (the catalogue record gives only the year 2025; the Ruskin list gives Penguin, 2026, probably the paperback).
+(13 December 2026) Changed to the UK paperback (Penguin, 2026), matching the Ruskin list. The ISBN used before, 9781804940013, is the ebook. First published 2025 by Hutchinson Heinemann (hardback 9781529152746).
 
 ## Recommended in
 

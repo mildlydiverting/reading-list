@@ -36,7 +36,7 @@ Recommended for its interviews showing artists' studios and process. Suggested i
 
 ## Notes
 
-Checked 9 Dec 2026: loads, but calls itself a read-only archive; newest post seen was May 2026. #TODO - check whether Juxtapoz has stopped publishing.
+Checked 9 Dec 2026: loads, but calls itself a read-only archive; newest post seen was May 2026. 13 December 2026: [Magazedia](https://en.magazedia.com/juxtapoz) says print ended in 2025 and online posts stopped in May 2026. #TODO - check whether Juxtapoz has stopped publishing.
 
 ## Recommended in
 

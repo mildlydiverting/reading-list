@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Description
 
-American visual artist.
+Artist who makes sculpture, prints, drawings and installations. Her recent glazed clay sculptures draw on Chinese landscape painting, craft traditions and her own travels.
 
 ## Why it matters
 
@@ -39,8 +39,8 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-#TODO - check the name: given in the list as written, not yet identified
-- Source: Wikidata [Q111976887](https://www.wikidata.org/wiki/Q111976887). #TODO - identified on Wikidata as a visual artist born 1954; add a fuller description.
+- Source: Wikidata [Q111976887](https://www.wikidata.org/wiki/Q111976887).
+- 13 December 2026, description from [EFA Studios](https://studios-efanyc.org/hilda-shen) and [Café Royal Cultural Foundation](https://caferoyalculturalfoundation.org/hilda-shen).
 
 ## Recommended in
 

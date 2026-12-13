@@ -13,6 +13,9 @@ citation: "Fried, M. (1998) *Art and Objecthood: Essays and Reviews*. Chicago: U
 bookshop: "https://uk.bookshop.org/a/18816/9780226263199"
 amazon: "https://www.amazon.co.uk/dp/0226263193?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780226263199"
+lc_subjects:
+  - "Art, Modern -- 20th century"
+  - "Art"
 topics: []
 score: 0
 mentions: 1

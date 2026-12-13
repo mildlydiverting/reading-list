@@ -27,7 +27,7 @@ topics_suggested:
 
 ## Description
 
-Journal of art and museum studies linked to the Garage Museum of Contemporary Art in Moscow.
+Open-access, peer-reviewed journal of art, museums and culture, founded in 2019 and linked to the Garage Museum of Contemporary Art in Moscow.
 
 ## Why it matters
 
@@ -35,7 +35,7 @@ Suggested in the r/ContemporaryArt thread “Where do you find out what's happen
 
 ## Notes
 
-#TODO - checked 9 Dec 2026: the page now shows a journal called Transitory Parerga, with no publisher named; check.
+13 December 2026: Transitory Parerga is the [title of issue 1](https://www.e-flux.com/announcements/361501/introducing-the-garage-journal), so the link is right.
 
 ## Recommended in
 

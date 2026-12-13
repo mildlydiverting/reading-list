@@ -38,7 +38,7 @@ A guide for self-taught artists.
 
 ## Notes
 
-Retailers (Jackson's Art, Awesome Books, Sure Shot Books) give the publisher as GMC Publications (The Guild of Master Craftsman Publications Ltd), 96 pages, paperback, published 2018; they differ on the day (7 May or 17 July). Dick Blick lists a F&W Publications/Northlight edition, probably a US issue. #TODO - add the publisher's place (GMC is a Lewes, East Sussex publisher, from memory, unchecked) and the publication date from a catalogue.
+Retailers (Jackson's Art, Awesome Books, Sure Shot Books) give the publisher as GMC Publications (The Guild of Master Craftsman Publications Ltd), 96 pages, paperback, published 2018; they differ on the day (7 May or 17 July). Dick Blick lists a F&W Publications/Northlight edition, probably a US issue. (13 December 2026) Place of publication is not needed (Cite Them Right, 13th edition). Year matches Open Library.
 
 ## Recommended in
 

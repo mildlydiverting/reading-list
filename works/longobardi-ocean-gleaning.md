@@ -37,7 +37,7 @@ An example of art, activism and science working together on the climate and ocea
 
 ## Notes
 
-#TODO - place of publication for Fall Line Press not in the record
+(13 December 2026) Place of publication is not needed (Cite Them Right, 13th edition).
 
 ## Recommended in
 

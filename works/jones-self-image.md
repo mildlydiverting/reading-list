@@ -13,6 +13,12 @@ citation: "Jones, A. (2006) *Self/Image: Technology, Representation and the Cont
 bookshop: "https://uk.bookshop.org/a/18816/9780415345217"
 amazon: "https://www.amazon.co.uk/dp/0415345219?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780415345217"
+lc_subjects:
+  - "Self-perception in art"
+  - "Subjectivity in art"
+  - "Technology and the arts"
+  - "Arts, Modern"
+  - "Aesthetics, Modern"
 topics: []
 score: 0
 mentions: 1

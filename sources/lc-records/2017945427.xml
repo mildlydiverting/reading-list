@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Curatorial activism</title>
+    <subTitle>towards an ethics of curating</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Reilly, Maura,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <name type="personal">
+    <namePart>Lippard, Lucy R.,</namePart>
+    <role>
+      <roleTerm type="text">writer of foreword</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2018</dateIssued>
+    <copyrightDate encoding="marc">2018</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thames &amp; Hudson,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2018.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>240 pages : illustrations (chiefly color) ; 24 cm</extent>
+  </physicalDescription>
+  <abstract>Current art world statistics demonstrate that the fight for gender and race equality in the art world is far from over: only sixteen percent of this year's Venice Biennale artists were female; only fourteen percent of the work displayed at MoMA in 2016 was by nonwhite artists; only a third of artists represented by U.S. galleries are female, but over two-thirds of students enrolled in art and art-history programs are young women. Arranged in thematic sections focusing on feminism, race, and sexuality, Curatorial Activism examines and illustrates pioneering examples of exhibitions that have broken down boundaries and demonstrated that new approaches are possible, from Linda Nochlin's 'Women Artists' at LACMA in the mid-1970s to Jean-Hubert Martin's 'Carambolages' in 2016 at the Grand Palais in Paris. Including interviews with pioneering curators such as Okwui Enwezor, Linda Nochlin, Jean-Hubert Martin, and Nan Goldin, this volume is both an invaluable source of practical information for those who understand that institutions must be a driving force in this area and a vital source of inspiration for today's expanding new generation of curators.</abstract>
+  <tableOfContents type="Contents">Foreword / Lucy R. Lippard -- Preface -- What is curatorial activism? -- Resisting masculinism and sexism -- Tackling white privilege and Western-centrism -- Challenging heterocentrism and lesbo-homophobia -- A call to arms : strategies for change.</tableOfContents>
+  <note type="statement of responsibility">Maura Reilly ; foreword by Lucy R. Lippard.</note>
+  <note>"With 107 illustrations."</note>
+  <note>"Curatorial Activism is a manifesto for change in the art world. Resist masculinism and sexism. Confront white privilege and Western-centrism. Challenge heterocentrism and lesbo-homophobia"--Back cover.</note>
+  <note type="bibliography">Includes bibliographical references (pages 232-235) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art and society</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art museums</topic>
+    <topic>Curatorship</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Exhibitions</topic>
+    <topic>Philosophy</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Exhibitions</topic>
+    <topic>Social aspects</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art museum curators</topic>
+  </subject>
+  <subject authority="bisacsh">
+    <topic>ART / General</topic>
+  </subject>
+  <subject authority="eflch">
+    <topic>Art and Design</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00815432">
+    <topic>Art and society</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst00815624">
+    <topic>Art museum curators</topic>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01940967">
+    <topic>Art museums</topic>
+    <topic>Curatorship</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Ausstellung</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Diskriminierung</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Geschlechterforschung</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Museum</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Museumskunde</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Politische Bewegung</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Rassismus</topic>
+  </subject>
+  <subject authority="gnd">
+    <topic>Sexismus</topic>
+  </subject>
+  <subject authority="ukslc">
+    <topic>Art and Design</topic>
+  </subject>
+  <classification authority="lcc">N72.S6 R44 2018</classification>
+  <classification authority="udc">069.53 REI</classification>
+  <classification authority="ddc" edition="23">701.03</classification>
+  <identifier type="isbn">0500239703</identifier>
+  <identifier type="isbn">9780500239704</identifier>
+  <identifier>99976502754</identifier>
+  <identifier type="lccn">2017945427</identifier>
+  <identifier type="oclc">992571921</identifier>
+  <identifier type="stock number">14662269</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">YDX</recordContentSource>
+    <recordCreationDate encoding="marc">170612</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607075648.2</recordChangeDate>
+    <recordIdentifier>19702205</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

@@ -14,6 +14,10 @@ citation: "Green, C. and Gardner, A. (2016) *Biennials, Triennials, and document
 bookshop: "https://uk.bookshop.org/a/18816/9781444336641"
 amazon: "https://www.amazon.co.uk/dp/1444336649?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781444336641"
+lc_subjects:
+  - "Art and globalization -- History -- 20th century"
+  - "Art and globalization -- History -- 21st century"
+  - "Biennials (Art fairs) -- History"
 topics: []
 score: 0
 mentions: 1

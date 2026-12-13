@@ -13,6 +13,8 @@ citation: "Panofsky, E. (1993) *Meaning in the Visual Arts*. London: Penguin."
 bookshop: "https://uk.bookshop.org/a/18816/9780140136227"
 amazon: "https://www.amazon.co.uk/dp/0140136223?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780140136227"
+lc_subjects:
+  - "Art"
 topics: []
 score: 0
 mentions: 1

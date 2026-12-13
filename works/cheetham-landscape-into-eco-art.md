@@ -13,6 +13,10 @@ citation: "Cheetham, M.A. (2019) *Landscape into Eco Art: Articulations of Natur
 bookshop: "https://uk.bookshop.org/a/18816/9780271080048"
 amazon: "https://www.amazon.co.uk/dp/0271080043?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780271080048"
+lc_subjects:
+  - "Ecology in art"
+  - "Earthworks (Art)"
+  - "Landscape painting"
 topics: []
 score: 0
 mentions: 1

@@ -10,7 +10,7 @@ type: "artist"
 status: "enriched"
 checked: false
 aliases: []
-url:
+url: "https://hesseflatow.com/artists/153"
 wikipedia:
 wikidata: "Q55218472"
 ulan: "500473398"
@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Description
 
-American artist.
+Painter born in Berkeley, California, in 1980, who studied at Cooper Union and lives in Upstate New York. Her surreal, finely worked oil paintings mix the familiar with the uncanny.
 
 ## Why it matters
 
@@ -39,8 +39,8 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-#TODO - check the name: given in the list as written, not yet identified
-- Source: Wikidata [Q55218472](https://www.wikidata.org/wiki/Q55218472). #TODO - identified on Wikidata (born 1980); add a fuller description.
+- Source: Wikidata [Q55218472](https://www.wikidata.org/wiki/Q55218472).
+- 13 December 2026, description from [HESSE FLATOW](https://hesseflatow.com/artists/153) and [Juxtapoz](https://www.juxtapoz.com/news/painting/in-conversation-with-kirsten-deirup/).
 
 ## Recommended in
 

@@ -13,6 +13,10 @@ citation: "Rees, A.L. (ed.) (2011) *Expanded Cinema: Art, Performance, Film*. Lo
 bookshop: "https://uk.bookshop.org/a/18816/9781854379740"
 amazon: "https://www.amazon.co.uk/dp/1854379747?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781854379740"
+lc_subjects:
+  - "Motion pictures -- History"
+  - "Performance art -- History"
+  - "Projection art -- History"
 topics: []
 score: 0
 mentions: 1

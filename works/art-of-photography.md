@@ -9,7 +9,7 @@ checked: false
 aliases: []
 isbn: "9781681982106"
 lccn: "2016950247"
-citation: "Barnbaum, B. (2017) *The Art of Photography: A Personal Approach to Artistic Expression*. 2nd edn."
+citation: "Barnbaum, B. (2017) *The Art of Photography: A Personal Approach to Artistic Expression*. 2nd edn. Rocky Nook."
 bookshop: "https://uk.bookshop.org/a/18816/9781681982106"
 amazon: "https://www.amazon.co.uk/dp/1681982102?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19750940W"
@@ -42,7 +42,7 @@ The photography manual in a guide for self-taught artists.
 
 ## Notes
 
-#TODO - publisher and place not in the record.
+(13 December 2026) Publisher (Rocky Nook, 2017) from Library of Congress LCCN 2016950247.
 
 ## Recommended in
 

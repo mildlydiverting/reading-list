@@ -13,6 +13,9 @@ citation: "O'Doherty, B. et al. (2010) *Christo and Jeanne-Claude: Remembering t
 bookshop: "https://uk.bookshop.org/a/18816/9780520266469"
 amazon: "https://www.amazon.co.uk/dp/0520266463?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780520266469"
+lc_subjects:
+  - "Christo, 1935-2020 -- Running fence -- Exhibitions"
+  - "Jeanne-Claude, 1935-2009 -- Exhibitions"
 topics: []
 score: 0
 mentions: 1
@@ -38,7 +41,7 @@ Documents one of the best-known large-scale public works. On the UCA Fine Art li
 
 ## Notes
 
-UCA list ISBN 9780520266469. Library of Congress record (LCCN 2009053128): Smithsonian American Art Museum, 2010, 178 pp. The UCA list names O'Doherty, Anderson, Christo, Broun, Jeanne-Claude and Clough. #TODO - whether O'Doherty is the author or one contributor.
+UCA list ISBN 9780520266469. Library of Congress record (LCCN 2009053128): Smithsonian American Art Museum, 2010, 178 pp. The UCA list names O'Doherty, Anderson, Christo, Broun, Jeanne-Claude and Clough. (13 December 2026) The Library of Congress record lists several authors, O’Doherty first, so “O’Doherty et al.” stands.
 
 ## Recommended in
 

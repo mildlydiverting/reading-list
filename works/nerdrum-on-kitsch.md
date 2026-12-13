@@ -39,7 +39,7 @@ A key text for the contemporary realist and atelier movements; one commenter war
 
 ## Notes
 
-#TODO - place of publication for NPress not in the record; first English edition 2001 (Open Library) has no ISBN found
+(13 December 2026) Place of publication is not needed (Cite Them Right, 13th edition). First English edition 2001 (Open Library) has no ISBN found.
 
 ## Recommended in
 

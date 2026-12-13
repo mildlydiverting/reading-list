@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>art of art history</title>
+    <subTitle>a critical anthology</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Preziosi, Donald,</namePart>
+    <namePart type="date">1941-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Oxford</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Oxford University Press</namePart>
+    </agent>
+    <dateIssued>2009</dateIssued>
+    <edition>New ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>vii, 591 p. : ill. (some col.) ; 24 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Art as history. Lives of the painters, sculptors, and architects / Giorgio Vasari -- Reflections on the imitation of Greek works in painting and sculpture / Johann Joachim Winckelmann -- Winckelmann divided: mourning the death of art history / Whitney Davis -- Patterns of intention / Michael Baxandall -- Aesthetics. The critique of judgement / Immanuel Kant -- Philosophy of fine art / Georg Wilhelm Friedrich Hegel -- Impure mimesis, or the ends of the aesthetic / D. N. Rodowick -- Fetish / William Pietz -- Form, content, style. Principles of art history / Heinrich Wölfflin  -- Style /  Ernst Gombrich -- Form, nineteenth-century metaphysics, and the problem of art historical description / David Summers --  Style / David Summers -- Anthropology and/as art history.  Leading characteristics of the late Roman Kunstwollen / Alois Riegl -- Images from the region of the Pueblo Indians of North America / Aby Warburg -- Warburg's concept of kulturwissenschaft and its meaning for aesthetics / Edgar Wind -- Silent moves: on excluding the ethnographic subject of discourse of art history / Claire Farago -- Mechanisms of meaning. Iconography and iconology: an introduction to the study of the renaissance art / Erwin Panofsky -- Semiotics and iconography / Hubert Damisch -- Semiotics and art history: a discussion of context and senders / Mieke Bal and Norman Bryson -- Meaning/interpretation / Stephen Bann   --</tableOfContents>
+  <tableOfContents type="Contents">Deconstruction and the limits to interpretation. The temptation of new perspectives /  Stephen Melville -- The origin of the work of art / Martin Heidegger -- The still life as a personal object: a note on Heidegger and Van Gogh / Meyer Schapiro -- Restitutions of the truth in pointing [pointure] / Jacques Derrida -- Authorship and Identity. What is an author? / Michel Foucault -- The discourse of others: feminists and postmodernism / Craig Owens -- Re-viewing modernist  criticism / Mary Kelly -- Performative acts and gender constitution: an essay in phenomenology and feminist theory / Judith Butler -- Postmodern automatons / Rey Chow --Every man knows where and how beauty gives him pleasure: beauty discourse and the logic of aesthetics / Amelia Jones -- Queer wallpaper / Jennifer Doyle -- Globalization and its discontents. Orientalism and the exhibitionary order / Timothy Mitchell -- The art museum as ritual / Carol Duncan -- The work of art in the age of its technological reproducibility / Walter Benjamin -- Can our values be objective? on ethics, aesthetics and progressive politics / Satya P. Mohanty -- Visual culture studies: questions of history, theory, and practice / Marquard Smith -- Life-like: historicizing process and responsiveness in digital art / María Fernández -- Epilogue: the art of art history / Donald Preziosi -- Plato's dilemma and the tasks of the art historian today.</tableOfContents>
+  <note type="statement of responsibility">edited by Donald Preziosi.</note>
+  <note>Previous ed.: 1998.</note>
+  <note type="bibliography">Includes bibliographical references (p. 510-565) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Historiography</topic>
+  </subject>
+  <classification authority="lcc">N7480 .A79 2009</classification>
+  <classification authority="ddc" edition="22">709</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Oxford history of art</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780199229840</identifier>
+  <identifier type="isbn">0199229848</identifier>
+  <identifier type="lccn">2009921237</identifier>
+  <identifier type="oclc">269433575</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UKM</recordContentSource>
+    <recordCreationDate encoding="marc">090122</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607030428.6</recordChangeDate>
+    <recordIdentifier>15599861</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

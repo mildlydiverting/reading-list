@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Description
 
-American sculptor.
+New York artist, first shown there at Leo Castelli Gallery in 1985. Her work ranges from carved wood and sewn flags to small glazed porcelain figures after early Italian painting.
 
 ## Why it matters
 
@@ -39,7 +39,8 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: Wikidata [Q114540760](https://www.wikidata.org/wiki/Q114540760). #TODO - identified on Wikidata; add a fuller description.
+- Source: Wikidata [Q114540760](https://www.wikidata.org/wiki/Q114540760).
+- 13 December 2026, description from [Kerry Schuss Gallery](https://kerryschussgallery.com/pages/artists_4.php?page=2-2) and the [Louis Comfort Tiffany Foundation](https://www.louiscomforttiffanyfoundation.org/2015/mary-carlson).
 
 ## Recommended in
 

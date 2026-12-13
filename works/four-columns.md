@@ -6,8 +6,9 @@ year:
 type: "website"
 status: "enriched"
 checked: false
-aliases: []
-url: "https://fourcolumns.org/"
+aliases:
+  - "4Columns"
+url: "https://4columns.org/"
 topics: []
 score: 1
 mentions: 1
@@ -26,7 +27,7 @@ topics_suggested:
 
 ## Description
 
-Weekly online review of books, art, film, theatre and more.
+4Columns, a weekly online magazine of arts criticism for a general audience, founded by Margaret Sundell. It ran from 2016 to June 2026.
 
 ## Why it matters
 
@@ -34,7 +35,7 @@ Suggested in the r/ContemporaryArt thread “Where do you find out what's happen
 
 ## Notes
 
-#TODO - could not check on 9 Dec 2026 (site did not answer).
+13 December 2026: 4Columns [published its final issue on 26 June 2026](https://4columns.org/about/the-end-of-4columns). Link changed from https://fourcolumns.org/.
 
 ## Recommended in
 

@@ -13,6 +13,10 @@ citation: "Friedman, K. (ed.) (1998) *The Fluxus Reader*. Chichester: Academy Ed
 bookshop: "https://uk.bookshop.org/a/18816/9780471978589"
 amazon: "https://www.amazon.co.uk/dp/0471978582?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780471978589"
+lc_subjects:
+  - "Fluxus (Group of artists)"
+  - "Art, Modern -- 20th century"
+  - "Avant-garde (Aesthetics)"
 topics: []
 score: 0
 mentions: 1

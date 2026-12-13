@@ -34,7 +34,9 @@ Suggested in the r/ContemporaryArt thread “Where do you find out what's happen
 
 ## Notes
 
-#TODO - checked 9 Dec 2026: dailylazy.com is for sale; the site has gone.
+Old address: https://dailylazy.com (the domain was for sale on 9 Dec 2026).
+
+Site is gone (agreed with Kim, 13 December 2026).
 
 ## Recommended in
 

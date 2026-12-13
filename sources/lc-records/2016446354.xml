@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Decolonizing nature</title>
+    <subTitle>contemporary art and the politics of ecology</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Demos, T. J.,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2016</dateIssued>
+    <copyrightDate encoding="marc">2016</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Berlin :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sternberg Press,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2016]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>296 pages : illustrations (chiefly color) ; 21 cm.</extent>
+  </physicalDescription>
+  <abstract>While ecology has received little systematic attention within art history, its visibility and significance has grown in relation to the threats of climate change and environmental destruction. By engaging artists? widespread aesthetic and political engagement with environmental conditions and processes around the globe?and looking at cutting-edge theoretical, political, and cultural developments in the Global South and North?Decolonizing Nature offers a significant, original contribution to the intersecting fields of art history, ecology, visual culture, geography, and environmental politics. Art historian T. J. Demos, author of Return to the Postcolony: Specters of Colonialism in Contemporary Art (2013), considers the creative proposals of artists and activists for ways of life that bring together ecological sustainability, climate justice, and radical democracy, at a time when such creative proposals are urgently needed.</abstract>
+  <tableOfContents type="Contents">Introduction -- The art and politics of sustainability -- Climates of displacement from the Maldives to the Arctic -- The post-natural condition: art after nature? -- ¡Ya basta! : Ecologies of art and revolution in Mexico -- Nature's sovereignty : conflicting environments of development in India -- Decolonizing nature : making the world matter -- Gardening against the Apocalypse : the case of dOCUMENTA (13) -- Ways forward.</tableOfContents>
+  <note type="statement of responsibility">T.J. Demos.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Ecology in art</topic>
+    <topic>Political aspects</topic>
+  </subject>
+  <classification authority="lcc">N8217.E28 D46 2016</classification>
+  <classification authority="ddc" edition="23">701/.03</classification>
+  <identifier type="isbn">9783956790942</identifier>
+  <identifier type="isbn">3956790944</identifier>
+  <identifier type="lccn">2016446354</identifier>
+  <identifier type="oclc">953931823</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">OHX</recordContentSource>
+    <recordCreationDate encoding="marc">160805</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607072213.8</recordChangeDate>
+    <recordIdentifier>19227953</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

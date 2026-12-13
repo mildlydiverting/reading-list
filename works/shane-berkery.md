@@ -10,7 +10,7 @@ type: "artist"
 status: "enriched"
 checked: false
 aliases: []
-url:
+url: "https://www.shaneberkery.com/about"
 wikipedia: "https://en.wikipedia.org/wiki/Shane_Berkery"
 wikidata: "Q42852391"
 ulan:
@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Description
 
-Irish figurative painter.
+Figurative painter born in Tokyo in 1992 to an Irish father and Japanese mother, now based in London. Family photographs from 1950s and 60s Japan are among his sources.
 
 ## Why it matters
 
@@ -39,7 +39,8 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: Wikidata [Q42852391](https://www.wikidata.org/wiki/Q42852391). #TODO - Wikidata gives Japan as country of citizenship; check.
+- Source: Wikidata [Q42852391](https://www.wikidata.org/wiki/Q42852391).
+- 13 December 2026, description from [the artist’s site](https://www.shaneberkery.com/about) and [WePresent](https://wepresent.wetransfer.com/story/shane-berkery/).
 
 ## Recommended in
 

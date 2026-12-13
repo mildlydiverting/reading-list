@@ -13,6 +13,8 @@ citation: "Bell, J. (2010) *Mirror of the World: A New History of Art*. London: 
 bookshop: "https://uk.bookshop.org/a/18816/9780500287545"
 amazon: "https://www.amazon.co.uk/dp/0500287546?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780500287545"
+lc_subjects:
+  - "Art -- History"
 topics: []
 score: 0
 mentions: 1

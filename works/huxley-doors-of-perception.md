@@ -43,7 +43,7 @@ An influential text on perception and altered states, often read by artists curi
 
 ## Notes
 
-#TODO - the cited edition is a combined volume; the first edition (Harper, 1954) is the Doors of Perception alone
+Note: the cited edition is a combined volume; the first edition (Harper, 1954) is The Doors of Perception alone.
 
 ## Recommended in
 

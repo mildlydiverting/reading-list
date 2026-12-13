@@ -13,6 +13,11 @@ citation: "Baxandall, M. (1972) *Painting and Experience in Fifteenth-Century It
 bookshop: "https://uk.bookshop.org/a/18816/9780198173212"
 amazon: "https://www.amazon.co.uk/dp/0198173210?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780198173212"
+lc_subjects:
+  - "Painting, Renaissance -- Italy"
+  - "Painting, Italian"
+  - "Painting -- Psychological aspects"
+  - "Italy -- History -- 15th century -- Pictorial works"
 topics: []
 score: 0
 mentions: 1

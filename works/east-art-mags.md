@@ -7,7 +7,7 @@ type: "website"
 status: "enriched"
 checked: false
 aliases: []
-url: "https://artportal.hu/kategoria/east-art-mags/"
+url: "https://revistaarta.ro/en/tag/east-art-mags"
 topics: []
 score: 1
 mentions: 1
@@ -27,7 +27,7 @@ topics_suggested:
 
 ## Description
 
-A section of artportal.hu, a Budapest non-profit art site, for art magazines from central and eastern Europe.
+A network of central and eastern European art magazines, begun in 2017 with residencies for young critics. Partners included Revista ARTA, Artalk.cz, Artportal.hu and Szum.
 
 ## Why it matters
 
@@ -35,7 +35,7 @@ Suggested in the r/ContemporaryArt thread “list of online resources for contem
 
 ## Notes
 
-#TODO - the page fetched on 9 Dec 2026 did not mention East Art Mags; check the link.
+13 December 2026: East Art Mags was a [network of art magazines](https://monoskop.org/East_Central_Europe) with [critics’ residencies](https://www.new-east-archive.org/articles/show/7953/revista-arta-launches-residencies-for-young-art-critics-in-eastern-europe), from 2017. Link changed from https://artportal.hu/kategoria/east-art-mags/.
 
 ## Recommended in
 

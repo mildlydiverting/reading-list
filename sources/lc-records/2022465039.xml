@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">An  </nonSort>
+    <title>alternative history of photography</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Prodger, Phillip,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+    <nameIdentifier>https://isni.org/isni/0000000116143960.</nameIdentifier>
+  </name>
+  <name type="personal">
+    <namePart>Aird, Michael,</namePart>
+    <role>
+      <roleTerm type="text">contributor</roleTerm>
+    </role>
+  </name>
+  <name type="corporate">
+    <namePart>Royal Ontario Museum,</namePart>
+    <role>
+      <roleTerm type="text">host institution</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <genre authority="fast">History.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026111">Illustrated works.</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">gw</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2022</dateIssued>
+    <copyrightDate encoding="marc">2022</copyrightDate>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">Munich ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prestel,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">London ;</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prestel,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Prestel,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>[2022]</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>256 pages : illustrations (black and white, and colour), portraits ; 27 x 22 cm</extent>
+  </physicalDescription>
+  <abstract type="Summary">"As inclusive, dynamic and exciting as the medium itself, this utterly original look at the history of photography integrates the landmark discoveries of recent decades to chart new pathways that encompass overlooked artists, traditions, and techniques ... Drawn from the extraordinary Solander Collection, this pioneering, alternative history of photography is based on principles of diversity and democracy, allowing famous works to be seen with fresh eyes, and giving more obscure works the platform they deserve. Images by Robert Frank, Diane Arbus, Man Ray, Ansel Adams, and Edward Weston are seen alongside those of Helen Stuart and John Lindt, early, selftrained practitioners Lady Augusta Mostyn and Major Francis Greeley, and African studio photographers Sanlé Sory, Michel Kameni, and Malick Sidibé. It contains many rarities and "firsts" and spans photography's early decades with linchpin works by Sir John Herschel, William Henry Fox Talbot, Hippolyte Bayard, and Julia Margaret Cameron" -- Publisher.</abstract>
+  <tableOfContents type="Contents">A more perfect vision: rethinking the history of photography / Phillip Prodger -- About process -- Plates with commentary -- The future is now: notes on contemporary photography / Phillip Prodger.</tableOfContents>
+  <note type="statement of responsibility">Phillip Prodger ; with contributions by Michael Aird [and 31 others].</note>
+  <note>Statement of responsibility from page 4.</note>
+  <note>"The exhibition debuted at the Royal Ontario Museum."--Page 256.</note>
+  <note>Photographers include: Ansel Adams ; Robert Adams ; Manuel Álvarez Bravo ; Emilio Amero ; Diane Arbus ; Associated Press ; Charles Hippolyte Aubry ; Count Olympe-Clemente-Alexandre-Auguste Aguado de las Marismas ; Ottomar Anschütz ; James Presley Bell ; Jabez Bernard &amp; Son ; James Barnor ; Hippolyte Bayard ; László Beke ; Johann Ludwig Belitski ; Hans Bellmer ; Ilse Bing ; Isaac H. Bonsall ; Bill Brandt ; Brassaï (Gyula Halász) ; Josef Breitenbach ; Gerhart Hauptman ; Sandra Brewster ; Janusz Maria Brzeski ; Antonio Caballero ; Jo Ann Callis ; Julia Margaret Cameron ; Antoni Campaña ; Lewis Carroll (Rev. Charles Dodgson) ; James Casebere ; Harold Cazneaux ; Ram Chand ; Margery Collins ; Gordon Crosby ; Imogen Cunningham ; Roy DeCarava ; Studio Degbava ; Warren de la Rue ; Alphonse Delaunay ; Joseph Delves ; Robert Doisneau ; František Drtikol ; Louise-Pierre-Théophile Dubois de Nehaut ; Guillaume-Benjamin-Amand Duchenne de Boulogne ; Max Dupain ; Bogden Dziworski ; Mary Olive Edis ; Frederick Evans ; Walker Evans ; Valie Export ; Constant Alexandre Famin ; Edward Dyne Fenton ; Roger Fenton ; Armand Hippolyte Louis Fizeau ; Franciscans of the Holy Family ; Robert Frank ; Semyon Fridlyand ; Lee Friedlander ; Jaromir Funke ; Eunice Harriett "Una" Garlick ; Madame Gelot-Sandoz (b. Charlotte Sandoz) ; Marcello Geppetti ; Luigi Ghirri ; Vincenzo Giacomelli (called Pittore Giacomelli, or "Painter Giacomelli") ; André Giroux ; David Goldblatt ; Paul Graham ; F. Bedrich Grünzweig ; Charles "Teenie" Harris ; Robert Heinecken ; Florence Henri ; Sir John Frederick William Herschel ; Willoughby Wallace Hooper ; Emil Otto (E. O.) Hoppé ; Eikoh Hosoe ; Hu Boxiang ; Hu Chongxian ; Izis (Israëlis Bidermanas) ; Charles Jones ; Grit Kallin-Fischer (née Margit Vries) ; Michel Kameni ; Gertrude Käsebier ;  György Kepes ; Yakov Khalip ; Běla Kolářová ; Willy Kessels ; William Klein ; Stefan Korwin ; Germaine Krull ; Lai Fong  ; Dorothea Lange ; Lang Jingshan ; Jacques-Henri Lartigue ; Lee Lim ; Russell Lee ; Helen Levitt ; John Williams Lindt ; Nacho López ; German Lorca ; Dora Maar ; Madame Yevonde (Yevonde Philone Middleton) ; Étienne-Jules Marey ; Ralph Eugene Meatyard ; Lee Miller ; Paul-Émile Miot ; Masao Mochizuki ; Lisette Model ; Tina Modotti ; Yildiz Moran ; Daido Moriyama ; Les Mesdames Morter (Dorothy and Reta Morter, the Morter Sisters) ; Lady Augusta Mostyn ; Eadweard Muybridge ; Eveleen Myers ; Charles Nègre ; Mark Neven DuMont ; Robert Newell ; Dorothy Norman ; Gabriele and Helmut Nothhelfer ; Virginia Elisabetta Luisa Carlotta  Antoinetta Teresa Maria Oldoïni; Timothy O'Sullivan ; Paul Outerbridge ; Ewa Partum ; Thomas Peele ; Victor Albert Prout ; Herbert Ponting ; Man Ray ; Oscar Gustaf Rejlander ; ringl + pit (Ellen Auberbach and Grete Stern) ; James Robertson ; Henry Peach Robinson ; Alexandre Rodchenko ; Thomas Rodger ; Félicien Rodriguez ; Tata Ronkholz ; Armando Salas Portugal ; Sara Sears ; Santosh Studio ; Scherer and Nabholz (Martin N. Scherer and Georgy I. Nabholz) ; Sédberger Frères (Jules, Henri and Louis) ; Ben Shahn ; William Gordon Shields ; Osamu Shiihara ; Shinoda Mitsuhiro ; Stephen Shore ; Malick Sidibé ; Vincezo Carlo Domenico Baldassarre ; Aaron Siskind ; Edwin Smith ; Annegret Soltau ; Frederick Sommer ; Sanlé Sory ; Albert Stapfer ; Alfred Stieglitz ; Paul Strand ; Helen Stuart ; Colonel Archibald Henry Plantagenet ; Maurice Tabard ; William Henry Fox Talbot ; Richard Throssel ; Adrien Tournachon ; Péter Türk ; Jerry Uelsmann ; Mauricio Valenzuela ; John Vanderpant ; Luigi Veronesi ; Louis Vignes ; Julien Vallou de Villeneuve ; Wang Ningde ; Katsumi Watanabe ; Carleton E. Watkins ; Margaret Watkins ; Edward Weston ; Walter Bentley Woodbury ; Francesca Woodman ; Iwao Yamawaki ; Yva (Else Neuländer-Simon) ; Georgi Zel'ma.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <genre>Pictorial works</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Photography</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject xmlns:xlink="http://www.w3.org/1999/xlink" authority="fast" xlink:href="(OCoLC)fst01061714">
+    <topic>Photography</topic>
+  </subject>
+  <classification authority="lcc">TR15 .P759 2022</classification>
+  <classification authority="ddc" edition="23">770.9</classification>
+  <identifier type="isbn">9783791387826</identifier>
+  <identifier type="isbn">3791387820</identifier>
+  <identifier type="lccn">2022465039</identifier>
+  <identifier type="oclc">1338673753</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">UKMGB</recordContentSource>
+    <recordCreationDate encoding="marc">230130</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607120500.8</recordChangeDate>
+    <recordIdentifier>22948087</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

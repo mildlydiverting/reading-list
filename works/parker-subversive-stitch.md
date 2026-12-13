@@ -13,6 +13,10 @@ citation: "Parker, R. (2010) *The Subversive Stitch: Embroidery and the Making o
 bookshop: "https://uk.bookshop.org/a/18816/9781848852839"
 amazon: "https://www.amazon.co.uk/dp/1848852835?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781848852839"
+lc_subjects:
+  - "Embroidery -- History"
+  - "Women in art"
+  - "Femininity"
 topics: []
 score: 0
 mentions: 1

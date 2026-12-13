@@ -13,6 +13,10 @@ citation: "Andrews, M. (1999) *Landscape and Western Art*. Oxford: Oxford Univer
 bookshop: "https://uk.bookshop.org/a/18816/9780192100467"
 amazon: "https://www.amazon.co.uk/dp/0192100467?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780192100467"
+lc_subjects:
+  - "Landscapes in art"
+  - "Landscapes -- Philosophy"
+  - "Nature (Aesthetics)"
 topics: []
 score: 0
 mentions: 1

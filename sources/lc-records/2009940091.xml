@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Marina Abramović</title>
+    <subTitle>the artist is present</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>Artist is present</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Abramovic, Marina.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Biesenbach, Klaus.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Museum of Modern Art (New York, N.Y.)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Museum of Modern Art</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="marccategory">sound recording</form>
+    <form authority="marcsmd">sound disc</form>
+    <extent>224 p. : ill. (some col.) ; 31 cm. + 1 sound disc (digital ; 4 3/4 in.)</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Marina Abramović : the artist is present, the artist was present, the artist will be present / Klaus Biesenbach -- The art of Marina Abramović : leaving the Balkans, entering the other side / Jovana Stokić -- Danger and disturbation : the art of Marina Abramović  / Arthur C. Danto -- Seven easy pieces / Nancy Spector -- Marina Abramović and the public : a theater of exchange / Chrissie Iles -- Early conceptual and rhythm-based works, solo performances 1968-75 -- Collaborations with Ulay 1976-88 -- Solo works, performances, and installations 1995-2010.</tableOfContents>
+  <note type="statement of responsibility">[chief curator] Klaus Biesenbach ; [edited by Mary Christian].</note>
+  <note>"Published on the occasion of the exhibition Marina Abramović : The artist is present, at The Museum of Modern Art, New York, March 14-May 31, 2010"--P. [6].</note>
+  <note>Compact disc.</note>
+  <note type="bibliography">Includes bibliographical references (p. 221) and index.</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Abramovic, Marina</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Performance art</topic>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">N7253.A25 A4 2010</classification>
+  <identifier type="isbn">9780870707476</identifier>
+  <identifier type="isbn">0870707477</identifier>
+  <identifier type="lccn">2009940091</identifier>
+  <identifier type="oclc">462924269</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UKM</recordContentSource>
+    <recordCreationDate encoding="marc">091026</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607033054.5</recordChangeDate>
+    <recordIdentifier>15961672</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

@@ -13,6 +13,8 @@ citation: "Steinberg, L. (1972) *Other Criteria: Confrontations with Twentieth-C
 bookshop: "https://uk.bookshop.org/a/18816/9780195015775"
 amazon: "https://www.amazon.co.uk/dp/0195015770?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780195015775"
+lc_subjects:
+  - "Art, Modern -- 20th century"
 topics: []
 score: 0
 mentions: 1

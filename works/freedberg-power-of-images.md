@@ -13,6 +13,9 @@ citation: "Freedberg, D. (1989) *The Power of Images: Studies in the History and
 bookshop: "https://uk.bookshop.org/a/18816/9780226261447"
 amazon: "https://www.amazon.co.uk/dp/0226261441?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780226261447"
+lc_subjects:
+  - "Art -- Psychology"
+  - "Symbolism in art"
 topics: []
 score: 0
 mentions: 1

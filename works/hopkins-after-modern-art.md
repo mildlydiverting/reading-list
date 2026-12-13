@@ -13,6 +13,11 @@ citation: "Hopkins, D. (2018) *After Modern Art: 1945–2017*. 2nd edn. Oxford: 
 bookshop: "https://uk.bookshop.org/a/18816/9780199218455"
 amazon: "https://www.amazon.co.uk/dp/0199218455?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780199218455"
+lc_subjects:
+  - "Art, American -- 20th century"
+  - "Art, European -- 20th century"
+  - "Art, American -- 21st century"
+  - "Art, European -- 21st century"
 topics: []
 score: 0
 mentions: 1

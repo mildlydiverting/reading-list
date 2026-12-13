@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>subversive stitch</title>
+    <subTitle>embroidery and the making of the feminine</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Parker, Rozsika.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>I. B. Taurisr</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+    <edition>New ed.</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxii, 247 p. : ill. ; 24 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"The Subversive Stitch is now available again with a new Introduction that brings the book up to date with exploration of the stitched art of Louise Bourgeois and Tracey Emin, as well as the work of new young female and male embroiderers. Rozsika Parker uses household accounts, women's magazines, letters, novels and the works of art themselves to trace through history how the separation of the craft of embroidery from the fine arts came to be a major force in the marginalisation of women's work. Beautifully illustrated, her book also discusses the contradictory nature of women's experience of embroidery: how it has inculcated female subservience while providing an immensely pleasurable source of creativity, forging links between women."--pub. desc.</abstract>
+  <tableOfContents type="Contents">1 The Creation of Femininity -- 2 Eternalising the Feminine -- 3 Fertility, Chastity and Power -- 4 The Domestication of Embroidery -- 5 The Inculcation of Femininity -- 6 From Milkmaids to Mothers -- 7 Femininity as Feeling -- 8 A Naturally Revolutionary Art?</tableOfContents>
+  <note type="statement of responsibility">Rozsika Parker.</note>
+  <note>Previous ed.: London: Women's Press, 1996.</note>
+  <note type="bibliography">Includes bibliographical references (p. 233-239) and index.</note>
+  <subject authority="lcsh">
+    <topic>Embroidery</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Women in art</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Femininity</topic>
+  </subject>
+  <classification authority="lcc">NK9206 .P37 2010</classification>
+  <classification authority="ddc" edition="22">746.44082</classification>
+  <identifier type="isbn">9781848852839</identifier>
+  <identifier type="isbn">1848852835</identifier>
+  <identifier type="lccn">2011286307</identifier>
+  <identifier type="oclc">619858704</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">UKM</recordContentSource>
+    <recordCreationDate encoding="marc">110124</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607041746.3</recordChangeDate>
+    <recordIdentifier>16622359</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

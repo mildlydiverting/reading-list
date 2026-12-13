@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Other criteria: confrontations with twentieth-century art</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Steinberg, Leo,</namePart>
+    <namePart type="date">1920-2011</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Oxford University Press</namePart>
+    </agent>
+    <dateIssued>1972</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>viii, 436 p. illus. 27 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Contemporary art and the plight of its public.--Jasper Johns: the first seven years of his art.--Other criteria.--Picasso's sleepwatchers.--The skulls of Picasso.--The Algerian women and Picasso at large.--Monet's Water lilies.--Gonzalez.--Recent drawings, USA.--De Kooning's Woman.--Pollock's first retrospective.--Pascin.--Torsos and Raoul Hague.--Fritz Garner and Philip Guston at the Modern.--Paul Brach's pictures.--The eye is a part of the mind.--Objectivity and the shrinking self.--Rodin.</tableOfContents>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">N6490 .S74</classification>
+  <classification authority="ddc">709/.04</classification>
+  <identifier type="isbn">0195015770</identifier>
+  <identifier type="isbn">9780195015775</identifier>
+  <identifier type="lccn">72077502</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">721017</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607170554.6</recordChangeDate>
+    <recordIdentifier>4552025</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

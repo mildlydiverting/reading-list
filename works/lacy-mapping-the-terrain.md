@@ -13,6 +13,14 @@ citation: "Lacy, S. (ed.) (1995) *Mapping the Terrain: New Genre Public Art*. Se
 bookshop: "https://uk.bookshop.org/a/18816/9780941920308"
 amazon: "https://www.amazon.co.uk/dp/0941920305?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780941920308"
+lc_subjects:
+  - "Arts -- Political aspects"
+  - "Politics in art"
+  - "Social problems in art"
+  - "Performance art"
+  - "Artists and community"
+  - "Arts, Modern -- 20th century"
+  - "Artists -- Biography -- History and criticism"
 topics: []
 score: 0
 mentions: 1

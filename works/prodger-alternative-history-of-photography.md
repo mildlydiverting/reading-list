@@ -13,6 +13,10 @@ citation: "Prodger, P. (2022) *An Alternative History of Photography*. Munich: P
 bookshop: "https://uk.bookshop.org/a/18816/9783791387826"
 amazon: "https://www.amazon.co.uk/dp/3791387820?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9783791387826"
+lc_subjects:
+  - "Photography -- History"
+  - "Photography -- Pictorial works"
+  - "Photography -- Exhibitions"
 topics: []
 score: 0
 mentions: 1

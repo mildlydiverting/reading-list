@@ -3,14 +3,14 @@ id: "nandi-loaf"
 title: "Nandi Loaf"
 creator: ""
 year:
-born:
+born: 1991
 died:
-nationality:
+nationality: "American"
 type: "artist"
 status: "enriched"
 checked: false
 aliases: []
-url:
+url: "https://www.kingsleapfinearts.com/artists/nandi-loaf"
 wikipedia:
 wikidata: "Q138640443"
 ulan:
@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Description
 
-Artist.
+American artist born in 1991, who studied at Cooper Union and works in New York. Has had solo shows at King’s Leap and appeared in group shows including at MoMA PS1.
 
 ## Why it matters
 
@@ -39,7 +39,9 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: Wikidata [Q138640443](https://www.wikidata.org/wiki/Q138640443). #TODO - identified on Wikidata; add details.
+- Source: Wikidata [Q138640443](https://www.wikidata.org/wiki/Q138640443).
+
+13 December 2026: details from [King’s Leap](https://www.kingsleapfinearts.com/artists/nandi-loaf) and [the artist’s CV](https://www.newartdealers.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MzUwODksInB1ciI6ImJsb2JfaWQifX0=--5a3378858d2fe6961bfc9fa7596e06785143e350/NandiLoaf_CV.pdf).
 
 ## Recommended in
 

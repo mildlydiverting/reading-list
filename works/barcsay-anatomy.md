@@ -2,7 +2,7 @@
 id: "barcsay-anatomy"
 title: "Anatomy for the Artist"
 creator: "Jenő Barcsay"
-year: 1955
+year: 1953
 type: "book"
 status: "enriched"
 checked: false
@@ -13,6 +13,7 @@ citation: "Barcsay, J. (1993) *Anatomy for the Artist*. Budapest: Corvina."
 bookshop: "https://uk.bookshop.org/a/18816/9789631329193"
 amazon: "https://www.amazon.co.uk/dp/9631329194?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9789631329193"
+lc_subjects: []
 topics: []
 score: 0
 mentions: 1
@@ -40,7 +41,7 @@ A staple of art-school anatomy teaching, still in print. On Kim's 1994 Ruskin li
 
 Listed in the Ruskin 1994 note as 'Anatomy for the Artist', ISBN 9789631329193. LC record 95113441 (Corvina, 1993) confirms the ISBN.
 
-Earliest catalogue record: LC 56000796 (1955); Hardcover.app lists 1953. #TODO - confirm the first publication year.
+Earliest catalogue record: LC 56000796 (1955); Hardcover.app lists 1953. (13 December 2026) First published in Hungarian in 1953 ([Texas A&M catalogue](https://libcat.library.tamu.edu/Record/in00001002849/Description), quoting the title page verso).
 
 ## Recommended in
 

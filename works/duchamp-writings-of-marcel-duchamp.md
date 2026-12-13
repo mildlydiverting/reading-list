@@ -13,6 +13,9 @@ citation: "Duchamp, M. (1989) *The Writings of Marcel Duchamp*. Edited by M. San
 bookshop: "https://uk.bookshop.org/a/18816/9780306803413"
 amazon: "https://www.amazon.co.uk/dp/0306803410?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780306803413"
+lc_subjects:
+  - "Duchamp, Marcel, 1887-1968 -- Philosophy"
+  - "Art -- Philosophy"
 topics: []
 score: 0
 mentions: 1

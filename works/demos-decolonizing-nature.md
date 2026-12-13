@@ -13,6 +13,8 @@ citation: "Demos, T.J. (2016) *Decolonizing Nature: Contemporary Art and the Pol
 bookshop: "https://uk.bookshop.org/a/18816/9783956790942"
 amazon: "https://www.amazon.co.uk/dp/3956790944?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9783956790942"
+lc_subjects:
+  - "Ecology in art -- Political aspects"
 topics: []
 score: 0
 mentions: 1

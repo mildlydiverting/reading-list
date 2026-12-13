@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Frameworks for modern art</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Gaiger, Jason.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">ctu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New Haven</placeTerm>
+    </place>
+    <agent>
+      <namePart>Yale University Press in association with the Open University, London</namePart>
+    </agent>
+    <dateIssued>2003</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>[vii], 262 p. : ill. (some col.) ; 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Jason Gaiger.</note>
+  <note>Includes discussion of: Marcel Duchamp's Bottlerack, Barnett Newman's Eve, Ana Mendieta's Silueta series, and Yarla by the Indigenous Australian Yuendumu community.</note>
+  <note type="bibliography">Includes bibliographical references (p. [253]-254) and index.</note>
+  <subject authority="lcsh">
+    <topic>Art, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">N6490 .F678 2003</classification>
+  <classification authority="ddc" edition="21">709/.04</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/toc/ecip045/2003014470.html</url>
+  </location>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Art of the 20th century (Yale University Press)</title>
+      <partNumber>bk. 1</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0300101406</identifier>
+  <identifier type="isbn">0300102283</identifier>
+  <identifier type="isbn">9780300101409</identifier>
+  <identifier type="isbn">9780300102284</identifier>
+  <identifier type="lccn">2003014470</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">030623</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606201627.7</recordChangeDate>
+    <recordIdentifier>13249212</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

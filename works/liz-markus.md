@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Description
 
-American painter.
+Painter born in Buffalo, New York, in 1967, now based in Los Angeles. She uses washes of bright acrylic, often on unprimed canvas, with a debt to punk, Pop and stain painting.
 
 ## Why it matters
 
@@ -39,7 +39,8 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: Wikidata [Q141161789](https://www.wikidata.org/wiki/Q141161789). #TODO - add a fuller description.
+- Source: Wikidata [Q141161789](https://www.wikidata.org/wiki/Q141161789).
+- 13 December 2026, description from [Volery Gallery](https://www.volerygallery.com/liz-markus).
 
 ## Recommended in
 

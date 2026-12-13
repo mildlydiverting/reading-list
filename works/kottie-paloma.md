@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Description
 
-American visual artist.
+Painter born in 1974, who has lived in Los Angeles, San Francisco, New York and Berlin and now works in Alzenau, Germany. His rough, darkly humorous paintings look almost scratched into a wall.
 
 ## Why it matters
 
@@ -39,7 +39,8 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: Wikidata [Q137999730](https://www.wikidata.org/wiki/Q137999730). #TODO - add a fuller description.
+- Source: Wikidata [Q137999730](https://www.wikidata.org/wiki/Q137999730).
+- 13 December 2026, description from [Ocula](https://ocula.com/artists/kottie-paloma/) and [an interview](https://www.ninunina.com/home/2021/4/27/artist-kottie-paloma).
 
 ## Recommended in
 

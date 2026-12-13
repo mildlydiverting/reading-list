@@ -34,7 +34,7 @@ Suggested in the r/ContemporaryArt thread “[Discussion] Contemporary Art News?
 
 ## Notes
 
-#TODO - checked 9 Dec 2026: the page fetched shows nothing after early 2015.
+13 December 2026: founded by [James Smith](https://www.riseart.com/article/1511/interview-with-james-smith-from-this-is-tomorrow). Current status not found. #TODO - checked 9 Dec 2026: the page fetched shows nothing after early 2015.
 
 ## Recommended in
 

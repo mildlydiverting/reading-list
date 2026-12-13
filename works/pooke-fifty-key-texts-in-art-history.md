@@ -13,6 +13,9 @@ citation: "Pooke, G. and Newall, D. (2012) *Fifty Key Texts in Art History*. Lon
 bookshop: "https://uk.bookshop.org/a/18816/9780415487054"
 amazon: "https://www.amazon.co.uk/dp/0415487056?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780415487054"
+lc_subjects:
+  - "Art -- History"
+  - "Art -- History -- Bibliography"
 topics: []
 score: 0
 mentions: 1

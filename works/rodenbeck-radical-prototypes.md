@@ -13,6 +13,10 @@ citation: "Rodenbeck, J.F. (2014) *Radical Prototypes: Allan Kaprow and the Inve
 bookshop: "https://uk.bookshop.org/a/18816/9780262526128"
 amazon: "https://www.amazon.co.uk/dp/0262526123?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780262526128"
+lc_subjects:
+  - "Kaprow, Allan -- Criticism and interpretation"
+  - "Happenings (Art) -- United States"
+  - "Conceptual art -- United States"
 topics: []
 score: 0
 mentions: 1

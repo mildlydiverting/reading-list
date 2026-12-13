@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Fifty key texts in art history</title>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>50 key texts in art history</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Pooke, Grant.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Newall, Diana.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026048">Bibliographies.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">London</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New York</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge</namePart>
+    </agent>
+    <dateIssued>2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxxiii, 243 p. ; 23 cm.</extent>
+  </physicalDescription>
+  <abstract type="Summary">"Arranged chronologically, each entry includes a bibliography for further reading and a key word index for easy reference. Text selections range across issues including artistic value, cultural identity, modernism, gender, psychoanalysis, photographic theory, poststructuralism and postcolonialism. - Rozsika Parker and Griselda Pollock Old Mistresses, Women, Art &amp; Ideology (1981) - Victor Burgin's The End of Art Theory: Criticism and Postmodernity (1986) - Homi Bhabha The Location of Culture: Hybridity, Liminal Spaces and Borders (1994) - Geeta Kapur When was Modernism in Indian Art? (1995) - Judith Butler's Gender Trouble (1999) - Georges Didi Huberman Confronting Images. Questioning the Ends of a Certain History of Art (2004)"--Provided by publisher.</abstract>
+  <note type="statement of responsibility">edited by Diana Newall and Grant Pooke.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>History</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>History</topic>
+    <genre>Bibliography</genre>
+  </subject>
+  <classification authority="lcc">N5303 .F54 2012</classification>
+  <classification authority="ddc" edition="23">709</classification>
+  <classification authority="bisacsh">ART015000 SOC052000</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Routledge key guides</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9780415487054</identifier>
+  <identifier type="isbn">0415487056</identifier>
+  <identifier type="isbn">9780415497701</identifier>
+  <identifier type="isbn">0415497701</identifier>
+  <identifier type="isbn">9780203138786</identifier>
+  <identifier type="isbn">0203138783</identifier>
+  <identifier type="lccn">2011028404</identifier>
+  <identifier type="oclc">707966481</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">110706</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607043416.5</recordChangeDate>
+    <recordIdentifier>16858098</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

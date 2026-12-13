@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Description
 
-Artist who works across jewellery, masks, painting, sculpture and mixed media.
+Heiltsuk artist, born in 1975 and based in Vancouver, of Heiltsuk, French and Scottish ancestry. He uses Northwest Coast formline design in painting, carving and jewellery.
 
 ## Why it matters
 
@@ -39,7 +39,8 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: Wikidata [Q121344554](https://www.wikidata.org/wiki/Q121344554). #TODO - nationality and nation not given on Wikidata; check.
+- Source: Wikidata [Q121344554](https://www.wikidata.org/wiki/Q121344554).
+- 13 December 2026, description from [Equinox Gallery](https://www.equinoxgallery.com/artists/shawn-hunt) and [Lattimer Gallery](https://lattimergallery.com/collections/shawn-hunt); they differ on the birthplace.
 
 ## Recommended in
 

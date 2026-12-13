@@ -2,6 +2,26 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-13 (night) — to-do list: artists and websites pass
+
+- Artists: added fuller descriptions for 11, with sources in each file's Notes (Deirup, Shen, Paloma, Markus, Carlson, Legler, Kantarovsky, Schmieg, Hunt, Berkery, then Nandi Loaf).
+- Removed the old "check the name" lines for Deirup and Shen: both are identified.
+- Websites: 4Columns closed in June 2026 and its link was wrong (now 4columns.org). Updated links for Universes in Universe, East Art Mags and Third Text; old links kept in Notes. Aliases: 4Columns.
+- Confirmed still publishing: The Believer, October, Third Text.
+- Still open: Juxtapoz and This is tomorrow (status), Deformal (founders), and sites that need opening by hand.
+- Daily Lazy and M-kos marked as gone (Kim agreed); old addresses kept in Notes.
+- TODO.md: 106 to 83.
+- Kim ran get-covers and update-lc-subjects: 47 LC records and subjects added. New covers checked by eye; six blanks or text pages moved to `sources/covers-rejected/`. Old Hicks ebook cover moved to `_to_delete/`.
+- Still to do: some older committed covers are blank placeholders.
+
+## 2026-12-13 (night) — to-do list: books pass
+
+- TODO.md 118 → 106. 17 books updated: publishers added, first years settled (Barcsay 1953, Hyde 1983), authorship of the Running Fence book settled.
+- Cite Them Right 13th edition no longer asks for place of publication ([Westminster guide](https://libguides.westminster.ac.uk/referencing/faqs)), so those `#TODO`s are closed. Places already in citations are left alone.
+- Hicks: ISBN was the ebook; now the Penguin 2026 paperback, 9781804950005. Its shop links are built from the ISBN and not tested.
+- *Art Reboot*: gallery says 2022, Google Books says 2006 for the same ISBN. Left `#TODO`.
+- Not committed.
+
 ## 2026-12-13 (later) — Kim's answers applied
 
 - 16 works updated from the answers in their Notes: Benjamin Spiers (retitled), Robert Taplin, Claire Fontaine, Artists' Drawing Techniques, ArtLinkArt, the Art School Drive folder, Becoming Forest, Art Rooms (gone), Con.text (ceased), AIGA Eye on Design, The Third Rail, Art Handler, AAAARG (closed) and Collecteurs.

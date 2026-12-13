@@ -13,6 +13,9 @@ citation: "Danto, A., Iles, C., Spector, N. and Stokić, J. (2010) *Marina Abram
 bookshop: "https://uk.bookshop.org/a/18816/9780870707476"
 amazon: "https://www.amazon.co.uk/dp/0870707477?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780870707476"
+lc_subjects:
+  - "Abramovic, Marina -- Exhibitions"
+  - "Performance art -- Exhibitions"
 topics: []
 score: 0
 mentions: 1

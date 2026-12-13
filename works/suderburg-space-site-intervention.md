@@ -13,6 +13,9 @@ citation: "Suderburg, E. (ed.) (2000) *Space, Site, Intervention: Situating Inst
 bookshop: "https://uk.bookshop.org/a/18816/9780816631599"
 amazon: "https://www.amazon.co.uk/dp/081663159X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780816631599"
+lc_subjects:
+  - "Installations (Art)"
+  - "Environment (Art)"
 topics: []
 score: 0
 mentions: 1

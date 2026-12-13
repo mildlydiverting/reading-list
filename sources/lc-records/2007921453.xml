@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Mirror of the world</title>
+    <subTitle>a new history of art</subTitle>
+  </titleInfo>
+  <titleInfo type="alternative">
+    <title>New history of art</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Bell, Julian,</namePart>
+    <namePart type="date">1952-</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">New York, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Thames &amp; Hudson</namePart>
+    </agent>
+    <dateIssued>2007</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>496 p. : Ill. (some col.) ; 27 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Julian Bell.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>History</topic>
+  </subject>
+  <classification authority="lcc">N5300 .B428 2007</classification>
+  <identifier type="isbn">9780500238370</identifier>
+  <identifier type="isbn">0500238375</identifier>
+  <identifier type="lccn">2007921453</identifier>
+  <identifier type="oclc">173848594</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">ZHV</recordContentSource>
+    <recordCreationDate encoding="marc">070122</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607015552.5</recordChangeDate>
+    <recordIdentifier>14706369</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

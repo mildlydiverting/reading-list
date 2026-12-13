@@ -35,7 +35,7 @@ On the reading list of an artist in Modern Art Oxford's Tender Grounds, who work
 
 ## Notes
 
-#TODO - place of publication not in the record.
+(13 December 2026) Place of publication is not needed (Cite Them Right, 13th edition).
 - 9 Dec 2026: Bookshop link removed: no Bookshop page for 9781916323483 (404). ISBN and Amazon link kept.
 
 ## Recommended in

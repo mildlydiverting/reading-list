@@ -13,6 +13,8 @@ citation: "Bryson, N. (1990) *Looking at the Overlooked: Four Essays on Still Li
 bookshop: "https://uk.bookshop.org/a/18816/9780948462061"
 amazon: "https://www.amazon.co.uk/dp/094846206X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780948462061"
+lc_subjects:
+  - "Still-life painting"
 topics: []
 score: 0
 mentions: 1

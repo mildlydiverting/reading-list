@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>lure of the object</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Melville, Stephen W.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Sterling and Francine Clark Art Institute.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="marcgt">conference publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026068">Conference papers and proceedings.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2005</dateIssued>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Williamstown, Mass</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">New Haven</placeTerm>
+    </place>
+    <agent>
+      <namePart>Sterling and Francine Clark Art Institute</namePart>
+    </agent>
+    <agent>
+      <namePart>Distributed by Yale University Press</namePart>
+    </agent>
+    <dateIssued>c2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>x, 218 p. : ill. ; 25 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">The lure of Leonardo / John Brewer -- Dan Graham Inc. and the fetish of self-property / Emily Apter -- Quiccheberg and the copious object : Wenzel Jamnitzer's silver writing box / Mark A. Meadow -- Naturalezas mexicanas : objects as cultural signifiers in Mexican art, c. 1760-1875 / Edward J. Sullivan -- Material as language in contemporary art / Christian Scheidemann -- Art in the age of visual culture : France in the 1930s? / Martha Ward -- Photography's expanded field / George Baker -- Some object histories and the materiality of the sculptural object / Malcolm Baker -- Encountering the object / Karen Lang -- The object as subject / Ewa Lajer-Burcharth -- The surrealist situation of the photographed object / Margaret Iversen -- Eros and the readymade / Helen Molesworth -- Responding to allure / Martha Buskirk -- The lure of the object / Marcia Pointon.</tableOfContents>
+  <note type="statement of responsibility">edited by Stephen Melville.</note>
+  <note>Based on the proceedings of a conference held Apr. 30-May 1, 2004 at the Sterling and Francine Clark Art Institute, Williamstown, Mass.</note>
+  <note type="bibliography">Includes bibliographical references.</note>
+  <subject authority="lcsh">
+    <topic>Masterpiece, Artistic</topic>
+    <genre>Congresses</genre>
+  </subject>
+  <classification authority="lcc">N72.5 .L87 2005</classification>
+  <classification authority="ddc" edition="22">709</classification>
+  <classification authority="ddc" edition="22">701.04</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Clark studies in the visual arts</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">0931102618</identifier>
+  <identifier type="isbn">0300103379</identifier>
+  <identifier type="isbn">9780931102615</identifier>
+  <identifier type="isbn">9780300103373</identifier>
+  <identifier type="lccn">2005049791</identifier>
+  <identifier type="oclc">58830855</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0668/2005049791-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0668/2005049791-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">050524</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606215818.6</recordChangeDate>
+    <recordIdentifier>13980053</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

@@ -15,6 +15,8 @@ citation: "Hoffmann, J. (ed.) (2012) *The Studio*. London: Whitechapel Gallery."
 bookshop: "https://uk.bookshop.org/a/18816/9780854881970"
 amazon: "https://www.amazon.co.uk/dp/0854881972?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780854881970"
+lc_subjects:
+  - "Artists' studios"
 topics: []
 score: 0
 mentions: 1

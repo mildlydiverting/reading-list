@@ -152,6 +152,8 @@ Update, later on 8 Dec: 22 of the 23 leftover people are now enriched (batch 10,
 
 ## Enrichment routine
 
+Cite Them Right 13th edition: no place of publication for books. Don't add a `#TODO` for a missing place.
+
 Look each book up with the Books and citations MCP (LC record first: it gives ISBN, LCCN, publisher and place). Write checked records to `data/enrichment/<date>-books-batch-N.json`, then run `python3 scripts/enrich-batch.py <file>` and `python3 scripts/build.py`. Never write an ISBN, publisher or date from memory; if it can't be confirmed, add a `#TODO` note.
 
 ## Pitfalls

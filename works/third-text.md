@@ -7,7 +7,7 @@ type: "website"
 status: "enriched"
 checked: false
 aliases: []
-url: "http://thirdtext.org/online"
+url: "https://www.tandfonline.com/journals/ctte20"
 topics: []
 score: 1
 mentions: 1
@@ -35,7 +35,7 @@ Suggested in the r/ContemporaryArt thread “list of online resources for contem
 
 ## Notes
 
-#TODO - could not check the link on 9 Dec 2026.
+13 December 2026: the journal is still publishing, with [articles online in 2026](https://www.tandfonline.com/toc/ctte20/current). The old link could not be checked. Link changed from http://thirdtext.org/online.
 
 ## Recommended in
 

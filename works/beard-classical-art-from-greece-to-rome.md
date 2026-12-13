@@ -13,6 +13,8 @@ citation: "Beard, M. and Henderson, J. (2001) *Classical Art: From Greece to Rom
 bookshop: "https://uk.bookshop.org/a/18816/9780192842374"
 amazon: "https://www.amazon.co.uk/dp/0192842374?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780192842374"
+lc_subjects:
+  - "Art, Classical"
 topics: []
 score: 0
 mentions: 1

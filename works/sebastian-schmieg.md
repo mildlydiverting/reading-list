@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Description
 
-German artist.
+Berlin artist born in 1983, who works with video, websites, software, books and lecture performances. He looks at how images and bodies circulate through algorithms, and at the hidden labour behind them.
 
 ## Why it matters
 
@@ -39,7 +39,8 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: Wikidata [Q137324492](https://www.wikidata.org/wiki/Q137324492). #TODO - add a fuller description.
+- Source: Wikidata [Q137324492](https://www.wikidata.org/wiki/Q137324492).
+- 13 December 2026, description from [transmediale](https://2023.transmediale.de/people/sebastian-schmieg) and [Monoskop](https://monoskop.org/Sebastian_Schmieg).
 
 ## Recommended in
 

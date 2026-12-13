@@ -2,7 +2,7 @@
 id: "hyde-gift"
 title: "The Gift: Creativity and the Artist in the Modern World"
 creator: "Lewis Hyde"
-year: 2007
+year: 1983
 type: "book"
 status: "enriched"
 checked: false
@@ -46,7 +46,7 @@ A classic for artists who want to think about money without giving up on generos
 
 ## Notes
 
-#TODO - first publication year not confirmed: the cited record is the 2007 Vintage edition, so 2007 is used for now
+(13 December 2026) First published 1983 ([Paris Review](https://www.theparisreview.org/blog/?p=139579)). The citation is the 2007 Vintage edition.
 
 ## Recommended in
 

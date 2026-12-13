@@ -55,7 +55,7 @@ BOOK - enrich as such.
     
 - ISBN: 978-9-6279-5647-1
 
-Enriched as a book on 13 December 2026, from the publisher's copyright line and details as given by Pavilion. #TODO - add the place of publication and check the ISBN against a library record.
+Enriched as a book on 13 December 2026, from the publisher's copyright line and details as given by Pavilion. #TODO - check the year: the gallery gives a 2022 copyright, Google Books lists this ISBN as 2006.
 
 ## Recommended in
 

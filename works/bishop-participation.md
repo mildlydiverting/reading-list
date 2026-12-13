@@ -15,6 +15,10 @@ citation: "Bishop, C. (ed.) (2006) *Participation*. London: Whitechapel Gallery.
 bookshop: "https://uk.bookshop.org/a/18816/9780262524643"
 amazon: "https://www.amazon.co.uk/dp/0262524643?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780262524643"
+lc_subjects:
+  - "Interactive art"
+  - "Arts audiences"
+  - "Authorship -- Sociological aspects"
 topics: []
 score: 0
 mentions: 1

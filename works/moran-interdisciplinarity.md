@@ -13,6 +13,10 @@ citation: "Moran, J. (2002) *Interdisciplinarity*. London: Routledge."
 bookshop: "https://uk.bookshop.org/a/18816/9780415251310"
 amazon: "https://www.amazon.co.uk/dp/0415251311?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780415251310"
+lc_subjects:
+  - "English literature -- History and criticism -- Theory, etc"
+  - "English literature -- Study and teaching"
+  - "Interdisciplinary approach in education"
 topics: []
 score: 0
 mentions: 1

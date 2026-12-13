@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <nonSort xml:space="preserve">The  </nonSort>
+    <title>politics of contemporary art biennials</title>
+    <subTitle>spectacles of critique, theory and art</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Kompatsiaris, Panos,</namePart>
+    <role>
+      <roleTerm type="text">author</roleTerm>
+    </role>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="rdacontent">still image</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <dateIssued encoding="marc">2017</dateIssued>
+    <issuance>monographic</issuance>
+  </originInfo>
+  <originInfo eventType="publication">
+    <place>
+      <placeTerm type="text">New York :</placeTerm>
+    </place>
+    <agent>
+      <namePart>Routledge,</namePart>
+      <role>
+        <roleTerm>publisher</roleTerm>
+      </role>
+    </agent>
+    <dateIssued>2017.</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>197 pages : illustrations ; 24 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Panos Kompatsiaris.</note>
+  <note>Based on the author's thesis (doctoral)--University of Edinburgh, 2015, under the title: Curating resistances : crisis and the limits of the political turn in contemporary art biennials.</note>
+  <note type="bibliography">Includes bibliographical references (pages 188-195) and index.</note>
+  <subject authority="lcsh">
+    <topic>Biennials (Art fairs)</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art and society</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+    <topic>Economic aspects</topic>
+  </subject>
+  <classification authority="lcc">N4396 .K66 2017</classification>
+  <classification authority="ddc" edition="23">701/.03</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Routledge advances in art and visual studies</title>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="isbn">9781138184589</identifier>
+  <identifier type="lccn">2016044955</identifier>
+  <recordInfo>
+    <descriptionStandard>rda</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">160928</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607072637.6</recordChangeDate>
+    <recordIdentifier>19293974</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

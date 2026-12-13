@@ -9,7 +9,7 @@ checked: false
 aliases: []
 isbn: "9781782215950"
 lccn: "2017471439"
-citation: "Galton, J. (2017) *The Encyclopedia of Oil Techniques*. New edn."
+citation: "Galton, J. (2017) *The Encyclopedia of Oil Techniques*. New edn. Search Press."
 bookshop: "https://uk.bookshop.org/a/18816/9781782215950"
 amazon: "https://www.amazon.co.uk/dp/1782215956?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19739705W"
@@ -42,7 +42,7 @@ The oil painting manual in a guide for self-taught artists.
 
 ## Notes
 
-#TODO - publisher and place not in the record; `year` is the first edition (1991, as The Encyclopedia of Oil Painting Techniques).
+(13 December 2026) Publisher (Search Press, 2017) from Library of Congress LCCN 2017471439. `year` is the first edition (1991, as The Encyclopedia of Oil Painting Techniques).
 
 ## Recommended in
 

@@ -13,6 +13,8 @@ citation: "Gaiger, J. (ed.) (2003) *Frameworks for Modern Art*. New Haven: Yale 
 bookshop: "https://uk.bookshop.org/a/18816/9780300101409"
 amazon: "https://www.amazon.co.uk/dp/0300101406?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780300101409"
+lc_subjects:
+  - "Art, Modern -- 20th century"
 topics: []
 score: 0
 mentions: 1

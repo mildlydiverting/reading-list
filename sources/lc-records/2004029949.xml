@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>New keywords</title>
+    <subTitle>a revised vocabulary of culture and society</subTitle>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Bennett, Tony,</namePart>
+    <namePart type="date">1947-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Grossberg, Lawrence.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Morris, Meaghan.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">mau</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Malden, MA</placeTerm>
+    </place>
+    <agent>
+      <namePart>Blackwell Pub.</namePart>
+    </agent>
+    <dateIssued>2005</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxvi, 427 p. ; 26 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">edited by Tony Bennett, Lawrence Grossberg, Meaghan Morris.</note>
+  <note>Rev. ed. of: Keywords / Raymond Williams. 1985.</note>
+  <note type="bibliography">Includes bibliographical references (p. [383]-416).</note>
+  <subject authority="lcsh">
+    <topic>English language</topic>
+    <topic>Etymology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>English language</topic>
+    <genre>Glossaries, vocabularies, etc</genre>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Social structure</topic>
+    <topic>Terminology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Culture</topic>
+    <topic>Terminology</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Sociolinguistics</topic>
+  </subject>
+  <subject authority="lcsh">
+    <topic>Vocabulary</topic>
+  </subject>
+  <classification authority="lcc">PE1580 .N49 2005</classification>
+  <classification authority="ddc" edition="22">422</classification>
+  <location>
+    <url displayLabel="Table of contents" usage="primary display">http://www.loc.gov/catdir/toc/ecip055/2004029949.html</url>
+  </location>
+  <location>
+    <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0802/2004029949-b.html</url>
+  </location>
+  <location>
+    <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0802/2004029949-d.html</url>
+  </location>
+  <relatedItem>
+    <titleInfo>
+      <title>Keywords</title>
+    </titleInfo>
+    <name type="personal">
+      <namePart>Williams, Raymond.</namePart>
+    </name>
+  </relatedItem>
+  <identifier type="isbn">9780631225683</identifier>
+  <identifier type="isbn">0631225684</identifier>
+  <identifier type="isbn">9780631225690</identifier>
+  <identifier type="isbn">0631225692</identifier>
+  <identifier type="lccn">2004029949</identifier>
+  <identifier type="oclc">57357498</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy0802/2004029949-b.html</url>
+    </location>
+  </relatedItem>
+  <relatedItem>
+    <location>
+      <url displayLabel="Publisher description">http://www.loc.gov/catdir/enhancements/fy0802/2004029949-d.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">041229</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606213632.9</recordChangeDate>
+    <recordIdentifier>13827387</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

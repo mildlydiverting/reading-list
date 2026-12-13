@@ -4,10 +4,10 @@ title: "De:Formal"
 creator: ""
 year:
 type: "website"
-url: "https://www.instagram.com/deformal_/"
 status: "enriched"
 checked: false
 aliases: []
+url: "https://www.instagram.com/deformal_/"
 topics: []
 score: 1
 mentions: 1
@@ -34,7 +34,9 @@ Suggested in the r/ContemporaryArt thread “Where do you find out what's happen
 
 ## Notes
 
-Its Instagram account is still posting (latest post checked by Kim: 6 November 2026): https://www.instagram.com/deformal_/p/DfYfyX3DSr_/. The old website, https://www.deformal.com, now returns a 404. The Reddit comment called it an online art magazine. #TODO - creator or founders, and when it began.
+Its Instagram account is still posting (latest post checked by Kim: 6 November 2026): https://www.instagram.com/deformal_/p/DfYfyX3DSr_/. The old website, https://www.deformal.com, now returns a 404. The Reddit comment called it an online art magazine.
+
+13 December 2026: [its About page](https://deformal.com/about), as indexed by search, says it was founded in New York in 2015. It does not name the founders. #TODO - creator or founders.
 
 ## Recommended in
 

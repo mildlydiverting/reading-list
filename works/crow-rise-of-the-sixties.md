@@ -13,6 +13,13 @@ citation: "Crow, T. (1996) *The Rise of the Sixties: American and European Art i
 bookshop: "https://uk.bookshop.org/a/18816/9780297835448"
 amazon: "https://www.amazon.co.uk/dp/0297835440?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780297835448"
+lc_subjects:
+  - "Art, American -- 20th century"
+  - "Art, European -- 20th century"
+  - "Art -- Political aspects -- United States -- History -- 20th century"
+  - "Art -- Political aspects -- Europe -- History -- 20th century"
+  - "Art and society -- United States -- History -- 20th century"
+  - "Art and society -- Europe -- History -- 20th century"
 topics: []
 score: 0
 mentions: 2

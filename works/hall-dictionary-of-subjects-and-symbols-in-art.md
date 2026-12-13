@@ -13,6 +13,9 @@ citation: "Hall, J. (1979) *Dictionary of Subjects and Symbols in Art*. Rev. edn
 bookshop: "https://uk.bookshop.org/a/18816/9780719529849"
 amazon: "https://www.amazon.co.uk/dp/0719529840?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780719529849"
+lc_subjects:
+  - "Art -- Themes, motives -- Dictionaries"
+  - "Symbolism in art -- Dictionaries"
 topics: []
 score: 0
 mentions: 1

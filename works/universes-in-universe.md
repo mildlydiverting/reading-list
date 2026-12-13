@@ -8,7 +8,7 @@ status: "enriched"
 checked: false
 aliases:
   - "Universe in Universe"
-url: "http://u-in-u.com/"
+url: "https://universes.art/en"
 topics: []
 score: 1
 mentions: 1
@@ -27,7 +27,7 @@ topics_suggested:
 
 ## Description
 
-Site on contemporary art worldwide, with news and long-running coverage of biennials.
+Site on contemporary art worldwide, with long-running coverage of biennials. Published by Gerhard Haupt and Pat Binder since 1997, in English, German and Spanish.
 
 ## Why it matters
 
@@ -35,7 +35,7 @@ Suggested in the r/ContemporaryArt thread “[Discussion] Contemporary Art News?
 
 ## Notes
 
-#TODO - checked 9 Dec 2026: page loads but gives no details; add who runs it.
+13 December 2026: publishers and start date from the [About page](https://universes.art/en/about). Link changed from http://u-in-u.com/.
 
 ## Recommended in
 

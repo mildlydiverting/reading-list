@@ -13,6 +13,12 @@ citation: "Reilly, M. (2018) *Curatorial Activism: Towards an Ethics of Curating
 bookshop: "https://uk.bookshop.org/a/18816/9780500239704"
 amazon: "https://www.amazon.co.uk/dp/0500239703?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780500239704"
+lc_subjects:
+  - "Art and society"
+  - "Art museums -- Curatorship"
+  - "Art -- Exhibitions -- Philosophy"
+  - "Art -- Exhibitions -- Social aspects"
+  - "Art museum curators"
 topics: []
 score: 0
 mentions: 1

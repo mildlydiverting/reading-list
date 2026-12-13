@@ -5,12 +5,12 @@ creator: ""
 year:
 born: 1982
 died:
-nationality:
+nationality: "Russian"
 type: "artist"
 status: "enriched"
 checked: false
 aliases: []
-url:
+url: "https://modernart.net/artists/kantarovsky"
 wikipedia:
 wikidata: "Q114796338"
 ulan:
@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Description
 
-Painter.
+Painter born in Moscow in 1982, who moved to the United States as a child and lives in New York. His figurative paintings pair dark humour with unease; he also makes sculpture, animation and prints.
 
 ## Why it matters
 
@@ -39,7 +39,8 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: Wikidata [Q114796338](https://www.wikidata.org/wiki/Q114796338). #TODO - identified on Wikidata (born 1982); add nationality and a fuller description.
+- Source: Wikidata [Q114796338](https://www.wikidata.org/wiki/Q114796338).
+- 13 December 2026, description from [Modern Art](https://modernart.net/artists/kantarovsky) and [Capitain Petzel](https://capitainpetzel.de/artists/70-sanya-kantarovsky).
 
 ## Recommended in
 

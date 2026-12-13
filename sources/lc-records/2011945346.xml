@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Modern sculpture reader</title>
+  </titleInfo>
+  <name type="personal">
+    <namePart>Wood, Jon.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Hulks, David.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Potts, Alex.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">enk</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Leeds</placeTerm>
+    </place>
+    <place>
+      <placeTerm type="text">Los Angeles</placeTerm>
+    </place>
+    <agent>
+      <namePart>Henry Moore Institute</namePart>
+    </agent>
+    <agent>
+      <namePart>J. Paul Getty Museum</namePart>
+    </agent>
+    <dateIssued>2012</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xxx, 511 p. ; 24 cm.</extent>
+  </physicalDescription>
+  <tableOfContents type="Contents">Introduction : The idea of modern sculpture / Alex Potts -- Nineteenth-century inheritance -- from The problem of form in the fine arts / Adolf von Hildebrand -- from Rodin : Book two / Rainer Maria Rilke -- Impressionism in sculpture : an explanation / Medardo Rosso -- from Abstraction and empathy / Wilhelm Worringer -- Modernism and anti-modernism -- Technical manifesto of futurist sculpture / Umberto Boccioni -- Duchamp-Villon / Guillaume Apollinaire -- from African sculpture / Carl Einstein -- Sculpture : an essay / Eric Gill -- Material of painting sculpture and architecture / Raoul Hausmann -- The fable of the Little Tin Fish / André Salmon -- The essence of sculpture / Daniel-Henry Kahnweiler -- Brancusi / Ezra Pound -- Into production! / Osip Brik -- Sculpture and solid / Katarzyna Kobro -- Alberto Giacometti / Michel Leiris -- The problem of the relationship between man and object : let us declare war on chests of drawers and sideboards / Vladimir Tatlin.</tableOfContents>
+  <tableOfContents>The object as revealed in surrealist experiment / Salvador Dalí -- from The meaning of modern sculpture / R.H. Wilenski -- God-table-bowl / Maurice Raynal -- from Stones of Rimini / Adrian Stokes -- Picasso sculptor / Julio González -- from Mad love / André Breton -- Sculpture : carving and construction in space / Naum Gabo -- Introduction to Modern plastic art : elements of reality, volume and disintegration / Carola Giedion-Welcker -- The new Bauhaus and space relationships / László Moholy-Nagy -- Sculpture dead language / Arturo Martini -- The new sculpture and the anti-sculptural -- The search for the absolute / Jean-Paul Sartre -- The new sculpture / Clement Greenberg -- The new sculpture / David Smith -- from The art of sculpture / Herbert Read -- Statement / Germaine Richier -- The metallization of a dream / Eduardo Paolozzi -- Specific objects / Donald Judd -- Mmmmmmm ... Manifesto (a fragment) / David Medalla.</tableOfContents>
+  <tableOfContents>Apropos of "readymades" / Marcel Duchamp -- from Assemblages, environments and happenings / Allan Kaprow -- Notes on sculpture, Part 2 / Robert Morris -- In conversation with Carla Lonzi / Pino Pascali -- Edifices / Jean Dubuffet -- Two sculptures by Anthony Caro / Michael Fried -- Hard and soft / David Sylvester -- The dematerialization of art / Lucy Lippard and John Chandler -- from Beyond modern sculpture / Jack Burnham -- Contingent / Eva Hesse -- An interview with Robert Smithson / Robert Smithson, Patricia Norvell -- from The urban revolution / Henri Lefebvre -- Underneath the arches / Gilbert and George -- An interview with Carl Andre / Carl Andre, Phyllis Tuchman -- Drum set / Claes Oldenburg -- Questions to Joseph Beuys / Jörg Schellmann, Bernd Klüser and Joseph Beuys -- Modernism, freedom, sculpture / William Tucker.</tableOfContents>
+  <tableOfContents>Post-modernity and the negation and persistence of the sculptural -- Sculpture in the expanded field / Rosalind Krauss -- Interview with Peter Eisenman / Richard Serra, Peter Eisenman -- Michael Asher and the conclusion of modern sculpture / Benjamin Buchloh -- Preconditions / Tony Cragg -- from Being and circumstance : notes toward a conditional art / Robert Irwin -- Notes on Vienna, and on a piece for the Vienna Festival / Vito Acconci -- The gallery as a gesture / Brian O'Doherty -- Breaking the silence / Bruce Nauman, Joan Simon -- The passion for sculpture : a conversation with Alain Kirili / Louise Bourgeois, Alain Kirili -- The object of sculpture / Gareth Jones -- Angels and gnomes : German tribal art / Georg Baselitz -- Lecture at the University of Miami / Max Neuhaus -- Untitled / Jannis Kounellis -- Interview / Rachel Whiteread, Andrea Rose -- A method for sorting cows / Edward Allington -- Eleven theses on sculpture / John Lechte -- from Art and the city / Walter Grasskamp -- Between work and world : Gabriel Orozco / Guy Brett -- "Truth" and "truth to material" : reflecting on the sculptural legacy of Henry Moore / Susan Hiller.</tableOfContents>
+  <note type="statement of responsibility">edited by Jon Wood, David Hulks and Alex Potts.</note>
+  <note>Originally published: Leeds : Henry Moore Institute, 2007.</note>
+  <note type="bibliography">Includes bibliographical references and index.</note>
+  <subject authority="lcsh">
+    <topic>Sculpture, Modern</topic>
+    <temporal>20th century</temporal>
+  </subject>
+  <classification authority="lcc">NB198 .M65 2012</classification>
+  <classification authority="ddc" edition="23">735/.23</classification>
+  <identifier type="isbn">9781606061060</identifier>
+  <identifier type="isbn">1606061062</identifier>
+  <identifier type="lccn">2011945346</identifier>
+  <identifier type="oclc">759909851</identifier>
+  <relatedItem>
+    <location>
+      <url displayLabel="Contributor biographical information">http://www.loc.gov/catdir/enhancements/fy1506/2011945346-b.html</url>
+    </location>
+  </relatedItem>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">BTCTA</recordContentSource>
+    <recordCreationDate encoding="marc">111213</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607045033.7</recordChangeDate>
+    <recordIdentifier>17082388</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

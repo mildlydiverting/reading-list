@@ -13,6 +13,10 @@ citation: "O'Doherty, B. (1999) *Inside the White Cube: The Ideology of the Gall
 bookshop: "https://uk.bookshop.org/a/18816/9780520220409"
 amazon: "https://www.amazon.co.uk/dp/0520220404?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780520220409"
+lc_subjects:
+  - "Space (Art)"
+  - "Installations (Art)"
+  - "Environment (Art)"
 topics: []
 score: 0
 mentions: 1

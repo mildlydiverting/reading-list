@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Christo and Jeanne-Claude</title>
+    <subTitle>remembering the Running fence</subTitle>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>O'Doherty, Brian.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Christo,</namePart>
+    <namePart type="date">1935-2020</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Jeanne-Claude,</namePart>
+    <namePart type="date">1935-2009</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Clough, G. Wayne.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Anderson, Edwin C.,</namePart>
+    <namePart type="date">1931-</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Broun, Elizabeth.</namePart>
+  </name>
+  <name type="personal">
+    <namePart>Gurney, George.</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Smithsonian American Art Museum.</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">government publication</genre>
+  <genre authority="rdacontent">text</genre>
+  <genre authority="lcgft" valueURI="https://id.loc.gov/authorities/genreForms/gf2014026098">Exhibition catalogs.</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">dcu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Washington, DC</placeTerm>
+    </place>
+    <agent>
+      <namePart>Smithsonian American Art Museum</namePart>
+    </agent>
+    <dateIssued>2010</dateIssued>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>178 p. : chiefly ill. (some col.) ; 32 cm.</extent>
+  </physicalDescription>
+  <note type="statement of responsibility">Brian O'Doherty ; with contributions by G. Wayne Clough, Edwin C. Anderson Jr., and Elizabeth Broun ; exhibition curator, George Gurney.</note>
+  <note>"Published on the occasion of the exhibition Christo and Jeanne-Claude: Remembering the Running Fence, Sonoma and Marin Counties, California, 1972-1976, a Documentation Exhibition, held at the Smithsonian American Art Museum, Washington DC, April 2-September 26, 2010."</note>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Christo,</namePart>
+      <namePart type="date">1935-2020</namePart>
+    </name>
+    <titleInfo>
+      <title>Running fence</title>
+    </titleInfo>
+    <genre>Exhibitions</genre>
+  </subject>
+  <subject authority="lcsh">
+    <name type="personal">
+      <namePart>Jeanne-Claude,</namePart>
+      <namePart type="date">1935-2009</namePart>
+    </name>
+    <genre>Exhibitions</genre>
+  </subject>
+  <classification authority="lcc">N7193.C5 A7433 2010</classification>
+  <classification authority="ddc" edition="22">709.2</classification>
+  <identifier type="isbn">9780520266469</identifier>
+  <identifier type="lccn">2009053128</identifier>
+  <recordInfo>
+    <descriptionStandard>aacr</descriptionStandard>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">091217</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250607033502.1</recordChangeDate>
+    <recordIdentifier>16026410</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+  </recordInfo>
+</mods>

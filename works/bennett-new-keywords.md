@@ -13,6 +13,13 @@ citation: "Bennett, T., Grossberg, L. and Morris, M. (eds) (2005) *New Keywords:
 bookshop: "https://uk.bookshop.org/a/18816/9780631225683"
 amazon: "https://www.amazon.co.uk/dp/0631225684?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780631225683"
+lc_subjects:
+  - "English language -- Etymology"
+  - "English language -- Glossaries, vocabularies, etc"
+  - "Social structure -- Terminology"
+  - "Culture -- Terminology"
+  - "Sociolinguistics"
+  - "Vocabulary"
 topics: []
 score: 0
 mentions: 1

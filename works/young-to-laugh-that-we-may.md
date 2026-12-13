@@ -9,7 +9,7 @@ checked: false
 aliases: []
 isbn: "9781606999943"
 lccn: "2016947863"
-citation: "Bray, G. and Young, F. (eds) (2017) *To Laugh That We May Not Weep: The Life and Art of Art Young*. Introduction by A. Spiegelman."
+citation: "Bray, G. and Young, F. (eds) (2017) *To Laugh That We May Not Weep: The Life and Art of Art Young*. Introduction by A. Spiegelman. Fantagraphics."
 amazon: "https://www.amazon.co.uk/dp/160699994X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781606999943"
 lc_subjects:
@@ -41,7 +41,7 @@ A key figure in political cartooning. On a Goodreads list of artists' writings, 
 
 ## Notes
 
-#TODO - publisher and place not settled: the Open Library record names W. W. Norton (likely the distributor).
+(13 December 2026) Publisher: [Fantagraphics](https://www.fantagraphics.com/products/to-laugh-that-we-may-not-weep).
 - 9 Dec 2026: Bookshop link removed: no Bookshop page for 9781606999943 (404). ISBN and Amazon link kept.
 
 ## Recommended in

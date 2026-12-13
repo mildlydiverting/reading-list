@@ -39,7 +39,9 @@ Recommended for theory of recent art, including sculpture and installation. Sugg
 
 ## Notes
 
-Checked 9 Dec 2026: loads; newest issue listed was no. 188 (spring 2024). #TODO - check whether newer issues exist.
+Checked 9 Dec 2026: loads; newest issue listed was no. 188 (spring 2024).
+
+13 December 2026: still publishing; [articles are listed from December 2025](https://www.researcher.life/journal/october/17943).
 
 ## Recommended in
 

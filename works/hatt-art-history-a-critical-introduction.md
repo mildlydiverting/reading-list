@@ -13,6 +13,8 @@ citation: "Hatt, M. and Klonk, C. (2006) *Art History: A Critical Introduction t
 bookshop: "https://uk.bookshop.org/a/18816/9780719069581"
 amazon: "https://www.amazon.co.uk/dp/0719069580?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780719069581"
+lc_subjects:
+  - "Art -- Historiography"
 topics: []
 score: 0
 mentions: 1

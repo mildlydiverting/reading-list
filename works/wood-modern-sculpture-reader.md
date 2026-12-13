@@ -13,6 +13,8 @@ citation: "Wood, J., Hulks, D. and Potts, A. (eds) (2012) *Modern Sculpture Read
 bookshop: "https://uk.bookshop.org/a/18816/9781606061060"
 amazon: "https://www.amazon.co.uk/dp/1606061062?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781606061060"
+lc_subjects:
+  - "Sculpture, Modern -- 20th century"
 topics: []
 score: 0
 mentions: 1

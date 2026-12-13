@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><mods xmlns="http://www.loc.gov/mods/v3" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="3.8" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd">
+  <titleInfo>
+    <title>Meaning in the visual arts: papers in and on art history</title>
+  </titleInfo>
+  <name type="personal" usage="primary">
+    <namePart>Panofsky, Erwin,</namePart>
+    <namePart type="date">1892-1968</namePart>
+  </name>
+  <name type="corporate">
+    <namePart>Ralph Ellison Collection (Library of Congress)</namePart>
+  </name>
+  <typeOfResource>text</typeOfResource>
+  <genre authority="marcgt">bibliography</genre>
+  <genre authority="rdacontent">text</genre>
+  <originInfo>
+    <place>
+      <placeTerm authority="marccountry" type="code">nyu</placeTerm>
+    </place>
+    <issuance>monographic</issuance>
+    <place>
+      <placeTerm type="text">Garden City, N.Y</placeTerm>
+    </place>
+    <agent>
+      <namePart>Doubleday</namePart>
+    </agent>
+    <dateIssued>1955</dateIssued>
+    <edition>[1st ed.]</edition>
+  </originInfo>
+  <language>
+    <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+  </language>
+  <physicalDescription>
+    <form authority="marcform">print</form>
+    <form authority="rdamedia" type="media">unmediated</form>
+    <form authority="rdacarrier" type="carrier">volume</form>
+    <extent>xviii, 362 p. illus. 18 cm.</extent>
+  </physicalDescription>
+  <note>Signed by Ralph Ellison on half-title. DLC</note>
+  <note type="bibliography">Bibliography: p. vi-x. Bibliographical footnotes.</note>
+  <subject authority="lcsh">
+    <topic>Art</topic>
+  </subject>
+  <classification authority="lcc">N7445 .P22</classification>
+  <classification authority="ddc">704.91</classification>
+  <relatedItem type="series">
+    <titleInfo>
+      <title>Doubleday anchor books</title>
+      <partNumber>A59</partNumber>
+    </titleInfo>
+  </relatedItem>
+  <identifier type="lccn">55009754</identifier>
+  <recordInfo>
+    <recordContentSource authority="marcorg">DLC</recordContentSource>
+    <recordCreationDate encoding="marc">730220</recordCreationDate>
+    <recordChangeDate encoding="iso8601">20250606183749.2</recordChangeDate>
+    <recordIdentifier>1220886</recordIdentifier>
+    <recordOrigin>Converted from MARCXML to MODS version 3.8 using MARC21slim2MODS3-8_XSLT1-0.xsl
+				(Revision 1.172 20230208)</recordOrigin>
+    <languageOfCataloging>
+      <languageTerm authority="iso639-2b" type="code">eng</languageTerm>
+    </languageOfCataloging>
+  </recordInfo>
+</mods>

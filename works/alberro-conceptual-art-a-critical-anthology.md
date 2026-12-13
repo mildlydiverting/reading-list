@@ -13,6 +13,8 @@ citation: "Alberro, A. and Stimson, B. (eds) (2000) *Conceptual Art: A Critical 
 bookshop: "https://uk.bookshop.org/a/18816/9780262511179"
 amazon: "https://www.amazon.co.uk/dp/0262511177?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780262511179"
+lc_subjects:
+  - "Conceptual art"
 topics: []
 score: 0
 mentions: 1

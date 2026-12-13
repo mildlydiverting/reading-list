@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Description
 
-German visual artist.
+German artist born in Alzenau in 1983, who trained in fashion design. She makes abstract works from stitched, bleached and painted fabric over stretchers.
 
 ## Why it matters
 
@@ -39,7 +39,8 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: Wikidata [Q99393460](https://www.wikidata.org/wiki/Q99393460). #TODO - identified on Wikidata; add a fuller description.
+- Source: Wikidata [Q99393460](https://www.wikidata.org/wiki/Q99393460).
+- 13 December 2026, description from [Munchies Art Club](https://www.munchiesart.club/meike-legler-promising-textile-artist) and [an interview](https://www.ninunina.com/interviews/2021/4/26/textile-artist-meike-legler).
 
 ## Recommended in
 

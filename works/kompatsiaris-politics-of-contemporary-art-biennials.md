@@ -13,6 +13,10 @@ citation: "Kompatsiaris, P. (2017) *The Politics of Contemporary Art Biennials: 
 bookshop: "https://uk.bookshop.org/a/18816/9781138184589"
 amazon: "https://www.amazon.co.uk/dp/1138184586?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781138184589"
+lc_subjects:
+  - "Biennials (Art fairs)"
+  - "Art and society"
+  - "Art -- Economic aspects"
 topics: []
 score: 0
 mentions: 1

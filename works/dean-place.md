@@ -13,6 +13,10 @@ citation: "Dean, T. and Millar, J. (2005) *Place*. London: Thames & Hudson."
 bookshop: "https://uk.bookshop.org/a/18816/9780500930076"
 amazon: "https://www.amazon.co.uk/dp/0500930074?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780500930076"
+lc_subjects:
+  - "Place (Philosophy) in art"
+  - "Art, Modern -- 20th century"
+  - "Art, Modern -- 21st century"
 topics: []
 score: 0
 mentions: 1

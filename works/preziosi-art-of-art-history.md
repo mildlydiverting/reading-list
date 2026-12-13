@@ -13,6 +13,8 @@ citation: "Preziosi, D. (ed.) (2009) *The Art of Art History: A Critical Antholo
 bookshop: "https://uk.bookshop.org/a/18816/9780199229840"
 amazon: "https://www.amazon.co.uk/dp/0199229848?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780199229840"
+lc_subjects:
+  - "Art -- Historiography"
 topics: []
 score: 0
 mentions: 1
