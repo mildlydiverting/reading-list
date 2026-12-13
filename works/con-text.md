@@ -7,7 +7,7 @@ type: "website"
 status: "enriched"
 checked: false
 aliases: []
-url: "https://contemporarytext.co.uk/"
+url: "https://www.facebook.com/contemporarytext/"
 topics: []
 score: 1
 mentions: 1
@@ -26,7 +26,7 @@ topics_suggested:
 
 ## Description
 
-Contemporary art publication with print issues and features on artists and exhibitions.
+Contemporary art publication with print issues and features on artists and exhibitions. It appears to have stopped publishing in 2020, and its website has gone.
 
 ## Why it matters
 
@@ -34,7 +34,7 @@ Suggested in the r/ContemporaryArt thread “[Discussion] Contemporary Art News?
 
 ## Notes
 
-Checked 9 Dec 2026: online; posts undated. #TODO - who runs it and where.
+Checked 9 Dec 2026: online; posts undated. Old address: https://contemporarytext.co.uk/.
 https://www.facebook.com/contemporarytext/
 Looks to have ceased publishing in 2020, website gone.
 ## Recommended in

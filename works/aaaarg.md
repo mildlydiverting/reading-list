@@ -25,7 +25,7 @@ topics_suggested:
 
 ## Description
 
-Shadow library of art, theory and philosophy texts uploaded and shared by its users; you need an account to use it.
+A shadow library of art, theory and philosophy texts, founded by Sean Dockray and filled by its users. It had closed by 2024.
 
 ## Why it matters
 
@@ -33,7 +33,7 @@ Suggested in the r/ContemporaryArt thread “Digital art books and theory?”. [
 
 ## Notes
 
-#TODO - not checked: the site didn't answer an automated check on 9 Dec. It hosts uploaded copies of books, so decide whether to link it.
+Closed, so there is no live link. Sources: Kim’s Monoskop link; [Henry Warwick, Institute of Network Cultures](https://networkcultures.org/?p=18328).
 https://monoskop.org/AAAARG
 https://www.reddit.com/r/AAAARG/
 

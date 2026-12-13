@@ -10,7 +10,7 @@ type: "artist"
 status: "enriched"
 checked: false
 aliases: []
-url:
+url: "https://roberttaplin.com"
 wikipedia:
 wikidata: "Q21550131"
 ulan:
@@ -39,7 +39,7 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: Wikidata [Q21550131](https://www.wikidata.org/wiki/Q21550131) and [Museum of Non Visible Art](https://museumofnonvisibleart.com/interviews/robert-taplin/). Wikidata has one Robert Taplin: the sculptor with MTA Arts & Design work, which matches the New Haven sculptor's MTA commissions. #TODO - confirm this is the Robert Taplin the commenter meant (no context in the thread).
+- Source: Wikidata [Q21550131](https://www.wikidata.org/wiki/Q21550131) and [Museum of Non Visible Art](https://museumofnonvisibleart.com/interviews/robert-taplin/). Wikidata has one Robert Taplin: the sculptor with MTA Arts & Design work, which matches the New Haven sculptor's MTA commissions. Confirmed by Kim.
 - https://roberttaplin.com yup
 
 ## Recommended in

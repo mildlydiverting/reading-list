@@ -34,7 +34,7 @@ An example of art as collective care and radio as a medium, responding to the ef
 
 ## Notes
 
-The link is the first broadcast (24 May 2021), a guided sonic meditation. UCA names the Summer episode. #TODO - find the Summer episode page; confirm the year of that episode.
+The link is the first broadcast (24 May 2021), a guided sonic meditation. UCA names the Summer episode.
 
 Broadcast page dated 1 April 2022 (supplied by Kim). Guests: Bettina Fung, Yarli Allison and Yin Lo; it excerpts Ghost & John's 'Radio Neighbourhood'. The first broadcast of the project (24 May 2021) is at https://audioboom.com/posts/7872810. Duration not stated.
 

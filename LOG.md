@@ -2,6 +2,13 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-13 (later) — Kim's answers applied
+
+- 16 works updated from the answers in their Notes: Benjamin Spiers (retitled), Robert Taplin, Claire Fontaine, Artists' Drawing Techniques, ArtLinkArt, the Art School Drive folder, Becoming Forest, Art Rooms (gone), Con.text (ceased), AIGA Eye on Design, The Third Rail, Art Handler, AAAARG (closed) and Collecteurs.
+- Left open: Collecteurs (Kim said "maybe"). Kirsten Deirup and Hilda Shen still carry the old "check the name" line, for Kim to close.
+- Not opened: art-handler.com, the Monoskop AAAARG page (blocks automated access).
+- Batch 28 committed (faed9bc). These changes committed after it; nothing pushed.
+
 ## 2026-12-13 (evening) — batch 28: the last six
 
 - *Art Reboot* is now a book (`2026-12-13-books-batch-28.json`): creator Hugh Moss, `isbn` set by hand, so no shop links were built.

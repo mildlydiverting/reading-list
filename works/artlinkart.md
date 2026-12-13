@@ -35,7 +35,7 @@ Suggested in the r/ContemporaryArt thread “list of online resources for contem
 
 ## Notes
 
-#TODO - could not check on 9 Dec 2026 (site blocks automated access).
+Automated check blocked on 9 Dec 2026; confirmed working by Kim.
 
 Yup, working.
 |Artists|Exhibitions|Space|Artworks|Articles|On-scene Photos|

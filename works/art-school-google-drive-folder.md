@@ -27,7 +27,7 @@ topics_suggested:
 
 ## Description
 
-Shared Google Drive folder called “Art School”, passed around Reddit, of essays and chapters on critical theory for artists.
+Shared Google Drive folder called “Art School”, of essays and chapters on critical theory for artists. It was shared by an art professor during lockdown and passed around Reddit.
 
 ## Why it matters
 
@@ -35,7 +35,7 @@ Recommended several times as a ready-made critical theory reader for artists wit
 
 ## Notes
 
-Checked 9 Dec 2026: the folder opens, but its contents couldn't be listed automatically. #TODO - open it by hand to see what's in it; it may hold copyright texts.
+Checked 9 Dec 2026: the folder opens, but its contents couldn't be listed automatically.
 
 Yes, LInk to the drive - its valuable, shared by a art prof during lockdown.
 

@@ -8,6 +8,7 @@ status: "enriched"
 checked: false
 aliases:
   - "arthandlermag"
+url: "http://art-handler.com"
 topics: []
 score: 1
 mentions: 1
@@ -26,15 +27,15 @@ topics_suggested:
 
 ## Description
 
-Art Handler magazine.
+A magazine about the behind-the-scenes work of the art world, launched in 2014 by the artist Clynton Lowry.
 
 ## Why it matters
 
-Suggested in the r/ContemporaryArt thread “Where do you find out what's happening in the contemporary art world?”.
+It looks at art through the people who move, hang and care for it. Suggested in the r/ContemporaryArt thread “Where do you find out what's happening in the contemporary art world?”.
 
 ## Notes
 
-#TODO - no link given; not checked.
+Source: [Hyperallergic interview with the founder](https://hyperallergic.com/456267/an-art-handlers-magazine-breaks-down-art-world-myths/). The site itself could not be fetched on 13 Dec 2026.
 
 http://art-handler.com
 https://www.instagram.com/arthandlermag/?hl=en

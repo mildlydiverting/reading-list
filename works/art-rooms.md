@@ -8,7 +8,7 @@ status: "enriched"
 checked: false
 aliases:
   - "art-rooms.org"
-url: "https://www.art-rooms.org/"
+url:
 topics: []
 score: 1
 mentions: 1
@@ -27,7 +27,7 @@ topics_suggested:
 
 ## Description
 
-Art site at art-rooms.org.
+Art website formerly at art-rooms.org. It is no longer online.
 
 ## Why it matters
 
@@ -35,7 +35,7 @@ Suggested in the r/ContemporaryArt thread “[Discussion] Contemporary Art News?
 
 ## Notes
 
-#TODO - could not check on 9 Dec 2026 (site did not answer).
+Old address: https://www.art-rooms.org/ (did not answer on 9 Dec 2026).
 
 Site is gone.
 

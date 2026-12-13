@@ -8,6 +8,7 @@ status: "enriched"
 checked: false
 aliases:
   - "@Collecteurs"
+url: "https://www.collecteurs.com"
 topics: []
 score: 1
 mentions: 1
@@ -25,7 +26,7 @@ topics_suggested:
 
 ## Description
 
-Collective account on Instagram.
+An online platform calling itself “The Museum of Private Collections”, with a magazine, courses and free collection management software. Probably the account meant in the thread.
 
 ## Why it matters
 
@@ -33,7 +34,7 @@ Suggested in the r/ContemporaryArt thread “Who are some of your favorite conte
 
 ## Notes
 
-#TODO - no link given; not checked.
+#TODO - Kim thinks this is probably the right Collecteurs; confirm.
 https://www.instagram.com/collecteursmuseum/
 maybe?
 https://www.collecteurs.com

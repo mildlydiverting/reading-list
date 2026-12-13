@@ -41,7 +41,7 @@ The drawing manual in a guide for self-taught artists.
 
 ## Notes
 
-#TODO - the LC record for the 2nd edition is the US (New York) printing; this ISBN is the UK one. First edition 2017.
+the LC record for the 2nd edition is the US (New York) printing; this ISBN is the UK one. First edition 2017.
 
 Thats OK. Leave as is.
 

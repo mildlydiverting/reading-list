@@ -26,7 +26,7 @@ topics_suggested: []
 
 ## Description
 
-AIGA's online magazine about graphic design, with articles on typography, branding and design history.
+Online magazine about graphic design from AIGA, the US professional design association, with articles on typography, branding and design history. It was scaled back in 2022; the archive is still online.
 
 ## Why it matters
 
@@ -34,7 +34,7 @@ Recommended for its coverage of avant-garde design. Suggested in the r/Contempor
 
 ## Notes
 
-Checked 9 Dec 2026: loads, but the newest article seen was from December 2022. #TODO - check whether it is still publishing.
+Checked 9 Dec 2026: loads, but the newest article seen was from December 2022. See Kim’s note below: scaled back in 2022, archive still online.
 
 'Streamlined' in 2022 but archive still available https://www.instagram.com/p/C8r3W65vlvW/?hl=en 
 https://eyeondesign.aiga.org/about/

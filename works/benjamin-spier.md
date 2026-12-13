@@ -1,16 +1,17 @@
 ---
 id: "benjamin-spier"
-title: "Benjamin Spier"
+title: "Benjamin Spiers"
 creator: ""
 year:
-born:
+born: 1972
 died:
-nationality:
+nationality: "British"
 type: "artist"
 status: "enriched"
 checked: false
-aliases: []
-url:
+aliases:
+  - "Benjamin Spier"
+url: "https://saatchiyates.com/artists/benjamin-spiers"
 wikipedia:
 wikidata:
 ulan:
@@ -27,11 +28,11 @@ topics_suggested:
   - "art-since-2000"
 ---
 
-# Benjamin Spier
+# Benjamin Spiers
 
 ## Description
 
-Probably the London painter Benjamin Spiers, whose distorted figures and portraits mix Cubism and Surrealism with Baroque drama.
+Painter born in Plymouth in 1972, who studied at Falmouth and Goldsmiths. His oil paintings of distorted, dreamlike figures mix Surrealism, Cubism and abstraction.
 
 ## Why it matters
 
@@ -39,7 +40,7 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: [City & Guilds of London Art School](https://www.cityandguildsartschool.ac.uk/ben-spiers/). #TODO - confirm the thread's “Benjamin Spier” is Benjamin Spiers (likely: same comment misspells other names); if so, correct the title and keep the old spelling in aliases.
+- Source: [City & Guilds of London Art School](https://www.cityandguildsartschool.ac.uk/ben-spiers/). Confirmed by Kim: Benjamin Spiers. Biography from [Saatchi Yates](https://saatchiyates.com/artists/benjamin-spiers).
 
 https://saatchiyates.com/artists/benjamin-spiers
 Yup

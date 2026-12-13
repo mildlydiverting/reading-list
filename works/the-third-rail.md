@@ -7,6 +7,7 @@ type: "website"
 status: "enriched"
 checked: false
 aliases: []
+url: "http://thirdrailquarterly.org/"
 topics: []
 score: 1
 mentions: 1
@@ -25,7 +26,7 @@ topics_suggested:
 
 ## Description
 
-Magazine.
+A free, non-profit periodical on modern and contemporary art, politics, philosophy and culture, with essays, interviews, writing and artists’ projects.
 
 ## Why it matters
 
@@ -33,7 +34,7 @@ Suggested in the r/ContemporaryArt thread “Where do you find out what's happen
 
 ## Notes
 
-#TODO - no link given and not checked; identify which 'Third Rail' is meant.
+Identified from Kim’s link. Also checked: [Plug In shop listing](https://shop.plugin.org/products/the-third-rail-issue-11). Issue 14 accompanied an exhibition held in 2021.
 http://thirdrailquarterly.org/#information
 
 ## Recommended in
