@@ -2,12 +2,13 @@
 id: "meow-wolf-beginners-guide-to-installation-art"
 title: "Approachable Art: A Beginner's Guide to Installation Art"
 creator: "Meow Wolf"
-year:
+year: 2024
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://meowwolf.com/blob/approachable-art-a-beginners-guide-to-installation-art"
+citation: "Siroskey, A. (2024) 'Approachable art: a beginner's guide to installation art', *Meow Wolf*. Available at: https://meowwolf.com/blob/approachable-art-a-beginners-guide-to-installation-art"
 topics:
   - "installation-art"
   - "interactive-and-immersive-art"
@@ -27,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+A short introduction to installation art and its types, followed by practical advice from Meow Wolf artists: start small, use found materials, accept that work may not last, and collaborate.
 
 ## Why it matters
 
+A friendly starting point for someone making their first installation. It comes from a company that sells immersive experiences.
 
 ## Notes
+
+By Amanda Siroskey, with Laura Davidson, Lance McGoldrick and Sofia Howard. Link opened 13 Dec 2026.
 
 ## Recommended in
 

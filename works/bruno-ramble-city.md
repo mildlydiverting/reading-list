@@ -2,11 +2,13 @@
 id: "bruno-ramble-city"
 title: "Ramble City: Postmodernism and Blade Runner"
 creator: "Giuliana Bruno"
-year:
+year: 1987
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.jstor.org/stable/778330"
+citation: "Bruno, G. (1987) 'Ramble city: postmodernism and *Blade Runner*', *October*, 41, pp. 61–74."
 topics:
   - "theory"
   - "essays"
@@ -28,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Bruno reads Ridley Scott's Blade Runner as a picture of the postmodern city, built from pastiche, simulation and post-industrial decay, with unstable identity and history.
 
 ## Why it matters
 
+A much-cited essay linking film, architecture and postmodern theory.
 
 ## Notes
+
+October 41 (Summer 1987), pp. 61–74, MIT Press. JSTOR needs a login.
 
 ## Recommended in
 

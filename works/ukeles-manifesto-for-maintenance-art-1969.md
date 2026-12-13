@@ -2,11 +2,13 @@
 id: "ukeles-manifesto-for-maintenance-art-1969"
 title: "Manifesto for Maintenance Art 1969!"
 creator: "Mierle Laderman Ukeles"
-year:
+year: 1969
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://queensmuseum.org/wp-content/uploads/2016/04/Ukeles-Manifesto-for-Maintenance-Art-1969.pdf"
+citation: "Ukeles, M.L. (1969) *Manifesto for Maintenance Art 1969!* Available at: https://queensmuseum.org/wp-content/uploads/2016/04/Ukeles-Manifesto-for-Maintenance-Art-1969.pdf"
 topics:
   - "labour"
   - "artists-writings"
@@ -29,11 +31,15 @@ topics_suggested: []
 
 ## Description
 
+Ukeles declares that cleaning, cooking, repairing and caring, the work that keeps things going, can be art. It was written as a proposal for an exhibition called 'CARE'.
 
 ## Why it matters
 
+A cornerstone of feminist and socially engaged art, and still the best short text on the value of maintenance.
 
 ## Notes
+
+The Queens Museum PDF is a scan; it was not readable by the fetch tool but is the museum's copy. Description from the museum's exhibition text and other accounts.
 
 ## Recommended in
 

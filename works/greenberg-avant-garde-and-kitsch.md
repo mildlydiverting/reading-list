@@ -2,11 +2,13 @@
 id: "greenberg-avant-garde-and-kitsch"
 title: "Avant-Garde and Kitsch"
 creator: "Clement Greenberg"
-year:
+year: 1939
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.bu.edu/partisanreview/books/PR1939V6N5/HTML/files/assets/basic-html/page38.html"
+citation: "Greenberg, C. (1939) 'Avant-garde and kitsch', *Partisan Review*, 6(5), pp. 34–49."
 topics:
   - "criticism"
   - "essays"
@@ -26,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Greenberg sets the avant-garde against 'kitsch', the mass-produced culture of industrial society, and argues that the avant-garde is what keeps culture moving.
 
 ## Why it matters
 
+One of the founding essays of American modernist criticism, and a standard target for later critics of the split between high and popular culture.
 
 ## Notes
+
+Partisan Review 6(5), Fall 1939, pp. 34–49. #TODO - check the end page. Scan in Boston University's Partisan Review archive, opened 13 Dec 2026.
 
 ## Recommended in
 

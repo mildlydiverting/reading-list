@@ -2,12 +2,13 @@
 id: "e-flux-what-is-contemporary-art-issue"
 title: "What Is Contemporary Art? (e-flux journal issue 11)"
 creator: "e-flux journal"
-year:
+year: 2009
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.e-flux.com/journal/11/61342/what-is-contemporary-art-issue-one/"
+citation: "Aranda, J., Kuan Wood, B. and Vidokle, A. (2009) 'What is contemporary art? Issue one', *e-flux journal*, 11. Available at: https://www.e-flux.com/journal/11/61342/what-is-contemporary-art-issue-one/"
 topics:
   - "art-since-2000"
   - "theory"
@@ -28,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+The first of two e-flux journal issues asking what 'contemporary art' means, growing out of a lecture series Anton Vidokle organised in Shanghai in 2009. Edited by Julieta Aranda, Brian Kuan Wood and Vidokle.
 
 ## Why it matters
 
+A good way into the argument over whether 'contemporary' is a period, a style or an institution, with several voices in one place. Free online.
 
 ## Notes
+
+Issue 11, December 2009. Link opened 13 Dec 2026.
 
 ## Recommended in
 

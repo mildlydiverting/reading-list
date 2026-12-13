@@ -4,9 +4,11 @@ title: "The Art Basel and UBS Art Market Report"
 creator: "Art Basel and UBS"
 year:
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://theartmarket.artbasel.com/"
+citation: "McAndrew, C. (2026) *The Art Basel and UBS Global Art Market Report 2026*. Art Basel and UBS. Available at: https://theartmarket.artbasel.com/"
 topics:
   - "art-market"
 score: 1
@@ -25,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+An annual report on the global art market, written by the cultural economist Clare McAndrew of Arts Economics. It covers dealers, auction houses, fairs and collectors. The 2026 edition, the tenth, looks at sales in 2025.
 
 ## Why it matters
 
+The standard source of headline figures about the art market. Read it knowing that it is co-published by an art fair and a bank.
 
 ## Notes
+
+Checked 13 Dec 2026: the report site opened; it also carries a separate Survey of Global Collecting. `year` is left blank because the report is annual.
 
 ## Recommended in
 

@@ -1,12 +1,15 @@
 ---
 id: "puccio-creative-process-chapter"
-title: "Creative process chapter (draft)"
+title: "Enhancing Thinking and Leadership Skills through Creative Problem Solving"
 creator: "Gerard Puccio & Susan Keller-Mathers"
 year:
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Creative process chapter (draft)"
+url: "https://tsf.njit.edu/sites/tsf/files/lcms/2006/fall/puccio-creative-problem-solving.pdf"
+citation: "Puccio, G.J. and Keller-Mathers, S. (no date) 'Enhancing thinking and leadership skills through Creative Problem Solving' [Draft chapter]. Available at: https://tsf.njit.edu/sites/tsf/files/lcms/2006/fall/puccio-creative-problem-solving.pdf"
 topics:
   - "creativity"
 score: 1
@@ -22,15 +25,19 @@ topics_suggested:
   - "studio-practice"
 ---
 
-# Creative process chapter (draft)
+# Enhancing Thinking and Leadership Skills through Creative Problem Solving
 
 ## Description
 
+A draft chapter introducing Creative Problem Solving, the method that grew from Alex Osborn's work on brainstorming, and applying it to thinking and leadership.
 
 ## Why it matters
 
+A short, free overview of one of the best-known models of the creative process. It is written from within the school that teaches it.
 
 ## Notes
+
+Marked 'Draft Chapter' and undated; by Puccio and Keller-Mathers, International Center for Studies in Creativity, Buffalo State. Link opened 13 Dec 2026. #TODO - find where the finished chapter was published.
 
 ## Recommended in
 

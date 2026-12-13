@@ -2,11 +2,13 @@
 id: "barthes-death-of-the-author"
 title: "The Death of the Author"
 creator: "Roland Barthes"
-year:
+year: 1967
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://writing.upenn.edu/~taransky/Barthes.pdf"
+citation: "Barthes, R. (1967) 'The death of the author', trans. R. Howard, *Aspen*, 5+6."
 topics:
   - "theory"
   - "essays"
@@ -26,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Barthes argues that a text's meaning should not be pinned to its author's life or intentions. Meaning is made where the writing is read.
 
 ## Why it matters
 
+One of the most cited essays in literary theory, and often borrowed by art criticism when asking how far an artist's intentions should settle what a work means.
 
 ## Notes
+
+First published in English in Aspen 5+6 (1967), then in French in Manteia 5 (1968). The linked copy gives Richard Howard as translator; the more common book translation is Stephen Heath's, in Image, Music, Text. Link opened 13 Dec 2026.
 
 ## Recommended in
 

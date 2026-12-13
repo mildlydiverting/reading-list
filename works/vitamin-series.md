@@ -4,7 +4,7 @@ title: "Vitamin"
 creator: "Phaidon"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Vitamin"
@@ -29,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Phaidon's series of surveys, each on one medium, showing artists nominated by curators, critics and others. Volumes cover painting (P), drawing (D), sculpture and installation (3-D), photography (Ph), collage (C+) and video (V).
 
 ## Why it matters
 
+A handy picture of who is being talked about in a medium. The newest painting volume, Vitamin P4, came out in February 2026.
 
 ## Notes
+
+Vitamin P4: introduction by Suzanne Hudson, ISBN 9781837291120. `year` is left blank: the first volume's date was not checked. #TODO - add the first year of the series.
 
 ## Recommended in
 

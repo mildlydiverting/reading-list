@@ -1,12 +1,14 @@
 ---
 id: "kelley-artist-critic"
-title: "Artist/Critic"
+title: "Artist/Critic?"
 creator: "Mike Kelley"
 year:
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Artist/Critic"
+citation: "Kelley, M. (no date) 'Artist/critic?', in Miller, J. *The Price Club: Selected Writings 1977–1998*. Ed. L. Bovier. Geneva: JRP."
 topics:
   - "artists-writings"
   - "criticism"
@@ -24,15 +26,19 @@ topics_suggested:
   - "introduction"
 ---
 
-# Artist/Critic
+# Artist/Critic?
 
 ## Description
 
+Mike Kelley's introduction to a collection of John Miller's writings. He discusses what it means for an artist to write criticism, and admits his own quarrel with critics.
 
 ## Why it matters
 
+A short, sharp account of why artists write, from an artist who wrote a great deal himself.
 
 ## Notes
+
+Introduces John Miller, The Price Club: Selected Writings 1977–1998 (ed. Lionel Bovier, JRP). Frieze gives the title as 'Artist/Critic?'. The thread places it in Social Medium (ed. Jennifer Liese, Paper Monument, 2016); that book's contents were not checked. #TODO - confirm the year and page numbers, and check it is in Social Medium.
 
 ## Recommended in
 

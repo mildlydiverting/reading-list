@@ -2,11 +2,13 @@
 id: "gomez-pena-declaration-of-poetic-disobedience"
 title: "A Declaration of Poetic Disobedience from the New Border"
 creator: "Guillermo Gómez-Peña"
-year:
+year: 2005
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://vdb.vdb.org/product/2491"
+citation: "Gómez-Peña, G. and Vazquez, G. (2005) *A Declaration of Poetic Disobedience* [Video]. Chicago: Video Data Bank."
 topics:
   - "performance-art"
   - "artists-writings"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A part chant, part political exorcism by the performance artist Guillermo Gómez-Peña, written to be spoken in public. He began it in November 2003 and made a video version with Gustavo Vazquez in April 2005.
 
 ## Why it matters
 
+An example of performance writing as activism, written as a public declaration from 'the new border'.
 
 ## Notes
+
+Facts from Video Data Bank's description (found by search; the page would not open directly). The video is 15 minutes. #TODO - find a printed version of the text if there is one.
 
 ## Recommended in
 

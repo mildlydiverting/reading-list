@@ -4,9 +4,11 @@ title: "MoMA YouTube channel"
 creator: "Museum of Modern Art"
 year:
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.youtube.com/channel/UC9CswYtb5rL31CHwyVoyJvQ"
+citation: "Museum of Modern Art (no date) *The Museum of Modern Art* [YouTube channel]. Available at: https://www.youtube.com/channel/UC9CswYtb5rL31CHwyVoyJvQ"
 topics:
   - "introduction"
   - "museums-and-galleries"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+The Museum of Modern Art's video channel, including its How to See series, in which curators, artists and others look closely at works and ideas in the collection.
 
 ## Why it matters
 
+An easy, free way into modern and contemporary art for someone who simply wants to enjoy it.
 
 ## Notes
+
+Channel ID from Wikidata (Q188740), checked 13 Dec 2026; the channel page itself was not opened. MoMA's own list of videos: https://www.moma.org/magazine/tags/124
 
 ## Recommended in
 

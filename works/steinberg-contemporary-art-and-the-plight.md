@@ -2,11 +2,13 @@
 id: "steinberg-contemporary-art-and-the-plight"
 title: "Contemporary Art and the Plight of Its Public"
 creator: "Leo Steinberg"
-year:
+year: 1962
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://harpers.org/archive/1962/03/contemporary-art-and-the-plight-of-its-public/"
+citation: "Steinberg, L. (1962) 'Contemporary art and the plight of its public', *Harper's Magazine*, March."
 topics:
   - "criticism"
   - "essays"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+Steinberg asks who the baffled 'public' for new art really is, and finds that it includes artists and critics. The discomfort of meeting unfamiliar work is something anyone can feel.
 
 ## Why it matters
 
+A humane and readable essay on not getting it at first, and very useful for teaching.
 
 ## Notes
+
+Harper's Magazine, March 1962, from lectures at MoMA in 1960; first essay in Other Criteria (1972). Harper's page is for subscribers.
 
 ## Recommended in
 

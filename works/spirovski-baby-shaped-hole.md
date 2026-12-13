@@ -1,13 +1,14 @@
 ---
-id: spirovski-baby-shaped-hole
+id: "spirovski-baby-shaped-hole"
 title: "'A baby-shaped hole': when creativity clashes with the call of motherhood"
-creator: Loribelle Spirovski
-year:
-type: article
-status: to enrich
+creator: "Loribelle Spirovski"
+year: 2025
+type: "article"
+status: "enriched"
 checked: false
 aliases: []
-url: https://www.smh.com.au/national/a-baby-shaped-hole-when-creativity-clashes-with-the-call-of-motherhood-20250609-p5m5w8.html
+url: "https://www.smh.com.au/national/a-baby-shaped-hole-when-creativity-clashes-with-the-call-of-motherhood-20250609-p5m5w8.html"
+citation: "Spirovski, L. (2025) ''A baby-shaped hole': when creativity clashes with the call of motherhood', *The Sydney Morning Herald*, 25 July. Available at: https://www.smh.com.au/national/a-baby-shaped-hole-when-creativity-clashes-with-the-call-of-motherhood-20250609-p5m5w8.html"
 topics:
   - "motherhood"
 score: 1
@@ -25,10 +26,11 @@ topics_suggested: []
 
 ## Description
 
-A baby-shaped hole: When creativity clashes with the call of motherhood
-Contemplating whether to have a child, a 30-something woman faces her fears.
+Loribelle Spirovski writes about deciding whether to have a child and what that might mean for her creative life.
+
 ## Why it matters
 
+A personal account of the pull between creative life and motherhood.
 
 ## Notes
 
@@ -39,6 +41,7 @@ Author: [[Loribelle Spirovski]] (2025). ‘‘A baby-shaped hole’: When creati
 
 https://archive.is/Et1f3
 
+The Sydney Morning Herald site could not be read by the fetch tool, so this rests on the text in the note above. #TODO - check the publication date: the citation says 25 July, the link contains 9 June (20250609).
 
 ## Recommended in
 

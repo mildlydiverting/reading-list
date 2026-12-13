@@ -2,12 +2,13 @@
 id: "troemel-accidental-audience"
 title: "The Accidental Audience"
 creator: "Brad Troemel"
-year:
+year: 2013
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://thenewinquiry.com/the-accidental-audience/"
+citation: "Troemel, B. (2013) 'The accidental audience', *The New Inquiry*, 14 March. Available at: https://thenewinquiry.com/the-accidental-audience/"
 topics:
   - "internet-art"
   - "artists-writings"
@@ -29,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Troemel looks at how art travels on Tumblr, losing its author and context, so that people meet it without knowing it is art. He uses the blog Jogging, his own project, as the case.
 
 ## Why it matters
 
+An early and clear account of what reblogging does to artworks and audiences.
 
 ## Notes
+
+The New Inquiry, 14 March 2013. Link opened 13 Dec 2026.
 
 ## Recommended in
 

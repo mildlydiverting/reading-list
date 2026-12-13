@@ -2,12 +2,13 @@
 id: "crimp-end-of-painting"
 title: "The End of Painting"
 creator: "Douglas Crimp"
-year:
+year: 1981
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.jstor.org/stable/778375"
+citation: "Crimp, D. (1981) 'The end of painting', *October*, 16, pp. 69–86."
 topics:
   - "painting"
   - "criticism"
@@ -28,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Crimp attacks the revival of painting around 1980, using Daniel Buren and others to argue that painting's claims had run out. It was first given as a lecture in February 1981.
 
 ## Why it matters
 
+A key statement of the 'death of painting' argument. Read it as one side of a quarrel that is still going.
 
 ## Notes
+
+October 16 (Spring 1981), pp. 69–86; reprinted in On the Museum's Ruins (1993). Checked against a copy of the article. JSTOR needs a login.
 
 ## Recommended in
 

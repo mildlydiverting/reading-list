@@ -2,6 +2,10 @@
 
 For whoever picks this up next (person or model). Read `README.md` for the routine and `SCHEMA.md` for the fields; this file covers state, decisions and pitfalls. `LOG.md` has the history.
 
+## 2026-12-13: batches 26 and 27
+
+- Essays, films and series are enriched. Only *Art Reboot* and 5 artists are still `to enrich`. Open items are `#TODO`s in TODO.md. The "Current state" table below is out of date.
+
 ## 2026-12-11: Ruskin 2019 to 2023 and 2026, UCA, Warwick
 
 - Processed (see LOG). All works from this import are enriched (batches 16 to 22 in `data/enrichment/`). Open `#TODO`s are in TODO.md and each work's Notes: legal viewing links (Collings), the BBC page for Ways of Seeing (blocked, unchecked), page ranges (Foster chapter), Hicks and Tisdall publishers, the Barcsay first year, the Arts Catalyst Summer episode link, the Pevsner first year and the five titles on the Plexifilm DVD. Counts now: 1,427 works, 1,969 mentions, 121 lists, 9 venues.

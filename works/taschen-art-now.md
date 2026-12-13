@@ -2,12 +2,13 @@
 id: "taschen-art-now"
 title: "Art Now (series)"
 creator: "Taschen"
-year:
+year: 2002
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Art Now"
+citation: "Holzwarth, H.W. (ed.) (2013) *Art Now! Vol. 4*. Cologne: Taschen."
 topics:
   - "art-since-2000"
   - "survey"
@@ -28,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Taschen's series of thick surveys of contemporary artists, arranged artist by artist with pictures and short profiles. It began in 2002; the fourth volume, edited by Hans Werner Holzwarth, came out in 2013.
 
 ## Why it matters
 
+A quick way to see who was prominent at a given moment. Treat it as a record of the 2000s and early 2010s more than a guide to now.
 
 ## Notes
+
+Volume 4: ISBN 9783836528160. Volumes 3 and 4 are edited by Holzwarth (library record). No later volume was found in a search on 13 Dec 2026.
 
 ## Recommended in
 

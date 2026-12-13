@@ -2,11 +2,13 @@
 id: "kissick-rise-of-bad-figurative-painting"
 title: "The Rise of Bad Figurative Painting"
 creator: "Dean Kissick"
-year:
+year: 2021
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://spectator.com/article/the-rise-of-bad-figurative-painting/"
+citation: "Kissick, D. (2021) 'The rise of bad figurative painting', *The Spectator*, 30 January. Available at: https://spectator.com/article/the-rise-of-bad-figurative-painting/"
 topics:
   - "painting"
   - "criticism"
@@ -27,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+Kissick argues that the market is full of gimmicky figurative painting, 'zombie figuration', that reworks art history and can be taken in at a glance.
 
 ## Why it matters
 
+A widely discussed attack on the figurative painting boom, useful to set against its defenders.
 
 ## Notes
+
+Online 28 January 2021; in The Spectator issue of 30 January 2021. Link opened 13 Dec 2026; it may be paywalled.
 
 ## Recommended in
 

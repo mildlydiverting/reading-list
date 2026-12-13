@@ -2,12 +2,13 @@
 id: "boyle-family-beyond-image"
 title: "Beyond Image"
 creator: "Boyle Family"
-year:
+year: 1986
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "http://www.boylefamily.co.uk/boyle/texts/beyond.html"
+citation: "Boyle, M. (1986) 'Beyond image', in *Beyond Image: Boyle Family*. London: Arts Council of Great Britain. Available at: http://www.boylefamily.co.uk/boyle/texts/beyond.html"
 topics:
   - "artists-writings"
 score: 1
@@ -25,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+Mark Boyle's text for the Boyle Family's 1986 Hayward Gallery exhibition. It describes the family as a collaborative unit and argues for looking at everyday reality without prejudice or motive.
 
 ## Why it matters
 
+A first-hand statement of the thinking behind the family's close recreations of random patches of ground, and a defence of shared authorship.
 
 ## Notes
+
+Catalogue text signed October 1986, for the Hayward Gallery show (1 November 1986 to 25 January 1987). Link opened 13 Dec 2026.
 
 ## Recommended in
 

@@ -2,6 +2,14 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-13 — batches 26 and 27: essays, films, two series
+
+- Batch 26 (`2026-12-13-batch-26.json`): 28 articles and essays enriched.
+- Batch 27 (`2026-12-13-batch-27.json`): Almarcegui film, MoMA's channel, Taschen *Art Now*, Phaidon *Vitamin*. The five Vitamin volumes already had `series` set. Somaini has a `doi`.
+- Not opened: both YouTube links (Almarcegui, Cooper Hewitt; fetch service limit), the SMH page (Spirovski; blocked), the Stiles and Rosenberg PDFs, the Weitz PDF (returned nothing), the MoMA channel. JSTOR and Harper's links not checked. Ukeles and Laocoon PDFs are unreadable scans.
+- Left `#TODO` in Notes: Burbridge, Gómez-Peña, Kelley, Puccio, Rosenberg, Stiles, Spirovski (date: 25 July in the citation, 9 June in the link), Greenberg (end page), Vitamin (first year), Cooper Hewitt (link).
+- Still `to enrich`: *Art Reboot* and 5 artists.
+
 ## 2026-12-11 (evening) — enriched the new books
 
 - 61 of the 62 new books enriched from catalogue records (Library of Congress and Open Library via the Books MCP): batches `2026-12-11-books-batch-16.json` (19: Ruskin 2019 and 2026, Warwick, the 1994 list) and `-17.json` (42: UCA, plus Bryson and Clark). ISBNs, LCCNs, publishers and places come from the records; descriptions are in our own words.

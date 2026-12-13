@@ -2,11 +2,12 @@
 id: "burbridge-after-photography-as-contemporary-art"
 title: "After Photography as Contemporary Art"
 creator: "Ben Burbridge"
-year:
+year: 2020
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Burbridge, B. (2020) 'After photography as contemporary art', in Pasternak, G. (ed.) *The Handbook of Photography Studies*. London: Bloomsbury."
 topics:
   - "photography"
   - "essays"
@@ -26,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A chapter in The Handbook of Photography Studies that considers photography's place in art after its acceptance as 'contemporary art'.
 
 ## Why it matters
 
+Useful for anyone reading about photography now, from a writer whose Photography After Capitalism widens the question to work, platforms and everyday images.
 
 ## Notes
+
+Chapter 7 of the Handbook (ed. Gil Pasternak, Bloomsbury, 2020); contents checked against library listings. #TODO - read the chapter, check the description and add page numbers.
 
 ## Recommended in
 

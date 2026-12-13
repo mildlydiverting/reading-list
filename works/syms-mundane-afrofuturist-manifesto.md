@@ -2,12 +2,14 @@
 id: "syms-mundane-afrofuturist-manifesto"
 title: "The Mundane Afrofuturist Manifesto"
 creator: "Martine Syms"
-year:
+year: 2013
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Mundane Afrofuturist Manifesto"
+url: "https://old.rhizome.org/editorial/2013/dec/17/mundane-afrofuturist-manifesto"
+citation: "Syms, M. (2013) 'The mundane Afrofuturist manifesto', *Rhizome*, 17 December. Available at: https://old.rhizome.org/editorial/2013/dec/17/mundane-afrofuturist-manifesto"
 topics:
   - "afrofuturism"
   - "artists-writings"
@@ -27,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+A manifesto that swaps spaceships and aliens for a harder rule: imagine Black futures on Earth, with the problems we actually have. It is playful and self-mocking.
 
 ## Why it matters
 
+A widely read response to Afrofuturism, which has also been shown as wall text.
 
 ## Notes
+
+Rhizome, 17 December 2013. Link opened 13 Dec 2026.
 
 ## Recommended in
 

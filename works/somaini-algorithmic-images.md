@@ -2,11 +2,14 @@
 id: "somaini-algorithmic-images"
 title: "Algorithmic Images: Artificial Intelligence and Visual Culture"
 creator: "Antonio Somaini"
-year:
+year: 2023
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+doi: "10.1162/grey_a_00383"
+url: "https://greyroom.org/issues/93/229/algorithmic-images-artificial-intelligence-and-visual-culture"
+citation: "Somaini, A. (2023) 'Algorithmic images: artificial intelligence and visual culture', *Grey Room*, 93, pp. 74–115. doi: 10.1162/grey_a_00383"
 topics:
   - "artificial-intelligence"
   - "theory"
@@ -26,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+Somaini explains in plain terms the main kinds of deep-learning algorithm now used to capture, make, change and view images, and how artists have worked with them.
 
 ## Why it matters
 
+A clear map of AI imagery from a film and media theorist, useful before reading the more polemical accounts.
 
 ## Notes
+
+Grey Room 93 (Fall 2023), pp. 74–115. Publisher's page opened 13 Dec 2026.
 
 ## Recommended in
 

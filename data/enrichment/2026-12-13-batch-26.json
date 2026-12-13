@@ -1,0 +1,244 @@
+[
+ {
+  "id": "art-basel-ubs-art-market-report",
+  "desc": "An annual report on the global art market, written by the cultural economist Clare McAndrew of Arts Economics. It covers dealers, auction houses, fairs and collectors. The 2026 edition, the tenth, looks at sales in 2025.",
+  "why": "The standard source of headline figures about the art market. Read it knowing that it is co-published by an art fair and a bank.",
+  "note": "Checked 13 Dec 2026: the report site opened; it also carries a separate Survey of Global Collecting. `year` is left blank because the report is annual.",
+  "url": "https://theartmarket.artbasel.com/",
+  "citation": "McAndrew, C. (2026) *The Art Basel and UBS Global Art Market Report 2026*. Art Basel and UBS. Available at: https://theartmarket.artbasel.com/"
+ },
+ {
+  "id": "barthes-death-of-the-author",
+  "desc": "Barthes argues that a text's meaning should not be pinned to its author's life or intentions. Meaning is made where the writing is read.",
+  "why": "One of the most cited essays in literary theory, and often borrowed by art criticism when asking how far an artist's intentions should settle what a work means.",
+  "note": "First published in English in Aspen 5+6 (1967), then in French in Manteia 5 (1968). The linked copy gives Richard Howard as translator; the more common book translation is Stephen Heath's, in Image, Music, Text. Link opened 13 Dec 2026.",
+  "year": 1967,
+  "url": "https://writing.upenn.edu/~taransky/Barthes.pdf",
+  "citation": "Barthes, R. (1967) 'The death of the author', trans. R. Howard, *Aspen*, 5+6."
+ },
+ {
+  "id": "benjamin-work-of-art-in-the-age",
+  "desc": "Benjamin asks what happens to art when it can be copied by machine, through photography and film. He argues that reproduction wears away the 'aura' of the single original and changes art's political uses.",
+  "why": "A founding text for the study of photography, film and media, and still the usual starting point for arguments about copies, originals and digital images.",
+  "note": "Written 1935–36; there are several versions. The linked translation is Harry Zohn's, from Illuminations (Schocken). Also translated as 'The work of art in the age of its technological reproducibility'. Link opened 13 Dec 2026.",
+  "year": 1935,
+  "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/benjamin.htm",
+  "aliases": [
+   "The Work of Art in the Age of Its Technological Reproducibility"
+  ],
+  "citation": "Benjamin, W. (1968) 'The work of art in the age of mechanical reproduction', in Arendt, H. (ed.) *Illuminations*. Trans. H. Zohn. New York: Schocken Books."
+ },
+ {
+  "id": "boyle-family-beyond-image",
+  "desc": "Mark Boyle's text for the Boyle Family's 1986 Hayward Gallery exhibition. It describes the family as a collaborative unit and argues for looking at everyday reality without prejudice or motive.",
+  "why": "A first-hand statement of the thinking behind the family's close recreations of random patches of ground, and a defence of shared authorship.",
+  "note": "Catalogue text signed October 1986, for the Hayward Gallery show (1 November 1986 to 25 January 1987). Link opened 13 Dec 2026.",
+  "year": 1986,
+  "citation": "Boyle, M. (1986) 'Beyond image', in *Beyond Image: Boyle Family*. London: Arts Council of Great Britain. Available at: http://www.boylefamily.co.uk/boyle/texts/beyond.html"
+ },
+ {
+  "id": "bruno-ramble-city",
+  "desc": "Bruno reads Ridley Scott's Blade Runner as a picture of the postmodern city, built from pastiche, simulation and post-industrial decay, with unstable identity and history.",
+  "why": "A much-cited essay linking film, architecture and postmodern theory.",
+  "note": "October 41 (Summer 1987), pp. 61–74, MIT Press. JSTOR needs a login.",
+  "year": 1987,
+  "url": "https://www.jstor.org/stable/778330",
+  "citation": "Bruno, G. (1987) 'Ramble city: postmodernism and *Blade Runner*', *October*, 41, pp. 61–74."
+ },
+ {
+  "id": "burbridge-after-photography-as-contemporary-art",
+  "desc": "A chapter in The Handbook of Photography Studies that considers photography's place in art after its acceptance as 'contemporary art'.",
+  "why": "Useful for anyone reading about photography now, from a writer whose Photography After Capitalism widens the question to work, platforms and everyday images.",
+  "note": "Chapter 7 of the Handbook (ed. Gil Pasternak, Bloomsbury, 2020); contents checked against library listings. #TODO - read the chapter, check the description and add page numbers.",
+  "year": 2020,
+  "citation": "Burbridge, B. (2020) 'After photography as contemporary art', in Pasternak, G. (ed.) *The Handbook of Photography Studies*. London: Bloomsbury."
+ },
+ {
+  "id": "crimp-end-of-painting",
+  "desc": "Crimp attacks the revival of painting around 1980, using Daniel Buren and others to argue that painting's claims had run out. It was first given as a lecture in February 1981.",
+  "why": "A key statement of the 'death of painting' argument. Read it as one side of a quarrel that is still going.",
+  "note": "October 16 (Spring 1981), pp. 69–86; reprinted in On the Museum's Ruins (1993). Checked against a copy of the article. JSTOR needs a login.",
+  "year": 1981,
+  "citation": "Crimp, D. (1981) 'The end of painting', *October*, 16, pp. 69–86."
+ },
+ {
+  "id": "e-flux-what-is-contemporary-art-issue",
+  "desc": "The first of two e-flux journal issues asking what 'contemporary art' means, growing out of a lecture series Anton Vidokle organised in Shanghai in 2009. Edited by Julieta Aranda, Brian Kuan Wood and Vidokle.",
+  "why": "A good way into the argument over whether 'contemporary' is a period, a style or an institution, with several voices in one place. Free online.",
+  "note": "Issue 11, December 2009. Link opened 13 Dec 2026.",
+  "year": 2009,
+  "citation": "Aranda, J., Kuan Wood, B. and Vidokle, A. (2009) 'What is contemporary art? Issue one', *e-flux journal*, 11. Available at: https://www.e-flux.com/journal/11/61342/what-is-contemporary-art-issue-one/"
+ },
+ {
+  "id": "gomez-pena-declaration-of-poetic-disobedience",
+  "desc": "A part chant, part political exorcism by the performance artist Guillermo Gómez-Peña, written to be spoken in public. He began it in November 2003 and made a video version with Gustavo Vazquez in April 2005.",
+  "why": "An example of performance writing as activism, written as a public declaration from 'the new border'.",
+  "note": "Facts from Video Data Bank's description (found by search; the page would not open directly). The video is 15 minutes. #TODO - find a printed version of the text if there is one.",
+  "year": 2005,
+  "url": "https://vdb.vdb.org/product/2491",
+  "citation": "Gómez-Peña, G. and Vazquez, G. (2005) *A Declaration of Poetic Disobedience* [Video]. Chicago: Video Data Bank."
+ },
+ {
+  "id": "greenberg-avant-garde-and-kitsch",
+  "desc": "Greenberg sets the avant-garde against 'kitsch', the mass-produced culture of industrial society, and argues that the avant-garde is what keeps culture moving.",
+  "why": "One of the founding essays of American modernist criticism, and a standard target for later critics of the split between high and popular culture.",
+  "note": "Partisan Review 6(5), Fall 1939, pp. 34–49. #TODO - check the end page. Scan in Boston University's Partisan Review archive, opened 13 Dec 2026.",
+  "year": 1939,
+  "url": "https://www.bu.edu/partisanreview/books/PR1939V6N5/HTML/files/assets/basic-html/page38.html",
+  "citation": "Greenberg, C. (1939) 'Avant-garde and kitsch', *Partisan Review*, 6(5), pp. 34–49."
+ },
+ {
+  "id": "greenberg-towards-a-newer-laocoon",
+  "desc": "Greenberg's defence of abstract art: each art, he argues, has been driven to stress what is particular to its own medium, so that painting turns from storytelling to the flat surface.",
+  "why": "The early form of the medium-specificity argument that shaped, and provoked, much later criticism.",
+  "note": "Partisan Review 7(4), July–August 1940, pp. 296–310. The thread's PDF link opened on 13 Dec 2026 but is a scan with no readable text; the Boston University archive copy starts at https://www.bu.edu/partisanreview/books/PR1940V7N4/HTML/files/assets/basic-html/page48.html.",
+  "year": 1940,
+  "citation": "Greenberg, C. (1940) 'Towards a newer Laocoon', *Partisan Review*, 7(4), pp. 296–310."
+ },
+ {
+  "id": "kelley-artist-critic",
+  "desc": "Mike Kelley's introduction to a collection of John Miller's writings. He discusses what it means for an artist to write criticism, and admits his own quarrel with critics.",
+  "why": "A short, sharp account of why artists write, from an artist who wrote a great deal himself.",
+  "note": "Introduces John Miller, The Price Club: Selected Writings 1977–1998 (ed. Lionel Bovier, JRP). Frieze gives the title as 'Artist/Critic?'. The thread places it in Social Medium (ed. Jennifer Liese, Paper Monument, 2016); that book's contents were not checked. #TODO - confirm the year and page numbers, and check it is in Social Medium.",
+  "title": "Artist/Critic?",
+  "citation": "Kelley, M. (no date) 'Artist/critic?', in Miller, J. *The Price Club: Selected Writings 1977–1998*. Ed. L. Bovier. Geneva: JRP."
+ },
+ {
+  "id": "kissick-rise-of-bad-figurative-painting",
+  "desc": "Kissick argues that the market is full of gimmicky figurative painting, 'zombie figuration', that reworks art history and can be taken in at a glance.",
+  "why": "A widely discussed attack on the figurative painting boom, useful to set against its defenders.",
+  "note": "Online 28 January 2021; in The Spectator issue of 30 January 2021. Link opened 13 Dec 2026; it may be paywalled.",
+  "year": 2021,
+  "url": "https://spectator.com/article/the-rise-of-bad-figurative-painting/",
+  "citation": "Kissick, D. (2021) 'The rise of bad figurative painting', *The Spectator*, 30 January. Available at: https://spectator.com/article/the-rise-of-bad-figurative-painting/"
+ },
+ {
+  "id": "lewis-relational-art",
+  "desc": "Ben Lewis's account of 'relational art', the term from Nicolas Bourriaud's Relational Aesthetics for work in which the viewer becomes part of the piece. It accompanies a film he made on the subject.",
+  "why": "A plain-spoken introduction to an idea that is often written about densely.",
+  "note": "Posted 8 July 2011 on the author's site. Link opened 13 Dec 2026.",
+  "year": 2011,
+  "citation": "Lewis, B. (2011) 'Relational art', 8 July. Available at: https://benlewisprojects.com/blog/relational-art/relational-art"
+ },
+ {
+  "id": "meow-wolf-beginners-guide-to-installation-art",
+  "desc": "A short introduction to installation art and its types, followed by practical advice from Meow Wolf artists: start small, use found materials, accept that work may not last, and collaborate.",
+  "why": "A friendly starting point for someone making their first installation. It comes from a company that sells immersive experiences.",
+  "note": "By Amanda Siroskey, with Laura Davidson, Lance McGoldrick and Sofia Howard. Link opened 13 Dec 2026.",
+  "year": 2024,
+  "citation": "Siroskey, A. (2024) 'Approachable art: a beginner's guide to installation art', *Meow Wolf*. Available at: https://meowwolf.com/blob/approachable-art-a-beginners-guide-to-installation-art"
+ },
+ {
+  "id": "puccio-creative-process-chapter",
+  "desc": "A draft chapter introducing Creative Problem Solving, the method that grew from Alex Osborn's work on brainstorming, and applying it to thinking and leadership.",
+  "why": "A short, free overview of one of the best-known models of the creative process. It is written from within the school that teaches it.",
+  "note": "Marked 'Draft Chapter' and undated; by Puccio and Keller-Mathers, International Center for Studies in Creativity, Buffalo State. Link opened 13 Dec 2026. #TODO - find where the finished chapter was published.",
+  "title": "Enhancing Thinking and Leadership Skills through Creative Problem Solving",
+  "url": "https://tsf.njit.edu/sites/tsf/files/lcms/2006/fall/puccio-creative-problem-solving.pdf",
+  "citation": "Puccio, G.J. and Keller-Mathers, S. (no date) 'Enhancing thinking and leadership skills through Creative Problem Solving' [Draft chapter]. Available at: https://tsf.njit.edu/sites/tsf/files/lcms/2006/fall/puccio-creative-problem-solving.pdf"
+ },
+ {
+  "id": "rosenberg-american-action-painters",
+  "desc": "Rosenberg describes a group of American painters for whom the canvas had become a place to act, so that what went on to it was an event more than a picture.",
+  "why": "It gave 'action painting' its name and is the classic counterweight to Greenberg's formal reading of the same generation.",
+  "note": "ARTnews 51(8), December 1952, from p. 22; reprinted in The Tradition of the New (1959). The thread's PDF link could not be fetched on 13 Dec 2026. #TODO - open the link by hand and add the end page.",
+  "year": 1952,
+  "citation": "Rosenberg, H. (1952) 'The American action painters', *ARTnews*, 51(8), p. 22."
+ },
+ {
+  "id": "short-worldbuilding-in-immersive-theatre",
+  "desc": "The game writer Emily Short reports on a one-day design masterclass with Punchdrunk: how level design, dense set dressing and second-hand props tell a story through a space.",
+  "why": "Practical notes on environmental storytelling, and on why some of it is hard to carry over into games.",
+  "note": "Link opened 13 Dec 2026.",
+  "title": "Worldbuilding in Immersive Theatre, and the Punchdrunk Style",
+  "year": 2018,
+  "citation": "Short, E. (2018) 'Worldbuilding in immersive theatre, and the Punchdrunk style', *Emily Short's Interactive Storytelling*, 20 March. Available at: https://emshort.blog/2018/03/20/worldbuilding-in-immersive-theatre/"
+ },
+ {
+  "id": "somaini-algorithmic-images",
+  "desc": "Somaini explains in plain terms the main kinds of deep-learning algorithm now used to capture, make, change and view images, and how artists have worked with them.",
+  "why": "A clear map of AI imagery from a film and media theorist, useful before reading the more polemical accounts.",
+  "note": "Grey Room 93 (Fall 2023), pp. 74–115. Publisher's page opened 13 Dec 2026.",
+  "year": 2023,
+  "url": "https://greyroom.org/issues/93/229/algorithmic-images-artificial-intelligence-and-visual-culture",
+  "citation": "Somaini, A. (2023) 'Algorithmic images: artificial intelligence and visual culture', *Grey Room*, 93, pp. 74–115. doi: 10.1162/grey_a_00383"
+ },
+ {
+  "id": "sontag-on-style",
+  "desc": "Sontag takes apart the habit of treating style as decoration laid over content, and argues that the two cannot be separated.",
+  "why": "A companion to 'Against Interpretation', asking us to attend to how a work is made and not only to what it says.",
+  "note": "Partisan Review 32(4), Fall 1965, from p. 543; collected in Against Interpretation (1966). The link is the first page in the Partisan Review archive.",
+  "year": 1965,
+  "url": "https://www.bu.edu/partisanreview/books/PR1965V32N4/HTML/files/assets/basic-html/page51.html",
+  "citation": "Sontag, S. (1965) 'On style', *Partisan Review*, 32(4), p. 543."
+ },
+ {
+  "id": "spirovski-baby-shaped-hole",
+  "desc": "Loribelle Spirovski writes about deciding whether to have a child and what that might mean for her creative life.",
+  "why": "A personal account of the pull between creative life and motherhood.",
+  "note": "The Sydney Morning Herald site could not be read by the fetch tool, so this rests on the text in the note above. #TODO - check the publication date: the citation says 25 July, the link contains 9 June (20250609).",
+  "year": 2025,
+  "citation": "Spirovski, L. (2025) ''A baby-shaped hole': when creativity clashes with the call of motherhood', *The Sydney Morning Herald*, 25 July. Available at: https://www.smh.com.au/national/a-baby-shaped-hole-when-creativity-clashes-with-the-call-of-motherhood-20250609-p5m5w8.html"
+ },
+ {
+  "id": "steinberg-contemporary-art-and-the-plight",
+  "desc": "Steinberg asks who the baffled 'public' for new art really is, and finds that it includes artists and critics. The discomfort of meeting unfamiliar work is something anyone can feel.",
+  "why": "A humane and readable essay on not getting it at first, and very useful for teaching.",
+  "note": "Harper's Magazine, March 1962, from lectures at MoMA in 1960; first essay in Other Criteria (1972). Harper's page is for subscribers.",
+  "year": 1962,
+  "url": "https://harpers.org/archive/1962/03/contemporary-art-and-the-plight-of-its-public/",
+  "citation": "Steinberg, L. (1962) 'Contemporary art and the plight of its public', *Harper's Magazine*, March."
+ },
+ {
+  "id": "steyerl-mean-images",
+  "desc": "Steyerl argues that images made by machine learning are 'mean images': statistical averages that stand in for likenesses, in every sense of the word 'mean'.",
+  "why": "A sharp critique of generative AI from an artist who had earlier written on the 'poor image'.",
+  "note": "New Left Review 140/141 (March–June 2023), pp. 82–97; also in Medium Hot: Images in the Age of Heat (Verso, 2025). Link opened 13 Dec 2026.",
+  "year": 2023,
+  "url": "https://newleftreview.org/issues/ii140/articles/hito-steyerl-mean-images",
+  "citation": "Steyerl, H. (2023) 'Mean images', *New Left Review*, 140/141, pp. 82–97."
+ },
+ {
+  "id": "stiles-uncorrupted-joy",
+  "desc": "Stiles's survey of art actions around the world, written for Out of Actions, the Los Angeles exhibition and book about performance and the object, 1949–1979.",
+  "why": "A wide, international account of action art by one of its main historians.",
+  "note": "In Out of Actions (Museum of Contemporary Art, Los Angeles, and Thames & Hudson, 1998); Duke gives pp. 226–238. The PDF link could not be fetched on 13 Dec 2026. #TODO - open the PDF by hand and check the page range.",
+  "year": 1998,
+  "citation": "Stiles, K. (1998) 'Uncorrupted joy: international art actions', in Schimmel, P. (ed.) *Out of Actions: Between Performance and the Object, 1949–1979*. London: Thames & Hudson, pp. 226–238."
+ },
+ {
+  "id": "syms-mundane-afrofuturist-manifesto",
+  "desc": "A manifesto that swaps spaceships and aliens for a harder rule: imagine Black futures on Earth, with the problems we actually have. It is playful and self-mocking.",
+  "why": "A widely read response to Afrofuturism, which has also been shown as wall text.",
+  "note": "Rhizome, 17 December 2013. Link opened 13 Dec 2026.",
+  "year": 2013,
+  "url": "https://old.rhizome.org/editorial/2013/dec/17/mundane-afrofuturist-manifesto",
+  "citation": "Syms, M. (2013) 'The mundane Afrofuturist manifesto', *Rhizome*, 17 December. Available at: https://old.rhizome.org/editorial/2013/dec/17/mundane-afrofuturist-manifesto"
+ },
+ {
+  "id": "troemel-accidental-audience",
+  "desc": "Troemel looks at how art travels on Tumblr, losing its author and context, so that people meet it without knowing it is art. He uses the blog Jogging, his own project, as the case.",
+  "why": "An early and clear account of what reblogging does to artworks and audiences.",
+  "note": "The New Inquiry, 14 March 2013. Link opened 13 Dec 2026.",
+  "year": 2013,
+  "citation": "Troemel, B. (2013) 'The accidental audience', *The New Inquiry*, 14 March. Available at: https://thenewinquiry.com/the-accidental-audience/"
+ },
+ {
+  "id": "ukeles-manifesto-for-maintenance-art-1969",
+  "desc": "Ukeles declares that cleaning, cooking, repairing and caring, the work that keeps things going, can be art. It was written as a proposal for an exhibition called 'CARE'.",
+  "why": "A cornerstone of feminist and socially engaged art, and still the best short text on the value of maintenance.",
+  "note": "The Queens Museum PDF is a scan; it was not readable by the fetch tool but is the museum's copy. Description from the museum's exhibition text and other accounts.",
+  "year": 1969,
+  "url": "https://queensmuseum.org/wp-content/uploads/2016/04/Ukeles-Manifesto-for-Maintenance-Art-1969.pdf",
+  "citation": "Ukeles, M.L. (1969) *Manifesto for Maintenance Art 1969!* Available at: https://queensmuseum.org/wp-content/uploads/2016/04/Ukeles-Manifesto-for-Maintenance-Art-1969.pdf"
+ },
+ {
+  "id": "weitz-role-of-theory-in-aesthetics",
+  "desc": "Weitz argues that art cannot be defined by necessary and sufficient properties. 'Art' is an open concept, held together by overlapping resemblances, and theories are best read as advice on what to look for.",
+  "why": "A turning point in philosophy of art, much argued with ever since. A good text for anyone stuck on 'but is it art?'",
+  "note": "Journal of Aesthetics and Art Criticism 15(1), September 1956, pp. 27–35. The linked university copy was found by search; it returned nothing to the fetch tool.",
+  "year": 1956,
+  "url": "https://is.muni.cz/el/phil/jaro2024/SUS_55/um/Weitz-_The_Role_of_Theory_in_Aesthetics.pdf?lang=cs",
+  "citation": "Weitz, M. (1956) 'The role of theory in aesthetics', *Journal of Aesthetics and Art Criticism*, 15(1), pp. 27–35."
+ }
+]

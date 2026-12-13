@@ -2,12 +2,13 @@
 id: "lewis-relational-art"
 title: "Relational Art"
 creator: "Ben Lewis"
-year:
+year: 2011
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://benlewisprojects.com/blog/relational-art/relational-art"
+citation: "Lewis, B. (2011) 'Relational art', 8 July. Available at: https://benlewisprojects.com/blog/relational-art/relational-art"
 topics:
   - "relational-art"
   - "criticism"
@@ -26,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+Ben Lewis's account of 'relational art', the term from Nicolas Bourriaud's Relational Aesthetics for work in which the viewer becomes part of the piece. It accompanies a film he made on the subject.
 
 ## Why it matters
 
+A plain-spoken introduction to an idea that is often written about densely.
 
 ## Notes
+
+Posted 8 July 2011 on the author's site. Link opened 13 Dec 2026.
 
 ## Recommended in
 

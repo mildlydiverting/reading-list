@@ -2,11 +2,14 @@
 id: "benjamin-work-of-art-in-the-age"
 title: "The Work of Art in the Age of Mechanical Reproduction"
 creator: "Walter Benjamin"
-year:
+year: 1935
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Work of Art in the Age of Its Technological Reproducibility"
+url: "https://www.marxists.org/reference/subject/philosophy/works/ge/benjamin.htm"
+citation: "Benjamin, W. (1968) 'The work of art in the age of mechanical reproduction', in Arendt, H. (ed.) *Illuminations*. Trans. H. Zohn. New York: Schocken Books."
 topics:
   - "theory"
   - "essays"
@@ -31,11 +34,15 @@ topics_suggested:
 
 ## Description
 
+Benjamin asks what happens to art when it can be copied by machine, through photography and film. He argues that reproduction wears away the 'aura' of the single original and changes art's political uses.
 
 ## Why it matters
 
+A founding text for the study of photography, film and media, and still the usual starting point for arguments about copies, originals and digital images.
 
 ## Notes
+
+Written 1935–36; there are several versions. The linked translation is Harry Zohn's, from Illuminations (Schocken). Also translated as 'The work of art in the age of its technological reproducibility'. Link opened 13 Dec 2026.
 
 ## Recommended in
 

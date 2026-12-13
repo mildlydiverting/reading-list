@@ -2,11 +2,13 @@
 id: "weitz-role-of-theory-in-aesthetics"
 title: "The Role of Theory in Aesthetics"
 creator: "Morris Weitz"
-year:
+year: 1956
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://is.muni.cz/el/phil/jaro2024/SUS_55/um/Weitz-_The_Role_of_Theory_in_Aesthetics.pdf?lang=cs"
+citation: "Weitz, M. (1956) 'The role of theory in aesthetics', *Journal of Aesthetics and Art Criticism*, 15(1), pp. 27–35."
 topics:
   - "theory"
   - "essays"
@@ -26,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Weitz argues that art cannot be defined by necessary and sufficient properties. 'Art' is an open concept, held together by overlapping resemblances, and theories are best read as advice on what to look for.
 
 ## Why it matters
 
+A turning point in philosophy of art, much argued with ever since. A good text for anyone stuck on 'but is it art?'
 
 ## Notes
+
+Journal of Aesthetics and Art Criticism 15(1), September 1956, pp. 27–35. The linked university copy was found by search; it returned nothing to the fetch tool.
 
 ## Recommended in
 

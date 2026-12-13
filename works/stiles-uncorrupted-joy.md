@@ -2,12 +2,13 @@
 id: "stiles-uncorrupted-joy"
 title: "Uncorrupted Joy: International Art Actions"
 creator: "Kristine Stiles"
-year:
+year: 1998
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://sites.duke.edu/aahvspdf/files/2020/01/Stiles_UncorruptedJoy.pdf"
+citation: "Stiles, K. (1998) 'Uncorrupted joy: international art actions', in Schimmel, P. (ed.) *Out of Actions: Between Performance and the Object, 1949–1979*. London: Thames & Hudson, pp. 226–238."
 topics:
   - "performance-art"
   - "essays"
@@ -27,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+Stiles's survey of art actions around the world, written for Out of Actions, the Los Angeles exhibition and book about performance and the object, 1949–1979.
 
 ## Why it matters
 
+A wide, international account of action art by one of its main historians.
 
 ## Notes
+
+In Out of Actions (Museum of Contemporary Art, Los Angeles, and Thames & Hudson, 1998); Duke gives pp. 226–238. The PDF link could not be fetched on 13 Dec 2026. #TODO - open the PDF by hand and check the page range.
 
 ## Recommended in
 

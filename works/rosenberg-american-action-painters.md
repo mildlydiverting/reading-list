@@ -2,12 +2,13 @@
 id: "rosenberg-american-action-painters"
 title: "The American Action Painters"
 creator: "Harold Rosenberg"
-year:
+year: 1952
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.csus.edu/indiv/o/obriene/art112/readings/rosenberg%20american%20action%20painters.pdf"
+citation: "Rosenberg, H. (1952) 'The American action painters', *ARTnews*, 51(8), p. 22."
 topics:
   - "painting"
   - "criticism"
@@ -28,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Rosenberg describes a group of American painters for whom the canvas had become a place to act, so that what went on to it was an event more than a picture.
 
 ## Why it matters
 
+It gave 'action painting' its name and is the classic counterweight to Greenberg's formal reading of the same generation.
 
 ## Notes
+
+ARTnews 51(8), December 1952, from p. 22; reprinted in The Tradition of the New (1959). The thread's PDF link could not be fetched on 13 Dec 2026. #TODO - open the link by hand and add the end page.
 
 ## Recommended in
 

@@ -1,0 +1,32 @@
+[
+ {
+  "id": "almarcegui-lives-of-wastelands-film",
+  "desc": "A talk by Lara Almarcegui about her work with vacant lots, empty buildings, old quarries and structures being demolished.",
+  "why": "A good introduction to an artist who treats neglected ground and building materials as subjects in their own right.",
+  "note": "Talk given at the Canadian Centre for Architecture, Montréal, on 5 October 2023, alongside the exhibition The Lives of Documents. Facts from the CCA's event page and the YouTube listing (found by search).",
+  "year": 2023,
+  "citation": "Almarcegui, L. (2023) *Lara Almarcegui on the Lives of Wastelands* [Video]. Canadian Centre for Architecture talk. Available at: https://www.youtube.com/watch?v=jQuD-y7VBe0"
+ },
+ {
+  "id": "moma-youtube-film",
+  "desc": "The Museum of Modern Art's video channel, including its How to See series, in which curators, artists and others look closely at works and ideas in the collection.",
+  "why": "An easy, free way into modern and contemporary art for someone who simply wants to enjoy it.",
+  "note": "Channel ID from Wikidata (Q188740), checked 13 Dec 2026; the channel page itself was not opened. MoMA's own list of videos: https://www.moma.org/magazine/tags/124",
+  "url": "https://www.youtube.com/channel/UC9CswYtb5rL31CHwyVoyJvQ",
+  "citation": "Museum of Modern Art (no date) *The Museum of Modern Art* [YouTube channel]. Available at: https://www.youtube.com/channel/UC9CswYtb5rL31CHwyVoyJvQ"
+ },
+ {
+  "id": "taschen-art-now",
+  "desc": "Taschen's series of thick surveys of contemporary artists, arranged artist by artist with pictures and short profiles. It began in 2002; the fourth volume, edited by Hans Werner Holzwarth, came out in 2013.",
+  "why": "A quick way to see who was prominent at a given moment. Treat it as a record of the 2000s and early 2010s more than a guide to now.",
+  "note": "Volume 4: ISBN 9783836528160. Volumes 3 and 4 are edited by Holzwarth (library record). No later volume was found in a search on 13 Dec 2026.",
+  "year": 2002,
+  "citation": "Holzwarth, H.W. (ed.) (2013) *Art Now! Vol. 4*. Cologne: Taschen."
+ },
+ {
+  "id": "vitamin-series",
+  "desc": "Phaidon's series of surveys, each on one medium, showing artists nominated by curators, critics and others. Volumes cover painting (P), drawing (D), sculpture and installation (3-D), photography (Ph), collage (C+) and video (V).",
+  "why": "A handy picture of who is being talked about in a medium. The newest painting volume, Vitamin P4, came out in February 2026.",
+  "note": "Vitamin P4: introduction by Suzanne Hudson, ISBN 9781837291120. `year` is left blank: the first volume's date was not checked. #TODO - add the first year of the series."
+ }
+]

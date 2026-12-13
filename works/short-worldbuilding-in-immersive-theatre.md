@@ -1,13 +1,15 @@
 ---
 id: "short-worldbuilding-in-immersive-theatre"
-title: "Worldbuilding in Immersive Theatre"
+title: "Worldbuilding in Immersive Theatre, and the Punchdrunk Style"
 creator: "Emily Short"
-year:
+year: 2018
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Worldbuilding in Immersive Theatre"
 url: "https://emshort.blog/2018/03/20/worldbuilding-in-immersive-theatre/"
+citation: "Short, E. (2018) 'Worldbuilding in immersive theatre, and the Punchdrunk style', *Emily Short's Interactive Storytelling*, 20 March. Available at: https://emshort.blog/2018/03/20/worldbuilding-in-immersive-theatre/"
 topics:
   - "interactive-and-immersive-art"
   - "performance-art"
@@ -22,15 +24,19 @@ venues:
 topics_suggested: []
 ---
 
-# Worldbuilding in Immersive Theatre
+# Worldbuilding in Immersive Theatre, and the Punchdrunk Style
 
 ## Description
 
+The game writer Emily Short reports on a one-day design masterclass with Punchdrunk: how level design, dense set dressing and second-hand props tell a story through a space.
 
 ## Why it matters
 
+Practical notes on environmental storytelling, and on why some of it is hard to carry over into games.
 
 ## Notes
+
+Link opened 13 Dec 2026.
 
 ## Recommended in
 

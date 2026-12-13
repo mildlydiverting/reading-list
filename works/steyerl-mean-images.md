@@ -2,11 +2,13 @@
 id: "steyerl-mean-images"
 title: "Mean Images"
 creator: "Hito Steyerl"
-year:
+year: 2023
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://newleftreview.org/issues/ii140/articles/hito-steyerl-mean-images"
+citation: "Steyerl, H. (2023) 'Mean images', *New Left Review*, 140/141, pp. 82–97."
 topics:
   - "artificial-intelligence"
   - "essays"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+Steyerl argues that images made by machine learning are 'mean images': statistical averages that stand in for likenesses, in every sense of the word 'mean'.
 
 ## Why it matters
 
+A sharp critique of generative AI from an artist who had earlier written on the 'poor image'.
 
 ## Notes
+
+New Left Review 140/141 (March–June 2023), pp. 82–97; also in Medium Hot: Images in the Age of Heat (Verso, 2025). Link opened 13 Dec 2026.
 
 ## Recommended in
 

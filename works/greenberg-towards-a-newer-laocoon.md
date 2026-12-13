@@ -2,13 +2,14 @@
 id: "greenberg-towards-a-newer-laocoon"
 title: "Towards a Newer Laocoon"
 creator: "Clement Greenberg"
-year:
+year: 1940
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Towards a Newer Loacoon"
 url: "http://txt-bk.info/arthistory/files/GrnbrgLaocoon.pdf"
+citation: "Greenberg, C. (1940) 'Towards a newer Laocoon', *Partisan Review*, 7(4), pp. 296–310."
 topics:
   - "criticism"
   - "painting"
@@ -29,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Greenberg's defence of abstract art: each art, he argues, has been driven to stress what is particular to its own medium, so that painting turns from storytelling to the flat surface.
 
 ## Why it matters
 
+The early form of the medium-specificity argument that shaped, and provoked, much later criticism.
 
 ## Notes
+
+Partisan Review 7(4), July–August 1940, pp. 296–310. The thread's PDF link opened on 13 Dec 2026 but is a scan with no readable text; the Boston University archive copy starts at https://www.bu.edu/partisanreview/books/PR1940V7N4/HTML/files/assets/basic-html/page48.html.
 
 ## Recommended in
 

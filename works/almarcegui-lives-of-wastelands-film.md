@@ -2,12 +2,13 @@
 id: "almarcegui-lives-of-wastelands-film"
 title: "Lara Almarcegui on the Lives of Wastelands"
 creator: "Lara Almarcegui"
-year:
+year: 2023
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.youtube.com/watch?v=jQuD-y7VBe0"
+citation: "Almarcegui, L. (2023) *Lara Almarcegui on the Lives of Wastelands* [Video]. Canadian Centre for Architecture talk. Available at: https://www.youtube.com/watch?v=jQuD-y7VBe0"
 topics:
   - "environment-and-ecology"
   - "labour"
@@ -27,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+A talk by Lara Almarcegui about her work with vacant lots, empty buildings, old quarries and structures being demolished.
 
 ## Why it matters
 
+A good introduction to an artist who treats neglected ground and building materials as subjects in their own right.
 
 ## Notes
+
+Talk given at the Canadian Centre for Architecture, Montréal, on 5 October 2023, alongside the exhibition The Lives of Documents. Facts from the CCA's event page and the YouTube listing (found by search).
 
 ## Recommended in
 

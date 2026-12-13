@@ -2,11 +2,13 @@
 id: "sontag-on-style"
 title: "On Style"
 creator: "Susan Sontag"
-year:
+year: 1965
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.bu.edu/partisanreview/books/PR1965V32N4/HTML/files/assets/basic-html/page51.html"
+citation: "Sontag, S. (1965) 'On style', *Partisan Review*, 32(4), p. 543."
 topics:
   - "criticism"
   - "essays"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+Sontag takes apart the habit of treating style as decoration laid over content, and argues that the two cannot be separated.
 
 ## Why it matters
 
+A companion to 'Against Interpretation', asking us to attend to how a work is made and not only to what it says.
 
 ## Notes
+
+Partisan Review 32(4), Fall 1965, from p. 543; collected in Against Interpretation (1966). The link is the first page in the Partisan Review archive.
 
 ## Recommended in
 
