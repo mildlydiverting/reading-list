@@ -3,6 +3,7 @@ id: "berger-ways-of-seeing-film"
 title: "Ways of Seeing (BBC TV series)"
 creator: "John Berger and Mike Dibb"
 year: 1972
+url: "https://archive.org/details/WaysofSeeing"
 type: "film"
 status: "enriched"
 checked: false
@@ -39,7 +40,7 @@ A cornerstone of art-school looking and thinking, and a good counterweight to Ke
 
 ## Notes
 
-Broadcast on BBC Two, January 1972. Written and presented by Berger, produced and directed by Mike Dibb. The book of the same name (Penguin, 1972) is a separate work in this list. #TODO - a legal viewing link; Reddit threads point to YouTube.
+Broadcast on BBC Two, January 1972. Written and presented by Berger, produced and directed by Mike Dibb. The book of the same name (Penguin, 1972) is a separate work in this list. Where to watch: the Reddit threads point to YouTube (links kept as given); the [Internet Archive](https://archive.org/details/WaysofSeeing) holds a VHS transfer of all four episodes (checked); and Kim also supplied the [BBC programme page](https://www.bbc.co.uk/programmes/b00dtnvm), which WebFetch could not open, so it is unchecked.
 
 ## Recommended in
 

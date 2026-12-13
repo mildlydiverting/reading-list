@@ -1,12 +1,14 @@
 ---
 id: "whats-intangible-transitory-mediating-participatory"
 title: "What's Intangible, Transitory, Mediating, Participatory, and Rendered in the Public Sphere?"
-creator: ""
-year:
+creator: "Andrea Fraser"
+year: 1997
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.jstor.org/stable/778810"
+citation: "Fraser, A. (1997) 'What's intangible, transitory, mediating, participatory, and rendered in the public sphere?', *October*, 80, pp. 111–116."
 topics: []
 score: 0
 mentions: 1
@@ -24,17 +26,15 @@ topics_suggested:
 
 ## Description
 
+A short piece by the artist Andrea Fraser in October, published by MIT Press.
 
 ## Why it matters
 
+Fraser's writing on the art world and the public sphere is a common reference for institutional critique. On the UCA Fine Art list.
 
 ## Notes
 
-In October.
-#TODO - find the author and issue.
-#TODO - enrich: description, why it matters, checked citation, links.
-
-Searches by title found no match; author and issue still unknown.
+October 80 (Spring 1997), pp. 111–116. DOI 10.2307/778810. JSTOR needs a login. A PDF is on [Monoskop](https://monoskop.org/images/6/6e/Fraser_Andrea_2005_Whats_Intangible_Transitory_Mediating_Participatory_and_Rendered_in_the_Public_Sphere_Part_II.pdf), whose file name dates it 2005 and says 'Part II'; the JSTOR record gives 1997. Further reading: [Frieze on Fraser's museum writings](https://www.frieze.com/article/museum-highlights-writings-andrea-fraser). Details supplied by Kim. #TODO - a description written after reading.
 
 ## Recommended in
 

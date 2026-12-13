@@ -1,13 +1,15 @@
 ---
 id: "sculpture-journal-a-word-for-sculpture-in-an-expanded-field"
 title: "A Word for Sculpture in an Expanded Field"
-creator: ""
-year:
+creator: "David Wood"
+year: 2009
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 doi: "10.3828/sj.2009.2"
+url: "https://doi.org/10.3828/sj.2009.2"
+citation: "Wood, D. (2009) 'A word for sculpture in an expanded field', *Sculpture Journal*, 18, pp. 149–155."
 topics: []
 score: 0
 mentions: 1
@@ -25,17 +27,15 @@ topics_suggested:
 
 ## Description
 
+An article in Sculpture Journal that returns to the question of what the word 'sculpture' covers, in the light of Rosalind Krauss's 'expanded field'.
 
 ## Why it matters
 
+A companion to Krauss's essay, which is also on the UCA Fine Art list.
 
 ## Notes
 
-In Sculpture Journal.
-#TODO - find the author.
-#TODO - enrich: description, why it matters, checked citation, links.
-
-Searches by title found no match; author and year still unknown.
+Sculpture Journal 18, 2009, pp. 149–155, Liverpool University Press. DOI 10.3828/sj.2009.2. Details supplied by Kim; the description is inferred from the title. #TODO - check the issue number and write a description after reading.
 
 ## Recommended in
 

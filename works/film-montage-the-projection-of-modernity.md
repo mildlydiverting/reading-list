@@ -1,12 +1,14 @@
 ---
 id: "film-montage-the-projection-of-modernity"
 title: "Film Montage: The Projection of Modernity"
-creator: ""
-year:
+creator: "Charles Cooper (producer); Briony Fer (contributor)"
+year: 1993
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.open.ac.uk/library/digital-archive/program/video:FOUA333S"
+citation: "Cooper, C. (producer) (1993) *Film montage: the projection of modernity* [Video]. Open University module A316, Modern art: practices and debates. Milton Keynes: The Open University."
 topics: []
 score: 0
 mentions: 1
@@ -24,17 +26,15 @@ topics_suggested:
 
 ## Description
 
+A 24-minute Open University programme on early twentieth-century films that use montage, with Briony Fer speaking on camera. It draws on Eisenstein, Vertov and Ruttmann, and on Rodchenko's photomontages.
 
 ## Why it matters
 
+A compact introduction to montage as an artists' and filmmakers' method. On the UCA Fine Art list.
 
 ## Notes
 
-UCA lists it as an audio-visual document.
-#TODO - identify and link.
-#TODO - enrich: description, why it matters, checked citation, links.
-
-Searches by title found no match. #TODO - ask Kim for the UCA link or the director.
+UCA lists it as an audio-visual document. Link supplied by Kim; the Open University digital archive page gives the details. Place of publication assumed from the OU's home town.
 
 ## Recommended in
 

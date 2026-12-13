@@ -36,7 +36,7 @@ Shows the public meetings, negotiations and labour behind a large temporary artw
 
 UCA lists it with the Christo films.
 
-Criterion Channel (a subscription service) dates it 1977; Harvard Film Archive, TCM and IMDb say 1978.
+The UCA list and Criterion Channel (a subscription service) date it 1977; Harvard Film Archive, TCM and IMDb say 1978.
 
 ## Recommended in
 

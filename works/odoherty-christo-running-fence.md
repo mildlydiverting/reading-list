@@ -1,7 +1,7 @@
 ---
 id: "odoherty-christo-running-fence"
 title: "Christo and Jeanne-Claude: Remembering the Running Fence"
-creator: "Brian O'Doherty"
+creator: "Brian O'Doherty, Edwin C. Anderson, Elizabeth Broun, G. Wayne Clough, George Gurney, Christo and Jeanne-Claude"
 year: 2010
 type: "book"
 status: "enriched"
@@ -9,6 +9,7 @@ checked: false
 aliases: []
 isbn: "9780520266469"
 lccn: "2009053128"
+citation: "O'Doherty, B. et al. (2010) *Christo and Jeanne-Claude: Remembering the Running Fence*. Washington, DC: Smithsonian American Art Museum."
 bookshop: "https://uk.bookshop.org/a/18816/9780520266469"
 amazon: "https://www.amazon.co.uk/dp/0520266463?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780520266469"
@@ -37,9 +38,7 @@ Documents one of the best-known large-scale public works. On the UCA Fine Art li
 
 ## Notes
 
-UCA list ISBN 9780520266469. Open Library lists Smithsonian American Art Museum, 2010.
-
-The Library of Congress record lists Brian O'Doherty with Christo, Jeanne-Claude and Smithsonian contributors. #TODO - confirm the editor or author and the publisher for the citation.
+UCA list ISBN 9780520266469. Library of Congress record (LCCN 2009053128): Smithsonian American Art Museum, 2010, 178 pp. The UCA list names O'Doherty, Anderson, Christo, Broun, Jeanne-Claude and Clough. #TODO - whether O'Doherty is the author or one contributor.
 
 ## Recommended in
 

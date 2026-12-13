@@ -1,12 +1,19 @@
 ---
 id: "pevsner-introduction-to-european-architecture"
-title: "An Introduction to European Architecture"
+title: "An Outline of European Architecture"
 creator: "Nikolaus Pevsner"
 year:
+url: "https://archive.org/details/outlineofeuropea0000pevs_o1i3"
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "An Introduction to European Architecture"
+isbn: "9780140201093"
+citation: "Pevsner, N. (1963) *An Outline of European Architecture*. 7th edn. Harmondsworth: Penguin Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780140201093"
+amazon: "https://www.amazon.co.uk/dp/0140201092?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780140201093"
 topics: []
 score: 0
 mentions: 1
@@ -21,21 +28,19 @@ topics_suggested:
   - "introduction"
 ---
 
-# An Introduction to European Architecture
+# An Outline of European Architecture
 
 ## Description
 
-A survey of European architecture from the early Middle Ages onward by the historian Nikolaus Pevsner, in Penguin paperback.
+A one-volume history of European architecture from the early Middle Ages to the twentieth century, by the architectural historian Nikolaus Pevsner.
 
 ## Why it matters
 
-A widely read starting point for architectural history. On the Warwick History of Art list.
+A standard survey for art history students. On the Warwick History of Art reading list.
 
 ## Notes
 
-From the Warwick list (spelled 'Niklaus'): Penguin, 1972.
-
-#TODO - the Warwick list says 'An Introduction to European Architecture' (Penguin, 1972). The catalogues searched hold Pevsner's *An Outline of European Architecture* (Penguin, several printings) but not this title; probably the same book. Confirm, then add ISBN, year and citation.
+The Warwick list (which spells 'Niklaus') gives Penguin, 1972. Kim says the Warwick title ('An Introduction to European Architecture', Penguin 1972, 'Niklaus') is a misquote of this book. The Open Library record gives Penguin, Harmondsworth, 1963, 496 pp (ISBN 0140201092), and the Internet Archive copy is a 1968 reprint of the 7th edition: https://archive.org/details/outlineofeuropea0000pevs_o1i3. #TODO - first publication year, and the edition Warwick means (it dates it 1972). The id keeps the old title.
 
 ## Recommended in
 

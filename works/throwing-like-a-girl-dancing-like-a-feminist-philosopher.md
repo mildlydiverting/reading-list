@@ -1,12 +1,14 @@
 ---
 id: "throwing-like-a-girl-dancing-like-a-feminist-philosopher"
 title: "Throwing Like a Girl, Dancing Like a Feminist Philosopher"
-creator: ""
-year:
+creator: "Susan Leigh Foster"
+year: 2009
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://doi.org/10.1093/oso/9780195389128.003.0006"
+citation: "Foster, S.L. (2009) 'Throwing like a girl, dancing like a feminist philosopher', in Ferguson, A. and Nagel, M. (eds) *Dancing with Iris: The Philosophy of Iris Marion Young*. New York: Oxford University Press."
 topics: []
 score: 0
 mentions: 1
@@ -24,17 +26,15 @@ topics_suggested:
 
 ## Description
 
+A chapter by the dance scholar Susan Leigh Foster, in a collection on the philosophy of Iris Marion Young, whose essay 'Throwing Like a Girl' is its starting point.
 
 ## Why it matters
 
+Links feminist philosophy of the body with dance and performance. On the UCA Fine Art list.
 
 ## Notes
 
-A chapter in Dancing with Iris: The Philosophy of Iris Marion Young.
-#TODO - find the author.
-#TODO - enrich: description, why it matters, checked citation, links.
-
-A chapter in Ann Ferguson and Mechthild Nagel (eds) *Dancing with Iris: The Philosophy of Iris Marion Young* (Oxford University Press, 2009; ISBN 9780195389128). The chapter author is still not found. Not to be confused with Iris Marion Young's own essay "Throwing Like a Girl" (Human Studies, 1980).
+A chapter in Ann Ferguson and Mechthild Nagel (eds) *Dancing with Iris: The Philosophy of Iris Marion Young* (Oxford University Press, 2009; ISBN 9780195389128). Not to be confused with Iris Marion Young's own essay "Throwing Like a Girl" (Human Studies, 1980). Author and DOI supplied by Kim and confirmed on Oxford Academic. #TODO - page range, and a description written after reading.
 
 ## Recommended in
 

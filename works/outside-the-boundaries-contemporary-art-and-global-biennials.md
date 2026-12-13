@@ -1,13 +1,15 @@
 ---
 id: "outside-the-boundaries-contemporary-art-and-global-biennials"
 title: "Outside the Boundaries: Contemporary Art and Global Biennials"
-creator: ""
-year:
+creator: "Ray Anne Lockard"
+year: 2013
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 doi: "10.1086/669992"
+url: "https://doi.org/10.1086/669992"
+citation: "Lockard, R.A. (2013) 'Outside the boundaries: contemporary art and global biennials', *Art Documentation: Journal of the Art Libraries Society of North America*, 32(1), pp. 102–111."
 topics: []
 score: 0
 mentions: 1
@@ -25,17 +27,15 @@ topics_suggested:
 
 ## Description
 
+An article in the journal of the Art Libraries Society of North America on contemporary art and global biennials, written from a documentation and library point of view.
 
 ## Why it matters
 
+Gives the library and archive side of biennial research. On the UCA Fine Art list.
 
 ## Notes
 
-In Art Documentation.
-#TODO - find the author.
-#TODO - enrich: description, why it matters, checked citation, links.
-
-Searches by title found no match. A related article in Art Libraries Journal 37(1), "Biennalization? What biennalization? The documentation of biennials and other recurrent exhibitions", may be nearby; not confirmed to be the same piece.
+Art Documentation 32(1), Spring 2013, pp. 102–111, University of Chicago Press. DOI 10.1086/669992. Details supplied by Kim. #TODO - a description written after reading.
 
 ## Recommended in
 

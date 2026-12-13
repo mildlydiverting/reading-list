@@ -3,6 +3,7 @@ id: "collings-this-is-modern-art-film"
 title: "This Is Modern Art"
 creator: "Matthew Collings"
 year: 1999
+url: "https://en.wikipedia.org/wiki/This_Is_Modern_Art"
 type: "film"
 status: "enriched"
 checked: false
@@ -38,7 +39,7 @@ A light, funny way into modern and contemporary art for newcomers. It won a BAFT
 
 ## Notes
 
-Broadcast 6 June to 11 July 1999. Episodes: I Am a Genius; Shock! Horror!; Lovely Lovely; Nothing Matters; Hollow Laughter; The Shock of the Now. Collings also wrote a book of the same name (Weidenfeld & Nicolson, 2000). #TODO - find a legal viewing link; people mention YouTube.
+Broadcast 6 June to 11 July 1999. Episodes: I Am a Genius; Shock! Horror!; Lovely Lovely; Nothing Matters; Hollow Laughter; The Shock of the Now. Collings also wrote a book of the same name (Weidenfeld & Nicolson, 2000). Links supplied by Kim, not yet checked for rights: [YouTube playlist 1](https://www.youtube.com/watch?v=ObhNiJaoVow&list=PLHH5ZzcqYoHAMbs0VsMacoAxRt79GIwn9), [YouTube playlist 2](https://www.youtube.com/playlist?list=PLg49tADCZxBdeOAk0ywVZKHVfA8C8kCAg), [Top Documentary Films](https://topdocumentaryfilms.com/this-is-modern-art/), [Wikipedia](https://en.wikipedia.org/wiki/This_Is_Modern_Art).
 
 ## Recommended in
 

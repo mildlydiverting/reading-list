@@ -1,12 +1,14 @@
 ---
 id: "concepts-and-problems-in-the-visual-arts-lectures"
 title: "Concepts and Problems in the Visual Arts (lecture series)"
-creator: ""
+creator: "James Elkins"
 year:
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.youtube.com/playlist?list=PLJp6WIMKaI7zrpqYofh8CskCzxw90s2XB"
+citation: "Elkins, J. *Concepts and Problems in Visual Art* [YouTube playlist]. Available at: https://www.youtube.com/playlist?list=PLJp6WIMKaI7zrpqYofh8CskCzxw90s2XB"
 topics: []
 score: 0
 mentions: 1
@@ -24,17 +26,15 @@ topics_suggested:
 
 ## Description
 
+A series of short video lectures on ideas in art theory, history, criticism, practice and teaching, aimed at visual art students from first year to MFA.
 
 ## Why it matters
 
+A free course in the vocabulary of art theory, in short pieces. On the UCA Fine Art list, which links its introductory lecture.
 
 ## Notes
 
-UCA list gives a YouTube link, Lecture C0: Introduction to the lectures.
-#TODO - find the lecturer and a link.
-#TODO - enrich: description, why it matters, checked citation, links.
-
-A search turned up a series of 70+ short videos of this name made for students at the School of the Art Institute (of Chicago), with lectures labelled C (concepts) and H (history). Lecturer and a checked link are still #TODO - the pages found were mirrors, not the original channel.
+UCA links Lecture C0, Introduction to the lectures. Lectures are labelled C (concepts) and H (history). Playlist supplied by Kim; the page names James Elkins as owner and lists 62 videos, while its description says 70+. Made at the School of the Art Institute of Chicago. #TODO - year.
 
 ## Recommended in
 

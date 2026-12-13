@@ -1,12 +1,13 @@
 ---
 id: "christo-five-films-about-christo-and-jeanne-claude"
 title: "5 Films about Christo and Jeanne-Claude (DVD)"
-creator: ""
-year:
+creator: "Albert Maysles"
+year: 2004
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Maysles, A. (2004) *5 Films about Christo and Jeanne-Claude* [DVD]. New York: Plexifilm."
 topics: []
 score: 0
 mentions: 1
@@ -24,17 +25,15 @@ topics_suggested:
 
 ## Description
 
+A DVD of five documentaries about Christo and Jeanne-Claude, including the two films on Valley Curtain and Running Fence that are also on this list.
 
 ## Why it matters
 
+The set behind the UCA list's Christo films. On the UCA Fine Art list as Recommended.
 
 ## Notes
 
-UCA says: a DVD of five films, some of which can be accessed online.
-#TODO - identify and link.
-#TODO - enrich: description, why it matters, checked citation, links.
-
-The Maysles brothers made the Christo films in this list (Valley Curtain 1974, Running Fence 1978). The UCA DVD is probably a Maysles Films set, but the exact title and five films are not confirmed.
+UCA says it is a DVD of five films, some of which can be accessed online. Details supplied by Kim from the UCA list. UCA says some of the films, those on Running Fence, can be accessed individually. #TODO - the titles of the five films.
 
 ## Recommended in
 
