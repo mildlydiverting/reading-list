@@ -1,12 +1,14 @@
 ---
 id: "arts-catalyst-becoming-forest"
 title: "Becoming Forest: Summer (Arts Catalyst)"
-creator: "Arts Catalyst"
-year:
+creator: "Breakwater (Youngsook Choi and Taey Iohe) and Cường Phạm"
+year: 2021
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://audioboom.com/posts/7872810"
+citation: "Breakwater and Phạm, C. (2021) *Becoming Forest* [Radio Arts Catalyst broadcast]. London: Arts Catalyst."
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +26,16 @@ topics_suggested:
 
 ## Description
 
+A series of sonic broadcasts by the artist duo Breakwater and the radio producer Cường Phạm, made for Radio Arts Catalyst as a space of care for Southeast and East Asian migrants and refugees, with one episode for each season.
 
 ## Why it matters
 
+An example of art as community care and radio as a medium, in the Arts Catalyst residency. Marked Essential on the UCA Fine Art list.
 
 ## Notes
 
-Marked Essential in the UCA list.
-#TODO - add the link.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The link is the first broadcast (24 May 2021), a guided sonic meditation. UCA names the Summer episode. #TODO - find the Summer episode page; confirm the year of that episode.
 
 ## Recommended in
 
