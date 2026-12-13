@@ -2,11 +2,16 @@
 id: "nochlin-why-have-there-been-no"
 title: "Why Have There Been No Great Women Artists?"
 creator: "Linda Nochlin"
-year:
+year: 1971
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780500023846"
+citation: "Nochlin, L. (2021) *Why Have There Been No Great Women Artists?* 50th anniversary edn. Introduction by C. Grant. London: Thames & Hudson."
+bookshop: "https://uk.bookshop.org/a/18816/9780500023846"
+amazon: "https://www.amazon.co.uk/dp/0500023840?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500023846"
 topics:
   - "feminist"
   - "essays"
@@ -30,11 +35,15 @@ topics_suggested:
 
 ## Description
 
+Linda Nochlin's essay refuses to answer the question on its own terms and argues that the lack of women 'great artists' comes from institutions, education and ideas of genius, not from lack of talent.
 
 ## Why it matters
 
+A founding text of feminist art history. The 50th anniversary edition adds her later reflection, 'Thirty Years After'. On the Ruskin 2024 and 2026 lists.
 
 ## Notes
+
+The Art Newspaper dates the essay to 1971; the lists cite the 2021 Thames & Hudson edition (112 pp, with 'Thirty Years After'). #TODO - original publication details (ARTnews, January 1971?) not checked.
 
 ## Recommended in
 

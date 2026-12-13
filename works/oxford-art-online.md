@@ -4,9 +4,11 @@ title: "Oxford Art Online"
 creator: "Oxford University Press"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.oxfordartonline.com/"
+citation: "Oxford University Press (n.d.) *Oxford Art Online*. Available at: https://www.oxfordartonline.com/"
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +26,16 @@ topics_suggested:
 
 ## Description
 
+A gateway to Oxford's art reference works, including the Grove Dictionary of Art and the Benezit Dictionary of Artists, with over 200,000 articles on art and architecture and more than 19,000 images.
 
 ## Why it matters
 
+Authoritative entries on artists, movements and themes. UCA points students to it for movements, regions and periods, though it is better for historical than contemporary artists.
 
 ## Notes
 
-UCA says it searches across Grove Dictionary of Art, Benezit Dictionary of Artists and more. A subscription database.
-#TODO - add the link.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+The site page does not say it needs a subscription, but UCA describes it as one, so expect to sign in through a library or university.
 
 ## Recommended in
 

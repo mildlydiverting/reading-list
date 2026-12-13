@@ -4,9 +4,11 @@ title: "UbuWeb :: Allan Kaprow"
 creator: "UbuWeb"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.ubu.com/historical/kaprow/index.html"
+citation: "UbuWeb (n.d.) *Allan Kaprow*. Available at: https://www.ubu.com/historical/kaprow/index.html"
 topics: []
 score: 0
 mentions: 1
@@ -24,15 +26,16 @@ topics_suggested:
 
 ## Description
 
+UbuWeb's page on Allan Kaprow, the pioneer of Happenings. It gathers his essays and pamphlets, including 'Untitled Essay and other works' (1967) and 'How To Make A Happening' (1966), and an interview and further texts.
 
 ## Why it matters
 
+Free access to primary texts by Kaprow, which pair with the books on Happenings on the UCA Fine Art list.
 
 ## Notes
 
-A page on UbuWeb.
-#TODO - add the link.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+ubu.com blocks automated checks, so the canonical address is unchecked. The same page is on the mirror at https://ubu.punctumbooks.com/historical/kaprow/index.html, which loads and lists Kaprow's pamphlets and essays. UbuWeb stopped updating in 2024 but remains online. A separate UbuWeb film page for Kaprow lists *The Medium is the Medium* (1969): https://www.ubu.com/film/kaprow.html (unchecked). UCA's list does not say which Kaprow page it means.
 
 ## Recommended in
 

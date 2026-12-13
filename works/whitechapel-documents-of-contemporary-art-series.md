@@ -4,11 +4,13 @@ title: "Documents of Contemporary Art"
 creator: "Whitechapel Gallery and MIT Press"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Whitechapel Documents of Contemporary Art series"
   - "Whitechapel Documents"
+url: "https://www.penguinrandomhouse.com/series/M3L/whitechapel-documents-of-contemporary-art"
+citation: "Whitechapel Gallery and MIT Press (n.d.) *Documents of Contemporary Art*. London: Whitechapel Gallery; Cambridge, MA: MIT Press."
 topics:
   - "artists-writings"
   - "theory"
@@ -28,15 +30,19 @@ topics_suggested:
   - "sculpture"
 ---
 
-# Whitechapel Documents of Contemporary Art series
+# Documents of Contemporary Art
 
 ## Description
 
+A series of anthologies from Whitechapel Gallery and MIT Press, each collecting writing by artists, critics and theorists on one theme, such as Participation, The Studio, Exhibition, Work or Activism.
 
 ## Why it matters
 
+A convenient set of primary-source readers on single themes in contemporary art. Reddit commenters and the Ruskin lists recommend picking a few by subject.
 
 ## Notes
+
+The two organisations formed an editorial alliance in 2006; the link is the Penguin Random House series page, which lists 19 titles. Series volumes on this list include The Studio, Exhibition and Participation.
 
 ## Recommended in
 

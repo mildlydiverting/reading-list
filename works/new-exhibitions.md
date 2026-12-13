@@ -1,12 +1,14 @@
 ---
 id: "new-exhibitions"
 title: "New Exhibitions"
-creator: ""
+creator: "New Exhibitions of Contemporary Art Ltd"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "http://newexhibitions.com/"
+citation: "New Exhibitions (n.d.) *New Exhibitions*. Available at: http://newexhibitions.com/"
 topics: []
 score: 0
 mentions: 1
@@ -25,14 +27,16 @@ topics_suggested:
 
 ## Description
 
+A listings site for contemporary art exhibitions across London and the UK, with calendars of current, opening and closing shows, talks and events, a map, and directories of galleries, museums and artists. It also has a print edition and a weekly email.
 
 ## Why it matters
 
+A practical way to find what is on, and a habit the Ruskin 2019 list encourages for first-year students.
 
 ## Notes
 
-UK-wide exhibition listings, named in the Ruskin 2019 list as http://newexhibitions.com/. Link not yet checked.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+Checked on 13 December 2026: the site loads and shows exhibitions running to mid-December 2026 and others opening in January 2027. Run by New Exhibitions of Contemporary Art Ltd, London.
 
 ## Recommended in
 

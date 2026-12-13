@@ -4,10 +4,12 @@ title: "One Work"
 creator: "Afterall Books"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Afterall One Work series"
+url: "https://www.afterall.org/projects/one-work/"
+citation: "Afterall Books (n.d.) *One Work*. London: Afterall. Available at: https://www.afterall.org/projects/one-work/"
 topics:
   - "criticism"
 score: 0
@@ -27,13 +29,16 @@ topics_suggested:
 
 ## Description
 
+A series of small books, each looking at a single contemporary artwork through one author's text. Afterall launched it in 2006 and MIT Press distributes it.
 
 ## Why it matters
 
+A way into close reading of single works. Ruskin lists use it for the task 'pick one work or theme and explore it in depth'.
 
 ## Notes
 
-Not recommended directly; added so its books can be grouped.
+
+Afterall is based at Central Saint Martins, London. Titles include Mike Kelley, Martha Rosler, Yayoi Kusama and Philip Guston volumes. Not recommended directly; this entry groups the series' books.
 
 ## Recommended in
 

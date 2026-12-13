@@ -4,10 +4,11 @@ title: "Institute of Contemporary Arts (ICA)"
 creator: "Institute of Contemporary Arts"
 year:
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.ica.art/"
+citation: "Institute of Contemporary Arts (n.d.) *About*. Available at: https://www.ica.art/about"
 topics: []
 score: 0
 mentions: 1
@@ -26,14 +27,16 @@ topics_suggested:
 
 ## Description
 
+London's contemporary culture space, on The Mall, founded in 1947 by a group of artists and poets. It commissions and shows film, music, performance and visual art, with exhibitions, talks and club nights.
 
 ## Why it matters
 
+A place to see new work and hear artists talk. Named in the Ruskin 2020 covering letter as somewhere to visit and follow.
 
 ## Notes
 
-Named in the Ruskin 2020 covering letter, with the website https://www.ica.art/. Link not yet checked.
-#TODO - enrich: description, why it matters, checked citation, links.
+
+Checked on 13 December 2026 (about page). A registered charity and Arts Council England National Portfolio Organisation.
 
 ## Recommended in
 
