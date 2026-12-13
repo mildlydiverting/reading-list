@@ -4,9 +4,11 @@ title: "David Zwirner podcast (Dialogues)"
 creator: "David Zwirner"
 year:
 type: "podcast"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://podcasts.apple.com/podcast/id1400997563"
+citation: "David Zwirner (n.d.) *Dialogues: The David Zwirner Podcast* [Podcast]. Available at: https://podcasts.apple.com/podcast/id1400997563"
 topics:
   - "interviews"
   - "art-world"
@@ -27,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+The David Zwirner gallery's podcast, in which makers and thinkers from art, literature, film and music talk about making things today. Curator Helen Molesworth hosted several seasons, and guest hosts have appeared since.
 
 ## Why it matters
 
+The episode the commenter points to is 'The Problem of Taste: On the Late, Great Dave Hickey with Jarrett Earnest' (16 October 2024, 30 minutes), about the editor's volume *Feint of Heart: Art Writings, 1982-2002*.
 
 ## Notes
+
+The Hickey episode is also on Zwirner's feed (https://feeds.megaphone.fm/dialogues). Note the book is published by David Zwirner Books, the gallery's own imprint.
 
 ## Recommended in
 

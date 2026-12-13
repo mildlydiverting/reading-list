@@ -2,13 +2,14 @@
 id: "ifpda"
 title: "International Fine Print Dealers Association"
 creator: "IFPDA"
-year:
+year: 1987
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "IFPDA"
 url: "https://www.ifpda.org/"
+citation: "International Fine Print Dealers Association (n.d.) *IFPDA*. New York. Available at: https://www.ifpda.org/"
 topics:
   - "printmaking"
   - "art-market"
@@ -27,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+A non-profit association of galleries and publishers specialising in prints, editions and drawings. Its members are vetted, and it runs the IFPDA Fair and Prints & Drawings Month in October.
 
 ## Why it matters
 
+Its members and fair shape much of the legitimate print market, so it is a useful starting point on how prints are sold.
 
 ## Notes
+
+Checked on 13 December 2026 (site loads). The site calls it the International Fine Prints & Drawings Association, founded 1987 in New York. The next fair is at the Park Avenue Armory, 8-11 April 2027.
 
 ## Recommended in
 

@@ -9,6 +9,7 @@ Newest first. One entry per working session.
 - Left `#TODO`: Hicks (publisher), Barcsay (first year), Tisdall (publisher), O'Doherty *Running Fence* (editor and publisher), Pevsner (still `to enrich`: the Warwick title matches no catalogue record; probably *An Outline of European Architecture*).
 - Places not in a record use the publisher's home town (marked in Notes). Not yet done: 7 films, 7 articles, 4 websites and 2 organisations from this import.
 - Ran `build.py`: no problems; TODO.md 142 items.
+- 13 December 2026 (batch 24): enriched 25 organisations and 8 podcasts from official sites, Wikipedia and press (33 works). Reddit-sourced entries only; the older articles (29), films (36), podcasts-with-no-link and series (2) still to do. Acrylics: publisher found (GMC Publications), reclassified from 'needs you' to a catalogue check.
 - 13 December 2026: Kim's answers applied (Becoming Forest Summer page, Nochlin first publication, UbuWeb restart, ways-of-seeing.com, Collings links OK). `works/deformal.md` reworked from Kim's edit (De:Formal, Instagram link, old site 404) and committed with her go-ahead. Ruskin 2019 pairings checked against the PDF: correct.
 - Batch 22: Arts Catalyst Becoming Forest. Every work from the Ruskin, UCA and Warwick import is now enriched.
 - Batch 21 (`2026-12-13-batch-21.json`): websites (New Exhibitions, UbuWeb Kaprow, Oxford Art Online), ICA, the Afterall One Work and Whitechapel Documents series, and Nochlin enriched. Berger gets Mike Dibb's page. ubu.com blocks automated checks; the mirror was checked instead.

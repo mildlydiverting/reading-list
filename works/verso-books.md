@@ -1,13 +1,14 @@
 ---
 id: "verso-books"
 title: "Verso Books"
-creator:
-year:
+creator: "New Left Review"
+year: 1970
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
-url: "https://www.versobooks.com/"
+url: "https://www.versobooks.com/pages/about-verso"
+citation: "Verso Books (n.d.) *About Verso*. Available at: https://www.versobooks.com/pages/about-verso"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A radical publisher with editors in London, New York and Paris. It began as New Left Books, launched by New Left Review in 1970, and its Verso paperback imprint followed at the end of that decade.
 
 ## Why it matters
 
+Publishes much of the left-leaning theory and criticism that contemporary art readers meet. Recommended in the 2019 thread on getting your bearings in contemporary art.
 
 ## Notes
+
+Checked on 13 December 2026 (about page loads).
 
 ## Recommended in
 

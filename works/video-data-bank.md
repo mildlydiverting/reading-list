@@ -1,12 +1,14 @@
 ---
 id: "video-data-bank"
 title: "Video Data Bank"
-creator: ""
-year:
+creator: "Kate Horsfield and Lyn Blumenthal"
+year: 1976
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Video_Data_Bank"
+citation: "Video Data Bank (n.d.) *Video Data Bank*. Chicago: School of the Art Institute of Chicago. Available at: https://en.wikipedia.org/wiki/Video_Data_Bank"
 topics:
   - "video-art"
 score: 1
@@ -24,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+A Chicago distributor and archive of video art by and about artists, founded in 1976 at the School of the Art Institute of Chicago by Kate Horsfield and Lyn Blumenthal. It runs educational streaming and the free VDB TV.
 
 ## Why it matters
 
+The commenter's 'RIP' refers to the November 2025 cuts. It remains a key source of video art history.
 
 ## Notes
+
+On 12 November 2025 SAIC cut three of its five staff, including the director Tom Colley. SAIC said the Video Data Bank 'is not going away' (Axios, 20 November 2025: https://www.axios.com/local/chicago/2025/11/20/saic-video-data-bank-staff-cuts-chicago-art-archive); an open letter in Filmmaker says it will no longer acquire new work. Artforum: https://www.artforum.com/news/school-of-the-art-institute-of-chicago-guts-video-data-bank-1234738191/. Current status in 2026 not checked.
 
 ## Recommended in
 

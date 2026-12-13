@@ -1,12 +1,14 @@
 ---
 id: "nyuad-art-gallery"
 title: "NYU Abu Dhabi Art Gallery"
-creator:
-year:
+creator: "Maya Allison"
+year: 2014
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://nyuad.nyu.edu/en/the-art-gallery/about.html"
+citation: "NYU Abu Dhabi (n.d.) *The Art Gallery: About*. Abu Dhabi. Available at: https://nyuad.nyu.edu/en/the-art-gallery/about.html"
 topics:
   - "museums-and-galleries"
 score: 1
@@ -25,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+The art gallery of New York University Abu Dhabi, on Saadiyat Island. It is modelled on American academic museums and shows exhibitions on locally relevant and internationally significant subjects.
 
 ## Why it matters
 
+Recommended as a university gallery doing serious curatorial work in the Gulf.
 
 ## Notes
+
+Opened on 1 November 2014 with Maya Allison as founding director and chief curator (NYUAD).
 
 ## Recommended in
 

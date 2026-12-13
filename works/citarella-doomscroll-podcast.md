@@ -4,9 +4,11 @@ title: "Doomscroll"
 creator: "Joshua Citarella"
 year:
 type: "podcast"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://joshuacitarella.substack.com/"
+citation: "Citarella, J. (n.d.) *Doomscroll* [Podcast]. Available at: https://joshuacitarella.substack.com/"
 topics:
   - "culture-and-society"
   - "criticism"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A video podcast hosted by the artist and internet-culture writer Joshua Citarella, about online culture and politics in the twenty-first century. Episodes are long interviews with writers, researchers and online personalities.
 
 ## Why it matters
 
+Recommended as a newer, more nuanced take on the culture-and-art criticism the original poster liked.
 
 ## Notes
+
+Hosted by Joshua Citarella (born 1987, New York). Publishes through Substack, Patreon and YouTube. Start year not checked.
 
 ## Recommended in
 

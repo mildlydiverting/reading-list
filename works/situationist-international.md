@@ -1,13 +1,15 @@
 ---
 id: "situationist-international"
 title: "Situationist International"
-creator:
-year:
+creator: "Guy Debord and Asger Jorn"
+year: 1957
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "situationist theory"
+url: "https://en.wikipedia.org/wiki/Situationist_International"
+citation: "Situationist International (n.d.) Wikipedia. Available at: https://en.wikipedia.org/wiki/Situationist_International"
 topics:
   - "theory"
 score: 1
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A small international group of artists and political theorists, founded in 1957 and dissolved in 1972, who criticised consumer culture and developed ideas such as the dérive and the spectacle. Guy Debord was its main theorist.
 
 ## Why it matters
 
+A commenter recommends 'any situationist theory' for digging into contemporary art theory. Debord's *The Society of the Spectacle* (1967) is the best-known text.
 
 ## Notes
+
+Founded in July 1957 at Cosio di Arroscia, Italy (Wikipedia).
 
 ## Recommended in
 

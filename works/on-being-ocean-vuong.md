@@ -1,12 +1,14 @@
 ---
 id: "on-being-ocean-vuong"
 title: "Ocean Vuong on On Being"
-creator: "On Being with Krista Tippett"
-year:
+creator: "Krista Tippett and Ocean Vuong"
+year: 2020
 type: "podcast"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://onbeing.org/programs/ocean-vuong-a-life-worthy-of-our-breath/"
+citation: "Tippett, K. (2020) 'Ocean Vuong: A Life Worthy of Our Breath', *On Being*, 30 April. Available at: https://onbeing.org/programs/ocean-vuong-a-life-worthy-of-our-breath/"
 topics:
   - "interviews"
   - "poetry"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A conversation between the host Krista Tippett and the poet and novelist Ocean Vuong, recorded live at On Air Fest in Brooklyn on 8 March 2020. They talk about his family history, language and writing.
 
 ## Why it matters
 
+The long version of the interview was shared on Candace Hicks's Instagram list of suggestions received.
 
 ## Notes
+
+The unedited, longer recording is titled '[Unedited] Ocean Vuong with Krista Tippett' (about 1 hr 33 min); the edited show runs about 50 minutes and aired 30 April 2020.
 
 ## Recommended in
 

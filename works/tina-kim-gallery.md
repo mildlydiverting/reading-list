@@ -4,10 +4,11 @@ title: "Tina Kim Gallery"
 creator:
 year:
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
-url: "https://tinakimgallery.com/store/"
+url: "https://tinakimgallery.com/"
+citation: "Tina Kim Gallery (n.d.) *Tina Kim Gallery*. New York. Available at: https://tinakimgallery.com/"
 topics:
   - "korean-art"
   - "museums-and-galleries"
@@ -27,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+A New York gallery at 525 West 21st Street, with a second space in Seoul. It shows international contemporary artists and historical surveys and works with over twenty artists and estates, including Pacita Abad, Ghada Amer and Mire Lee.
 
 ## Why it matters
 
+Commenters recommend its publications as 'great' in a thread on contemporary Korean art, because of its focus on Korean and Asian voices.
 
 ## Notes
+
+Checked on 13 December 2026 (site loads). Founding date not on the page. The gallery also has a Seoul space (Art Basel profile).
 
 ## Recommended in
 

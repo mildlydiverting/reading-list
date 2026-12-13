@@ -1,12 +1,14 @@
 ---
 id: "electronic-arts-intermix"
 title: "Electronic Arts Intermix"
-creator: ""
-year:
+creator: "Howard Wise"
+year: 1971
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Electronic_Arts_Intermix"
+citation: "Electronic Arts Intermix (n.d.) *Electronic Arts Intermix*. New York. Available at: https://en.wikipedia.org/wiki/Electronic_Arts_Intermix"
 topics:
   - "video-art"
   - "museums-and-galleries"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A New York non-profit that distributes and preserves video and media art. It was founded by the dealer Howard Wise in 1971, and its collection runs to over 3,500 works.
 
 ## Why it matters
 
+Recommended as a distributor and archive for video art. It is a place to find work by video art's early figures.
 
 ## Notes
+
+Facts from Wikipedia, whose most recent details date from around 2011-2012. EAI's own site, and its current status, are unchecked.
 
 ## Recommended in
 

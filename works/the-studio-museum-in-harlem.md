@@ -1,12 +1,14 @@
 ---
 id: "the-studio-museum-in-harlem"
 title: "The Studio Museum in Harlem"
-creator: ""
-year:
+creator: "Studio Museum in Harlem"
+year: 1968
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Studio_Museum_in_Harlem"
+citation: "The Studio Museum in Harlem (n.d.) *The Studio Museum in Harlem*. New York. Available at: https://en.wikipedia.org/wiki/Studio_Museum_in_Harlem"
 topics:
   - "african-american-art"
   - "museums-and-galleries"
@@ -27,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+A New York museum devoted to art by African Americans, artists of the African diaspora and artists from the African continent. It runs an influential artist-in-residence programme, and opened a new building on West 125th Street on 15 November 2025.
 
 ## Why it matters
 
+A commenter calls it a great resource on Black American contemporary art, for a reading list on criticising Black artists' work.
 
 ## Notes
+
+Founded in 1968 (Wikipedia, stored copy of 9 November 2026). Not checked against the museum's own site.
 
 ## Recommended in
 

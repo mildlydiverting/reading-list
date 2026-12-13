@@ -1,12 +1,14 @@
 ---
 id: "rubell-museum"
 title: "Rubell Museum (Rubell Family Collection)"
-creator: ""
-year:
+creator: "Don and Mera Rubell"
+year: 1993
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Rubell_Museum"
+citation: "Rubell Museum (n.d.) *Rubell Museum*. Miami. Available at: https://en.wikipedia.org/wiki/Rubell_Museum"
 topics:
   - "museums-and-galleries"
 score: 1
@@ -25,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+A private contemporary art museum founded by the collectors Don and Mera Rubell, with sites in Miami and Washington, DC. It holds over 7,400 works by more than 1,000 artists.
 
 ## Why it matters
 
+Mentioned by a librarian's thread as a place that may send catalogues to universities.
 
 ## Notes
+
+Opened in 1993 as the Rubell Family Collection and became the Rubell Museum in 2019 (Wikipedia, stored copy of 12 October 2026). Not checked against the museum's own site.
 
 ## Recommended in
 

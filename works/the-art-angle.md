@@ -1,12 +1,14 @@
 ---
 id: "the-art-angle"
 title: "The Art Angle (Artnet)"
-creator: "Artnet"
+creator: "Artnet News"
 year:
 type: "podcast"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://podcasts.apple.com/ve/podcast/the-art-angle/id1484445852"
+citation: "Artnet News (n.d.) *The Art Angle* [Podcast]. Available at: https://podcasts.apple.com/ve/podcast/the-art-angle/id1484445852"
 topics:
   - "art-market"
   - "art-world"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A weekly podcast from Artnet News that goes inside its newsroom to cover the art industry, including museums, the art market, and artists. Episodes mix news explainers with longer interviews.
 
 ## Why it matters
 
+A commenter says it often covers art-world economics, though in pieces. Useful for current context on the market.
 
 ## Notes
+
+Apple lists over 250 episodes. Artnet's own page was not loaded and the start year was not found.
 
 ## Recommended in
 

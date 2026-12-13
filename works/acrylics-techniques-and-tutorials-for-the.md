@@ -8,7 +8,7 @@ status: "enriched"
 checked: false
 aliases: []
 isbn: "9781784944063"
-citation: "Burrows, A. (2018) *Acrylics: Techniques and Tutorials for the Complete Beginner*."
+citation: "Burrows, A. (2018) *Acrylics: Techniques and Tutorials for the Complete Beginner*. GMC Publications."
 bookshop: "https://uk.bookshop.org/a/18816/9781784944063"
 amazon: "https://www.amazon.co.uk/dp/1784944068?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL19761322W"
@@ -38,7 +38,7 @@ A guide for self-taught artists.
 
 ## Notes
 
-#TODO - publisher and place not in the record; matched by title, so check it is the book the guide meant.
+Retailers (Jackson's Art, Awesome Books, Sure Shot Books) give the publisher as GMC Publications (The Guild of Master Craftsman Publications Ltd), 96 pages, paperback, published 2018; they differ on the day (7 May or 17 July). Dick Blick lists a F&W Publications/Northlight edition, probably a US issue. #TODO - add the publisher's place (GMC is a Lewes, East Sussex publisher, from memory, unchecked) and the publication date from a catalogue.
 
 ## Recommended in
 

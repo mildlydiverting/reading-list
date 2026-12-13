@@ -1,12 +1,14 @@
 ---
 id: "fluxus"
 title: "Fluxus"
-creator:
-year:
+creator: "George Maciunas"
+year: 1962
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Fluxus"
+citation: "Fluxus (n.d.) Wikipedia. Available at: https://en.wikipedia.org/wiki/Fluxus"
 topics:
   - "performance-art"
   - "video-art"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+An international, interdisciplinary network of artists, composers, designers and poets active in the 1960s and 1970s, inspired by John Cage. George Maciunas named it in 1961, and its first festival took place in Wuppertal in June 1962.
 
 ## Why it matters
 
+A commenter argues any account of video or computer art that skips Fluxus is 'probably a waste of time'. Nam June Paik and Wolf Vostell, who pioneered video art, were part of it.
 
 ## Notes
+
+Facts from Wikipedia. Maciunas died on 9 May 1978; some historians date the movement 1962-1978.
 
 ## Recommended in
 

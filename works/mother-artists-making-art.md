@@ -1,13 +1,14 @@
 ---
 id: "mother-artists-making-art"
 title: "Mother Artists Making Art"
-creator: "Mother Artists Making Art"
+creator: "Catherine Mueller"
 year:
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://motherartistsmakingart.com/about"
+citation: "Mother Artists Making Art (n.d.) *About*. Available at: https://motherartistsmakingart.com/about"
 topics:
   - "motherhood"
 score: 2
@@ -25,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+A gathering space and peer-support network for artists who are mothers and people who give birth. It runs convenings and making spaces, in a shared initiative with the Parent Artist Advocacy League (PAAL).
 
 ## Why it matters
 
+Peer support for artist-mothers, listed in the r/ContemporaryArt thread on art and motherhood.
 
 ## Notes
+
+Checked on 13 December 2026 (site loads, but shows no recent dates). Run by Catherine Mueller, who founded the Institute for Collaboration and Play (IFCAP). Whether it is still active is unclear; it links to Instagram and Facebook pages.
 
 ## Recommended in
 

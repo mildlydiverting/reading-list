@@ -1,13 +1,14 @@
 ---
 id: "mit-press"
 title: "The MIT Press"
-creator:
-year:
+creator: "MIT"
+year: 1962
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
-url: "https://mitpress.mit.edu/"
+url: "https://mitpress.mit.edu/about/"
+citation: "The MIT Press (n.d.) *About*. Cambridge, MA. Available at: https://mitpress.mit.edu/about/"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A university press that publishes books and journals in science, technology, art, social science and design. It became a freestanding publisher in 1962; MIT had published books since 1926.
 
 ## Why it matters
 
+A major publisher of art theory and criticism, including the October books and the Whitechapel Documents of Contemporary Art series.
 
 ## Notes
+
+Checked on 13 December 2026 (about page loads).
 
 ## Recommended in
 

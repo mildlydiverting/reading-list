@@ -1,13 +1,14 @@
 ---
 id: "artists-and-mothers"
 title: "Artists and Mothers"
-creator: "Artists and Mothers"
-year:
+creator: "Maria De Victoria and Julia Trotta"
+year: 2024
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.artistsandmothers.org/"
+citation: "Artists & Mothers (n.d.) *Artists & Mothers*. Available at: https://www.artistsandmothers.org/"
 topics:
   - "motherhood"
 score: 2
@@ -25,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+A New York non-profit that gives artists who are mothers a $25,000 grant towards childcare. It is open to New York City-based artists with children under three.
 
 ## Why it matters
 
+Concrete funding for a group the art world often overlooks. Listed in the r/ContemporaryArt thread on art and motherhood.
 
 ## Notes
+
+Checked on 13 December 2026 (site loads). Co-founded by artist Maria De Victoria and curator Julia Trotta. Artforum says it was founded in 2024; a profile says they started it in 2023. The site says the grant covers a year of childcare, but its description says nine months. The 2026 recipients were announced in June 2026 (Artforum).
 
 ## Recommended in
 

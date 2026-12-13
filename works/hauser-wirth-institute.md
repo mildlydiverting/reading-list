@@ -1,12 +1,14 @@
 ---
 id: "hauser-wirth-institute"
 title: "Hauser & Wirth Institute"
-creator:
-year:
+creator: "Iwan Wirth, Manuela Wirth and Marc Payot"
+year: 2018
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://hauserwirthinstitute.org/about"
+citation: "Hauser & Wirth Institute (n.d.) *About*. Available at: https://hauserwirthinstitute.org/about"
 topics:
   - "museums-and-galleries"
 score: 1
@@ -25,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+An independent non-profit foundation set up by the Hauser & Wirth gallery's founders, devoted to art-historical scholarship and to artists' archives. It funds fellowships and archive projects and produces online catalogues raisonnés.
 
 ## Why it matters
 
+A commenter points to it as a non-profit art history body born from a commercial gallery, relevant to the thread on university-affiliated galleries.
 
 ## Notes
+
+Announced in November 2018 (ArtReview, 27 November 2018). e-flux says established in 2016, which I could not reconcile. Funded by the gallery, with Lisa Darms as executive director in 2022-2024 reports.
 
 ## Recommended in
 

@@ -1,13 +1,14 @@
 ---
 id: "asia-art-archive"
 title: "Asia Art Archive"
-creator:
-year:
+creator: "Claire Hsu, Johnson Chang and Ronald Arculli"
+year: 2000
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://aaa.org.hk/"
+citation: "Asia Art Archive (n.d.) *About Asia Art Archive*. Available at: https://aaa.org.hk/about/about-asia-art-archive"
 topics:
   - "museums-and-galleries"
   - "global-art"
@@ -29,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+An independent non-profit in Hong Kong that documents the recent histories of contemporary art in Asia. It keeps a public library and a large digital archive that is free to search online, and runs research, residency and education programmes.
 
 ## Why it matters
 
+A free, authoritative place to research Asian contemporary art. Recommended as a go-to resource and listed in the 2023 online-resources thread.
 
 ## Notes
+
+Founded in 2000 by Claire Hsu, Johnson Chang and Ronald Arculli (Wikipedia and Ocula); registered as a charity on 18 December 2000 and opened to the public in 2003 (Google Arts & Culture). Library at 233 Hollywood Road, Sheung Wan. Also has branches in New York and New Delhi. The site's about page did not load for my fetch; facts are from other sources.
 
 ## Recommended in
 

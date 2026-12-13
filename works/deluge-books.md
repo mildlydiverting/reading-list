@@ -1,13 +1,14 @@
 ---
 id: "deluge-books"
 title: "Deluge Books"
-creator: "Emily Segal"
-year:
+creator: "Emily Segal, Cyrus Dunham and Hannah Baer"
+year: 2020
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://delugebooks.com/"
+citation: "Deluge Books (n.d.) *About*. Available at: https://delugebooks.com/pages/about"
 topics:
   - "culture-and-society"
 score: 1
@@ -26,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+A Los Angeles experimental press that calls itself a 'new mass experimental queer press'. It aims to close the gap between conceptual literary work and pulp, and publishes poetry, fiction and essays. Its first books included Emily Segal's novel *Mercury Retrograde* (2020).
 
 ## Why it matters
 
+The press of the writer Emily Segal, of the K-HOLE collective. A commenter recommends it in a thread on critiques of culture and art.
 
 ## Notes
+
+Checked on 13 December 2026 (site loads). Co-founders per Wikipedia and the Cultured profile: Emily Segal, Cyrus Dunham and Hannah Baer. The homepage says 'b. 2020'.
 
 ## Recommended in
 

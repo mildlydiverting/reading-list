@@ -2,11 +2,13 @@
 id: "brooklyn-museum"
 title: "Brooklyn Museum"
 creator: ""
-year:
+year: 1823
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Brooklyn_Museum"
+citation: "Brooklyn Museum (n.d.) *Brooklyn Museum*. Brooklyn, NY. Available at: https://en.wikipedia.org/wiki/Brooklyn_Museum"
 topics:
   - "museums-and-galleries"
 score: 1
@@ -26,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+A large art museum at 200 Eastern Parkway, Brooklyn. It traces its origins to the Brooklyn Apprentices' Library of 1823. It houses the Elizabeth A. Sackler Center for Feminist Art and Judy Chicago's *The Dinner Party*.
 
 ## Why it matters
 
+Cited by a commenter for its focus on the African American experience. The museum opened a Community Gallery for Black New Yorkers in 1968.
 
 ## Notes
+
+Facts from Wikipedia. The museum's own site was not checked. The Wikipedia page did not describe a standing African American collection beyond the 1968 Community Gallery.
 
 ## Recommended in
 

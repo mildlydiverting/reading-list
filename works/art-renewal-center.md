@@ -1,12 +1,14 @@
 ---
 id: "art-renewal-center"
 title: "Art Renewal Center"
-creator: ""
-year:
+creator: "Fred Ross"
+year: 1999
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.artrenewal.org/"
+citation: "Art Renewal Center (n.d.) *Art Renewal Center*. Available at: https://www.artrenewal.org/"
 topics:
   - "painting"
 score: 1
@@ -26,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+A US non-profit that runs an online museum of realist art and champions the rehabilitation of late nineteenth-century academic painting, especially Salon painting. It also runs a scholarship programme and an annual salon competition for classical realism.
 
 ## Why it matters
 
+Part of the contemporary atelier and classical realism movement. The commenter flags it with caution, since it argues against modernism.
 
 ## Notes
+
+Founded 1999 by Fred Ross, with Brian Yoder (Wikipedia, which carries a conflict-of-interest notice, so the self-description may lean favourable). The site address comes from Wikipedia and was not loaded.
 
 ## Recommended in
 

@@ -1,12 +1,14 @@
 ---
 id: "vtape"
 title: "Vtape"
-creator: "vtape.org"
-year:
+creator: "Lisa Steele, Clive Robertson, Colin Campbell, Kim Tomczak, Susan Britton and Rodney Werden"
+year: 1980
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://vtape.org/"
+citation: "Vtape (n.d.) *Vtape*. Toronto. Available at: https://vtape.org/"
 topics:
   - "video-art"
 score: 1
@@ -24,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+A Toronto artist-run centre, and Canada's largest distributor of video art. It handles distribution, preservation, exhibition and training, and holds almost 10,000 titles by more than 1,500 artists.
 
 ## Why it matters
 
+A commenter says archives are the best resource for video art, because there are people who care behind them.
 
 ## Notes
+
+Founded in 1980 and incorporated in 1983 (Wikipedia, stored copy of 12 October 2026). The site address appears in other results but the front page was not loaded.
 
 ## Recommended in
 

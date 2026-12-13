@@ -1,12 +1,14 @@
 ---
 id: "anna-leonowens-gallery"
 title: "Anna Leonowens Gallery (NSCAD)"
-creator:
-year:
+creator: "NSCAD University"
+year: 1968
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Anna_Leonowens_Gallery"
+citation: "NSCAD University (n.d.) *Anna Leonowens Gallery*. Halifax. Available at: https://en.wikipedia.org/wiki/Anna_Leonowens_Gallery"
 topics:
   - "museums-and-galleries"
   - "art-education"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+The gallery of NSCAD University (formerly the Nova Scotia College of Art and Design) on its Granville campus in Halifax, Nova Scotia. It shows work by students, faculty, visiting artists and curators, and houses the university's collections.
 
 ## Why it matters
 
+A university gallery tied to a school with a famous conceptual art history. The Reddit commenter recommends it for its role in the 1970 conceptual art conference.
 
 ## Notes
+
+Founded in 1968 (Wikipedia). The Wikipedia page does not mention the 1970 conference the commenter refers to, so that claim is unchecked. Not checked against NSCAD's own site.
 
 ## Recommended in
 

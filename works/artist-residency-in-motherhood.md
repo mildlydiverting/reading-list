@@ -2,12 +2,13 @@
 id: "artist-residency-in-motherhood"
 title: "Artist Residency in Motherhood"
 creator: "Lenka Clayton"
-year:
+year: 2012
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.artistresidencyinmotherhood.com/"
+citation: "Clayton, L. (n.d.) *An Artist Residency in Motherhood*. Available at: https://www.artistresidencyinmotherhood.com/"
 topics:
   - "motherhood"
   - "professional-practice"
@@ -26,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A self-directed, open-source residency for artists who are mothers. It happens in your own home and daily life, costs nothing and needs no application. The site offers a residency kit, a mentorship programme, testimonials and an archive.
 
 ## Why it matters
 
+A practical, free model for keeping an art practice going alongside caring work. Listed in the r/ContemporaryArt thread on art and motherhood.
 
 ## Notes
+
+Checked on 13 December 2026 (site loads). Lenka Clayton, a British-American artist based in Pittsburgh, began it for herself in 2012 and opened it to others in 2016 (It's Nice That, 11 May 2016). The site says over 1,200 artists have taken part in 83 countries.
 
 ## Recommended in
 

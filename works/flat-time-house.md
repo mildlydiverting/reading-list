@@ -1,12 +1,14 @@
 ---
 id: "flat-time-house"
 title: "Flat Time House"
-creator: "flattimeho.org.uk"
-year:
+creator: "John Latham"
+year: 2008
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Flat_Time_House"
+citation: "Flat Time House (n.d.) *Flat Time House*. London. Available at: https://en.wikipedia.org/wiki/Flat_Time_House"
 topics:
   - "time"
   - "museums-and-galleries"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A gallery, learning centre and residency space in Peckham, London, in the former home and studio of the artist John Latham (1921-2006). It holds the John Latham archive and is a registered charity.
 
 ## Why it matters
 
+The commenter links it to Latham's 'flat time' idea, relevant to their question about artists and books dealing with time.
 
 ## Notes
+
+Opened in 2008 at 210 Bellenden Road (Wikipedia, stored copy of 7 December 2026). The charity's own site (flattimeho.org.uk, from the list entry) was not loaded.
 
 ## Recommended in
 

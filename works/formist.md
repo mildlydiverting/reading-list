@@ -1,12 +1,14 @@
 ---
 id: "formist"
 title: "Formist (publisher)"
-creator: ""
+creator: "Mark Gowing"
 year:
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://semipermanent.com/exhibitors/formist"
+citation: "Formist (n.d.) *Formist*. Sydney. Available at: https://semipermanent.com/exhibitors/formist"
 topics:
   - "graphic-design"
 score: 1
@@ -24,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+A Sydney publisher, type foundry and design studio led by Mark Gowing. Its publishing arm, Formist Editions, makes art and design books such as *Inside the Oblong* (2021) and *Open Manifesto: An Anthology*.
 
 ## Why it matters
 
+A commenter says to look at 'anything by' this Australian publisher, in a thread on avant-garde graphic design books.
 
 ## Notes
+
+Sydney-based, not Melbourne (Dexigner and Perimeter Books). Start year not found. The official site was not checked.
 
 ## Recommended in
 

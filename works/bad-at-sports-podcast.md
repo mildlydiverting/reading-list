@@ -1,12 +1,14 @@
 ---
 id: "bad-at-sports-podcast"
 title: "Bad at Sports"
-creator: "Bad at Sports"
-year:
+creator: "Duncan MacKenzie, Richard Holland and Amanda Browder"
+year: 2005
 type: "podcast"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://badatsports.com/"
+citation: "Bad at Sports (n.d.) *Bad at Sports* [Podcast]. Available at: https://badatsports.com/"
 topics:
   - "art-world"
   - "studio-practice"
@@ -30,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+A weekly podcast from Chicago in which artists, curators, critics and dealers talk about art and the scene around it. It began in 2005 and is run by artists, with a large back catalogue of interviews.
 
 ## Why it matters
 
+Frank, long-form conversations about studio practice and the art world. Recommended for hearing artists talk about process.
 
 ## Notes
+
+Founded in 2005 by Duncan MacKenzie, Richard Holland and Amanda Browder (site). Still weekly in 2026: episode 983 (William J. O'Brien) is among the latest listed on Apple Podcasts, and Chicago Gallery News marked its 21st birthday in September 2026.
 
 ## Recommended in
 

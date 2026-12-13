@@ -1,13 +1,15 @@
 ---
 id: "documenta"
 title: "documenta"
-creator:
-year:
+creator: "Arnold Bode"
+year: 1955
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Documenta"
+url: "https://en.wikipedia.org/wiki/Documenta"
+citation: "documenta (n.d.) *documenta*. Kassel. Available at: https://en.wikipedia.org/wiki/Documenta"
 topics:
   - "museums-and-galleries"
   - "art-since-2000"
@@ -29,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A large exhibition of contemporary art held every five years in Kassel, Germany, and limited to 100 days. Arnold Bode founded it in 1955 as part of a federal garden show.
 
 ## Why it matters
 
+A commenter suggests tracing its history, which follows how contemporary art became 'global'. documenta fifteen (2022) was directed by ruangrupa; documenta 16 runs 12 June to 29 September 2027 under Naomi Beckwith.
 
 ## Notes
+
+Facts from Wikipedia (stored copy of 30 November 2026). The official site was not checked.
 
 ## Recommended in
 

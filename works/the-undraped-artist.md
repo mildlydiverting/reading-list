@@ -1,12 +1,14 @@
 ---
 id: "the-undraped-artist"
 title: "The Undraped Artist"
-creator: "The Undraped Artist"
+creator: "Jeff Hein"
 year:
 type: "podcast"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://podcasts.apple.com/podcast/id1629812950"
+citation: "Hein, J. (n.d.) *The Undraped Artist* [Podcast]. Available at: https://podcasts.apple.com/podcast/id1629812950"
 topics:
   - "studio-practice"
 score: 1
@@ -26,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+A weekly podcast in which the portrait painter Jeff Hein interviews accomplished artists about their work, process and philosophy. A new episode arrives every Monday, in audio and video.
 
 ## Why it matters
 
+Offered as a podcast alternative to audiobooks in a thread on art audio for commuting.
 
 ## Notes
+
+Episodes were still appearing in December 2025 (TuneIn). Start year not found; its earliest episodes I saw date from 2022.
 
 ## Recommended in
 

@@ -4,9 +4,11 @@ title: "Gallery AP Space"
 creator:
 year:
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.artsy.net/partner/ap-space"
+citation: "AP Space (n.d.) *AP Space*. New York. Available at: https://www.artsy.net/partner/ap-space"
 topics:
   - "korean-art"
   - "museums-and-galleries"
@@ -26,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+A contemporary art gallery at 555 West 25th Street in Chelsea, New York, with a particular focus on Korean contemporary art alongside established and emerging artists from elsewhere.
 
 ## Why it matters
 
+A New York gallery to look at for Korean art, in answer to a request for books on contemporary Korean artists.
 
 ## Notes
+
+Its 2024 exhibition 'A Beautiful Gift' showed six Korean artists, including Park Seo-bo and Lee Ufan. Founder and start year not found; the gallery's own site (galleryapspace.com) was not loaded.
 
 ## Recommended in
 

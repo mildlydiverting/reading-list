@@ -4,10 +4,11 @@ title: "Sound & Vision"
 creator: "Brian Alfred"
 year:
 type: "podcast"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Sound and Vision"
+citation: "Alfred, B. (n.d.) *Sound & Vision* [Podcast]."
 topics:
   - "interviews"
   - "studio-practice"
@@ -28,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+A podcast about artists' lives and why they make art, hosted by the painter Brian Alfred. It has also been published as a book, *Why I Make Art*.
 
 ## Why it matters
 
+A commenter calls it 'so so good' for hearing artists' inner thoughts.
 
 ## Notes
+
+Host named in a podcast listing for Emma Cousin's series; start year and an official link were not found. #TODO - find the official Sound & Vision site or feed.
 
 ## Recommended in
 

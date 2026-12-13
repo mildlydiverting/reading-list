@@ -1,13 +1,14 @@
 ---
 id: "new-models-podcast"
 title: "NEW MODELS"
-creator: "New Models"
-year:
+creator: "Caroline Busta, Daniel Keller and Lil Internet"
+year: 2018
 type: "podcast"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.newmodels.io/"
+citation: "New Models (n.d.) *New Models* [Podcast]. Available at: https://www.newmodels.io/"
 topics:
   - "culture-and-society"
   - "internet-art"
@@ -27,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+A media channel and podcast about how networked technology affects culture, covering art, tech, media theory and politics. The hosts are Caroline Busta and Lil Internet. It began in Berlin in 2018.
 
 ## Why it matters
 
+A commenter calls it among their favourites for art, digital and cultural commentary, and suggests following who it interviews.
 
 ## Notes
+
+Checked on 13 December 2026 (site loads). Founded in May 2018 by Caroline Busta, Daniel Keller and @LILINTERNET (221A). Full episodes need a paid subscription; the public feed carries previews.
 
 ## Recommended in
 
