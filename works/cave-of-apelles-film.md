@@ -1,12 +1,13 @@
 ---
 id: "cave-of-apelles-film"
 title: "The Cave of Apelles (YouTube)"
-creator: "Odd Nerdrum's school"
+creator: "Jan-Ove Tuv and Bork S. Nerdrum"
 year:
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Tuv, J.-O. and Nerdrum, B.S. (n.d.) *The Cave of Apelles* [Podcast and video series]."
 topics:
   - "painting"
   - "criticism"
@@ -26,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+A podcast and video interview series from the circle of the Norwegian painter Odd Nerdrum and the Kitsch movement. Hosts such as Jan-Ove Tuv talk with painters, composers and thinkers about classical technique, storytelling and the critique of modern art.
 
 ## Why it matters
 
+A strong counter-current to mainstream contemporary art, popular with figurative painters. Read it with its position in mind, since it argues against modernism.
 
 ## Notes
+
+The list entry names 'Odd Nerdrum's school'. The channel is run by Tuv and Bork Nerdrum and also appears on SoundCloud and Acast (podcast listings show over 120 episodes). Odd Nerdrum announced the Kitsch movement in a speech on 24 September 1998 (Wikipedia). The commenter's YouTube link has not been added. #TODO - add the YouTube channel link.
 
 ## Recommended in
 

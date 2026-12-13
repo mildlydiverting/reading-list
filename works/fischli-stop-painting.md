@@ -1,12 +1,17 @@
 ---
 id: "fischli-stop-painting"
 title: "Stop Painting"
-creator: "Peter Fischli"
-year:
+creator: "Peter Fischli (ed.), Chiara Costa and Mario Mainetti"
+year: 2021
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9788887029796"
+citation: "Fischli, P., Costa, C. and Mainetti, M. (eds) (2021) *Stop Painting*. Milan: Fondazione Prada."
+bookshop: "https://uk.bookshop.org/a/18816/9788887029796"
+amazon: "https://www.amazon.co.uk/dp/8887029792?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9788887029796"
 topics:
   - "painting"
   - "artists-writings"
@@ -28,11 +33,15 @@ topics_suggested:
 
 ## Description
 
+The catalogue of Peter Fischli's exhibition at Fondazione Prada, Venice, which tells the history of painting through five 'ruptures' or crises over 150 years. It begins with photography and Paul Delaroche's cry that painting was dead. The book has 352 pages and texts by Boris Groys, Diedrich Diederichsen, Mark Godfrey and others.
 
 ## Why it matters
 
+A fresh way to think about why painting keeps coming back after being declared dead. Recommended in the r/ContemporaryArt threads on painting.
 
 ## Notes
+
+Details from MIT Press Bookstore, Artbook | D.A.P. and Apollo magazine. The exhibition ran 22 May to 21 November 2021 at Ca' Corner della Regina, Venice. English and Italian text. Out of print at D.A.P., so copies are scarce and expensive. The publisher's place (Milan) is Fondazione Prada's home city and is unchecked.
 
 ## Recommended in
 

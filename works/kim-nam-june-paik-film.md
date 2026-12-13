@@ -2,11 +2,13 @@
 id: "kim-nam-june-paik-film"
 title: "Nam June Paik: Moon Is the Oldest TV"
 creator: "Amanda Kim"
-year:
+year: 2023
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Nam_June_Paik:_Moon_Is_the_Oldest_TV"
+citation: "Kim, A. (dir.) (2023) *Nam June Paik: Moon Is the Oldest TV* [Film]. Greenwich Entertainment."
 topics:
   - "video-art"
   - "electronic-art"
@@ -29,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A documentary on the video artist Nam June Paik, from his childhood in Japanese-occupied Korea to his death in 2006. It uses archive film, interviews and letters to friends including John Cage, narrated by Steven Yeun.
 
 ## Why it matters
 
+A recent route into the history of video art, and a useful companion to books on Fluxus.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered at Sundance 2023. PBS Films and Greenwich Entertainment acquired it; it aired on American Masters. Runtime not on the page.
 
 ## Recommended in
 

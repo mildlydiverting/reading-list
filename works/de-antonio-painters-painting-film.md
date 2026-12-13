@@ -2,11 +2,13 @@
 id: "de-antonio-painters-painting-film"
 title: "Painters Painting"
 creator: "Emile de Antonio"
-year:
+year: 1972
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Painters_Painting"
+citation: "De Antonio, E. (dir.) (1972) *Painters Painting* [Film]."
 topics:
   - "painting"
   - "art-world"
@@ -28,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Emile de Antonio's film of American painting from abstract expressionism to pop, told through conversations with artists in their studios. Thirteen artists appear, including de Kooning, Johns, Warhol, Rauschenberg and Frankenthaler.
 
 ## Why it matters
 
+Primary-source talk from New York School painters themselves.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Runtime and distributor were not on the page. #TODO - runtime, producer and where to watch.
 
 ## Recommended in
 

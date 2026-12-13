@@ -2,11 +2,13 @@
 id: "beckett-sister-wendy-film"
 title: "Sister Wendy (BBC series)"
 creator: "Sister Wendy Beckett"
-year:
+year: 1992
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Sister_Wendy_Beckett"
+citation: "Beckett, W. (1992-1997) *Sister Wendy's Odyssey* and other series [TV series]. BBC."
 topics:
   - "introduction"
   - "painting"
@@ -27,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Several BBC series presented by the nun and art critic Sister Wendy Beckett: Odyssey (1992), Grand Tour (1994), Pains of Glass (1995), Story of Painting (1996) and Saints with Sister Wendy (1997).
 
 ## Why it matters
 
+Warm, unfussy talks about looking closely at art.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). The list entry says 'BBC series' without naming which one, so this entry covers the group. The list entry does not say which series is meant, so this entry covers the group.
 
 ## Recommended in
 

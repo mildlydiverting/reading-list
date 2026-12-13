@@ -2,11 +2,13 @@
 id: "walter-how-to-draw-a-bunny-film"
 title: "How to Draw a Bunny"
 creator: "John Walter"
-year:
+year: 2002
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/How_to_Draw_a_Bunny"
+citation: "Walter, J. (dir.) (2002) *How to Draw a Bunny* [Film]. Palm Pictures / Mr. Mudd Productions."
 topics:
   - "biography"
   - "documentary"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A 90-minute documentary on the collage and mail artist Ray Johnson (1927-1995). It uses interviews with Christo, Chuck Close, Roy Lichtenstein and others to piece together an elusive life. Johnson died in 1995.
 
 ## Why it matters
 
+A portrait of an artist who worked outside the market, relevant to mail art and Fluxus-adjacent practice.
 
 ## Notes
+
+Facts from Wikipedia, Variety and other reviews. Produced with Andrew L. Moore, and distributed by Artisan Entertainment. A UbuWeb page lists it: https://ubu.punctumbooks.com/film/johnson_bunny.html (mirror, not checked for a stream).
 
 ## Recommended in
 

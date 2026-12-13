@@ -2,12 +2,14 @@
 id: "banksy-exit-through-the-gift-shop-film"
 title: "Exit Through the Gift Shop"
 creator: "Banksy"
-year:
+year: 2010
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "exit through the giftshop"
+url: "https://en.wikipedia.org/wiki/Exit_Through_the_Gift_Shop"
+citation: "Banksy (dir.) (2010) *Exit Through the Gift Shop* [Film]. Paranoid Pictures."
 topics:
   - "art-world"
   - "art-market"
@@ -29,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A documentary, credited to Banksy, about Thierry Guetta, a French immigrant in Los Angeles who filmed street artists for years and then reinvented himself as the artist 'Mr. Brainwash'. It runs 86 minutes.
 
 ## Why it matters
 
+A funny, knowing look at street art, hype and the art market. Recommended as an entry point.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered at Sundance on 24 January 2010; UK release 5 March 2010. Produced by Jaimie D'Cruz. Wikipedia names Revolver Entertainment as distributor. Whether the film is real or a hoax is disputed; I haven't checked a source on that.
 
 ## Recommended in
 

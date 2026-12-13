@@ -2,11 +2,13 @@
 id: "rossi-andy-warhol-diaries-film"
 title: "The Andy Warhol Diaries (Netflix)"
 creator: "Andrew Rossi"
-year:
+year: 2022
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/The_Andy_Warhol_Diaries"
+citation: "Rossi, A. (dir.) (2022) *The Andy Warhol Diaries* [TV series]. Netflix."
 topics:
   - "biography"
   - "documentary"
@@ -27,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+A six-part Netflix series adapting Warhol's diaries from 1976 to 1987, covering his personal life, business and art.
 
 ## Why it matters
 
+A recent, accessible look at Warhol through his own words.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered 9 March 2022.
 
 ## Recommended in
 

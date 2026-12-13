@@ -2,11 +2,13 @@
 id: "welles-f-for-fake-film"
 title: "F for Fake"
 creator: "Orson Welles"
-year:
+year: 1973
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/F_for_Fake"
+citation: "Welles, O. (dir.) (1973) *F for Fake* [Film]. Planfilm."
 topics:
   - "art-market"
   - "art-world"
@@ -29,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+An 88-minute film essay by Orson Welles that uses the forger Elmyr de Hory and the biographer Clifford Irving to ask what makes a work authentic and who is the author.
 
 ## Why it matters
 
+A classic on forgery, authorship and value.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered at San Sebastián in 1973 and reached the US in 1976.
 
 ## Recommended in
 

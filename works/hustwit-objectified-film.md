@@ -2,11 +2,13 @@
 id: "hustwit-objectified-film"
 title: "Objectified"
 creator: "Gary Hustwit"
-year:
+year: 2009
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Objectified_(film)"
+citation: "Hustwit, G. (dir.) (2009) *Objectified* [Film]. Plexi Productions."
 topics:
   - "graphic-design"
   - "documentary"
@@ -27,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+A documentary about everyday manufactured objects and the people who design them, with interviews with designers such as Dieter Rams, Jonathan Ive and Marc Newson. It is the second film in Gary Hustwit's design trilogy.
 
 ## Why it matters
 
+A good way into design thinking for artists and teachers.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered at SXSW on 14 March 2009. The page gave no runtime or distributor. The trilogy is Helvetica, Objectified and Urbanized.
 
 ## Recommended in
 

@@ -1,15 +1,17 @@
 ---
 id: "loren-munk-film"
 title: "Loren Munk (James Kalm) YouTube channel"
-creator: "Loren Munk"
-year:
+creator: "Loren Munk (James Kalm)"
+year: 2005
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "James Kalm"
   - "James Kalm Report"
   - "James Kalm youtube"
+url: "https://en.wikipedia.org/wiki/James_Kalm"
+citation: "Munk, L. (n.d.) *The James Kalm Report* [Video series]. YouTube."
 topics:
   - "painting"
   - "criticism"
@@ -31,11 +33,15 @@ topics_suggested:
 
 ## Description
 
+A YouTube series by the painter Loren Munk, who works as 'James Kalm'. He films New York art shows first-person on a handheld camera and talks through them. He arrives by bike.
 
 ## Why it matters
 
+Raw, unpolished tours of real exhibitions, for seeing what New York galleries are showing.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Munk has documented the New York art world this way, and on a second channel called Rough Cuts, since 2005. The YouTube channel link has not been added. #TODO - add the channel link.
 
 ## Recommended in
 

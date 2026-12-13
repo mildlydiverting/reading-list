@@ -2,11 +2,13 @@
 id: "harris-pollock-film"
 title: "Pollock"
 creator: "Ed Harris"
-year:
+year: 2000
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Pollock_(film)"
+citation: "Harris, E. (dir.) (2000) *Pollock* [Film]. Sony Pictures Classics."
 topics:
   - "painting"
   - "biography"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A 122-minute biographical drama on Jackson Pollock, with Ed Harris in the lead and Marcia Gay Harden, who won an Oscar, as Lee Krasner.
 
 ## Why it matters
 
+Often recommended as a film to watch alongside abstract expressionism. It is a dramatisation.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered at Venice on 6 September 2000; US release 15 December 2000.
 
 ## Recommended in
 

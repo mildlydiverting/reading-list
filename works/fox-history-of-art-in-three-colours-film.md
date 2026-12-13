@@ -2,12 +2,13 @@
 id: "fox-history-of-art-in-three-colours-film"
 title: "A History of Art in Three Colours"
 creator: "James Fox"
-year:
+year: 2012
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Art in three colors"
+citation: "Fox, J. (2012) *A History of Art in Three Colours* [TV series]. BBC Four."
 topics:
   - "survey"
   - "introduction"
@@ -28,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A three-part BBC Four series in which the art historian James Fox looks at the colours gold, blue and white and how artists have used them. Episodes aired weekly in July and August 2012.
 
 ## Why it matters
 
+A friendly route into art history through colour, often recommended to beginners.
 
 ## Notes
+
+Episodes: Gold (25 July 2012), Blue (1 August 2012) and White (8 August 2012), from TV listing sites (TVmaze, TheTVDB) and Wikipedia's page on Fox, which only gives 'August 2012'. Episode lengths vary between sources (about 60 minutes). Not checked against the BBC, which blocks my fetch tool.
 
 ## Recommended in
 

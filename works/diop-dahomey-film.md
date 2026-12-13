@@ -2,11 +2,13 @@
 id: "diop-dahomey-film"
 title: "Dahomey"
 creator: "Mati Diop"
-year:
+year: 2024
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Dahomey_(film)"
+citation: "Diop, M. (dir.) (2024) *Dahomey* [Film]. Les Films du Bal."
 topics:
   - "museums-and-galleries"
   - "race"
@@ -29,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A 68-minute film by Mati Diop about 26 royal treasures from the Kingdom of Dahomey (modern Benin) returned from a Paris museum, and about how people in Benin respond. It mixes documentary with a voiced statue of King Ghézo.
 
 ## Why it matters
 
+A recent, widely discussed film on restitution. It won the Golden Bear at the 2024 Berlinale.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered 18 February 2024 at the Berlin International Film Festival. French release 11 September 2024. Distributors include Les Films du Losange and Mubi (worldwide).
 
 ## Recommended in
 

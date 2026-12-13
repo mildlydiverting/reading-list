@@ -2,12 +2,13 @@
 id: "formanek-standard-time-film"
 title: "Standard Time"
 creator: "Mark Formanek"
-year:
+year: 2007
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://artsandculture.google.com/asset/standard-time-mark-formanek/VgHgbpRECXJgvQ"
+citation: "Formanek, M. (2007) *Standard Time* [Video]. 24 hours. Available at: https://artsandculture.google.com/asset/standard-time-mark-formanek/VgHgbpRECXJgvQ"
 topics:
   - "time"
   - "labour"
@@ -30,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A 24-hour looped video by Mark Formanek in which about 70 workers rebuild wooden scaffolding to match a digital time display, with 1,611 changes. Set to local time, it works as a clock.
 
 ## Why it matters
 
+A companion to Marclay's *The Clock* as a work about time and labour.
 
 ## Notes
+
+From the Google Arts & Culture page, which gives the date as 2007 and says it was staged by Datenstrudel from Formanek's design. Checked on 13 December 2026.
 
 ## Recommended in
 

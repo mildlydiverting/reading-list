@@ -2,11 +2,13 @@
 id: "kahn-price-of-everything-film"
 title: "The Price of Everything"
 creator: "Nathaniel Kahn"
-year:
+year: 2018
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/The_Price_of_Everything"
+citation: "Kahn, N. (dir.) (2018) *The Price of Everything* [Film]. HBO Documentary Films."
 topics:
   - "art-market"
   - "art-world"
@@ -28,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A 98-minute documentary about contemporary art and its market, with Jeff Koons, Gerhard Richter, Jerry Saltz, auction-house figures and collectors. The title quotes Oscar Wilde via the collector Stefan Edlis.
 
 ## Why it matters
 
+A readable look at money and art. The Reddit commenters recommend it for the art market.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). First shown at Sundance on 19 January 2018.
 
 ## Recommended in
 

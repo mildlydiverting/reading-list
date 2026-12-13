@@ -2,11 +2,13 @@
 id: "art21-film"
 title: "Art21 (PBS series)"
 creator: "Art21"
-year:
+year: 2001
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://art21.org/"
+citation: "Art21 (n.d.) *Art in the Twenty-First Century* [TV series]. PBS. Available at: https://art21.org/"
 topics:
   - "studio-practice"
   - "art-since-2000"
@@ -37,11 +39,15 @@ topics_suggested:
 
 ## Description
 
+Documentary films in which contemporary artists talk about their work in their own studios. Art21 is a New York non-profit; its series, Art in the Twenty-First Century, first aired on PBS in 2001.
 
 ## Why it matters
 
+Hearing artists speak for themselves is one of the best ways into contemporary art, and the films are widely used in teaching.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Art21 was founded in 1997 by Susan Sollins. The page lists 12 seasons, to 2025. The art21.org link comes from Wikipedia and was not loaded.
 
 ## Recommended in
 

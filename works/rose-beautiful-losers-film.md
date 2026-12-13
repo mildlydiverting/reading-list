@@ -2,11 +2,13 @@
 id: "rose-beautiful-losers-film"
 title: "Beautiful Losers (film)"
 creator: "Aaron Rose & Joshua Leonard"
-year:
+year: 2008
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Beautiful_Losers_(film)"
+citation: "Rose, A. and Leonard, J. (dirs) (2008) *Beautiful Losers* [Film]. Sidetrack Films."
 topics:
   - "art-world"
   - "documentary"
@@ -27,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+An 89-minute documentary on artists who built a DIY movement from skateboarding, graffiti, punk and hip-hop in the 1990s, including Barry McGee, Shepard Fairey and Margaret Kilgallen.
 
 ## Why it matters
 
+The story of a scene that moved from the street to galleries and brands.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered at SXSW; general release 8 August 2008.
 
 ## Recommended in
 

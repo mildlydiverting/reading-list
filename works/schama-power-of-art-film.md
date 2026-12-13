@@ -2,11 +2,13 @@
 id: "schama-power-of-art-film"
 title: "The Power of Art (BBC)"
 creator: "Simon Schama"
-year:
+year: 2006
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Simon_Schama%27s_Power_of_Art"
+citation: "Schama, S. (2006) *The Power of Art* [TV series]. BBC Two."
 topics:
   - "introduction"
   - "painting"
@@ -27,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Simon Schama's eight-part BBC series, each episode on one artist: Caravaggio, Bernini, Rembrandt, David, Turner, Van Gogh, Picasso and Rothko.
 
 ## Why it matters
 
+A storytelling approach to art history that suits readers coming to it fresh.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). First broadcast in October 2006 on BBC Two.
 
 ## Recommended in
 

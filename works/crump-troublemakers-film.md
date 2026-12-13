@@ -2,11 +2,13 @@
 id: "crump-troublemakers-film"
 title: "Troublemakers: The Story of Land Art"
 creator: "James Crump"
-year:
+year: 2015
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Troublemakers_(2015_film)"
+citation: "Crump, J. (dir.) (2015) *Troublemakers: The Story of Land Art* [Film]. First Run Features."
 topics:
   - "environment-and-ecology"
   - "sculpture"
@@ -28,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A 72-minute documentary on land art in the 1960s and 70s, when New York artists took on the American Southwest's deserts. It centres on Robert Smithson, Walter De Maria and Michael Heizer.
 
 ## Why it matters
 
+A clear introduction to land art through archive footage and interviews.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered at the New York Film Festival on 1 October 2015; US release 8 January 2016. Interviewees include Virginia Dwan, Nancy Holt, Michael Heizer and Lawrence Weiner.
 
 ## Recommended in
 

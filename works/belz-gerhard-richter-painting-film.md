@@ -2,12 +2,13 @@
 id: "belz-gerhard-richter-painting-film"
 title: "Gerhard Richter Painting"
 creator: "Corinna Belz"
-year:
+year: 2011
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "http://www.gerhardrichterpainting.com/"
+citation: "Belz, C. (dir.) (2011) *Gerhard Richter Painting* [Film]. zero one film."
 topics:
   - "painting"
   - "studio-practice"
@@ -27,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+A documentary that follows the painter Gerhard Richter as he develops and finishes new abstract works, watching his process closely. It runs 101 minutes.
 
 ## Why it matters
 
+Unusually direct access to a major painter at work.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Released in Germany on 8 September 2011. Produced by Thomas Kufus. The film's own site (listed as the link) was not loaded.
 
 ## Recommended in
 

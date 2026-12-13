@@ -2,12 +2,14 @@
 id: "taymor-frida-film"
 title: "Frida"
 creator: "Julie Taymor"
-year:
+year: 2002
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Frieda"
+url: "https://en.wikipedia.org/wiki/Frida_(2002_film)"
+citation: "Taymor, J. (dir.) (2002) *Frida* [Film]. Miramax Films."
 topics:
   - "biography"
   - "painting"
@@ -26,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+A 123-minute biographical film of Frida Kahlo with Salma Hayek, covering her bus accident, marriage to Diego Rivera, and her art. It won Oscars for makeup and original score.
 
 ## Why it matters
 
+A popular route into Kahlo's life, though a dramatisation and not a source.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered at Venice on 29 August 2002; US release 25 October 2002.
 
 ## Recommended in
 

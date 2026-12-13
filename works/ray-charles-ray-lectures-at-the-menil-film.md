@@ -2,11 +2,13 @@
 id: "ray-charles-ray-lectures-at-the-menil-film"
 title: "Charles Ray lectures at the Menil (YouTube)"
 creator: "Charles Ray"
-year:
+year: 2015
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://menil.org/events/1189-charles-ray-thoughts-on-sculpture"
+citation: "Ray, C. (2015-2016) *Thoughts on Sculpture* [Lecture series]. Houston: The Menil Collection. Available at: https://menil.org/events/1189-charles-ray-thoughts-on-sculpture"
 topics:
   - "sculpture"
   - "interviews"
@@ -27,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Three public lectures by the sculptor Charles Ray at the Menil Collection in Houston, called 'Thoughts on Sculpture'. They covered subject matter as a formal element, sculpture with holes, and bronze and Rodin.
 
 ## Why it matters
 
+An artist explaining how he thinks about his own medium, which is useful for teaching sculpture.
 
 ## Notes
+
+Listed by the Menil as lectures on 23 October 2015, 22 January 2016 and 4 March 2016. The Menil posts past lectures on its YouTube channel. The specific video link was not found. #TODO - find the YouTube links for the three lectures.
 
 ## Recommended in
 

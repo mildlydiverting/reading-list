@@ -1,13 +1,14 @@
 ---
 id: "cooper-hewitt-teeter-totter-wall-film"
 title: "Teeter-Totter Wall installation video"
-creator: "Cooper Hewitt"
-year:
+creator: "Rael San Fratello (Ronald Rael and Virginia San Fratello) and Colectivo Chopeke"
+year: 2019
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://youtu.be/TaMThO4fJzo"
+citation: "Rael San Fratello and Colectivo Chopeke (2019) *Teeter-Totter Wall* [Video]. Cooper Hewitt, Smithsonian Design Museum. Available at: https://collection.cooperhewitt.org/objects/2318806213"
 topics:
   - "interactive-and-immersive-art"
   - "installation-art"
@@ -26,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+Video of the Teeter-Totter Wall, an installation of three pink seesaws built into the US-Mexico border wall between El Paso, Texas and Ciudad Juárez, Mexico. Children and adults on both sides played together across the wall for under twenty minutes on 28 July 2019.
 
 ## Why it matters
 
+A small, playful work of design and protest that shows how a barrier can be reused as a meeting place. It won the Design Museum's Beazley Design of the Year 2020.
 
 ## Notes
+
+Facts from The Art Newspaper, Antiques & Art Ireland and Cooper Hewitt's collection page (https://collection.cooperhewitt.org/objects/2318806213), which lists it as shown in Designing Peace. The YouTube link on the list (https://youtu.be/TaMThO4fJzo) was not read because of a fetch limit.
 
 ## Recommended in
 

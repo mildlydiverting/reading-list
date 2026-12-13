@@ -2,12 +2,14 @@
 id: "sasaki-herb-and-dorothy-film"
 title: "Herb & Dorothy"
 creator: "Megumi Sasaki"
-year:
+year: 2008
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Herb and Dorothy"
+url: "https://en.wikipedia.org/wiki/Herb_%26_Dorothy"
+citation: "Sasaki, M. (dir.) (2008) *Herb & Dorothy* [Film]."
 topics:
   - "art-market"
   - "introduction"
@@ -27,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A documentary about Herbert and Dorothy Vogel, a New York postal worker and librarian who built a major collection of minimal and conceptual art on modest salaries. Artists such as Christo, Chuck Close and Pat Steir appear.
 
 ## Why it matters
 
+A gentle, human story about collecting for love, not investment.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Wikipedia gives the date as 28 January 2008, but no runtime or production company. The page links to PBS's Independent Lens page. #TODO - runtime, producer and where to watch.
 
 ## Recommended in
 

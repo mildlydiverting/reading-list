@@ -2,11 +2,13 @@
 id: "barney-cremaster-cycle-film"
 title: "Cremaster Cycle"
 creator: "Matthew Barney"
-year:
+year: 1994
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Cremaster_Cycle"
+citation: "Barney, M. (dir.) (1994-2002) *The Cremaster Cycle* [Film series]. Palm Pictures."
 topics:
   - "video-art"
   - "sculpture"
@@ -26,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+Matthew Barney's cycle of five feature-length films, with related sculptures, photographs and drawings. They run to about seven hours in all and were made out of order, from Cremaster 4 (1994) to Cremaster 3 (2002).
 
 ## Why it matters
 
+A landmark of artists' film, and one of the most discussed projects in contemporary art.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Order made: Cremaster 4 (1994), 1 (1995), 5 (1997), 2 (1999), 3 (2002). Palm Pictures is the distributor, but the films are not on mass-market DVD and are mostly shown at occasional screenings; only a 31-minute excerpt, The Order, had a DVD release (2003). Viewing links not checked.
 
 ## Recommended in
 

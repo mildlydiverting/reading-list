@@ -2,11 +2,13 @@
 id: "hughes-shock-of-the-new-film"
 title: "The Shock of the New (TV series)"
 creator: "Robert Hughes"
-year:
+year: 1980
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/The_Shock_of_the_New"
+citation: "Hughes, R. (1980) *The Shock of the New* [TV series]. BBC."
 topics:
   - "survey"
   - "introduction"
@@ -28,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Robert Hughes's eight-part BBC series on modern art from the late nineteenth century on. Each episode runs about 58 minutes.
 
 ## Why it matters
 
+A classic, opinionated survey that many readers know as a book too.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Made with Time-Life Films. The book of the series, *The Shock of the New: Art and the Century of Change*, was published by the BBC in 1980 and reissued by Thames & Hudson in 1991.
 
 ## Recommended in
 

@@ -2,12 +2,13 @@
 id: "daalder-here-is-always-somewhere-else-film"
 title: "Here Is Always Somewhere Else"
 creator: "Rene Daalder"
-year:
+year: 2007
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://www.youtube.com/watch?v=aqJTellOG3I"
+citation: "Daalder, R. (dir.) (2007) *Here Is Always Somewhere Else* [Film]."
 topics:
   - "performance-art"
   - "biography"
@@ -27,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+A 78-minute documentary on the Dutch-Californian conceptual artist Bas Jan Ader, who vanished at sea in 1975 while sailing across the Atlantic in a tiny boat. It also surveys artists' films and features work by Tacita Dean, Rodney Graham and Pipilotti Rist.
 
 ## Why it matters
 
+A rare feature-length film on one of the most mysterious artists of the 1970s.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered at the Wisconsin Film Festival on 13 April 2007; DVD in November 2008. The YouTube link supplied in the list was not checked.
 
 ## Recommended in
 

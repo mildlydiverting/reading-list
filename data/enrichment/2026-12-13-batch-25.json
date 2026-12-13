@@ -1,0 +1,328 @@
+[
+{
+"id": "banksy-exit-through-the-gift-shop-film",
+"year": 2010,
+"url": "https://en.wikipedia.org/wiki/Exit_Through_the_Gift_Shop",
+"citation": "Banksy (dir.) (2010) *Exit Through the Gift Shop* [Film]. Paranoid Pictures.",
+"desc": "A documentary, credited to Banksy, about Thierry Guetta, a French immigrant in Los Angeles who filmed street artists for years and then reinvented himself as the artist 'Mr. Brainwash'. It runs 86 minutes.",
+"why": "A funny, knowing look at street art, hype and the art market. Recommended as an entry point.",
+"note": "Facts from Wikipedia (stored copy). Premiered at Sundance on 24 January 2010; UK release 5 March 2010. Produced by Jaimie D'Cruz. Wikipedia names Revolver Entertainment as distributor. Whether the film is real or a hoax is disputed; I haven't checked a source on that."
+},
+{
+"id": "barney-cremaster-cycle-film",
+"year": 1994,
+"url": "https://en.wikipedia.org/wiki/Cremaster_Cycle",
+"citation": "Barney, M. (dir.) (1994-2002) *The Cremaster Cycle* [Film series]. Palm Pictures.",
+"desc": "Matthew Barney's cycle of five feature-length films, with related sculptures, photographs and drawings. They run to about seven hours in all and were made out of order, from Cremaster 4 (1994) to Cremaster 3 (2002).",
+"why": "A landmark of artists' film, and one of the most discussed projects in contemporary art.",
+"note": "Facts from Wikipedia (stored copy). Order made: Cremaster 4 (1994), 1 (1995), 5 (1997), 2 (1999), 3 (2002). Palm Pictures is the distributor, but the films are not on mass-market DVD and are mostly shown at occasional screenings; only a 31-minute excerpt, The Order, had a DVD release (2003). Viewing links not checked."
+},
+{
+"id": "belz-gerhard-richter-painting-film",
+"year": 2011,
+"url": "http://www.gerhardrichterpainting.com/",
+"citation": "Belz, C. (dir.) (2011) *Gerhard Richter Painting* [Film]. zero one film.",
+"desc": "A documentary that follows the painter Gerhard Richter as he develops and finishes new abstract works, watching his process closely. It runs 101 minutes.",
+"why": "Unusually direct access to a major painter at work.",
+"note": "Facts from Wikipedia (stored copy). Released in Germany on 8 September 2011. Produced by Thomas Kufus. The film's own site (listed as the link) was not loaded."
+},
+{
+"id": "crump-troublemakers-film",
+"year": 2015,
+"url": "https://en.wikipedia.org/wiki/Troublemakers_(2015_film)",
+"citation": "Crump, J. (dir.) (2015) *Troublemakers: The Story of Land Art* [Film]. First Run Features.",
+"desc": "A 72-minute documentary on land art in the 1960s and 70s, when New York artists took on the American Southwest's deserts. It centres on Robert Smithson, Walter De Maria and Michael Heizer.",
+"why": "A clear introduction to land art through archive footage and interviews.",
+"note": "Facts from Wikipedia (stored copy). Premiered at the New York Film Festival on 1 October 2015; US release 8 January 2016. Interviewees include Virginia Dwan, Nancy Holt, Michael Heizer and Lawrence Weiner."
+},
+{
+"id": "de-antonio-painters-painting-film",
+"year": 1972,
+"url": "https://en.wikipedia.org/wiki/Painters_Painting",
+"citation": "De Antonio, E. (dir.) (1972) *Painters Painting* [Film].",
+"desc": "Emile de Antonio's film of American painting from abstract expressionism to pop, told through conversations with artists in their studios. Thirteen artists appear, including de Kooning, Johns, Warhol, Rauschenberg and Frankenthaler.",
+"why": "Primary-source talk from New York School painters themselves.",
+"note": "Facts from Wikipedia (stored copy). Runtime and distributor were not on the page. #TODO - runtime, producer and where to watch."
+},
+{
+"id": "diop-dahomey-film",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Dahomey_(film)",
+"citation": "Diop, M. (dir.) (2024) *Dahomey* [Film]. Les Films du Bal.",
+"desc": "A 68-minute film by Mati Diop about 26 royal treasures from the Kingdom of Dahomey (modern Benin) returned from a Paris museum, and about how people in Benin respond. It mixes documentary with a voiced statue of King Ghézo.",
+"why": "A recent, widely discussed film on restitution. It won the Golden Bear at the 2024 Berlinale.",
+"note": "Facts from Wikipedia (stored copy). Premiered 18 February 2024 at the Berlin International Film Festival. French release 11 September 2024. Distributors include Les Films du Losange and Mubi (worldwide)."
+},
+{
+"id": "hustwit-objectified-film",
+"year": 2009,
+"url": "https://en.wikipedia.org/wiki/Objectified_(film)",
+"citation": "Hustwit, G. (dir.) (2009) *Objectified* [Film]. Plexi Productions.",
+"desc": "A documentary about everyday manufactured objects and the people who design them, with interviews with designers such as Dieter Rams, Jonathan Ive and Marc Newson. It is the second film in Gary Hustwit's design trilogy.",
+"why": "A good way into design thinking for artists and teachers.",
+"note": "Facts from Wikipedia (stored copy). Premiered at SXSW on 14 March 2009. The page gave no runtime or distributor. The trilogy is Helvetica, Objectified and Urbanized."
+},
+{
+"id": "kahn-price-of-everything-film",
+"year": 2018,
+"url": "https://en.wikipedia.org/wiki/The_Price_of_Everything",
+"citation": "Kahn, N. (dir.) (2018) *The Price of Everything* [Film]. HBO Documentary Films.",
+"desc": "A 98-minute documentary about contemporary art and its market, with Jeff Koons, Gerhard Richter, Jerry Saltz, auction-house figures and collectors. The title quotes Oscar Wilde via the collector Stefan Edlis.",
+"why": "A readable look at money and art. The Reddit commenters recommend it for the art market.",
+"note": "Facts from Wikipedia (stored copy). First shown at Sundance on 19 January 2018."
+},
+{
+"id": "kim-nam-june-paik-film",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Nam_June_Paik:_Moon_Is_the_Oldest_TV",
+"citation": "Kim, A. (dir.) (2023) *Nam June Paik: Moon Is the Oldest TV* [Film]. Greenwich Entertainment.",
+"desc": "A documentary on the video artist Nam June Paik, from his childhood in Japanese-occupied Korea to his death in 2006. It uses archive film, interviews and letters to friends including John Cage, narrated by Steven Yeun.",
+"why": "A recent route into the history of video art, and a useful companion to books on Fluxus.",
+"note": "Facts from Wikipedia (stored copy). Premiered at Sundance 2023. PBS Films and Greenwich Entertainment acquired it; it aired on American Masters. Runtime not on the page."
+},
+{
+"id": "klayman-ai-weiwei-film",
+"year": 2012,
+"url": "https://en.wikipedia.org/wiki/Ai_Weiwei:_Never_Sorry",
+"citation": "Klayman, A. (dir.) (2012) *Ai Weiwei: Never Sorry* [Film]. Sundance Selects.",
+"desc": "A 91-minute documentary following Ai Weiwei from about 2008 until his release from detention in spring 2011. It covers his exhibitions, the Sichuan earthquake names project and his clashes with the Chinese state.",
+"why": "Shows how an artist's practice and activism feed each other.",
+"note": "Facts from Wikipedia (stored copy). Premiered 22 January 2012 at Sundance, where it won the Special Jury Prize; theatrical release 26 April 2012."
+},
+{
+"id": "lenz-kusama-film",
+"year": 2018,
+"url": "https://en.wikipedia.org/wiki/Kusama:_Infinity",
+"citation": "Lenz, H. (dir.) (2018) *Kusama: Infinity* [Film]. Magnolia Pictures.",
+"desc": "A 76-minute biographical documentary on the Japanese artist Yayoi Kusama, who gained international recognition late in her career despite sexism, racism and the stigma around mental illness.",
+"why": "A clear portrait of an artist whose work is often seen without its context.",
+"note": "Facts from Wikipedia (stored copy). Premiered at Sundance on 21 January 2018; US release 7 September 2018."
+},
+{
+"id": "marclay-the-clock-film",
+"year": 2010,
+"citation": "Marclay, C. (2010) *The Clock* [Video installation]. 24 hours. White Cube, London.",
+"desc": "Christian Marclay's 24-hour video made from about 12,000 film and television clips showing clocks. It plays in sync with local time, so the time on screen is the real time.",
+"why": "A major work of recent video art, often cited as a favourite.",
+"note": "Facts from Wikipedia (stored copy). Premiered 15 October 2010 at White Cube, London. Six editions plus two artist's proofs; five sold to institutions. It is an artwork, not a film for home viewing, so there is no general viewing link. Watching it means seeing it at a gallery that holds an edition."
+},
+{
+"id": "sasaki-herb-and-dorothy-film",
+"year": 2008,
+"url": "https://en.wikipedia.org/wiki/Herb_%26_Dorothy",
+"citation": "Sasaki, M. (dir.) (2008) *Herb & Dorothy* [Film].",
+"desc": "A documentary about Herbert and Dorothy Vogel, a New York postal worker and librarian who built a major collection of minimal and conceptual art on modest salaries. Artists such as Christo, Chuck Close and Pat Steir appear.",
+"why": "A gentle, human story about collecting for love, not investment.",
+"note": "Facts from Wikipedia (stored copy). Wikipedia gives the date as 28 January 2008, but no runtime or production company. The page links to PBS's Independent Lens page. #TODO - runtime, producer and where to watch."
+},
+{
+"id": "schnabel-basquiat-film",
+"year": 1996,
+"url": "https://en.wikipedia.org/wiki/Basquiat_(film)",
+"citation": "Schnabel, J. (dir.) (1996) *Basquiat* [Film]. Miramax Films.",
+"desc": "A 106-minute, lightly fictionalised film of Jean-Michel Basquiat's rise and death in 1980s New York, with Jeffrey Wright in the title role and David Bowie as Andy Warhol.",
+"why": "A feature film by a painter-director, often watched alongside the artist's own work.",
+"note": "Facts from Wikipedia (stored copy). Opened 9 August 1996. Production: Eleventh Street Productions."
+},
+{
+"id": "taymor-frida-film",
+"year": 2002,
+"url": "https://en.wikipedia.org/wiki/Frida_(2002_film)",
+"citation": "Taymor, J. (dir.) (2002) *Frida* [Film]. Miramax Films.",
+"desc": "A 123-minute biographical film of Frida Kahlo with Salma Hayek, covering her bus accident, marriage to Diego Rivera, and her art. It won Oscars for makeup and original score.",
+"why": "A popular route into Kahlo's life, though a dramatisation and not a source.",
+"note": "Facts from Wikipedia (stored copy). Premiered at Venice on 29 August 2002; US release 25 October 2002."
+},
+{
+"id": "teller-tims-vermeer-film",
+"year": 2013,
+"url": "https://en.wikipedia.org/wiki/Tim%27s_Vermeer",
+"citation": "Teller (dir.) (2013) *Tim's Vermeer* [Film]. Sony Pictures Classics.",
+"desc": "An 80-minute documentary in which the inventor Tim Jenison tries to test whether Vermeer used optical aids, by rebuilding a scene and painting it himself. The film argues that he did.",
+"why": "Good for discussion about how painters worked. Note that several art historians disagree with its conclusions.",
+"note": "Facts from Wikipedia (stored copy). Premiered at the Toronto Film Festival in 2013; limited US release 31 January 2014. Written with Penn Jillette. Critics named on the page include Jonathan Jones and Bendor Grosvenor."
+},
+{
+"id": "welles-f-for-fake-film",
+"year": 1973,
+"url": "https://en.wikipedia.org/wiki/F_for_Fake",
+"citation": "Welles, O. (dir.) (1973) *F for Fake* [Film]. Planfilm.",
+"desc": "An 88-minute film essay by Orson Welles that uses the forger Elmyr de Hory and the biographer Clifford Irving to ask what makes a work authentic and who is the author.",
+"why": "A classic on forgery, authorship and value.",
+"note": "Facts from Wikipedia (stored copy). Premiered at San Sebastián in 1973 and reached the US in 1976."
+},
+{
+"id": "harris-pollock-film",
+"year": 2000,
+"url": "https://en.wikipedia.org/wiki/Pollock_(film)",
+"citation": "Harris, E. (dir.) (2000) *Pollock* [Film]. Sony Pictures Classics.",
+"desc": "A 122-minute biographical drama on Jackson Pollock, with Ed Harris in the lead and Marcia Gay Harden, who won an Oscar, as Lee Krasner.",
+"why": "Often recommended as a film to watch alongside abstract expressionism. It is a dramatisation.",
+"note": "Facts from Wikipedia (stored copy). Premiered at Venice on 6 September 2000; US release 15 December 2000."
+},
+{
+"id": "rose-beautiful-losers-film",
+"year": 2008,
+"url": "https://en.wikipedia.org/wiki/Beautiful_Losers_(film)",
+"citation": "Rose, A. and Leonard, J. (dirs) (2008) *Beautiful Losers* [Film]. Sidetrack Films.",
+"desc": "An 89-minute documentary on artists who built a DIY movement from skateboarding, graffiti, punk and hip-hop in the 1990s, including Barry McGee, Shepard Fairey and Margaret Kilgallen.",
+"why": "The story of a scene that moved from the street to galleries and brands.",
+"note": "Facts from Wikipedia (stored copy). Premiered at SXSW; general release 8 August 2008."
+},
+{
+"id": "rossi-andy-warhol-diaries-film",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/The_Andy_Warhol_Diaries",
+"citation": "Rossi, A. (dir.) (2022) *The Andy Warhol Diaries* [TV series]. Netflix.",
+"desc": "A six-part Netflix series adapting Warhol's diaries from 1976 to 1987, covering his personal life, business and art.",
+"why": "A recent, accessible look at Warhol through his own words.",
+"note": "Facts from Wikipedia (stored copy). Premiered 9 March 2022."
+},
+{
+"id": "daalder-here-is-always-somewhere-else-film",
+"year": 2007,
+"citation": "Daalder, R. (dir.) (2007) *Here Is Always Somewhere Else* [Film].",
+"desc": "A 78-minute documentary on the Dutch-Californian conceptual artist Bas Jan Ader, who vanished at sea in 1975 while sailing across the Atlantic in a tiny boat. It also surveys artists' films and features work by Tacita Dean, Rodney Graham and Pipilotti Rist.",
+"why": "A rare feature-length film on one of the most mysterious artists of the 1970s.",
+"note": "Facts from Wikipedia (stored copy). Premiered at the Wisconsin Film Festival on 13 April 2007; DVD in November 2008. The YouTube link supplied in the list was not checked."
+},
+{
+"id": "hughes-shock-of-the-new-film",
+"year": 1980,
+"url": "https://en.wikipedia.org/wiki/The_Shock_of_the_New",
+"citation": "Hughes, R. (1980) *The Shock of the New* [TV series]. BBC.",
+"desc": "Robert Hughes's eight-part BBC series on modern art from the late nineteenth century on. Each episode runs about 58 minutes.",
+"why": "A classic, opinionated survey that many readers know as a book too.",
+"note": "Facts from Wikipedia (stored copy). Made with Time-Life Films. The book of the series, *The Shock of the New: Art and the Century of Change*, was published by the BBC in 1980 and reissued by Thames & Hudson in 1991."
+},
+{
+"id": "schama-power-of-art-film",
+"year": 2006,
+"url": "https://en.wikipedia.org/wiki/Simon_Schama%27s_Power_of_Art",
+"citation": "Schama, S. (2006) *The Power of Art* [TV series]. BBC Two.",
+"desc": "Simon Schama's eight-part BBC series, each episode on one artist: Caravaggio, Bernini, Rembrandt, David, Turner, Van Gogh, Picasso and Rothko.",
+"why": "A storytelling approach to art history that suits readers coming to it fresh.",
+"note": "Facts from Wikipedia (stored copy). First broadcast in October 2006 on BBC Two."
+},
+{
+"id": "art21-film",
+"creator": "Art21",
+"year": 2001,
+"url": "https://art21.org/",
+"citation": "Art21 (n.d.) *Art in the Twenty-First Century* [TV series]. PBS. Available at: https://art21.org/",
+"desc": "Documentary films in which contemporary artists talk about their work in their own studios. Art21 is a New York non-profit; its series, Art in the Twenty-First Century, first aired on PBS in 2001.",
+"why": "Hearing artists speak for themselves is one of the best ways into contemporary art, and the films are widely used in teaching.",
+"note": "Facts from Wikipedia (stored copy). Art21 was founded in 1997 by Susan Sollins. The page lists 12 seasons, to 2025. The art21.org link comes from Wikipedia and was not loaded."
+},
+{
+"id": "craft-in-america-film",
+"creator": "Carol Sauvion",
+"year": 2007,
+"url": "https://en.wikipedia.org/wiki/Craft_in_America",
+"citation": "Craft in America (n.d.) *Craft in America* [TV series]. PBS.",
+"desc": "A PBS documentary series on craft in the United States, made by the Los Angeles non-profit Craft in America, Inc.",
+"why": "Useful for the craft side of contemporary practice, which art reading lists often miss.",
+"note": "Facts from Wikipedia (stored copy). The series premiered in 2007; the non-profit was founded in 2004 by Carol Sauvion. The number of seasons is not on the page."
+},
+{
+"id": "louisiana-channel-film",
+"creator": "Louisiana Museum of Modern Art",
+"year": 2012,
+"url": "https://channel.louisiana.dk/",
+"citation": "Louisiana Museum of Modern Art (n.d.) *Louisiana Channel*. Humlebæk. Available at: https://channel.louisiana.dk/",
+"desc": "A non-profit web TV channel run by the Louisiana Museum of Modern Art in Denmark. It hosts video interviews and documentaries with artists, writers, musicians and architects.",
+"why": "A large free archive of artists talking, in the museum's own words 'the world's largest' of contemporary art.",
+"note": "Facts from Wikipedia (stored copy). Launched in 2012. Also on YouTube. The channel.louisiana.dk address comes from Wikipedia and was not loaded."
+},
+{
+"id": "loren-munk-film",
+"creator": "Loren Munk (James Kalm)",
+"year": 2005,
+"url": "https://en.wikipedia.org/wiki/James_Kalm",
+"citation": "Munk, L. (n.d.) *The James Kalm Report* [Video series]. YouTube.",
+"desc": "A YouTube series by the painter Loren Munk, who works as 'James Kalm'. He films New York art shows first-person on a handheld camera and talks through them. He arrives by bike.",
+"why": "Raw, unpolished tours of real exhibitions, for seeing what New York galleries are showing.",
+"note": "Facts from Wikipedia (stored copy). Munk has documented the New York art world this way, and on a second channel called Rough Cuts, since 2005. The YouTube channel link has not been added. #TODO - add the channel link."
+},
+{
+"id": "beckett-sister-wendy-film",
+"creator": "Sister Wendy Beckett",
+"year": 1992,
+"url": "https://en.wikipedia.org/wiki/Sister_Wendy_Beckett",
+"citation": "Beckett, W. (1992-1997) *Sister Wendy's Odyssey* and other series [TV series]. BBC.",
+"desc": "Several BBC series presented by the nun and art critic Sister Wendy Beckett: Odyssey (1992), Grand Tour (1994), Pains of Glass (1995), Story of Painting (1996) and Saints with Sister Wendy (1997).",
+"why": "Warm, unfussy talks about looking closely at art.",
+"note": "Facts from Wikipedia (stored copy). The list entry says 'BBC series' without naming which one, so this entry covers the group. The list entry does not say which series is meant, so this entry covers the group."
+},
+{
+"id": "formanek-standard-time-film",
+"creator": "Mark Formanek",
+"year": 2007,
+"citation": "Formanek, M. (2007) *Standard Time* [Video]. 24 hours. Available at: https://artsandculture.google.com/asset/standard-time-mark-formanek/VgHgbpRECXJgvQ",
+"desc": "A 24-hour looped video by Mark Formanek in which about 70 workers rebuild wooden scaffolding to match a digital time display, with 1,611 changes. Set to local time, it works as a clock.",
+"why": "A companion to Marclay's *The Clock* as a work about time and labour.",
+"note": "From the Google Arts & Culture page, which gives the date as 2007 and says it was staged by Datenstrudel from Formanek's design. Checked on 13 December 2026."
+},
+{
+"id": "fischli-stop-painting",
+"creator": "Peter Fischli (ed.), Chiara Costa and Mario Mainetti",
+"year": 2021,
+"isbn": "9788887029796",
+"citation": "Fischli, P., Costa, C. and Mainetti, M. (eds) (2021) *Stop Painting*. Milan: Fondazione Prada.",
+"desc": "The catalogue of Peter Fischli's exhibition at Fondazione Prada, Venice, which tells the history of painting through five 'ruptures' or crises over 150 years. It begins with photography and Paul Delaroche's cry that painting was dead. The book has 352 pages and texts by Boris Groys, Diedrich Diederichsen, Mark Godfrey and others.",
+"why": "A fresh way to think about why painting keeps coming back after being declared dead. Recommended in the r/ContemporaryArt threads on painting.",
+"note": "Details from MIT Press Bookstore, Artbook | D.A.P. and Apollo magazine. The exhibition ran 22 May to 21 November 2021 at Ca' Corner della Regina, Venice. English and Italian text. Out of print at D.A.P., so copies are scarce and expensive. The publisher's place (Milan) is Fondazione Prada's home city and is unchecked."
+},
+{
+"id": "fox-history-of-art-in-three-colours-film",
+"creator": "James Fox",
+"year": 2012,
+"citation": "Fox, J. (2012) *A History of Art in Three Colours* [TV series]. BBC Four.",
+"desc": "A three-part BBC Four series in which the art historian James Fox looks at the colours gold, blue and white and how artists have used them. Episodes aired weekly in July and August 2012.",
+"why": "A friendly route into art history through colour, often recommended to beginners.",
+"note": "Episodes: Gold (25 July 2012), Blue (1 August 2012) and White (8 August 2012), from TV listing sites (TVmaze, TheTVDB) and Wikipedia's page on Fox, which only gives 'August 2012'. Episode lengths vary between sources (about 60 minutes). Not checked against the BBC, which blocks my fetch tool."
+},
+{
+"id": "walter-how-to-draw-a-bunny-film",
+"year": 2002,
+"url": "https://en.wikipedia.org/wiki/How_to_Draw_a_Bunny",
+"citation": "Walter, J. (dir.) (2002) *How to Draw a Bunny* [Film]. Palm Pictures / Mr. Mudd Productions.",
+"desc": "A 90-minute documentary on the collage and mail artist Ray Johnson (1927-1995). It uses interviews with Christo, Chuck Close, Roy Lichtenstein and others to piece together an elusive life. Johnson died in 1995.",
+"why": "A portrait of an artist who worked outside the market, relevant to mail art and Fluxus-adjacent practice.",
+"note": "Facts from Wikipedia, Variety and other reviews. Produced with Andrew L. Moore, and distributed by Artisan Entertainment. A UbuWeb page lists it: https://ubu.punctumbooks.com/film/johnson_bunny.html (mirror, not checked for a stream)."
+},
+{
+"id": "ray-charles-ray-lectures-at-the-menil-film",
+"year": 2015,
+"url": "https://menil.org/events/1189-charles-ray-thoughts-on-sculpture",
+"citation": "Ray, C. (2015-2016) *Thoughts on Sculpture* [Lecture series]. Houston: The Menil Collection. Available at: https://menil.org/events/1189-charles-ray-thoughts-on-sculpture",
+"desc": "Three public lectures by the sculptor Charles Ray at the Menil Collection in Houston, called 'Thoughts on Sculpture'. They covered subject matter as a formal element, sculpture with holes, and bronze and Rodin.",
+"why": "An artist explaining how he thinks about his own medium, which is useful for teaching sculpture.",
+"note": "Listed by the Menil as lectures on 23 October 2015, 22 January 2016 and 4 March 2016. The Menil posts past lectures on its YouTube channel. The specific video link was not found. #TODO - find the YouTube links for the three lectures."
+},
+{
+"id": "cooper-hewitt-teeter-totter-wall-film",
+"creator": "Rael San Fratello (Ronald Rael and Virginia San Fratello) and Colectivo Chopeke",
+"year": 2019,
+"citation": "Rael San Fratello and Colectivo Chopeke (2019) *Teeter-Totter Wall* [Video]. Cooper Hewitt, Smithsonian Design Museum. Available at: https://collection.cooperhewitt.org/objects/2318806213",
+"desc": "Video of the Teeter-Totter Wall, an installation of three pink seesaws built into the US-Mexico border wall between El Paso, Texas and Ciudad Juárez, Mexico. Children and adults on both sides played together across the wall for under twenty minutes on 28 July 2019.",
+"why": "A small, playful work of design and protest that shows how a barrier can be reused as a meeting place. It won the Design Museum's Beazley Design of the Year 2020.",
+"note": "Facts from The Art Newspaper, Antiques & Art Ireland and Cooper Hewitt's collection page (https://collection.cooperhewitt.org/objects/2318806213), which lists it as shown in Designing Peace. The YouTube link on the list (https://youtu.be/TaMThO4fJzo) was not read because of a fetch limit."
+},
+{
+"id": "willems-mo-willems-interview",
+"creator": "Mo Willems",
+"citation": "Willems, M. (n.d.) 'Mo Willems and the greatest picture books of the 21st century', *Slate*.",
+"desc": "An interview in Slate with the children's author and illustrator Mo Willems about what picture books should do. It was part of a Slate feature on the 25 greatest picture books of the past 25 years.",
+"why": "Willems talks about drawing as something anyone can do, which suits teaching.",
+"note": "Details from the Daily Cartoonist, which summarises the Slate piece (https://www.dailycartoonist.com/?p=101139). I did not find the Slate page itself, so the date and interviewer's name are unconfirmed. #TODO - find the Slate page and date."
+},
+{
+"id": "cave-of-apelles-film",
+"creator": "Jan-Ove Tuv and Bork S. Nerdrum",
+"citation": "Tuv, J.-O. and Nerdrum, B.S. (n.d.) *The Cave of Apelles* [Podcast and video series].",
+"desc": "A podcast and video interview series from the circle of the Norwegian painter Odd Nerdrum and the Kitsch movement. Hosts such as Jan-Ove Tuv talk with painters, composers and thinkers about classical technique, storytelling and the critique of modern art.",
+"why": "A strong counter-current to mainstream contemporary art, popular with figurative painters. Read it with its position in mind, since it argues against modernism.",
+"note": "The list entry names 'Odd Nerdrum's school'. The channel is run by Tuv and Bork Nerdrum and also appears on SoundCloud and Acast (podcast listings show over 120 episodes). Odd Nerdrum announced the Kitsch movement in a speech on 24 September 1998 (Wikipedia). The commenter's YouTube link has not been added. #TODO - add the YouTube channel link."
+}
+]

@@ -2,11 +2,13 @@
 id: "teller-tims-vermeer-film"
 title: "Tim's Vermeer"
 creator: "Teller"
-year:
+year: 2013
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Tim%27s_Vermeer"
+citation: "Teller (dir.) (2013) *Tim's Vermeer* [Film]. Sony Pictures Classics."
 topics:
   - "painting"
   - "art-and-technology"
@@ -28,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+An 80-minute documentary in which the inventor Tim Jenison tries to test whether Vermeer used optical aids, by rebuilding a scene and painting it himself. The film argues that he did.
 
 ## Why it matters
 
+Good for discussion about how painters worked. Note that several art historians disagree with its conclusions.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered at the Toronto Film Festival in 2013; limited US release 31 January 2014. Written with Penn Jillette. Critics named on the page include Jonathan Jones and Bendor Grosvenor.
 
 ## Recommended in
 

@@ -245,3 +245,5 @@ Newest first. One entry per working session.
 - 2026-12-08: lists/ is now gitignored (saved threads stay local, out of the public repo).
 - 2026-12-08: search now matches each word separately, ignores accents, and includes "why it matters" (site/app.js).
 - 2026-12-08: added a theme switcher (device / light / dark), top right.
+- 2026-12-13: batch 25 — enriched 36 works (films, series, channels, Fischli's Stop Painting, Cooper Hewitt Teeter-Totter Wall, Willems interview). Facts mostly from Wikipedia and catalogue pages; unchecked items carry #TODO notes.
+- 2026-12-13: added an About-text note that Reddit-based "why it matters" text reflects the commenter's view, that curated lists aren't scored, and how facts are checked.

@@ -2,11 +2,13 @@
 id: "klayman-ai-weiwei-film"
 title: "Ai Weiwei: Never Sorry"
 creator: "Alison Klayman"
-year:
+year: 2012
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Ai_Weiwei:_Never_Sorry"
+citation: "Klayman, A. (dir.) (2012) *Ai Weiwei: Never Sorry* [Film]. Sundance Selects."
 topics:
   - "biography"
   - "global-art"
@@ -28,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A 91-minute documentary following Ai Weiwei from about 2008 until his release from detention in spring 2011. It covers his exhibitions, the Sichuan earthquake names project and his clashes with the Chinese state.
 
 ## Why it matters
 
+Shows how an artist's practice and activism feed each other.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered 22 January 2012 at Sundance, where it won the Special Jury Prize; theatrical release 26 April 2012.
 
 ## Recommended in
 

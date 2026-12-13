@@ -2,11 +2,13 @@
 id: "schnabel-basquiat-film"
 title: "Basquiat"
 creator: "Julian Schnabel"
-year:
+year: 1996
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Basquiat_(film)"
+citation: "Schnabel, J. (dir.) (1996) *Basquiat* [Film]. Miramax Films."
 topics:
   - "biography"
   - "painting"
@@ -25,11 +27,15 @@ topics_suggested: []
 
 ## Description
 
+A 106-minute, lightly fictionalised film of Jean-Michel Basquiat's rise and death in 1980s New York, with Jeffrey Wright in the title role and David Bowie as Andy Warhol.
 
 ## Why it matters
 
+A feature film by a painter-director, often watched alongside the artist's own work.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Opened 9 August 1996. Production: Eleventh Street Productions.
 
 ## Recommended in
 

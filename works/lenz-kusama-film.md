@@ -2,11 +2,13 @@
 id: "lenz-kusama-film"
 title: "Kusama: Infinity"
 creator: "Heather Lenz"
-year:
+year: 2018
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Kusama:_Infinity"
+citation: "Lenz, H. (dir.) (2018) *Kusama: Infinity* [Film]. Magnolia Pictures."
 topics:
   - "biography"
   - "installation-art"
@@ -28,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A 76-minute biographical documentary on the Japanese artist Yayoi Kusama, who gained international recognition late in her career despite sexism, racism and the stigma around mental illness.
 
 ## Why it matters
 
+A clear portrait of an artist whose work is often seen without its context.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered at Sundance on 21 January 2018; US release 7 September 2018.
 
 ## Recommended in
 

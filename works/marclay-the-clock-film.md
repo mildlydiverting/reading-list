@@ -2,12 +2,13 @@
 id: "marclay-the-clock-film"
 title: "The Clock"
 creator: "Christian Marclay"
-year:
+year: 2010
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 url: "https://en.wikipedia.org/wiki/The_Clock_(2010_film)"
+citation: "Marclay, C. (2010) *The Clock* [Video installation]. 24 hours. White Cube, London."
 topics:
   - "video-art"
   - "time"
@@ -27,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+Christian Marclay's 24-hour video made from about 12,000 film and television clips showing clocks. It plays in sync with local time, so the time on screen is the real time.
 
 ## Why it matters
 
+A major work of recent video art, often cited as a favourite.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Premiered 15 October 2010 at White Cube, London. Six editions plus two artist's proofs; five sold to institutions. It is an artwork, not a film for home viewing, so there is no general viewing link. Watching it means seeing it at a gallery that holds an edition.
 
 ## Recommended in
 

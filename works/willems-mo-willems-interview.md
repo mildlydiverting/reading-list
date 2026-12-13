@@ -4,9 +4,10 @@ title: "Mo Willems interview (Slate)"
 creator: "Mo Willems"
 year:
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Willems, M. (n.d.) 'Mo Willems and the greatest picture books of the 21st century', *Slate*."
 topics:
   - "illustration"
   - "interviews"
@@ -27,11 +28,15 @@ topics_suggested:
 
 ## Description
 
+An interview in Slate with the children's author and illustrator Mo Willems about what picture books should do. It was part of a Slate feature on the 25 greatest picture books of the past 25 years.
 
 ## Why it matters
 
+Willems talks about drawing as something anyone can do, which suits teaching.
 
 ## Notes
+
+Details from the Daily Cartoonist, which summarises the Slate piece (https://www.dailycartoonist.com/?p=101139). I did not find the Slate page itself, so the date and interviewer's name are unconfirmed. #TODO - find the Slate page and date.
 
 ## Recommended in
 

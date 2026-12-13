@@ -1,12 +1,14 @@
 ---
 id: "craft-in-america-film"
 title: "Craft in America"
-creator: "PBS"
-year:
+creator: "Carol Sauvion"
+year: 2007
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Craft_in_America"
+citation: "Craft in America (n.d.) *Craft in America* [TV series]. PBS."
 topics:
   - "craft"
   - "documentary"
@@ -27,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+A PBS documentary series on craft in the United States, made by the Los Angeles non-profit Craft in America, Inc.
 
 ## Why it matters
 
+Useful for the craft side of contemporary practice, which art reading lists often miss.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). The series premiered in 2007; the non-profit was founded in 2004 by Carol Sauvion. The number of seasons is not on the page.
 
 ## Recommended in
 

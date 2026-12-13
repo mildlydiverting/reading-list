@@ -1,12 +1,14 @@
 ---
 id: "louisiana-channel-film"
 title: "Louisiana Channel"
-creator: "Louisiana Museum"
-year:
+creator: "Louisiana Museum of Modern Art"
+year: 2012
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://channel.louisiana.dk/"
+citation: "Louisiana Museum of Modern Art (n.d.) *Louisiana Channel*. Humlebæk. Available at: https://channel.louisiana.dk/"
 topics:
   - "interviews"
   - "studio-practice"
@@ -29,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A non-profit web TV channel run by the Louisiana Museum of Modern Art in Denmark. It hosts video interviews and documentaries with artists, writers, musicians and architects.
 
 ## Why it matters
 
+A large free archive of artists talking, in the museum's own words 'the world's largest' of contemporary art.
 
 ## Notes
+
+Facts from Wikipedia (stored copy). Launched in 2012. Also on YouTube. The channel.louisiana.dk address comes from Wikipedia and was not loaded.
 
 ## Recommended in
 
