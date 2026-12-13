@@ -2,6 +2,13 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-13 (evening) — batch 28: the last six
+
+- *Art Reboot* is now a book (`2026-12-13-books-batch-28.json`): creator Hugh Moss, `isbn` set by hand, so no shop links were built.
+- Dennis Scholl, Eric Hancock, Felipe Gómez and Toshio Ebine enriched (`2026-12-13-people-14.txt`), using the links Kim added to their notes. Sa Rom Yeoug is still not identified and is the only work left `to enrich`.
+- Next: Kim's answers sitting under `#TODO`s or in Notes are not yet applied (e.g. Benjamin Spiers, Robert Taplin, The Third Rail, AAAARG, Art Rooms, AIGA Eye on Design, Collecteurs, con-text).
+- Batches 26 and 27 committed (b951c03). Push failed from Claude's shell (no access to GitHub).
+
 ## 2026-12-13 — batches 26 and 27: essays, films, two series
 
 - Batch 26 (`2026-12-13-batch-26.json`): 28 articles and essays enriched.

@@ -1,15 +1,18 @@
 ---
-id: art-reboot
-title: Art Reboot (Pavilion Gallery catalogue)
-creator: Pavilion Gallery
-year:
-type: book
-status: to enrich
+id: "art-reboot"
+title: "Art Reboot"
+creator: "Hugh Moss"
+year: 2022
+type: "book"
+status: "enriched"
 checked: false
-aliases: []
-url: https://paviliongallery.com/catalogues/pavilion-summer-2022-4f5fj
+aliases:
+  - "Art Reboot (Pavilion Gallery catalogue)"
+isbn: "9789627956471"
+url: "https://paviliongallery.com/catalogues/pavilion-summer-2022-4f5fj"
+citation: "Moss, H. (2022) *Art Reboot*. OM Publishing."
 topics:
-  - museums-and-galleries
+  - "museums-and-galleries"
 score: 1
 mentions: 1
 agreements: 0
@@ -22,19 +25,19 @@ topics_suggested:
   - "introduction"
 ---
 
-# Art Reboot (Pavilion Gallery catalogue)
+# Art Reboot
 
 ## Description
 
-Hardback catalogue by Hugh Moss from Pavilion, a London online gallery of Chinese and diaspora art. It argues that ideas usually credited to 20th-century Western art were central to Chinese art for about two thousand years.
+A short, illustrated book by Hugh Moss, published alongside Pavilion, a London online gallery of Chinese and diaspora art. It argues that many ideas credited to the 20th-century revolution in Western art had long guided Chinese art.
 
 ## Why it matters
 
-Linked as one of three books to read to get into contemporary art. Suggested in the r/ContemporaryArt thread “Give me three books to read if I would like to get into/understand contemporary art?”.
+A view of modern art from outside the usual Western story, by a writer on Chinese art who also paints. Suggested as one of three books for getting into contemporary art.
 
 ## Notes
 
-Checked 9 Dec 2026: on sale at Pavilion. #TODO - this is a book, not a website: change `type` to book and enrich it as one?
+Checked 9 Dec 2026: on sale at Pavilion. (Done: now a book.)
 
 BOOK - enrich as such.
 
@@ -51,6 +54,8 @@ BOOK - enrich as such.
 - Copyright © 2022 OM Publishing
     
 - ISBN: 978-9-6279-5647-1
+
+Enriched as a book on 13 December 2026, from the publisher's copyright line and details as given by Pavilion. #TODO - add the place of publication and check the ISBN against a library record.
 
 ## Recommended in
 

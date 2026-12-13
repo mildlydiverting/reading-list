@@ -4,7 +4,7 @@ For whoever picks this up next (person or model). Read `README.md` for the routi
 
 ## 2026-12-13: batches 26 and 27
 
-- Essays, films and series are enriched. Only *Art Reboot* and 5 artists are still `to enrich`. Open items are `#TODO`s in TODO.md. The "Current state" table below is out of date.
+- Essays, films and series are enriched. Only Sa Rom Yeoug (not identified) is still `to enrich`; next job is applying Kim's answers left in Notes. Open items are `#TODO`s in TODO.md. The "Current state" table below is out of date.
 
 ## 2026-12-11: Ruskin 2019 to 2023 and 2026, UCA, Warwick
 

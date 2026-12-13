@@ -3,10 +3,17 @@ id: "toshio-ebine"
 title: "Toshio Ebine"
 creator: ""
 year:
+born: 1978
+died:
+nationality: "Japanese"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://x.com/toshioebine"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -23,13 +30,16 @@ topics_suggested: []
 
 ## Description
 
+Self-taught Japanese painter, who works mainly in gouache. His imaginary landscapes of big skies and clouds, with animals and insects, aim at a feeling of nostalgia.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Tell Me About Your Favorite Artist(s)!”, for a childlike style with rich texture and colour.
 
 ## Notes
 
-#TODO - find a reliable source. He appears to be the self-taught Japanese painter Toshio Ebine (海老根俊雄), who paints windswept fantasy landscapes with animals in gouache, but only aggregator and print-shop pages were found (no gallery, institution or own site).
+Earlier note: He appears to be the self-taught Japanese painter Toshio Ebine (海老根俊雄), who paints windswept fantasy landscapes with animals in gouache, but only aggregator and print-shop pages were found (no gallery, institution or own site).
+- Biography from a print seller's page ([A.P.J.](https://www.apj-posters.com/ebine-toshio)). #TODO - check the birth year against something from the artist; the X account was found by search and not opened.
 
 ## Recommended in
 

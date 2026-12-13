@@ -3,11 +3,18 @@ id: "felipe-gomez"
 title: "Felipe Gómez"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Felipe Gomez"
+url: "https://felipegomez.art"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -25,16 +32,19 @@ topics_suggested:
 
 ## Description
 
+Artist working between Austin, Texas and Mexico City, who grew up in Bogotá. Known for large, layered wood pieces, he also paints and has begun working in steel.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
 
-#TODO - identify: the comment says only “Felipe Gómez Art on IG”. One candidate is the Austin, Texas artist who makes layered laser-cut wood works ([Tribeza](https://tribeza.com/arts/felipe-gomez-austin-woodwork-steel-painting/)), and his Instagram handle there is @felipegomezart, which fits the comment. Needs a gallery or own-site source before enriching.
+Settled 13 December 2026 from your link. Earlier note: the comment says only “Felipe Gómez Art on IG”. One candidate is the Austin, Texas artist who makes layered laser-cut wood works ([Tribeza](https://tribeza.com/arts/felipe-gomez-austin-woodwork-steel-painting/)), and his Instagram handle there is @felipegomezart, which fits the comment. 
 
 https://felipegomez.art
 https://www.instagram.com/felipegomezart/?hl=en
+- Sources: the artist's site and [Tribeza](https://tribeza.com/arts/felipe-gomez-austin-woodwork-steel-painting/).
 
 ## Recommended in
 

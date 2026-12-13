@@ -3,10 +3,17 @@ id: "dennis-scholl"
 title: "Dennis Scholl"
 creator: ""
 year:
+born: 1980
+died:
+nationality: "German"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://dennisscholl.com"
+wikipedia:
+wikidata: "Q59905786"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,15 +31,18 @@ topics_suggested:
 
 ## Description
 
+Artist born in Hünfeld in 1980, living in Berlin. He moved from monochrome pencil drawing into colour around 2015, and since 2017 has mainly made layered, collage-like oil paintings.
 
 ## Why it matters
 
+Named in the r/ContemporaryArt thread “Who are some of your favorite contemporary artists as of now?”.
 
 ## Notes
 
-#TODO - pick the right Dennis Scholl. Two candidates: the Berlin artist born in Hünfeld (Wikidata [Q59905786](https://www.wikidata.org/wiki/Q59905786); drawings and paintings, see [DSC Gallery](https://dscgallery.com/en/artists/34)) 
+Settled 13 December 2026 from your link: the Berlin artist. Earlier note: Two candidates: the Berlin artist born in Hünfeld (Wikidata [Q59905786](https://www.wikidata.org/wiki/Q59905786); drawings and paintings, see [DSC Gallery](https://dscgallery.com/en/artists/34)) 
 
 https://dennisscholl.com
+- Sources: [Wikidata](https://www.wikidata.org/wiki/Q59905786) for birth date and place; [DSC Gallery](https://dscgallery.com/en/artists/34) for the work.
 
 ## Recommended in
 
