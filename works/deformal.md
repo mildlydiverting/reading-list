@@ -1,9 +1,10 @@
 ---
 id: "deformal"
-title: "Deformal"
+title: "De:Formal"
 creator: ""
 year:
 type: "website"
+url: "https://www.instagram.com/deformal_/"
 status: "enriched"
 checked: false
 aliases: []
@@ -25,7 +26,7 @@ topics_suggested:
 
 ## Description
 
-Online art magazine.
+An artist-run platform with a focus on sculpture, installation, digital and expanded art.
 
 ## Why it matters
 
@@ -33,10 +34,7 @@ Suggested in the r/ContemporaryArt thread “Where do you find out what's happen
 
 ## Notes
 
-#TODO - no link given; not checked.
-
-https://www.instagram.com/deformal_/?googsrc=ai-uk
-https://www.deformal.com 
+Its Instagram account is still posting (latest post checked by Kim: 6 November 2026): https://www.instagram.com/deformal_/p/DfYfyX3DSr_/. The old website, https://www.deformal.com, now returns a 404. The Reddit comment called it an online art magazine. #TODO - creator or founders, and when it began.
 
 ## Recommended in
 

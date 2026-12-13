@@ -43,7 +43,7 @@ A founding text of feminist art history. The 50th anniversary edition adds her l
 
 ## Notes
 
-The Art Newspaper dates the essay to 1971; the lists cite the 2021 Thames & Hudson edition (112 pp, with 'Thirty Years After'). #TODO - original publication details (ARTnews, January 1971?) not checked.
+The lists cite the 2021 Thames & Hudson edition (112 pp, with 'Thirty Years After'). Details supplied by Kim from Wikipedia: first published in 1971 as 'Why Are There No Great Women Artists?' in Vivian Gornick and Barbara Moran (eds) *Woman in Sexist Society: Studies in Power and Powerlessness* (New York: Basic Books, 1971). It was revised and retitled in the January 1971 issue of *ARTnews*, and also appeared in Thomas B. Hess and Elizabeth C. Baker (eds) *Art and Sexual Politics* (New York: Macmillan, 1971). Page numbers not found.
 
 ## Recommended in
 

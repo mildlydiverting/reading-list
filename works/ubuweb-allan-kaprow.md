@@ -35,7 +35,7 @@ Free access to primary texts by Kaprow, which pair with the books on Happenings 
 ## Notes
 
 
-ubu.com blocks automated checks, so the canonical address is unchecked. The same page is on the mirror at https://ubu.punctumbooks.com/historical/kaprow/index.html, which loads and lists Kaprow's pamphlets and essays. UbuWeb stopped updating in 2024 but remains online. A separate UbuWeb film page for Kaprow lists *The Medium is the Medium* (1969): https://www.ubu.com/film/kaprow.html (unchecked). UCA's list does not say which Kaprow page it means.
+ubu.com blocks automated checks, so the canonical address is unchecked. The same page is on the mirror at https://ubu.punctumbooks.com/historical/kaprow/index.html, which loads and lists Kaprow's pamphlets and essays. UbuWeb stopped updating in 2024 but stayed online through its website and mirrors; on 1 February 2025 it announced it was restarting its activities (Monoskop). A separate UbuWeb film page for Kaprow lists *The Medium is the Medium* (1969): https://www.ubu.com/film/kaprow.html (unchecked). UCA's list does not say which Kaprow page it means.
 
 ## Recommended in
 

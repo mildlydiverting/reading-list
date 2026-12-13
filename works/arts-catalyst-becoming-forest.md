@@ -2,13 +2,13 @@
 id: "arts-catalyst-becoming-forest"
 title: "Becoming Forest: Summer (Arts Catalyst)"
 creator: "Breakwater (Youngsook Choi and Taey Iohe) and Cường Phạm"
-year: 2021
+year: 2022
 type: "website"
 status: "enriched"
 checked: false
 aliases: []
-url: "https://audioboom.com/posts/7872810"
-citation: "Breakwater and Phạm, C. (2021) *Becoming Forest* [Radio Arts Catalyst broadcast]. London: Arts Catalyst."
+url: "https://artscatalyst.org/broadcast/becoming-forest-summer/"
+citation: "Breakwater and Phạm, C. (2022) *Becoming Forest: Summer* [Radio broadcast]. 1 April. London: Arts Catalyst. Available at: https://artscatalyst.org/broadcast/becoming-forest-summer/"
 topics: []
 score: 0
 mentions: 1
@@ -26,16 +26,17 @@ topics_suggested:
 
 ## Description
 
-A series of sonic broadcasts by the artist duo Breakwater and the radio producer Cường Phạm, made for Radio Arts Catalyst as a space of care for Southeast and East Asian migrants and refugees, with one episode for each season.
+The third of four radio episodes made for Radio Arts Catalyst: a sonic space of birdsong, bees, weather and Southeast and East Asian folk songs and tales, with a conversation over a communal hotpot meal on food, homemaking, language, migration and decolonisation.
 
 ## Why it matters
 
-An example of art as community care and radio as a medium, in the Arts Catalyst residency. Marked Essential on the UCA Fine Art list.
+An example of art as collective care and radio as a medium, responding to the effects of Covid-19 and anti-Asian racism on Southeast and East Asian communities in the UK. Marked Essential on the UCA Fine Art list.
 
 ## Notes
 
-
 The link is the first broadcast (24 May 2021), a guided sonic meditation. UCA names the Summer episode. #TODO - find the Summer episode page; confirm the year of that episode.
+
+Broadcast page dated 1 April 2022 (supplied by Kim). Guests: Bettina Fung, Yarli Allison and Yin Lo; it excerpts Ghost & John's 'Radio Neighbourhood'. The first broadcast of the project (24 May 2021) is at https://audioboom.com/posts/7872810. Duration not stated.
 
 ## Recommended in
 
