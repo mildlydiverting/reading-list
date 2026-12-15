@@ -32,7 +32,11 @@ A documentary following Marina Abramović as she prepares her 2010 retrospective
 A good way to see what performance art looks like when a museum takes it on. Pairs with the exhibition catalogue on the UCA Fine Art list.
 
 ## Notes
-
+https://marquee.tv/videos/show-of-force-marina-abramovic-the-artist-is-present
+https://www.youtube.com/watch?v=BioLuMm99l4&t=9s
+https://vimeo.com/72711715
+https://www.amazon.co.uk/Marina-Abramovic-Artist-Present-DVD/dp/B007VNHPUM
+https://www.netflix.com/gb/title/70232038
 UCA says: available on DVD or online via Kanopy.
 
 106 minutes. Premiered at Sundance in January 2012; some festival listings date it 2011. UCA says it is available on DVD or online via Kanopy. #TODO - add a link (Kanopy needs a library login).

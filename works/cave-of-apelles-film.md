@@ -34,7 +34,12 @@ A podcast and video interview series from the circle of the Norwegian painter Od
 A strong counter-current to mainstream contemporary art, popular with figurative painters. Read it with its position in mind, since it argues against modernism.
 
 ## Notes
-
+https://www.patreon.com/cw/caveofapelles
+https://www.youtube.com/channel/UCNzFzEF81J6OX0PjSQMiuQw
+https://www.youtube.com/c/CaveofApelles
+https://shows.acast.com/caveofapelles
+https://www.instagram.com/caveofapelles/?hl=en-gb
+They only appear to talk to White Men, and one episode is about Ayn Rand. Which is definitely an angle, eh?
 The list entry names 'Odd Nerdrum's school'. The channel is run by Tuv and Bork Nerdrum and also appears on SoundCloud and Acast (podcast listings show over 120 episodes). Odd Nerdrum announced the Kitsch movement in a speech on 24 September 1998 (Wikipedia). The commenter's YouTube link has not been added. #TODO - add the YouTube channel link.
 
 ## Recommended in
