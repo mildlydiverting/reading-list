@@ -41,7 +41,7 @@ An existential fable about entrapment and adapting to strange conditions, chosen
 
 ## Notes
 
-#TODO - `year` is the Japanese first edition (1962); the English translation came out in 1964.
+16 Dec 2026: `year` (1962) is the Japanese first edition (Wikidata). The cited edition is the Vintage English translation, 1991.
 
 ## Recommended in
 

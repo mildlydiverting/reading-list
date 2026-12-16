@@ -55,7 +55,7 @@ BOOK - enrich as such.
     
 - ISBN: 978-9-6279-5647-1
 
-Enriched as a book on 13 December 2026, from the publisher's copyright line and details as given by Pavilion. #TODO - check the year: the gallery gives a 2022 copyright, Google Books lists this ISBN as 2006.
+Enriched as a book on 13 December 2026, from the publisher's copyright line and details as given by Pavilion. 16 Dec 2026: `year` (2022) confirmed. The [copyright page](https://transculturalink.com/flipping-books/Art-Reboot/8/) of the online book says OM Publishing, 2022, with this ISBN. Google Books' 2006 is wrong.
 
 ## Recommended in
 

@@ -2,12 +2,13 @@
 id: "willems-mo-willems-interview"
 title: "Mo Willems interview (Slate)"
 creator: "Mo Willems"
-year:
+year: 2025
 type: "article"
 status: "enriched"
 checked: false
 aliases: []
-citation: "Willems, M. (n.d.) 'Mo Willems and the greatest picture books of the 21st century', *Slate*."
+url: "https://slate.com/culture/2025/09/mo-willems-dont-let-the-pigeon-kids-books.html"
+citation: "Willems, M. (2025) 'Mo Willems on how he's forced millions of adults to get silly'. Interview by D. Kois. *Slate*, 22 September. Available at: https://slate.com/culture/2025/09/mo-willems-dont-let-the-pigeon-kids-books.html"
 topics:
   - "illustration"
   - "interviews"
@@ -36,7 +37,7 @@ Willems talks about drawing as something anyone can do, which suits teaching.
 
 ## Notes
 
-Details from the Daily Cartoonist, which summarises the Slate piece (https://www.dailycartoonist.com/?p=101139). I did not find the Slate page itself, so the date and interviewer's name are unconfirmed. #TODO - find the Slate page and date.
+Details from the Daily Cartoonist, which summarises the Slate piece (https://www.dailycartoonist.com/?p=101139). 16 Dec 2026: the [Slate page](https://slate.com/culture/2025/09/mo-willems-dont-let-the-pigeon-kids-books.html) (linked in the Reddit thread) is by Dan Kois, 22 September 2025.
 
 ## Recommended in
 

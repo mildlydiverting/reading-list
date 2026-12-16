@@ -39,7 +39,7 @@ Recommended for its large archive of video and film art. Suggested in 2 lists, i
 
 ## Notes
 
-#TODO - not checked: UbuWeb blocks automated access; open it by hand.
+#TODO - Kim: open by hand: UbuWeb (blocks automated access).
 
 ## Recommended in
 

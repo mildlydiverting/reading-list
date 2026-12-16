@@ -10,8 +10,8 @@ aliases:
   - "James Kalm"
   - "James Kalm Report"
   - "James Kalm youtube"
-url: "https://en.wikipedia.org/wiki/James_Kalm"
-citation: "Munk, L. (n.d.) *The James Kalm Report* [Video series]. YouTube."
+url: "https://www.youtube.com/@jameskalm"
+citation: "Munk, L. (n.d.) *The James Kalm Report* [Video series]. Available at: https://www.youtube.com/@jameskalm"
 topics:
   - "painting"
   - "criticism"
@@ -41,7 +41,7 @@ Raw, unpolished tours of real exhibitions, for seeing what New York galleries ar
 
 ## Notes
 
-Facts from Wikipedia (stored copy). Munk has documented the New York art world this way, and on a second channel called Rough Cuts, since 2005. The YouTube channel link has not been added. #TODO - add the channel link.
+Facts from Wikipedia (stored copy). Munk has documented the New York art world this way, and on a second channel called Rough Cuts, since 2005. 16 Dec 2026: the main link is now the YouTube channel (previously [Wikipedia](https://en.wikipedia.org/wiki/James_Kalm)). Both channels and [Munk's site](https://www.lorenmunk.com) opened.
 https://www.lorenmunk.com
 https://www.youtube.com/@jameskalm
 https://www.youtube.com/@jameskalmroughcut

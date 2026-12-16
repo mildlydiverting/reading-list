@@ -35,7 +35,7 @@ Recommended because Cole is an excellent photography critic and a terrific write
 
 ## Notes
 
-Cole wrote the column monthly from 2015 to 2019 ([Gagosian Quarterly](https://gagosian.com/quarterly/contributors/teju-cole)). #TODO - the New York Times page couldn't be checked automatically; open it by hand.
+Cole wrote the column monthly from 2015 to 2019 ([Gagosian Quarterly](https://gagosian.com/quarterly/contributors/teju-cole)). #TODO - Kim: open by hand: the New York Times page.
 
 ## Recommended in
 

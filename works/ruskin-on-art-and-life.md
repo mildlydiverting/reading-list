@@ -7,10 +7,11 @@ type: "book"
 status: "enriched"
 checked: false
 aliases: []
-isbn: "9780143036289"
+isbn: "9780141018959"
 lccn: "2005047447"
-citation: "Ruskin, J. (2005) *On Art and Life*. New York: Penguin Books."
-amazon: "https://www.amazon.co.uk/dp/0143036289?tag=mildlydiverti-21"
+citation: "Ruskin, J. (2004) *On Art and Life*. Penguin."
+amazon: "https://www.amazon.co.uk/dp/014101895X?tag=mildlydiverti-21"
+bookshop: "https://uk.bookshop.org/a/18816/9780141018959"
 openlibrary: "https://openlibrary.org/works/OL7986441W"
 lc_subjects:
   - "Art"
@@ -39,7 +40,9 @@ A way into the Victorian critic who shaped ideas of craft and labour. On a Goodr
 
 ## Notes
 
-#TODO - `year` is the Penguin Great Ideas selection; a UK edition ISBN would be better.
+16 Dec 2026: `year` (2004) is the first Penguin Great Ideas edition, which is also the UK edition now cited (Open Library). Previously cited: Ruskin, J. (2005) *On Art and Life*. New York: Penguin Books. ISBN 9780143036289, [Amazon](https://www.amazon.co.uk/dp/0143036289?tag=mildlydiverti-21).
+
+#TODO - Kim: open by hand: the new Amazon link.
 - 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780143036289 (404). ISBN and Amazon link kept.
 
 ## Recommended in

@@ -32,7 +32,7 @@ Listed by Ash Goller among the artists' works on the Tender Grounds reading list
 
 ## Notes
 
-#TODO - Instagram link not checked.
+#TODO - Kim: open by hand: the Instagram link.
 
 ## Recommended in
 

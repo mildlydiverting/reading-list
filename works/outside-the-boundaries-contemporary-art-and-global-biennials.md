@@ -35,7 +35,7 @@ Gives the library and archive side of biennial research. On the UCA Fine Art lis
 
 ## Notes
 
-Art Documentation 32(1), Spring 2013, pp. 102–111, University of Chicago Press. DOI 10.1086/669992. Details supplied by Kim. #TODO - a description written after reading.
+Art Documentation 32(1), Spring 2013, pp. 102–111, University of Chicago Press. DOI 10.1086/669992. Details supplied by Kim. #TODO - Kim: read first: write a description.
 
 ## Recommended in
 

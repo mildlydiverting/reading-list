@@ -33,7 +33,7 @@ The set behind the UCA list's Christo films. On the UCA Fine Art list as Recomme
 
 ## Notes
 
-UCA says it is a DVD of five films, some of which can be accessed online. Details supplied by Kim from the UCA list. UCA says some of the films, those on Running Fence, can be accessed individually. #TODO - the titles of the five films.
+UCA says it is a DVD of five films, some of which can be accessed online. Details supplied by Kim from the UCA list. UCA says some of the films, those on Running Fence, can be accessed individually. 16 Dec 2026: the five films are *Christo's Valley Curtain* (1974), *Running Fence*, *Islands*, *Christo in Paris* and *Umbrellas* ([CCA library record](https://cca.qc.ca/en/search/details/library/publication/1277153585); [ACMI](https://www.acmi.net.au/works/94989--5-films-about-christo-jeanne-claude-dvd/)). Sources differ on some later films' dates, so only the first is dated.
 
 ## Recommended in
 

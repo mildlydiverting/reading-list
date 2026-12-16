@@ -35,7 +35,7 @@ A small, playful work of design and protest that shows how a barrier can be reus
 
 ## Notes
 
-Facts from The Art Newspaper, Antiques & Art Ireland and Cooper Hewitt's collection page (https://collection.cooperhewitt.org/objects/2318806213), which lists it as shown in Designing Peace. The YouTube link on the list (https://youtu.be/TaMThO4fJzo) was not read because of a fetch limit. Tried again on 13 December 2026, same limit. #TODO - open the YouTube link by hand.
+Facts from The Art Newspaper, Antiques & Art Ireland and Cooper Hewitt's collection page (https://collection.cooperhewitt.org/objects/2318806213), which lists it as shown in Designing Peace. The YouTube link on the list (https://youtu.be/TaMThO4fJzo) was not read because of a fetch limit. Tried again on 13 December 2026, same limit. #TODO - Kim: open by hand: the YouTube link.
 
 ## Recommended in
 

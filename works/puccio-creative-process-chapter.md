@@ -37,7 +37,7 @@ A short, free overview of one of the best-known models of the creative process. 
 
 ## Notes
 
-Marked 'Draft Chapter' and undated; by Puccio and Keller-Mathers, International Center for Studies in Creativity, Buffalo State. Link opened 13 Dec 2026. #TODO - find where the finished chapter was published.
+Marked 'Draft Chapter' and undated; by Puccio and Keller-Mathers, International Center for Studies in Creativity, Buffalo State. Link opened 13 Dec 2026. #TODO - Kim: decide: keep citing the NJIT draft, or ask the authors' centre at Buffalo State? No finished chapter found (16 Dec 2026).
 
 ## Recommended in
 

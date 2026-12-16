@@ -40,7 +40,7 @@ Han's short books are widely read in art schools. On a Tender Grounds reading li
 
 ## Notes
 
-#TODO - `year` is the German original (2016); the English translation is 2018.
+16 Dec 2026: `year` (2016) is the German first edition, *Die Austreibung des Anderen* (LC 2016446672). The cited edition is Polity's English one, 2018.
 
 ## Recommended in
 

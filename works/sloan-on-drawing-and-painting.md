@@ -42,7 +42,7 @@ A practical, opinionated art teacher's handbook. On a Goodreads list of artists'
 
 ## Notes
 
-#TODO - `year` 1939 is the first edition (Gist of Art); check.
+16 Dec 2026: `year` (1939) is confirmed as the first edition, *Gist of Art* (LC 39027758). The cited edition is Dover, 2000.
 
 ## Recommended in
 

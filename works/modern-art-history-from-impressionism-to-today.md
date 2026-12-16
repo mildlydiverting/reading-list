@@ -37,7 +37,7 @@ One of two overviews of modern and contemporary art in a guide for self-taught a
 
 ## Notes
 
-#TODO - publisher and year of this ISBN are from Google Books; check against a fuller record.
+16 Dec 2026: Google Books gives Taschen, 2018, for ISBN 9783836573238, matching the citation. [Taschen](https://www.taschen.com/en/books/art/45435/modern-art-a-history-from-impressionism-to-today/) sells a small-format edition under another ISBN (9783836555395), so check the format before buying.
 - 9 Dec 2026: Bookshop link removed: no Bookshop page for 9783836573238 (404). ISBN and Amazon link kept.
 
 ## Recommended in

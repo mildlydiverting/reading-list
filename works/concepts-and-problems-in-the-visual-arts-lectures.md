@@ -2,13 +2,13 @@
 id: "concepts-and-problems-in-the-visual-arts-lectures"
 title: "Concepts and Problems in the Visual Arts (lecture series)"
 creator: "James Elkins"
-year:
+year: 2021
 type: "film"
 status: "enriched"
 checked: false
 aliases: []
 url: "https://www.youtube.com/playlist?list=PLJp6WIMKaI7zrpqYofh8CskCzxw90s2XB"
-citation: "Elkins, J. *Concepts and Problems in Visual Art* [YouTube playlist]. Available at: https://www.youtube.com/playlist?list=PLJp6WIMKaI7zrpqYofh8CskCzxw90s2XB"
+citation: "Elkins, J. (2021) *Concepts and Problems in Visual Art* [YouTube playlist]. Available at: https://www.youtube.com/playlist?list=PLJp6WIMKaI7zrpqYofh8CskCzxw90s2XB"
 topics: []
 score: 0
 mentions: 1
@@ -34,7 +34,7 @@ A free course in the vocabulary of art theory, in short pieces. On the UCA Fine 
 
 ## Notes
 
-UCA links Lecture C0, Introduction to the lectures. Lectures are labelled C (concepts) and H (history). Playlist supplied by Kim; the page names James Elkins as owner and lists 62 videos, while its description says 70+. Made at the School of the Art Institute of Chicago. #TODO - year.
+UCA links Lecture C0, Introduction to the lectures. Lectures are labelled C (concepts) and H (history). Playlist supplied by Kim; the page names James Elkins as owner and lists 62 videos, while its description says 70+. Made at the School of the Art Institute of Chicago. 16 Dec 2026: `year` (2021) is when Lecture C0 was uploaded (7 December 2021). The lectures in the playlist run from 2021 to 2023; its one 2015 video is a separate talk.
 
 ## Recommended in
 

@@ -8,7 +8,7 @@ status: "enriched"
 checked: false
 aliases: []
 isbn: "9780989119153"
-citation: "Cruz-Diez, C. (2018) *Vivir en arte: Recuerdos de lo que me acuerdo*."
+citation: "Cruz-Diez, C. (2018) *Vivir en arte: Recuerdos de lo que me acuerdo*. Cruz-Diez Foundation."
 bookshop: "https://uk.bookshop.org/a/18816/9780989119153"
 amazon: "https://www.amazon.co.uk/dp/0989119157?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780989119153"
@@ -37,7 +37,7 @@ On a Goodreads list of artists' own writings.
 
 ## Notes
 
-#TODO - publisher and place not in the record (Google Books only).
+16 Dec 2026: publisher from Google Books (Cruz-Diez Foundation, 2018).
 
 ## Recommended in
 

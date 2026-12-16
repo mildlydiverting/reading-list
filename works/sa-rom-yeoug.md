@@ -30,7 +30,7 @@ topics_suggested:
 
 ## Notes
 
-#TODO - still not identified (9 Dec): no match on Wikidata or the web for “Sa Rom Yeoug” or variants (Saerom, Yeoung). Named with Shara Hughes, Liz Markus, Amy Lincoln, Adam Handler, Katherine Bernhardt and Amanda Baldwin, so probably a painter in that circle. Searched again 13 December (“Saerom Yeo”): nothing.
+#TODO - Kim: decide: who is this? Not identified after searches on 9 and 13 Dec (also tried Saerom, Yeoung). Named with Shara Hughes, Liz Markus, Amy Lincoln, Adam Handler, Katherine Bernhardt and Amanda Baldwin, so probably a painter in that circle.
 
 ## Recommended in
 

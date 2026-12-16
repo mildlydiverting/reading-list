@@ -34,7 +34,7 @@ Fraser's writing on the art world and the public sphere is a common reference fo
 
 ## Notes
 
-October 80 (Spring 1997), pp. 111–116. DOI 10.2307/778810. JSTOR needs a login. A PDF is on [Monoskop](https://monoskop.org/images/6/6e/Fraser_Andrea_2005_Whats_Intangible_Transitory_Mediating_Participatory_and_Rendered_in_the_Public_Sphere_Part_II.pdf), whose file name dates it 2005 and says 'Part II'; the JSTOR record gives 1997. Further reading: [Frieze on Fraser's museum writings](https://www.frieze.com/article/museum-highlights-writings-andrea-fraser). Details supplied by Kim. #TODO - a description written after reading.
+October 80 (Spring 1997), pp. 111–116. DOI 10.2307/778810. JSTOR needs a login. A PDF is on [Monoskop](https://monoskop.org/images/6/6e/Fraser_Andrea_2005_Whats_Intangible_Transitory_Mediating_Participatory_and_Rendered_in_the_Public_Sphere_Part_II.pdf), whose file name dates it 2005 and says 'Part II'; the JSTOR record gives 1997. Further reading: [Frieze on Fraser's museum writings](https://www.frieze.com/article/museum-highlights-writings-andrea-fraser). Details supplied by Kim. #TODO - Kim: read first: write a description.
 
 ## Recommended in
 

@@ -1,7 +1,7 @@
 ---
 id: "collins-how-to-too-much-film"
 title: "How To Too Much"
-creator: "B. F. Collins"
+creator: "Bully Fae Collins"
 year:
 type: "film"
 status: "enriched"
@@ -32,7 +32,7 @@ On the Dayancs' viewing list for Tender Grounds (Modern Art Oxford).
 
 ## Notes
 
-Checked 9 Dec 2026: Vimeo page live. #TODO - confirm the artist's full name.
+Checked 9 Dec 2026: Vimeo page live. 16 Dec 2026: B. F. Collins is Bully Fae Collins, the Vimeo uploader, a performance and visual artist ([Le Becque residency](https://labecque.ch/en/?p=4868)).
 
 ## Recommended in
 

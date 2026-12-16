@@ -2,7 +2,7 @@
 id: "redon-to-myself"
 title: "To Myself: Notes on Life, Art and Artists"
 creator: "Odilon Redon"
-year: 1986
+year: 1922
 type: "book"
 status: "enriched"
 checked: false
@@ -40,7 +40,7 @@ A rare inside view of Symbolism. On a Goodreads list of artists' own writings.
 
 ## Notes
 
-#TODO - `year` is this English edition's; the French À soi-même came out earlier.
+16 Dec 2026: `year` (1922) is the first French edition, *À soi-même, journal (1867-1915)* (Open Library). The cited edition is the Braziller English one, 1986.
 - 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780807611463 (404). ISBN and Amazon link kept.
 
 ## Recommended in

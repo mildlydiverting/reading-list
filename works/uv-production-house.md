@@ -35,7 +35,7 @@ Suggested alongside cultural critiques of art and the internet. Suggested in the
 
 ## Notes
 
-#TODO - not checked: the site blocks automated access and no other source was found; open it by hand and write a proper description.
+#TODO - Kim: open by hand: the site (blocks automated access), then write a proper description.
 
 ## Recommended in
 

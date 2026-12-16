@@ -2,7 +2,7 @@
 id: "rodin-on-art-and-artists"
 title: "Rodin on Art and Artists: Conversations with Paul Gsell"
 creator: "Auguste Rodin"
-year:
+year: 1911
 type: "book"
 status: "enriched"
 checked: false
@@ -42,7 +42,7 @@ Rodin's ideas in his own words. On a Goodreads list of artists' own writings.
 
 ## Notes
 
-#TODO - add `year` of the first French edition (L'Art, with Paul Gsell).
+16 Dec 2026: `year` (1911) is the first French edition, *L'Art*, conversations collected by Paul Gsell (LC 11018984). The cited edition is the Dover English one, 1983.
 - 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780486244877 (404). ISBN and Amazon link kept.
 
 ## Recommended in

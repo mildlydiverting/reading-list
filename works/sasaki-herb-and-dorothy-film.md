@@ -9,7 +9,7 @@ checked: false
 aliases:
   - "Herb and Dorothy"
 url: "https://en.wikipedia.org/wiki/Herb_%26_Dorothy"
-citation: "Sasaki, M. (dir.) (2008) *Herb & Dorothy* [Film]."
+citation: "Sasaki, M. (dir.) (2008) *Herb & Dorothy* [Film]. Fine Line Media."
 topics:
   - "art-market"
   - "introduction"
@@ -37,7 +37,7 @@ A gentle, human story about collecting for love, not investment.
 
 ## Notes
 
-Facts from Wikipedia (stored copy). Wikipedia gives the date as 28 January 2008, but no runtime or production company. The page links to PBS's Independent Lens page. #TODO - runtime, producer and where to watch.
+Facts from Wikipedia (stored copy). Wikipedia gives the date as 28 January 2008, but no runtime or production company. The page links to PBS's Independent Lens page. 16 Dec 2026: Megumi Sasaki produced it, with Fine Line Media and MUSE Film and Television ([MUSE](https://musefilm.squarespace.com/herb-and-dorothy)). Runtime 89 minutes per the distributor, [Grasshopper Film](https://store.grasshopperfilm.com/herb-and-dorothy.html), which sells the DVD; other listings give 87 to 91. JustWatch UK showed no streaming.
 
 ## Recommended in
 

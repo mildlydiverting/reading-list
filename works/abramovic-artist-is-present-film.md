@@ -7,6 +7,7 @@ type: "film"
 status: "enriched"
 checked: false
 aliases: []
+url: "https://marquee.tv/videos/show-of-force-marina-abramovic-the-artist-is-present"
 citation: "Akers, M. and Dupre, J. (dirs) (2012) *Marina Abramović: The Artist Is Present* [Film]. USA: HBO Documentary Films."
 topics: []
 score: 0
@@ -39,7 +40,11 @@ https://www.amazon.co.uk/Marina-Abramovic-Artist-Present-DVD/dp/B007VNHPUM
 https://www.netflix.com/gb/title/70232038
 UCA says: available on DVD or online via Kanopy.
 
-106 minutes. Premiered at Sundance in January 2012; some festival listings date it 2011. UCA says it is available on DVD or online via Kanopy. #TODO - add a link (Kanopy needs a library login).
+106 minutes. Premiered at Sundance in January 2012; some festival listings date it 2011. UCA says it is available on DVD or online via Kanopy.
+
+16 Dec 2026: main link added ([Marquee TV](https://marquee.tv/videos/show-of-force-marina-abramovic-the-artist-is-present)). Marquee and Netflix both showed it as unavailable to the automated check, which may not reflect the UK. The YouTube link is the trailer. The Vimeo link is a different video, from the Marina Abramović Institute, not this film. The Amazon link was not checked.
+
+#TODO - Kim: open by hand: your Amazon DVD link, and see whether Marquee TV or Netflix has it in the UK.
 
 ## Recommended in
 

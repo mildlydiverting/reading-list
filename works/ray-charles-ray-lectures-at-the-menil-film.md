@@ -37,7 +37,7 @@ An artist explaining how he thinks about his own medium, which is useful for tea
 
 ## Notes
 
-Listed by the Menil as lectures on 23 October 2015, 22 January 2016 and 4 March 2016. The Menil posts past lectures on its YouTube channel. The specific video link was not found. #TODO - find the YouTube links for the three lectures.
+Listed by the Menil as lectures on 23 October 2015, 22 January 2016 and 4 March 2016. The Menil posts past lectures on its YouTube channel. 16 Dec 2026: the three YouTube links below are the Menil Collection's own uploads of lectures I, II and III, in that order.
 https://www.youtube.com/watch?v=ki6aCFPAjJI
 https://www.youtube.com/watch?v=zF24KNE5dNY
 https://www.youtube.com/watch?v=lUfP_bmRAew

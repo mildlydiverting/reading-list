@@ -35,7 +35,7 @@ An example of performance writing as activism, written as a public declaration f
 
 ## Notes
 
-Facts from Video Data Bank's description (found by search; the page would not open directly). The video is 15 minutes. #TODO - find a printed version of the text if there is one.
+Facts from Video Data Bank's description (found by search; the page would not open directly). The video is 15 minutes. 16 Dec 2026: printed as chapter 22 (3 pages) of Gómez-Peña, *Ethno-Techno: Writings on Performance, Activism and Pedagogy*, Routledge, 2005, ISBN 9780415362474 ([Taylor & Francis contents](https://www.taylorfrancis.com/books/9780203012765); ISBN and year from Google Books).
 
 ## Recommended in
 

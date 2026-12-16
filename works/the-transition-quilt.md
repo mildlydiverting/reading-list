@@ -7,6 +7,7 @@ type: "organisation"
 status: "enriched"
 checked: false
 aliases: []
+url: "https://www.ewestartist.co.uk/works/transition-quilt"
 topics: []
 score: 0
 mentions: 1
@@ -31,7 +32,7 @@ Listed by Ash Goller among the artists' works on the Tender Grounds reading list
 
 ## Notes
 
-#TODO - no link; find a source.
+16 Dec 2026: [Eleanor West's page](https://www.ewestartist.co.uk/works/transition-quilt) describes an ongoing collaboration with Joe Lawn, Colin Lievens and Al Hill, begun in 2020. The quilt passes between them to mark stages in their transitions. The Modern Art Oxford list dates it 2023.
 
 ## Recommended in
 

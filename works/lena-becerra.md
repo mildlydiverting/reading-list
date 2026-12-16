@@ -39,7 +39,7 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: [Urban Nation](https://urban-nation.com/artist/lena-becerra-ita/). #TODO - only one artist of this name found; no context in the thread to confirm.
+- Source: [Urban Nation](https://urban-nation.com/artist/lena-becerra-ita/). #TODO - Kim: decide: accept this Lena Becerra? The thread gives only the name, and only one artist of that name was found.
 
 ## Recommended in
 

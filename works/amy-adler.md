@@ -11,7 +11,7 @@ status: "enriched"
 checked: false
 aliases: []
 url: "http://www.amyadler.com"
-wikipedia: "https://en.wikipedia.org/wiki/Amy_Adler_(artist)"
+wikipedia: "https://en.wikipedia.org/wiki/Amy_Adler"
 wikidata: "Q15451816"
 ulan: "500334176"
 topics: []
@@ -39,7 +39,7 @@ Named in the r/ContemporaryArt thread “Who are some of your favorite contempor
 
 ## Notes
 
-- Source: Wikidata [Q15451816](https://www.wikidata.org/wiki/Q15451816). #TODO - check the Wikipedia title (Wikidata gives Amy_Adler).
+- Source: Wikidata [Q15451816](https://www.wikidata.org/wiki/Q15451816). 16 Dec 2026: the Wikipedia article is at Amy_Adler; the '(artist)' address does not exist.
 
 ## Recommended in
 

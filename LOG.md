@@ -289,3 +289,11 @@ Newest first. One entry per working session.
 - 2026-12-08: added a theme switcher (device / light / dark), top right.
 - 2026-12-13: batch 25 — enriched 36 works (films, series, channels, Fischli's Stop Painting, Cooper Hewitt Teeter-Totter Wall, Willems interview). Facts mostly from Wikipedia and catalogue pages; unchecked items carry #TODO notes.
 - 2026-12-13: added an About-text note that Reddit-based "why it matters" text reflects the commenter's view, that curated lists aren't scored, and how facts are checked.
+
+## 2026-12-16 — catalogue and link checks, three passes
+
+- Pass 1: checked editions, first-publication years and publishers. Old citations kept in Notes.
+- Pass 2: added or confirmed links, including ones Kim had supplied in Notes.
+- Pass 3: filled missing details and identities (Christo film titles, De:Formal founders, two documentaries, Vitamin first year, Amy Adler Wikipedia link, Michael Smith ULAN and others).
+- `scripts/todo.py`: tasks starting `#TODO - Kim: decide:`, `Kim: open by hand:` or `Kim: read first:` now sit under "Needs you" in TODO.md.
+- Amazon links, Artforum, Instagram and UbuWeb could not be checked automatically; they are listed under "Open by hand".

@@ -33,7 +33,7 @@ Suggested in the r/ContemporaryArt thread “Where do you find out what's happen
 
 ## Notes
 
-#TODO - no link given; not checked.
+#TODO - Kim: decide: is this [Tesserae](https://medium.com/tesserae), a Medium art publication founded during Covid-19 (editor: Caroline E. Giddis)? The spelling differs, it is not called 'Press' there, and the page shows no stories.
 
 ## Recommended in
 

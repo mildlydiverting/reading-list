@@ -31,7 +31,7 @@ Joseph Leo Koerner is an art historian of northern Renaissance art and religion.
 
 ## Notes
 
-#TODO - needs you: no catalogue record found for a book called Monstrance by Koerner; it may be an essay or catalogue text. Check what is meant.
+#TODO - Kim: decide: what is meant? No catalogue record found for a book called Monstrance by Koerner; it may be an essay or catalogue text.
 
 ## Recommended in
 

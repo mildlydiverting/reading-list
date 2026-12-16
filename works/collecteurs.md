@@ -34,7 +34,7 @@ Suggested in the r/ContemporaryArt thread “Who are some of your favorite conte
 
 ## Notes
 
-#TODO - Kim thinks this is probably the right Collecteurs; confirm.
+#TODO - Kim: decide: is collecteurs.com the right one? The thread says 'the IG collective @Collecteurs'. The site calls itself 'The Museum of Private Collections'; your Instagram link is collecteursmuseum (searched 16 Dec 2026).
 https://www.instagram.com/collecteursmuseum/
 maybe?
 https://www.collecteurs.com

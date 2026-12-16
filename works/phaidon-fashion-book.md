@@ -2,14 +2,14 @@
 id: "phaidon-fashion-book"
 title: "The Fashion Book"
 creator: "Phaidon"
-year: 2016
+year: 1998
 type: "book"
 status: "enriched"
 checked: false
 aliases: []
 isbn: "9781837290406"
 lccn: "2016417265"
-citation: "Phaidon (2016) *The Fashion Book*. London: Phaidon Press."
+citation: "Phaidon (2025) *The Fashion Book*. Phaidon Press."
 bookshop: "https://uk.bookshop.org/a/18816/9781837290406"
 amazon: "https://www.amazon.co.uk/dp/1837290407?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9780714871073"
@@ -48,7 +48,7 @@ A broad visual reference for fashion history.
 
 ## Notes
 
-#TODO - first-edition year not confirmed (the Library of Congress lists a 2013 record); 2016 revised edition cited
+16 Dec 2026: `year` (1998) is the first edition (Open Library). The linked ISBN 9781837290406 is the 2025 Phaidon edition (LC 2026394364). Previously cited: Phaidon (2016) *The Fashion Book*. London: Phaidon Press (ISBN 9780714871073, LC 2016417265).
 
 ## Recommended in
 

@@ -35,7 +35,7 @@ Useful for anyone reading about photography now, from a writer whose Photography
 
 ## Notes
 
-Chapter 7 of the Handbook (ed. Gil Pasternak, Bloomsbury, 2020); contents checked against library listings. #TODO - read the chapter, check the description and add page numbers.
+Chapter 7 of the Handbook (ed. Gil Pasternak, Bloomsbury, 2020); contents checked against library listings. #TODO - Kim: read first: check the description and add page numbers.
 
 ## Recommended in
 

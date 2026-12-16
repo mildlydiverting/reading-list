@@ -8,7 +8,7 @@ status: "enriched"
 checked: false
 aliases: []
 url: "https://en.wikipedia.org/wiki/Painters_Painting"
-citation: "De Antonio, E. (dir.) (1972) *Painters Painting* [Film]."
+citation: "De Antonio, E. (dir.) (1972) *Painters Painting* [Film]. Turin Film Corporation."
 topics:
   - "painting"
   - "art-world"
@@ -38,7 +38,7 @@ Primary-source talk from New York School painters themselves.
 
 ## Notes
 
-Facts from Wikipedia (stored copy). Runtime and distributor were not on the page. #TODO - runtime, producer and where to watch.
+Facts from Wikipedia (stored copy). Runtime and distributor were not on the page. 16 Dec 2026: 116 minutes; produced and directed by de Antonio; Turin Film Corporation ([library record](https://library.usi.edu/record/434333)). In the UK, [JustWatch](https://justwatch.com/uk/movie/painters-painting) listed Amazon Video only (rent £3.49). Also on the [Criterion Channel](https://www.criterionchannel.com/videos/painters-painting).
 
 ## Recommended in
 

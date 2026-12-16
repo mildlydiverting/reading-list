@@ -36,7 +36,7 @@ A wide, international account of action art by one of its main historians.
 
 ## Notes
 
-In Out of Actions (Museum of Contemporary Art, Los Angeles, and Thames & Hudson, 1998); Duke gives pp. 226–238. The PDF link could not be fetched on 13 Dec 2026. #TODO - open the PDF by hand and check the page range.
+In Out of Actions (Museum of Contemporary Art, Los Angeles, and Thames & Hudson, 1998); Duke gives pp. 226–238. The PDF link could not be fetched on 13 Dec 2026. #TODO - Kim: open by hand: the PDF, and check the page range.
 
 ## Recommended in
 

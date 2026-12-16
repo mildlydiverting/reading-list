@@ -38,7 +38,7 @@ Core texts of Black feminist thought, much quoted in art and activism. On the Ru
 
 ## Notes
 
-#TODO - `year` is this selection's; the title essay dates from 1979 and appeared in Sister Outsider (1984).
+16 Dec 2026: `year` (2018) is the first edition of this Penguin Modern selection (Open Library). The title essay is older: it appears in *Sister Outsider*, first published 1984 (Wikidata).
 
 ## Recommended in
 

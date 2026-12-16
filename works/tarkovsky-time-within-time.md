@@ -2,7 +2,7 @@
 id: "tarkovsky-time-within-time"
 title: "Time Within Time: The Diaries 1970-1986"
 creator: "Andrei Tarkovsky"
-year: 1993
+year: 1991
 type: "book"
 status: "enriched"
 checked: false
@@ -11,7 +11,7 @@ aliases:
   - "Time Within Time: The Diaries 1970–1986"
 isbn: "9780571167173"
 lccn: "93235741"
-citation: "Tarkovsky, A. (1993) *Time Within Time: The Diaries, 1970-1986*. London: Verso."
+citation: "Tarkovsky, A. (1994) *Time Within Time: The Diaries, 1970-1986*. Translated by K. Hunter-Blair. Faber and Faber."
 bookshop: "https://uk.bookshop.org/a/18816/9780571167173"
 amazon: "https://www.amazon.co.uk/dp/0571167179?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL3403784W"
@@ -44,7 +44,7 @@ A candid look at a serious artist at work under pressure. It shows how faith and
 
 ## Notes
 
-#TODO - LC also lists a 1991 Seagull Books edition (LCCN 91908426); year may be 1991
+16 Dec 2026: `year` (1991) is the first English edition, Seagull Books, Calcutta (Open Library; LC 91908426). The linked ISBN is Faber and Faber, 1994 (Open Library, Google Books). Previously cited: Verso, London, 1993 (ISBN 9780860914075, LC 93235741).
 
 ## Recommended in
 

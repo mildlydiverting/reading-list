@@ -10,7 +10,7 @@ aliases:
   - "Printmaking: A Complete Guide to Materials & Process"
 isbn: "9781786274403"
 lccn: "2010278365"
-citation: "Grabowski, B. and Fick, B. (2015) *Printmaking: A Complete Guide to Materials & Processes*."
+citation: "Grabowski, B. and Fick, B. (2015) *Printmaking: A Complete Guide to Materials & Processes*. 2nd edn. Laurence King Publishing."
 amazon: "https://www.amazon.co.uk/dp/178627440X?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL20021104W"
 lc_subjects:
@@ -41,7 +41,7 @@ The printmaking manual in a guide for self-taught artists.
 
 ## Notes
 
-#TODO - publisher and place of this ISBN not in the record (first edition: Laurence King, 2009, per LC).
+16 Dec 2026: `year` (2009) is the first edition. The cited ISBN is the 2015 second edition, Laurence King (Google Books).
 - 9 Dec 2026: Bookshop link removed: no Bookshop page for 9781786274403 (404). ISBN and Amazon link kept.
 
 ## Recommended in

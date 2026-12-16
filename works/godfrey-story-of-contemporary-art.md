@@ -43,7 +43,7 @@ A readable recent survey, on the Ruskin School's reading list for new students.
 
 ## Notes
 
-#TODO - the ISBN is the Thames & Hudson edition the Ruskin list gives (Open Library dates it 2024); the MIT Press first edition (2020) has ISBN 9780262044103.
+16 Dec 2026: `year` (2020) is the first edition; the MIT Press printing has ISBN 9780262044103. The cited ISBN is Thames & Hudson, 2024 (Open Library), as the Ruskin list gives it.
 
 ## Recommended in
 

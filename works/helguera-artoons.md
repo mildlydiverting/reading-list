@@ -36,7 +36,7 @@ Gentle satire of the art world. On a Goodreads list of artists' own writings.
 
 ## Notes
 
-#TODO - several volumes exist; check which the list means.
+#TODO - Kim: decide: several volumes exist; which does the list mean?
 - 9 Dec 2026: Bookshop link removed: no Bookshop page for 9788416205233 (404). ISBN and Amazon link kept.
 
 ## Recommended in

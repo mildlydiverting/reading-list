@@ -39,7 +39,7 @@ Named in the r/ContemporaryArt thread “Tell Me About Your Favorite Artist(s)!�
 ## Notes
 
 Earlier note: He appears to be the self-taught Japanese painter Toshio Ebine (海老根俊雄), who paints windswept fantasy landscapes with animals in gouache, but only aggregator and print-shop pages were found (no gallery, institution or own site).
-- Biography from a print seller's page ([A.P.J.](https://www.apj-posters.com/ebine-toshio)). #TODO - check the birth year against something from the artist; the X account was found by search and not opened.
+- Biography from a print seller's page ([A.P.J.](https://www.apj-posters.com/ebine-toshio)). #TODO - Kim: open by hand: [the X account](https://x.com/toshioebine) to confirm birth year 1978. Only print-seller and aggregator pages give it (searched 16 Dec 2026).
 
 ## Recommended in
 

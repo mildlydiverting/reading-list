@@ -2,7 +2,7 @@
 id: "vitamin-series"
 title: "Vitamin"
 creator: "Phaidon"
-year:
+year: 2002
 type: "series"
 status: "enriched"
 checked: false
@@ -37,7 +37,7 @@ A handy picture of who is being talked about in a medium. The newest painting vo
 
 ## Notes
 
-Vitamin P4: introduction by Suzanne Hudson, ISBN 9781837291120. `year` is left blank: the first volume's date was not checked. #TODO - add the first year of the series.
+Vitamin P4: introduction by Suzanne Hudson, ISBN 9781837291120. `year` is the first volume. 16 Dec 2026: first year 2002, *Vitamin P*, Phaidon (LC 2003274222).
 
 ## Recommended in
 

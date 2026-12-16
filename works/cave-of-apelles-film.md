@@ -7,6 +7,7 @@ type: "film"
 status: "enriched"
 checked: false
 aliases: []
+url: "https://www.youtube.com/c/CaveofApelles"
 citation: "Tuv, J.-O. and Nerdrum, B.S. (n.d.) *The Cave of Apelles* [Podcast and video series]."
 topics:
   - "painting"
@@ -40,7 +41,9 @@ https://www.youtube.com/c/CaveofApelles
 https://shows.acast.com/caveofapelles
 https://www.instagram.com/caveofapelles/?hl=en-gb
 They only appear to talk to White Men, and one episode is about Ayn Rand. Which is definitely an angle, eh?
-The list entry names 'Odd Nerdrum's school'. The channel is run by Tuv and Bork Nerdrum and also appears on SoundCloud and Acast (podcast listings show over 120 episodes). Odd Nerdrum announced the Kitsch movement in a speech on 24 September 1998 (Wikipedia). The commenter's YouTube link has not been added. #TODO - add the YouTube channel link.
+The list entry names 'Odd Nerdrum's school'. The channel is run by Tuv and Bork Nerdrum and also appears on SoundCloud and Acast (podcast listings show over 120 episodes). Odd Nerdrum announced the Kitsch movement in a speech on 24 September 1998 (Wikipedia). 16 Dec 2026: main link added, the YouTube channel titled 'Cave of Apelles'. The channel link with the long ID is now titled 'School of Apelles', as is the Patreon page. Instagram blocks automated checks.
+
+#TODO - Kim: open by hand: your Instagram link.
 
 ## Recommended in
 

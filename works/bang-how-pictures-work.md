@@ -2,7 +2,7 @@
 id: "bang-how-pictures-work"
 title: "Picture This: How Pictures Work"
 creator: "Molly Bang"
-year: 2000
+year: 1991
 type: "book"
 status: "enriched"
 checked: false
@@ -10,7 +10,7 @@ aliases:
   - "How Pictures Work"
 isbn: "9781452151991"
 lccn: "00024402"
-citation: "Bang, M. (2000) *Picture This: How Pictures Work*. New York: SeaStar Books."
+citation: "Bang, M. (2016) *Picture This: How Pictures Work*. Chronicle Books."
 bookshop: "https://uk.bookshop.org/a/18816/9781452151991"
 amazon: "https://www.amazon.co.uk/dp/1452151997?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/isbn/9781587170294"
@@ -45,7 +45,7 @@ A clear lesson in composition for beginners and a favourite for teaching visual 
 
 ## Notes
 
-#TODO - the year is that of the 2000 edition; check whether an earlier edition exists
+16 Dec 2026: `year` (1991) is the first edition, *Picture This: Perception & Composition*, Little, Brown (LC 90023817). The linked ISBN 9781452151991 is the 2016 Chronicle Books edition (Open Library). Previously cited: Bang, M. (2000) *Picture This: How Pictures Work*. New York: SeaStar Books.
 
 ## Recommended in
 

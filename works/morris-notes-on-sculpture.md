@@ -7,7 +7,8 @@ type: "article"
 status: "enriched"
 checked: false
 aliases: []
-citation: "Morris, R. (1966) 'Notes on sculpture', *Artforum*, 4(6), pp. 42–44. Part 2 in *Artforum*, 5(2), October 1966, pp. 20–23. Part 3 in *Artforum*, June 1967."
+url: "https://www.artforum.com/features/notes-on-sculpture-211706/"
+citation: "Morris, R. (1966) 'Notes on sculpture', *Artforum*, 4(6), pp. 42–44. Part 2 in *Artforum*, 5(2), October 1966, pp. 20–23. Part 3 in *Artforum*, 5(10), June 1967, pp. 24–29."
 topics: []
 score: 0
 mentions: 1
@@ -34,9 +35,11 @@ A core text for Minimalism and for thinking about sculpture as an experience in 
 ## Notes
 
 The UCA list gives three Artforum International web pages and no author. Author from the series title;
-#TODO - confirm and add the links.
+16 Dec 2026, Artforum pages: [Part 1](https://www.artforum.com/features/notes-on-sculpture-211706/), [Part 2](https://www.artforum.com/features/notes-on-sculpture-part-2-211590/), [Part 3](https://www.artforum.com/features/notes-on-sculpture-part-3-211320/). They may sit behind a paywall.
 
-Part 1: Artforum 4(6), February 1966, pp. 42–44. Part 2: Artforum 5(2), October 1966, pp. 20–23. Part 3: Artforum, June 1967 (issue and page numbers not checked). Parts 1 and 2 are reprinted in Battcock (ed.) Minimal Art: A Critical Anthology (1968). #TODO - volume, issue and pages for Part 3.
+Part 1: Artforum 4(6), February 1966, pp. 42–44. Part 2: Artforum 5(2), October 1966, pp. 20–23. Part 3, 'Notes and Nonsequiturs': Artforum 5(10), June 1967, pp. 24–29 ([ENS Éditions bibliography](https://books.openedition.org/enseditions/3849?lang=en)); Artforum's site calls the issue Summer 1967. Parts 1 and 2 are reprinted in Battcock (ed.) Minimal Art: A Critical Anthology (1968).
+
+#TODO - Kim: open by hand: the three Artforum links (paywall blocks automated access).
 
 ## Recommended in
 

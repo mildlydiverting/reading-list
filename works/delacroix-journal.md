@@ -9,6 +9,8 @@ checked: false
 aliases:
   - "The Journal of Eugene Delacroix"
 lccn: "48006089"
+isbn: "9780714833590"
+citation: "Delacroix, E. (1995) *The Journal of Eugène Delacroix: A Selection*. Edited by H. Wellington. Translated by L. Norton. Phaidon Press."
 openlibrary: "https://openlibrary.org/works/OL781921W"
 lc_subjects: []
 topics: []
@@ -36,7 +38,9 @@ One of the great artists' journals, much read by later painters. On a Goodreads 
 
 ## Notes
 
-#TODO - no in-print edition confirmed in a catalogue; check `year` (first French publication).
+16 Dec 2026: `year` (1893) is the first French publication (Google Books). The cited edition is Phaidon's 1995 selection, Lucy Norton's translation (Open Library, Google Books). No Bookshop page for this ISBN (404).
+
+#TODO - Kim: open by hand: Amazon, if you want to add a link.
 
 ## Recommended in
 

@@ -7,11 +7,11 @@ type: "book"
 status: "enriched"
 checked: false
 aliases: []
-isbn: "9780821211311"
+isbn: "9780821221860"
 lccn: "81016808"
-citation: "Adams, A. (1981) *The Negative*. Boston: New York Graphic Society."
+citation: "Adams, A. (1995) *The Negative*. Boston: Little, Brown."
 bookshop: "https://uk.bookshop.org/p/books/new-photo-series-2-negative-the-ansel-adams-photography-series-2-ansel-adams/e86e38b043fe567c?affiliate=18816"
-amazon: "https://www.amazon.co.uk/dp/0821211315?tag=mildlydiverti-21"
+amazon: "https://www.amazon.co.uk/dp/0821221868?tag=mildlydiverti-21"
 openlibrary: "https://openlibrary.org/works/OL79155W"
 lc_subjects:
   - "Zone system (Photography)"
@@ -41,7 +41,9 @@ A classic technical manual by a master of black-and-white photography. On a Good
 
 ## Notes
 
-#TODO - Bookshop link (9 Dec, found by Kim) is to the "New Photo Series 2" edition, not the 1981 edition cited; find its ISBN (possibly the 1995 Little, Brown paperback, 9780821221860) and update isbn, citation and Amazon link to match.
+16 Dec 2026: `year` (1948) is the first edition. ISBN, citation and Amazon link now match the 1995 Little, Brown paperback that the Bookshop link sells (ISBN on the Bookshop page and in Open Library). Previously cited: Adams, A. (1981) *The Negative*. Boston: New York Graphic Society. ISBN 9780821211311, [Amazon](https://www.amazon.co.uk/dp/0821211315?tag=mildlydiverti-21).
+
+#TODO - Kim: open by hand: the new Amazon link.
 
 ## Recommended in
 

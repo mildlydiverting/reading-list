@@ -13,7 +13,7 @@ aliases: []
 url: "http://www.mikes-world.org/"
 wikipedia: "https://en.wikipedia.org/wiki/Michael_Smith_(performance_artist)"
 wikidata: "Q6834473"
-ulan:
+ulan: "500357022"
 topics: []
 score: 1
 mentions: 1
@@ -38,7 +38,7 @@ Named in the r/ContemporaryArt thread â€œTell Me About Your Favorite Artist(s)!â
 
 ## Notes
 
-- Source: Wikidata [Q6834473](https://www.wikidata.org/wiki/Q6834473). #TODO - ULAN not added: Wikidata links the same ULAN id to another Michael Smith.
+- Source: Wikidata [Q6834473](https://www.wikidata.org/wiki/Q6834473). 16 Dec 2026: ULAN 500357022 added. The [Getty record](https://www.getty.edu/research/vocabularies/ulan/500357022) describes the 'Mike' and 'Baby Ikki' performance artist. Wikidata also gives this ID to a British-Canadian painter (Q59757621), which looks like Wikidata's error.
 
 ## Recommended in
 

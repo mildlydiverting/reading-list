@@ -38,7 +38,7 @@ The standard survey of its subject, on the Ruskin School's reading list for new 
 
 ## Notes
 
-#TODO - Open Library gives 2013 for this ISBN; Google Books 2014.
+16 Dec 2026: `year` (2014) is the I.B. Tauris edition. [Waterstones](https://www.waterstones.com/book/9781780762722) gives 29 July 2014 for the paperback, and the [Yale Center for British Art](https://collections.britishart.yale.edu/catalog/orbis:12399056) catalogues the book as 2014. Open Library and WorldCat have a 2013 print record.
 
 ## Recommended in
 

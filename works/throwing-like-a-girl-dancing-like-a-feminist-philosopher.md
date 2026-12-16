@@ -34,7 +34,7 @@ Links feminist philosophy of the body with dance and performance. On the UCA Fin
 
 ## Notes
 
-A chapter in Ann Ferguson and Mechthild Nagel (eds) *Dancing with Iris: The Philosophy of Iris Marion Young* (Oxford University Press, 2009; ISBN 9780195389128). Not to be confused with Iris Marion Young's own essay "Throwing Like a Girl" (Human Studies, 1980). Author and DOI supplied by Kim and confirmed on Oxford Academic. #TODO - page range, and a description written after reading.
+A chapter in Ann Ferguson and Mechthild Nagel (eds) *Dancing with Iris: The Philosophy of Iris Marion Young* (Oxford University Press, 2009; ISBN 9780195389128). Not to be confused with Iris Marion Young's own essay "Throwing Like a Girl" (Human Studies, 1980). Author and DOI supplied by Kim and confirmed on Oxford Academic. #TODO - Kim: read first: add the page range and write a description.
 
 ## Recommended in
 

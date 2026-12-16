@@ -1,7 +1,7 @@
 ---
 id: "deformal"
 title: "De:Formal"
-creator: ""
+creator: "Wednesday Kim and Vincent CY Chen"
 year:
 type: "website"
 status: "enriched"
@@ -36,7 +36,7 @@ Suggested in the r/ContemporaryArt thread “Where do you find out what's happen
 
 Its Instagram account is still posting (latest post checked by Kim: 6 November 2026): https://www.instagram.com/deformal_/p/DfYfyX3DSr_/. The old website, https://www.deformal.com, now returns a 404. The Reddit comment called it an online art magazine.
 
-13 December 2026: [its About page](https://deformal.com/about), as indexed by search, says it was founded in New York in 2015. It does not name the founders. #TODO - creator or founders.
+13 December 2026: [its About page](https://deformal.com/about), as indexed by search, says it was founded in New York in 2015. It does not name the founders. 16 Dec 2026: co-founders are [Wednesday Kim](https://2023.transmediale.de/de/people/wednesday-kim) and [Vincent CY Chen](https://latitudegallerynyc.com/blogs/nft/vincent-2021-by-vincent-cy-chen), from their own biographies.
 
 ## Recommended in
 

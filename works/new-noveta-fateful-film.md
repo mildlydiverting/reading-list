@@ -32,7 +32,7 @@ On the Dayancs' viewing list for Tender Grounds (Modern Art Oxford).
 
 ## Notes
 
-#TODO - YouTube link could not be checked on 9 Dec 2026.
+#TODO - Kim: open by hand: the YouTube link (unchecked on 9 Dec).
 
 ## Recommended in
 

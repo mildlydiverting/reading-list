@@ -35,7 +35,7 @@ A companion to Krauss's essay, which is also on the UCA Fine Art list.
 
 ## Notes
 
-Sculpture Journal 18, 2009, pp. 149–155, Liverpool University Press. DOI 10.3828/sj.2009.2. Details supplied by Kim; the description is inferred from the title. #TODO - check the issue number and write a description after reading.
+Sculpture Journal 18, 2009, pp. 149–155, Liverpool University Press. DOI 10.3828/sj.2009.2. Details supplied by Kim; the description is inferred from the title. #TODO - Kim: read first: check the issue number and write a description.
 
 ## Recommended in
 
