@@ -47,6 +47,14 @@ const summary=w=>{
   return `<span>Appears in ${tally}; ${by} <b>${esc(listNames(named))}</b></span><span class="more">${w.recs.length===1?'See mention':'See all'} ${icon('down')}</span>`;
 };
 
+// Label for a work's own link: a friendly name for well-known sites, otherwise the domain.
+const SITES={'wikipedia.org':'Wikipedia','youtube.com':'YouTube','youtu.be':'YouTube','vimeo.com':'Vimeo','bbc.co.uk':'BBC','podcasts.apple.com':'Apple Podcasts','apps.apple.com':'App Store','archive.org':'Internet Archive','instagram.com':'Instagram','criterionchannel.com':'Criterion Channel','jstor.org':'JSTOR','tate.org.uk':'Tate','moma.org':'MoMA','art21.org':'Art21'};
+const siteName=u=>{
+  let h;
+  try{h=new URL(u).hostname.replace(/^www\./,'')}catch{return 'Website'}
+  const k=Object.keys(SITES).find(d=>h===d||h.endsWith('.'+d));
+  return k?SITES[k]:h;
+};
 const card=w=>{
   const life=w.born?(w.died?`${w.born}–${w.died}`:`born ${w.born}`):'';
   const who=[w.creator,w.year,w.nationality,life,w.type].filter(Boolean).map(esc).join(' · ');
@@ -56,7 +64,7 @@ const card=w=>{
   if(w.why) body+=`<p>${ital(w.why)}</p>`;
   if(w.members.length) body+=`<p class="part">On this list from the series:</p><ul class="members">${w.members.map(m=>`<li><a href="#${esc(m.id)}">${esc(m.title)}</a></li>`).join('')}</ul>`;
   const doi=w.doi&&(w.doi.startsWith('http')?w.doi:'https://doi.org/'+w.doi);
-  const links=[[w.bookshop,'Bookshop.org*'],[w.amazon,'Amazon UK*'],[w.ol,'Open Library'],[doi,'DOI'],[w.wikipedia,'Wikipedia'],[w.url,'Website']].filter(l=>l[0]);
+  const links=[[w.bookshop,'Bookshop.org*'],[w.amazon,'Amazon UK*'],[w.ol,'Open Library'],[doi,'DOI'],[w.wikipedia,'Wikipedia'],[w.url,w.url&&siteName(w.url)]].filter((l,i,a)=>l[0]&&a.findIndex(x=>x[0]===l[0])===i);
   if(links.length) body+=`<div class="btns">${links.map(([h,t])=>`<a class="btn" href="${esc(h)}" target="_blank" rel="noopener">${esc(t)} ${icon('out')}<span class="sr-only"> (opens in a new tab)</span></a>`).join('')}</div>`;
   const tbtn=w.tids.filter(i=>topicById[i]).map(i=>`<button type="button" class="tag" data-topic="${esc(i)}" aria-pressed="${F.topics.has(i)}" title="Filter the list by ${esc(topicById[i].label)}">${esc(topicById[i].label)}</button>`);
   const tags=[...new Set([...(w.lcsh||[]).map(x=>x.replace(/ -- /g,' – ')),...(w.bisac||[])])];
