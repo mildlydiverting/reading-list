@@ -37,6 +37,7 @@ Gentle satire of the art world. On a Goodreads list of artists' own writings.
 ## Notes
 
 #TODO - Kim: decide: several volumes exist; which does the list mean?
+This one https://www.goodreads.com/book/show/6168019-artoons
 - 9 Dec 2026: Bookshop link removed: no Bookshop page for 9788416205233 (404). ISBN and Amazon link kept.
 
 ## Recommended in
