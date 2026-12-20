@@ -36,6 +36,13 @@ Suggested alongside cultural critiques of art and the internet. Suggested in the
 ## Notes
 
 #TODO - Kim: open by hand: the site (blocks automated access), then write a proper description.
+Website has expired. Likely 
+**Ultra Violet Production House (Art Project):** Created by artists Brad Troemel and Joshua Citarella (including a May 2016 Times Square Space project), it centers on selling material kits, tutorials, and fabrication guides for works assembled from existing retail parts. [[1](https://www.timessquare.art/new-page-3?googsrc=ai-uk), 
+[2](https://networkcultures.org/postdigital/2016/06/23/podcast-1-josh-citarella-uv-production-house/?googsrc=ai-uk)]
+
+https://www.timessquare.art/new-page-3?googsrc=ai-uk
+
+https://networkcultures.org/postdigital/2016/06/23/podcast-1-josh-citarella-uv-production-house/
 
 ## Recommended in
 

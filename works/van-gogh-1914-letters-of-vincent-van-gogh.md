@@ -25,17 +25,20 @@ lc_subjects:
 topics:
   - "artists-writings"
   - "painting"
-score: 4
-mentions: 4
+score: 7
+mentions: 7
 agreements: 0
-lists: 4
+lists: 7
 platforms:
   - "instagram"
   - "reddit"
 venues:
   - "instagram-candace-hicks"
+  - "r-arthistory"
   - "r-contemporaryart"
 topics_suggested:
+  - "art-education"
+  - "art-world"
   - "periodicals"
   - "professional-practice"
 ---
@@ -59,4 +62,7 @@ The most influential artist's correspondence. It shaped the myth of the tortured
 - Writing about colour. (Tourist66, [Artist Writings: Care to add books/ vote on this list?](https://www.reddit.com/r/ContemporaryArt/comments/ez70g0/artist_writings_care_to_add_books_vote_on_this/), 2020)
 - Artists' letters, for the mind of other artists. (Delicious-Pickle-911, [Art Magazine / Artist diaries](https://www.reddit.com/r/ContemporaryArt/comments/1qn527u/art_magazine_artist_diaries/), 2026)
 - Listed. (watpaetki, [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
+- His letters to fellow artists and his brother; published under different titles. (koemy434, [Books explaining the creative process and minds of famous painters/artists?](https://www.reddit.com/r/ArtHistory/comments/sd8blg/books_explaining_the_creative_process_and_minds/), 2022)
+- A good start. (DrMoneylove, [Books to understand "artist" as a social category](https://www.reddit.com/r/ArtHistory/comments/1jh74he/books_to_understand_artist_as_a_social_category/), 2025)
+- Incredibly detailed; shows what he read and saw, and what was read at the time. (amp1212, [If I was a student artist in 1890 what key books would have been required reading?](https://www.reddit.com/r/ArtHistory/comments/1xha5t2/if_i_was_a_student_artist_in_1890_what_key_books/), 2026)
 <!-- /build:mentions -->

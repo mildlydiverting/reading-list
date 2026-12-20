@@ -14,19 +14,21 @@ topics:
   - "art-since-2000"
   - "introduction"
   - "documentary"
-score: 11
-mentions: 10
+score: 12
+mentions: 11
 agreements: 1
-lists: 10
+lists: 11
 platforms:
   - "instagram"
   - "reddit"
 venues:
   - "instagram-candace-hicks"
+  - "r-artistlounge"
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
   - "artists-writings"
+  - "creativity"
   - "criticism"
   - "global-art"
   - "materials-and-process"
@@ -62,4 +64,5 @@ Facts from Wikipedia (stored copy). Art21 was founded in 1997 by Susan Sollins. 
 - Explores contemporary art in an easy-to-understand way. (tsv1138, [the resrouce for Art thinking and Art theory.](https://www.reddit.com/r/ContemporaryArt/comments/1nmrgdo/the_resrouce_for_art_thinking_and_art_theory/), 2025)
 - A good intro library of art videos. (frapeters, [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
 - Listed. (captqueefheart, [list of online resources for contemporary art](https://www.reddit.com/r/ContemporaryArt/comments/1011tg7/list_of_online_resources_for_contemporary_art/), 2023)
+- 'Literally all of Art:21' (nandor_tr, [What Books and Movies Explain and Enhance Creativity?](https://www.reddit.com/r/ArtistLounge/comments/1y404k3/what_books_and_movies_explain_and_enhance/), 2026)
 <!-- /build:mentions -->

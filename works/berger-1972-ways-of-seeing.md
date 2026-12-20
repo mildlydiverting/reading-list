@@ -26,16 +26,18 @@ topics:
   - "theory"
   - "essays"
   - "introduction"
-score: 19
-mentions: 12
-agreements: 8
-lists: 12
+score: 31
+mentions: 20
+agreements: 12
+lists: 20
 platforms:
   - "instagram"
   - "reddit"
   - "syllabus"
 venues:
   - "instagram-candace-hicks"
+  - "r-arthistory"
+  - "r-artistlounge"
   - "r-contemporaryart"
   - "ruskin-school-of-art"
 topics_suggested:
@@ -72,4 +74,12 @@ Brought Marxist and feminist readings of images (via Walter Benjamin) to a mass 
 - Socialist art critique, still relevant; reread this year. (zoycobot (also v9Pv), [what are your favorite art books? what are they about? why are they your favorite?](https://www.reddit.com/r/ContemporaryArt/comments/1hhq0j0/what_are_your_favorite_art_books_what_are_they/), 2024)
 - Listed. (medicenhectorjimenezcastillo, [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
 - Penguin Modern Classics, ISBN 9780141035796. ([Ruskin BFA reading list, 1994 (from Kim's memory)](), section “Books”, 1994)
+- Liked as an art student (aliciajuran, [What are some of your favorite art books? (For learning or for inspiration)](https://www.reddit.com/r/ArtistLounge/comments/1jjt2n9/what_are_some_of_your_favorite_art_books_for/), 2025)
+- A friend recommended it; the OP has it but has not read it yet (funkgrumbly, [What are some of your favorite reference books?](https://www.reddit.com/r/ArtistLounge/comments/rqy3ju/what_are_some_of_your_favorite_reference_books/), 2021)
+- Basic theory (Simple_Cheek2705, [What’s a reference or art book you can’t live without (just picked up the Oxford Companion to Art)](https://www.reddit.com/r/ArtistLounge/comments/1e8cj0l/whats_a_reference_or_art_book_you_cant_live/), 2024)
+- Not a textbook: a quick read, far more accessible than something collegiate. One reply found it boring (512maxhealth (also king_dingus_, Maximum_Budget_1259, antennaloop), [I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?](https://www.reddit.com/r/ArtHistory/comments/1yovwo7/comment/19udm8b1puvfk/?screen_view_count=29), 2026)
+- Essential. (FunPuz, [Essential Reading?](https://www.reddit.com/r/ArtHistory/comments/1y1hq2t/essential_reading/), 2026)
+- Context and intent matter in what counts as art. (Anonymous-USA (also AKA_Squanchy), [Looking for a book - An art theory, art history, art essay, or art criticism book exploring the question "what is art?](https://www.reddit.com/r/ArtHistory/comments/zlc4g2/looking_for_a_book_an_art_theory_art_history_art/), 2022)
+- Text and TV series; his ideas may be the inverse of what OP asks. (billfredericks, [Recommendations?](https://www.reddit.com/r/ArtHistory/comments/180gtk0/recommendations/), 2023)
+- Listed. (Lopsided_Newt_5798, [Searching for Books to learn more about art](https://www.reddit.com/r/ArtHistory/comments/1sk1o0i/searching_for_books_to_learn_more_about_art/), 2026)
 <!-- /build:mentions -->

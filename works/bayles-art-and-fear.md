@@ -23,16 +23,17 @@ lc_subjects:
 topics:
   - "studio-practice"
   - "creativity"
-score: 5
-mentions: 4
-agreements: 2
-lists: 4
+score: 8
+mentions: 6
+agreements: 3
+lists: 6
 platforms:
   - "instagram"
   - "institution"
   - "reddit"
 venues:
   - "instagram-candace-hicks"
+  - "r-artistlounge"
   - "r-contemporaryart"
   - "royal-academy"
 topics_suggested:
@@ -58,4 +59,6 @@ A widely loved book for artists at any level. Practical and reassuring rather th
 - For a newcomer. (LifeandLimb, [Good books for a complete newbie to contemporary art?](https://www.reddit.com/r/ContemporaryArt/comments/aycc56/good_books_for_a_complete_newbie_to_contemporary/), 2019)
 - On Candace Hicks's list of suggestions; a commenter says it rightly comes first. (candacehicksart (compiled list) (also jb_knibbs, theminomenon), [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
 - Chosen by Sofía Clausse: helps with the self-criticism that comes up in the studio. ([12 books to influence creativity, picked by RA Schools students](https://www.royalacademy.org.uk/article/ra-schools-students-on-books-premiums-2020), 2019)
+- Gifted by professors at graduation; older but revisited often (Past_Ad_8576 (also nachogee), [Book recommendations for an advanced painter / soon-to-be art graduate?](https://www.reddit.com/r/ArtistLounge/comments/1xm5lx7/book_recommendations_for_an_advanced_painter/), 2026)
+- OP's own list (OP (in question), [What Books and Movies Explain and Enhance Creativity?](https://www.reddit.com/r/ArtistLounge/comments/1y404k3/what_books_and_movies_explain_and_enhance/), 2026)
 <!-- /build:mentions -->

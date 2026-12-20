@@ -23,13 +23,14 @@ topics:
   - "survey"
   - "introduction"
   - "audiobook"
-score: 3
-mentions: 3
+score: 6
+mentions: 6
 agreements: 0
-lists: 3
+lists: 6
 platforms:
   - "reddit"
 venues:
+  - "r-arthistory"
   - "r-contemporaryart"
 topics_suggested:
   - "art-market"
@@ -54,4 +55,7 @@ Fills a gap left by standard surveys such as Gombrich. Waterstones Book of the Y
 - As an audiobook. (fakemidnight, [Hi I am looking for some audio books on Art, art market to listen to on subways, any recommendations?](https://www.reddit.com/r/ContemporaryArt/comments/1kkq9s7/hi_i_am_looking_for_some_audio_books_on_art_art/), 2025)
 - Already owned; not yet read. (OP (in question), [Reccomendations fpr books, journals and podcasts](https://www.reddit.com/r/ContemporaryArt/comments/1xdtjhx/reccomendations_fpr_books_journals_and_podcasts/), 2026)
 - "Fantastic!" (Westerberg_High, [what are your favorite art books? what are they about? why are they your favorite?](https://www.reddit.com/r/ContemporaryArt/comments/1hhq0j0/what_are_your_favorite_art_books_what_are_they/), 2024)
+- Named as 'History of Art Without Men'; enjoyed more than Gombrich (Ok-Diamond-4085, [I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?](https://www.reddit.com/r/ArtHistory/comments/1yovwo7/comment/19udm8b1puvfk/?screen_view_count=29), 2026)
+- For marginalised artists. (christinedepizza, [Art History Book Suggestions](https://www.reddit.com/r/ArtHistory/comments/1u1buss/art_history_book_suggestions/), 2026)
+- Started it recently: enjoyed it, but found it more fun than educational. (OP (in question), [Essential Reading?](https://www.reddit.com/r/ArtHistory/comments/1y1hq2t/essential_reading/), 2026)
 <!-- /build:mentions -->

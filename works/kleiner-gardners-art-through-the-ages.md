@@ -19,13 +19,14 @@ lc_subjects:
 topics:
   - "survey"
   - "global-art"
-score: 3
-mentions: 3
+score: 5
+mentions: 5
 agreements: 0
-lists: 3
+lists: 5
 platforms:
   - "reddit"
 venues:
+  - "r-arthistory"
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
@@ -50,4 +51,6 @@ One of the standard undergraduate textbooks. Good for broad context and images, 
 - "This is your art history book"; buy the split volumes. (tsv1138, [I don’t have art degree. What should I read to compensate?](https://www.reddit.com/r/ContemporaryArt/comments/1nto5hz/i_dont_have_art_degree_what_should_i_read_to/), 2025)
 - Did the job well, if thin on contemporary art. (OP (in question), [Modern/Contemporary (1900-2018?) illustrated art book recommendations?](https://www.reddit.com/r/ContemporaryArt/comments/7vtbig/moderncontemporary_19002018_illustrated_art_book/), 2018)
 - Major textbook; lots of text and pictures. (avatarfire, [books about art](https://www.reddit.com/r/ContemporaryArt/comments/w0yl2y/books_about_art/), 2022)
+- Named as 'Gardiner's History of Art' (adrkhrse, [I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?](https://www.reddit.com/r/ArtHistory/comments/1yovwo7/comment/19udm8b1puvfk/?screen_view_count=29), 2026)
+- A good read (typed as "Garner's"). (Stay_at_Home_Chad, [does anybody know where to get art books that explains the meaning behind the arworks instead of showing the name of it then move one?](https://www.reddit.com/r/ArtHistory/comments/1rzfnvj/does_anybody_know_where_to_get_art_books_that/), 2026)
 <!-- /build:mentions -->

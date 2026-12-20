@@ -15,15 +15,16 @@ openlibrary: "https://openlibrary.org/isbn/9781838858643"
 topics:
   - "creativity"
   - "spirituality"
-score: 5
-mentions: 4
+score: 7
+mentions: 6
 agreements: 1
-lists: 4
+lists: 6
 platforms:
   - "instagram"
   - "reddit"
 venues:
   - "instagram-candace-hicks"
+  - "r-artistlounge"
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
@@ -49,4 +50,6 @@ Not about art theory, but widely read by artists for encouragement. More about m
 - Not critical theory, but "audio gold". (can_i_choose, [Book Rec](https://www.reddit.com/r/ContemporaryArt/comments/1jieomp/book_rec/), 2025)
 - A reminder to make it about the work. (Judywantscake, [book recommendations please!](https://www.reddit.com/r/ContemporaryArt/comments/1hog9sj/book_recommendations_please/), 2024)
 - 'You will feel so seen!' (rabbit_burrows (also afredericksart), [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
+- OP tried to read it (OP (in question), [Studies/books recommendations on recovering imagination and creativity?](https://www.reddit.com/r/ArtistLounge/comments/1v0mi62/studiesbooks_recommendations_on_recovering/), 2026)
+- OP's own list (OP (in question), [What Books and Movies Explain and Enhance Creativity?](https://www.reddit.com/r/ArtistLounge/comments/1y404k3/what_books_and_movies_explain_and_enhance/), 2026)
 <!-- /build:mentions -->

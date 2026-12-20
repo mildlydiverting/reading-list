@@ -19,13 +19,14 @@ lc_subjects:
   - "Art -- History"
 topics:
   - "survey"
-score: 3
-mentions: 3
-agreements: 0
-lists: 3
+score: 8
+mentions: 6
+agreements: 2
+lists: 6
 platforms:
   - "reddit"
 venues:
+  - "r-arthistory"
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
@@ -51,4 +52,7 @@ A standard university survey textbook. Its canon has been widened over editions 
 - Art history survey. (KingsCountyWriter, [I don’t have art degree. What should I read to compensate?](https://www.reddit.com/r/ContemporaryArt/comments/1nto5hz/i_dont_have_art_degree_what_should_i_read_to/), 2025)
 - Where OP gets "dry facts". (OP (in question), [Gossipy Book Recommendations?](https://www.reddit.com/r/ContemporaryArt/comments/1nssa9n/gossipy_book_recommendations/), 2025)
 - Major textbook; lots of text and pictures. (avatarfire, [books about art](https://www.reddit.com/r/ContemporaryArt/comments/w0yl2y/books_about_art/), 2022)
+- Gold standard for the basic history of art and architecture; a large, profusely illustrated book; unavowabledrain: read a survey text (RevivedMisanthropy (also dannypants143, unavowabledrain), [I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?](https://www.reddit.com/r/ArtHistory/comments/1yovwo7/comment/19udm8b1puvfk/?screen_view_count=29), 2026)
+- The standard, though a reply calls it boring. (Remarkable-Owl2034, [What are some good books to get an intro into the history of (western) art?](https://www.reddit.com/r/ArtHistory/comments/1toog2r/what_are_some_good_books_to_get_an_intro_into_the/), 2026)
+- A general survey with almost everything, though thin on non-European perspectives. (zeuxtr, [What single book on art history completely changed how you look at a certain period or movement?](https://www.reddit.com/r/ArtHistory/comments/1y5tjqy/what_single_book_on_art_history_completely/), 2026)
 <!-- /build:mentions -->

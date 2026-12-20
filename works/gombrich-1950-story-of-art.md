@@ -20,16 +20,18 @@ lc_subjects:
 topics:
   - "survey"
   - "introduction"
-score: 2
-mentions: 4
-agreements: 0
-lists: 4
+score: 17
+mentions: 11
+agreements: 8
+lists: 10
 platforms:
   - "publication"
   - "reddit"
   - "syllabus"
 venues:
   - "contemporary-art-issue"
+  - "r-arthistory"
+  - "r-artistlounge"
   - "r-contemporaryart"
   - "ruskin-school-of-art"
 topics_suggested:
@@ -56,4 +58,11 @@ The best-selling art history book ever. Its humanist, progress-based narrative i
 - Got them started on a lifelong love. (jnwakeling, [I don’t have art degree. What should I read to compensate?](https://www.reddit.com/r/ContemporaryArt/comments/1nto5hz/i_dont_have_art_degree_what_should_i_read_to/), 2025)
 - "The best overview publication on general art history." ([Best Books for Self-Taught Artists: The Ultimate Guide](https://www.contemporaryartissue.com/the-ultimate-guide-to-the-best-books-for-self-taught-artists/), section “1. Art history”, 2023)
 - The Story of Art, 16th edition, ISBN 9780714832470. ([Ruskin BFA reading list, 1994 (from Kim's memory)](), section “Books”, 1994)
+- Basic survey textbooks (Simple_Cheek2705, [What’s a reference or art book you can’t live without (just picked up the Oxford Companion to Art)](https://www.reddit.com/r/ArtistLounge/comments/1e8cj0l/whats_a_reference_or_art_book_you_cant_live/), 2024)
+- For a notion of immediate appreciation; 'the holy bible of art history' 40 years ago (derKinderstaude (also SR_RSMITH, shernlergan, RMBults, quarterhorsebeanbag), [I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?](https://www.reddit.com/r/ArtHistory/comments/1yovwo7/comment/19udm8b1puvfk/?screen_view_count=29), 2026)
+- Where to start with art history. ([deleted] (also Minute_Tour2296, mrsandrist), [Art history-related book request](https://www.reddit.com/r/ArtHistory/comments/1n9xq28/art_historyrelated_book_request/), 2025)
+- OP was considering it. (OP (in question), [Essential Reading?](https://www.reddit.com/r/ArtHistory/comments/1y1hq2t/essential_reading/), 2026)
+- Worth reading despite its age for a continuous chronological frame. (Clean_Channel5307 (also antiquatedsheep), [Essential Reading?](https://www.reddit.com/r/ArtHistory/comments/1y1hq2t/essential_reading/), 2026)
+- Listed. (DoctorFiction, [Searching for Books to learn more about art](https://www.reddit.com/r/ArtHistory/comments/1sk1o0i/searching_for_books_to_learn_more_about_art/), 2026)
+- Listed. (rick_gsp (also Beneficial-Use-4277), [What are some good books to get an intro into the history of (western) art?](https://www.reddit.com/r/ArtHistory/comments/1toog2r/what_are_some_good_books_to_get_an_intro_into_the/), 2026)
 <!-- /build:mentions -->

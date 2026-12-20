@@ -12,17 +12,19 @@ citation: "Louisiana Museum of Modern Art (n.d.) *Louisiana Channel*. Humlebæk.
 topics:
   - "interviews"
   - "studio-practice"
-score: 4
-mentions: 3
+score: 5
+mentions: 4
 agreements: 1
-lists: 3
+lists: 4
 platforms:
   - "reddit"
 venues:
+  - "r-artistlounge"
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
   - "artists-writings"
+  - "creativity"
   - "introduction"
   - "periodicals"
 ---
@@ -47,4 +49,5 @@ Facts from Wikipedia (stored copy). Launched in 2012. Also on YouTube. The chann
 - Artist films that ease imposter syndrome and isolation. (amalieblythe, [I don’t have art degree. What should I read to compensate?](https://www.reddit.com/r/ContemporaryArt/comments/1nto5hz/i_dont_have_art_degree_what_should_i_read_to/), 2025)
 - A YouTube channel OP loves for artists' thinking. (OP (in question), [Art Magazine / Artist diaries](https://www.reddit.com/r/ContemporaryArt/comments/1qn527u/art_magazine_artist_diaries/), 2026)
 - Artist interviews on YouTube; "also great". (wayanonforthis (also 23MysticTruths), [How to get into contemporary art? (As an enjoyer)](https://www.reddit.com/r/ContemporaryArt/comments/1w5ega5/how_to_get_into_contemporary_art_as_an_enjoyer/), 2026)
+- Listed. (nandor_tr, [What Books and Movies Explain and Enhance Creativity?](https://www.reddit.com/r/ArtistLounge/comments/1y404k3/what_books_and_movies_explain_and_enhance/), 2026)
 <!-- /build:mentions -->

@@ -8,3 +8,6 @@ contemporary-art-issue,Contemporary Art Issue,publication,https://www.contempora
 goodreads,Goodreads,goodreads,https://www.goodreads.com/,no,"Readers' lists on Goodreads, ranked by votes."
 uca,University for the Creative Arts (UCA),syllabus,https://uca.rl.talis.com/,no,"UK arts university. Its Fine Art reading list, held on UCA's Talis reading list system and exported as a CSV."
 university-of-warwick,"University of Warwick, History of Art",syllabus,https://warwick.ac.uk/fac/arts/scapvc/arthistory/,no,"History of Art department, University of Warwick. Suggested reading for prospective BA students."
+r-artistlounge,r/ArtistLounge,reddit,https://www.reddit.com/r/ArtistLounge/,yes,"Practical drawing-skills source, kept apart from the contemporary-art core: working and learning artists asking for books on drawing, anatomy, colour and creative practice. Scored, but filter by venue to separate it."
+r-characterdesign,r/characterdesign,reddit,https://www.reddit.com/r/characterdesign/,yes,"Practical drawing-skills source, kept apart from the contemporary-art core: character design books and resources. Scored, but filter by venue to separate it."
+r-arthistory,r/ArtHistory,reddit,https://www.reddit.com/r/ArtHistory/,yes,Reddit community for art history. Threads asking for reading recommendations.

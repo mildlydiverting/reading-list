@@ -31,7 +31,7 @@ An article in the journal of the Art Libraries Society of North America on conte
 
 ## Why it matters
 
-Gives the library and archive side of biennial research. On the UCA Fine Art list.
+Biennials set the direction of contemporary taste and art history. Accessioning catalogues is challenging for art libraries and archives, as they are hard to obtain and catalogue online. On the UCA Fine Art list.
 
 ## Notes
 

@@ -2,6 +2,40 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-20 (night) — new Reddit clips processed (33 threads)
+
+- Processed all 33 clips in `lists/_inbox/`: 32 r/ArtHistory, 1 r/ContemporaryArt (`1y7us5n`). Clips moved to `lists/`. r/ArtHistory venue already existed.
+- 262 mentions added; 182 new work stubs (`status: to enrich`): 139 books, 15 artists, 11 articles, 8 websites, 4 films, 3 series, 1 podcast, 1 writer. 51 carry a `#TODO` in Notes.
+- Same decisions as the earlier 20 December entry: no repost pairs in this batch (every thread has a different id and OP), so nothing counted twice; commenters who named only an author got a specific book (Ross King, Miranda Green, Kellie Jones, Shawn Michelle Smith, Wölfflin, Panofsky, Winckelmann, Barthes, Goswamy, Sister Wendy, Robert Hughes), with the guess recorded in the mention and a `#TODO` on new stubs where it is a best guess; unidentified items flagged (Velázquez and Nussbaum biographies, the textbook in an image in `1toog2r`, the Weimar title, Mucha's writings, Viaja Clemons, the de Kooning drawing book).
+- Kim's own comment in `1y7us5n` (mildlydiverting) is three genuine book recommendations (Ball, Kaupelis, Maslen), not a pointer to the reading list, so it is counted like the `1v0mi62` ones.
+- Not added: generic subjects with no specific work (pre-Raphaelites, Symbolism, photorealism as movements; Fluxus; Great Courses; used bookshops); the OP's own "books I own or have read" in `1uib488` and `1xd95dm`; Galler (a commenter's own app, `1y7652x`); the NYT review in `1yfl4mt`; a deleted comment with no named book (`1u1buss`).
+- Jon-A's list of artists whose drawing books he owns (`1uib488`) is added as eight artist mentions (Picasso and Guston already existed).
+- Fixed `data/venues.csv`: the r/characterdesign description had an unquoted comma, so the row had 8 fields. Line endings in the three data CSVs are back to CRLF (match HEAD).
+- Build ran clean: 1,955 works, 2,781 mentions, 201 lists.
+- `outputs/_batch_data.py` holds the data for this batch (generated folder; safe to delete).
+
+### Later that night: duplicate check and first enrichment
+
+- Compared every `to enrich` stub with all existing works (title, aliases, creator). One true duplicate: `vitamin-d` merged into `dexter-vitamin-d` (the mention moved; the stub file is in `_to_delete/`). Works now 1,954.
+- Left alone, each a different book or too vague to merge: `anatomy-artists` and `anatomy-artists-2` (generic titles, no author), `marshall-anatomy-for-artists` (1878 RA Schools book), `guston-retrospective` (an earlier catalogue per Jon-A).
+- Books batch 29 (`data/enrichment/2026-12-20-books-batch-29.json`): Abel and Madden, Adler and Viéville, Alpers, Ames-Lewis, Armit, Aston. Details from Library of Congress records. 366 book stubs remain.
+
+## 2026-12-20 — new Reddit clips processed (46 threads)
+
+- Processed all 46 clips in `lists/_inbox/`: 42 r/ArtistLounge, 2 r/ContemporaryArt, 1 r/characterdesign, 1 r/ArtHistory. Clips moved to `lists/`.
+- New venues (scored): r/ArtistLounge, r/characterdesign, r/ArtHistory. These skew to how-to-draw, anatomy and colour books rather than contemporary art.
+- 532 mentions added; 341 new work stubs (`status: to enrich`): 232 books, 47 artists, 27 films, 12 series, 11 websites, 6 organisations, 5 writers, 1 movement.
+- Matched to existing works where possible, including misnamed ones (The Creative Way is The Creative Act; "Aimee McNamee" is McNee).
+- 1y9bqwj is a repost of 1y404k3 by the same OP: the OP's own list is counted once, in 1y404k3. The repost keeps only commenters' mentions.
+- Kim's own comments (mildlydiverting, in 1yovwo7 and 1v0mi62) were left out so the Reddit score isn't inflated.
+- Not added: generic names with no specific work (Bammes, Bluey, unspecified Eisner and Loomis or Bridgman), and game art books named only as games.
+- Unidentified creators or titles carry a `#TODO` in Notes (Stonehouse's Anatomy, Sculptor's Guide to Anatomy, Dark Inspiration, How to Think When You Draw, From Nothing Something and others).
+- Build ran clean: 1,772 works, 2,509 mentions, 168 lists.
+- Follow-up the same night: added books for named-by-author-only mentions (Bammes, Eisner, Loomis, Bridgman) as extra mentions, and moved the generic "Andrew Loomis" entry onto *Figure Drawing for All It's Worth* (old stub in `_to_delete/`). New work: `eisner-comics-and-sequential-art` (best guess, flagged `#TODO`).
+- Reviewed the 341 new stubs: renamed 25 ids that came out clumsy (publisher or "series" prefixes, a blank Cyrillic id), blanked placeholder creators, Ed Emberley is an artist, Blue Period is a book (manga).
+- The three new venues' descriptions say they are a practical drawing-skills source apart from the contemporary-art core. Still scored; use the page's Source filter to separate them.
+- Kim's own book recommendations in `1v0mi62` are now mentions (Tharp, Kleon x2, Cameron); her reading-list self-promotion is not. New work `kleon-keep-going`. Her "+1 for John Berger" in `1yovwo7` is still left out.
+
 ## 2026-12-13 (night) — to-do list: artists and websites pass
 
 - Artists: added fuller descriptions for 11, with sources in each file's Notes (Deirup, Shen, Paloma, Markus, Carlson, Legler, Kantarovsky, Schmieg, Hunt, Berkery, then Nandi Loaf).

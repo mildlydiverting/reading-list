@@ -2,6 +2,18 @@
 
 For whoever picks this up next (person or model). Read `README.md` for the routine and `SCHEMA.md` for the fields; this file covers state, decisions and pitfalls. `LOG.md` has the history.
 
+## 2026-12-20 (night): 33 clips processed, duplicate check, enrichment started
+
+- **State:** 1,954 works, 2,781 mentions, 201 lists (187 scored), 12 venues, 68 topics. Inbox is empty. TODO.md has 142 items.
+- **To enrich: 518.** 366 are books, the rest artists, articles, websites, films, series, a podcast and a writer. Of the books, 66 carry a `#TODO` already and 42 have no creator, so they need Kim to identify them.
+- **Next step:** enrich books in batches (`data/enrichment/2026-12-20-books-batch-29.json` is the latest; six done: Abel, Adler, Alpers, Ames-Lewis, Armit, Aston). Held back for an edition choice: Andrewson, Armitage, Arnheim, Atkins. After books: artists (Wikidata, Getty ULAN), then websites and articles (open each link).
+- **Idea for speed:** parallel agents are possible. Each should only write its own batch JSON; one session then runs `enrich-batch.py` and `build.py`, so nothing clashes over `works.csv`.
+- **Duplicates:** checked on 20 Dec; one merged (`vitamin-d`). Four borderline pairs left, listed in LOG.md.
+- **Best-guess book assignments** (author-only comments) are marked in each mention and carry a `#TODO`; Kim to confirm.
+- **Kim's comment in `1y7us5n`** (Ball, Kaupelis, Maslen) is counted. Delete `1y7us5n-001` to `-003` in `mentions.csv` to leave it out.
+- **Kim runs** `bash scripts/get-covers.sh`, then `python3 scripts/update-lc-subjects.py`, for the new books. The "Current state" table below is out of date.
+- `outputs/_batch_data.py` holds the data for the 33-clip import and is safe to delete (`outputs/` is not tracked).
+
 ## 2026-12-13: batches 26 and 27
 
 - Essays, films and series are enriched. Only Sa Rom Yeoug (not identified) is still `to enrich`; Kim's answers in Notes were applied on 13 December. Open items are `#TODO`s in TODO.md. The "Current state" table below is out of date.

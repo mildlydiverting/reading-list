@@ -25,17 +25,19 @@ lc_subjects:
 topics:
   - "criticism"
   - "essays"
-score: 4
-mentions: 4
+score: 5
+mentions: 5
 agreements: 0
-lists: 4
+lists: 5
 platforms:
   - "instagram"
   - "reddit"
 venues:
   - "instagram-candace-hicks"
+  - "r-arthistory"
   - "r-contemporaryart"
-topics_suggested: []
+topics_suggested:
+  - "black-studies"
 ---
 
 # Against Interpretation
@@ -57,4 +59,5 @@ The title essay's call for 'an erotics of art' and 'Notes on Camp' are touchston
 - Read in a lit studies class. (good_cloud842 (OP), [art criticism books](https://www.reddit.com/r/ContemporaryArt/comments/14tjtup/art_criticism_books/), 2023)
 - Must-read for "reading" contemporary painting. ([deleted], [Book Rec](https://www.reddit.com/r/ContemporaryArt/comments/1jieomp/book_rec/), 2025)
 - On the compiled list of suggestions. (candacehicksart (compiled list), [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
+- Named as the essay "Against Interpretation". (tegeus-Cromis_2000, [What is a book, essay, or chapter you think should be in all art history curriculums?](https://www.reddit.com/r/ArtHistory/comments/1x9ut7v/what_is_a_book_essay_or_chapter_you_think_should/), 2026)
 <!-- /build:mentions -->

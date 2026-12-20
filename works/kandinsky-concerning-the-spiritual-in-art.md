@@ -21,16 +21,18 @@ topics:
   - "painting"
   - "theory"
   - "spirituality"
-score: 6
-mentions: 6
+score: 7
+mentions: 7
 agreements: 0
-lists: 6
+lists: 7
 platforms:
   - "reddit"
 venues:
+  - "r-artistlounge"
   - "r-contemporaryart"
 topics_suggested:
   - "art-education"
+  - "creativity"
   - "essays"
   - "illustration"
   - "introduction"
@@ -59,4 +61,5 @@ One of the founding texts of abstract art, written as Kandinsky was moving into 
 - For a newcomer. (spongesquish, [Good books for a complete newbie to contemporary art?](https://www.reddit.com/r/ContemporaryArt/comments/aycc56/good_books_for_a_complete_newbie_to_contemporary/), 2019)
 - "Everything Kandinsky wrote." (callmesnake13, [What are your favorite books/essays where artists are writing about their own work?](https://www.reddit.com/r/ContemporaryArt/comments/al0w5d/what_are_your_favorite_booksessays_where_artists/), 2019)
 - "Changed my whole vision on art." (ultimatofrench, [What books would you recommend for digging deeper into contemporary art theory + What books do you recommend that are not directly about art but can be a great inspiration?](https://www.reddit.com/r/ContemporaryArt/comments/uorb93/what_books_would_you_recommend_for_digging_deeper/), 2022)
+- OP's own list (OP (in question), [What Books and Movies Explain and Enhance Creativity?](https://www.reddit.com/r/ArtistLounge/comments/1y404k3/what_books_and_movies_explain_and_enhance/), 2026)
 <!-- /build:mentions -->

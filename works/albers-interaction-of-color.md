@@ -21,13 +21,14 @@ topics:
   - "art-education"
   - "artists-writings"
   - "colour"
-score: 4
-mentions: 3
+score: 5
+mentions: 4
 agreements: 1
-lists: 3
+lists: 4
 platforms:
   - "reddit"
 venues:
+  - "r-artistlounge"
   - "r-contemporaryart"
 topics_suggested:
   - "introduction"
@@ -51,4 +52,5 @@ The classic studio text on colour, taught for decades in art and design schools.
 - "Essential reading". (tsv1138, [I don’t have art degree. What should I read to compensate?](https://www.reddit.com/r/ContemporaryArt/comments/1nto5hz/i_dont_have_art_degree_what_should_i_read_to/), 2025)
 - Read; good, but OP feels stuck in a modernist mindset. (OP (in question), [Books on Contemporary Art Practice](https://www.reddit.com/r/ContemporaryArt/comments/1ctnnl3/books_on_contemporary_art_practice/), 2024)
 - Wishes their colour theory class had used it. (tsv1138 (also zozobad), [what are your favorite art books? what are they about? why are they your favorite?](https://www.reddit.com/r/ContemporaryArt/comments/1hhq0j0/what_are_your_favorite_art_books_what_are_they/), 2024)
+- The one I keep going back to; a classic for a reason (emptyhellebore, [Best book to teach & learn color theory](https://www.reddit.com/r/ArtistLounge/comments/1t9ufxl/best_book_to_teach_learn_color_theory/), 2026)
 <!-- /build:mentions -->

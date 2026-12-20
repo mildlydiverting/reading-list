@@ -26,14 +26,15 @@ topics:
   - "theory"
   - "artists-writings"
   - "art-education"
-score: 10
-mentions: 9
+score: 11
+mentions: 10
 agreements: 2
-lists: 9
+lists: 10
 platforms:
   - "reddit"
   - "syllabus"
 venues:
+  - "r-artistlounge"
   - "r-contemporaryart"
   - "uca"
 topics_suggested:
@@ -66,4 +67,5 @@ The core primary-source reader for modern and contemporary art theory, used on m
 - OP owns it: "a great book", artists' essays of the 20th century. (TouristWalking, [What books would you recommend for digging deeper into contemporary art theory + What books do you recommend that are not directly about art but can be a great inspiration?](https://www.reddit.com/r/ContemporaryArt/comments/uorb93/what_books_would_you_recommend_for_digging_deeper/), 2022)
 - Shelve it next to Theories and Documents. (tsv1138, [what are your favorite art books? what are they about? why are they your favorite?](https://www.reddit.com/r/ContemporaryArt/comments/1hhq0j0/what_are_your_favorite_art_books_what_are_they/), 2024)
 - Listed. ([Fine Art reading list (University for the Creative Arts)](https://rl.talis.com/3/uca/lists/5C522744-B8A1-68D5-E371-D350E275AE85.html?lang=en-GB), section “Recommended”, 2024)
+- Basic theory (Simple_Cheek2705, [What’s a reference or art book you can’t live without (just picked up the Oxford Companion to Art)](https://www.reddit.com/r/ArtistLounge/comments/1e8cj0l/whats_a_reference_or_art_book_you_cant_live/), 2024)
 <!-- /build:mentions -->

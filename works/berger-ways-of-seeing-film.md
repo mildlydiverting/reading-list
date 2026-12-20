@@ -13,18 +13,20 @@ topics:
   - "theory"
   - "introduction"
   - "documentary"
-score: 5
-mentions: 5
-agreements: 1
-lists: 5
+score: 11
+mentions: 7
+agreements: 5
+lists: 7
 platforms:
   - "reddit"
   - "syllabus"
 venues:
+  - "r-arthistory"
   - "r-contemporaryart"
   - "uca"
 topics_suggested:
   - "art-education"
+  - "photography"
   - "studio-practice"
 ---
 
@@ -50,4 +52,6 @@ Broadcast on BBC Two, January 1972. Written and presented by Berger, produced an
 - As pertinent now as in the 1970s; start with the series, on YouTube. "Both the book and show are amazing." (prustage (also turntable111), [What books would you recommend for digging deeper into contemporary art theory + What books do you recommend that are not directly about art but can be a great inspiration?](https://www.reddit.com/r/ContemporaryArt/comments/uorb93/what_books_would_you_recommend_for_digging_deeper/), 2022)
 - Both the book and the TV show. (tsv1138, [the resrouce for Art thinking and Art theory.](https://www.reddit.com/r/ContemporaryArt/comments/1nmrgdo/the_resrouce_for_art_thinking_and_art_theory/), 2025)
 - Episodes 1 to 4 listed (YouTube). ([Fine Art reading list (University for the Creative Arts)](https://rl.talis.com/3/uca/lists/5C522744-B8A1-68D5-E371-D350E275AE85.html?lang=en-GB), section “Recommended”, 2024)
+- The TV version is on YouTube (king_dingus_ (also AgentOk2053, pseudonymmed, nomstomp, -msbatsy-), [I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?](https://www.reddit.com/r/ArtHistory/comments/1yovwo7/comment/19udm8b1puvfk/?screen_view_count=29), 2026)
+- The TV series. (billfredericks, [Recommendations?](https://www.reddit.com/r/ArtHistory/comments/180gtk0/recommendations/), 2023)
 <!-- /build:mentions -->

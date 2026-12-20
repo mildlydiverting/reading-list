@@ -20,15 +20,16 @@ topics:
   - "studio-practice"
   - "introduction"
   - "creativity"
-score: 4
-mentions: 3
+score: 8
+mentions: 7
 agreements: 1
-lists: 3
+lists: 7
 platforms:
   - "instagram"
   - "reddit"
 venues:
   - "instagram-candace-hicks"
+  - "r-artistlounge"
   - "r-contemporaryart"
 topics_suggested: []
 ---
@@ -51,4 +52,8 @@ Popular for getting started and getting past perfectionism. Light reading rather
 - Practical creativity. (whyldechylde, [Give me three books to read if I would like to get into/understand contemporary art?](https://www.reddit.com/r/ContemporaryArt/comments/1fhxou8/give_me_three_books_to_read_if_i_would_like_to/), 2024)
 - Short; tackles impostor syndrome and gets you working. (Phildesbois, [Books on Contemporary Art Practice](https://www.reddit.com/r/ContemporaryArt/comments/1ctnnl3/books_on_contemporary_art_practice/), 2024)
 - Listed. (suzanna_scott (also lydgyur), [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
+- Mini book with prompts and activities to thaw out (Forward-Persimmon-18, [Book recs for finding your creative spark again when you feel like you have zero ideas/motivation and don't even know why you make art anymore?](https://www.reddit.com/r/ArtistLounge/comments/1thxr7r/book_recs_for_finding_your_creative_spark_again/), 2026)
+- 'Pretty much all of Austin Kleon's books' (misfit_pixie, [What Books and Movies Explain and Enhance Creativity?](https://www.reddit.com/r/ArtistLounge/comments/1y404k3/what_books_and_movies_explain_and_enhance/), 2026)
+- With Show Your Work! (ponyponyta, [What Books and Movies Explain and Enhance Creativity?](https://www.reddit.com/r/ArtistLounge/comments/1y9bqwj/what_books_and_movies_explain_and_enhance/), 2026)
+- Recommended with his other books (Keep Going, etc). (mildlydiverting, [Studies/books recommendations on recovering imagination and creativity?](https://www.reddit.com/r/ArtistLounge/comments/1v0mi62/studiesbooks_recommendations_on_recovering/), 2026)
 <!-- /build:mentions -->

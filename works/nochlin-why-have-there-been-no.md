@@ -16,15 +16,17 @@ topics:
   - "feminist"
   - "essays"
   - "criticism"
-score: 2
-mentions: 3
+score: 4
+mentions: 5
 agreements: 1
-lists: 3
+lists: 5
 platforms:
   - "instagram"
+  - "reddit"
   - "syllabus"
 venues:
   - "instagram-candace-hicks"
+  - "r-arthistory"
   - "ruskin-school-of-art"
 topics_suggested:
   - "art-education"
@@ -53,4 +55,6 @@ The lists cite the 2021 Thames & Hudson edition (112 pp, with 'Thirty Years Afte
 - On the compiled list of suggestions. (candacehicksart (compiled list) (also katyhuck), [Suggestions received so far (Candace Hicks on Instagram)](https://www.instagram.com/p/DgijT2GxmGa/), 2026)
 - The 50th anniversary edition (Thames & Hudson) is listed. ([BFA Freshers' Suggested Reading List: History & Theory of Visual Culture 2024](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2024.pdf), 2024)
 - 50th anniversary edition (Thames & Hudson, 2021) listed. ([BFA (Fine Art) Freshers' Suggested Reading List, 2026](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2026.pdf), section “Books”, 2026)
+- For marginalised artists. (christinedepizza, [Art History Book Suggestions](https://www.reddit.com/r/ArtHistory/comments/1u1buss/art_history_book_suggestions/), 2026)
+- Named by author only (Linda Nochlin, the foundation of feminist art history); assigned to this essay. Said in Spanish. (Anarkasis, [Essential Reading?](https://www.reddit.com/r/ArtHistory/comments/1y1hq2t/essential_reading/), 2026)
 <!-- /build:mentions -->

@@ -29,16 +29,18 @@ topics:
   - "survey"
   - "art-since-2000"
   - "theory"
-score: 8
-mentions: 8
+score: 11
+mentions: 11
 agreements: 2
-lists: 8
+lists: 11
 platforms:
   - "publication"
   - "reddit"
   - "syllabus"
 venues:
   - "contemporary-art-issue"
+  - "r-arthistory"
+  - "r-artistlounge"
   - "r-contemporaryart"
   - "uca"
 topics_suggested:
@@ -70,4 +72,7 @@ The standard academic survey for theory-informed art history. It models psychoan
 - "A fascinating read for a textbook tome." (zoycobot, [what are your favorite art books? what are they about? why are they your favorite?](https://www.reddit.com/r/ContemporaryArt/comments/1hhq0j0/what_are_your_favorite_art_books_what_are_they/), 2024)
 - Art since 1900, year by year. ([Best Books for Self-Taught Artists: The Ultimate Guide](https://www.contemporaryartissue.com/the-ultimate-guide-to-the-best-books-for-self-taught-artists/), section “2. Modern and contemporary art”, 2023)
 - Also lists a chapter from this book: David Joselit, 'Globalization, Networks, and the Aggregate as Form' (the list spells him 'Joselt'). ([Fine Art reading list (University for the Creative Arts)](https://rl.talis.com/3/uca/lists/5C522744-B8A1-68D5-E371-D350E275AE85.html?lang=en-GB), section “Recommended”, 2024)
+- Liked as an art student (aliciajuran, [What are some of your favorite art books? (For learning or for inspiration)](https://www.reddit.com/r/ArtistLounge/comments/1jjt2n9/what_are_some_of_your_favorite_art_books_for/), 2025)
+- Basic theory (Simple_Cheek2705, [What’s a reference or art book you can’t live without (just picked up the Oxford Companion to Art)](https://www.reddit.com/r/ArtistLounge/comments/1e8cj0l/whats_a_reference_or_art_book_you_cant_live/), 2024)
+- Standard university textbook, dense: read after a general overview. (Clean_Channel5307, [Essential Reading?](https://www.reddit.com/r/ArtHistory/comments/1y1hq2t/essential_reading/), 2026)
 <!-- /build:mentions -->

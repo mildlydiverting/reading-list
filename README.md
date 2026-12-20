@@ -1,6 +1,6 @@
 # r/ContemporaryArt reading list
 
-Books, writers, artists, films and websites recommended in r/ContemporaryArt threads and other reading lists, with who recommended them, why, and where.
+Books, writers, artists, films and websites recommended in r/ContemporaryArt, r/ArtHistory and other threads and reading lists, with who recommended them, why, and where.
 
 Started 2026-12-04 from 41 threads clipped into Obsidian. Separate from the dt-knowledge-base vault, though works may turn up there in time.
 
@@ -14,7 +14,7 @@ Picking this up? Read `HANDOVER.md` for the current state, decisions and next st
 | `lists/` | Each list as saved: Reddit thread clips, the Instagram post, transcripts of curated lists. Local only: gitignored | Nobody, once filed |
 | `lists/_inbox/` | New lists waiting to be processed | You drop files in |
 | `lists/_originals/` | The original PDF or screenshot of a curated list, named by `list_id` | You or Claude |
-| `data/venues.csv` | One row per source: r/ContemporaryArt, an Instagram account, a school or gallery. Says whether its lists count towards the score | Claude, with your say on `scored` |
+| `data/venues.csv` | One row per source: a subreddit (r/ContemporaryArt, r/ArtHistory and others), an Instagram account, a school or gallery. Says whether its lists count towards the score | Claude, with your say on `scored` |
 | `data/lists.csv` | One row per list: venue, title, question, date, link, topics | Claude, when processing lists |
 | `data/mentions.csv` | One row per recommendation: which work, which list, who, who agreed, the context | Claude, when processing lists |
 | `data/topics.csv` | Your topics, in four facets, with Getty AAT and Library of Congress equivalents | You and Claude |
@@ -40,7 +40,7 @@ Open its file in `works/` and edit the frontmatter or the sections. Leave these 
 - the `score`, `mentions`, `agreements`, `lists`, `platforms`, `venues` and `topics_suggested` fields
 - everything between the `<!-- build:mentions -->` lines under "Recommended in"
 
-To merge two works that are really the same thing: move its rows in `data/mentions.csv` to one `work_id`, add the other title to `aliases`, and delete the spare file.
+To merge two works that are really the same thing: move its rows in `data/mentions.csv` to one `work_id`, add the other title to `aliases`, and delete the spare file (or move it to `_to_delete/`).
 
 ## Adding new lists
 

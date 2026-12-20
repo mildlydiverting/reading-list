@@ -22,16 +22,17 @@ lc_subjects:
 topics:
   - "photography"
   - "theory"
-score: 6
-mentions: 13
+score: 8
+mentions: 15
 agreements: 1
-lists: 13
+lists: 15
 platforms:
   - "instagram"
   - "reddit"
   - "syllabus"
 venues:
   - "instagram-candace-hicks"
+  - "r-arthistory"
   - "r-contemporaryart"
   - "ruskin-school-of-art"
 topics_suggested:
@@ -68,4 +69,6 @@ It introduced 'studium' and 'punctum' and the photograph's 'that-has-been'. It r
 - Vintage edition listed. ([BFA Suggested Summer Reading List: History & Theory of Visual Culture 2023](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2023.pdf), section “Books”, 2023)
 - Vintage, 1993 edition listed. ([BFA (Fine Art) Freshers' Suggested Reading List, 2026](https://www.seh.ox.ac.uk/wp-content/uploads/Fine-Art-2026.pdf), section “Books”, 2026)
 - Vintage edition, ISBN 9780099225416. ([Ruskin BFA reading list, 1994 (from Kim's memory)](), section “Books”, 1994)
+- Named by author only (Roland Barthes, on photography); assigned to this book. (unavowabledrain, [Recommendations?](https://www.reddit.com/r/ArtHistory/comments/180gtk0/recommendations/), 2023)
+- "A fun book." (phat_riot, [What shall I study next?](https://www.reddit.com/r/ArtHistory/comments/167m20c/what_shall_i_study_next/), 2023)
 <!-- /build:mentions -->
