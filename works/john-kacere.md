@@ -3,10 +3,17 @@ id: "john-kacere"
 title: "John Kacere"
 creator: ""
 year:
+born: 1920
+died: 1999
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/John_Kacere"
+wikidata: "Q6242425"
+ulan: "500031427"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+American photorealist painter. He is best known for tightly cropped, close-up paintings of women's hips and underwear.
 
 ## Why it matters
 
+Named under photorealism in the Reddit thread “Book recommendations for an aspiring artist!”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q6242425), checked 21 Dec 2026.
 
 ## Recommended in
 

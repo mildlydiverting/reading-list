@@ -2,11 +2,16 @@
 id: "schlesser-monas-eyes"
 title: "Mona's Eyes"
 creator: "Thomas Schlesser"
-year:
+year: 2025
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781787705869"
+citation: "Schlesser, T. (2025) *Mona's Eyes*. Translated by H. Serle. Europa Editions UK."
+bookshop: "https://uk.bookshop.org/a/18816/9781787705869"
+amazon: "https://www.amazon.co.uk/dp/1787705862?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781787705869"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+A novel in which a ten-year-old girl who may lose her sight visits one masterpiece a week with her grandfather for a year. Each visit introduces a work of art, from Botticelli to Basquiat.
 
 ## Why it matters
 
+Suggested in a thread from someone who felt they knew nothing about art and architecture, as a novel that talks about 52 works of art through history.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record for the UK edition (ISBN 9781787705869); translator from Open Library. `year` is the first English edition.
 
 ## Recommended in
 

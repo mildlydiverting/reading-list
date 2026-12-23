@@ -2,11 +2,17 @@
 id: "sloterdijk-spheres"
 title: "Spheres"
 creator: "Peter Sloterdijk"
-year:
+year: 2011
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781584351047"
+lccn: "2011294461"
+citation: "Sloterdijk, P. (2011) *Spheres*. Semiotext(e)."
+bookshop: "https://uk.bookshop.org/a/18816/9781584351047"
+amazon: "https://www.amazon.co.uk/dp/1584351047?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781584351047"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,17 @@ topics_suggested: []
 
 ## Description
 
+A three-volume work of philosophy that retells the history of Western thought in terms of space: the shared 'bubbles', globes and foams in which people live together.
 
 ## Why it matters
 
+Recommended as 'the Sphere trilogy' in a thread from someone wanting to start learning about art and architecture.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2011294461).
+
+Checked 21 Dec 2026: the other two volumes in English, from Google Books: *Globes: Spheres Volume II: Macrospherology* (Semiotext(e), 2014, ISBN 9781584351603) and *Foams: Spheres Volume III: Plural Spherology* (2016, ISBN 9781584351870). Open Library dates the German *Globen* to 1999.
 
 ## Recommended in
 

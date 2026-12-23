@@ -1,12 +1,19 @@
 ---
 id: "dark-horse-art-of-uncharted-4"
-title: "The Art of Uncharted 4"
-creator: "Dark Horse"
-year:
+title: "The Art of Uncharted 4: A Thief's End"
+creator: "Naughty Dog"
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Art of Uncharted 4"
+isbn: "9781616559274"
+lccn: "2016285117"
+citation: "Naughty Dog (2016) *The Art of Uncharted 4: A Thief's End*. Dark Horse Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781616559274"
+amazon: "https://www.amazon.co.uk/dp/1616559276?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781616559274"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# The Art of Uncharted 4
+# The Art of Uncharted 4: A Thief's End
 
 ## Description
 
+Concept art and designs from the making of the game Uncharted 4, with commentary from its developers.
 
 ## Why it matters
 
+Named in a thread asking which art books people rate; Dark Horse's game art books show a wide range of work and a good standard to aim for.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2016285117), which credits the text to Evan Shamoon.
 
 ## Recommended in
 

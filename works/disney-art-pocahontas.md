@@ -1,12 +1,18 @@
 ---
 id: "disney-art-pocahontas"
 title: "The Art of Pocahontas"
-creator: "Disney"
-year:
+creator: "Stephen Rebello"
+year: 1995
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780786861583"
+lccn: "95001355"
+citation: "Rebello, S. (1995) *The Art of Pocahontas*. Hyperion."
+bookshop: "https://uk.bookshop.org/a/18816/9780786861583"
+amazon: "https://www.amazon.co.uk/dp/0786861584?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780786861583"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A book on the making of Disney's animated film *Pocahontas*, with concept art, storyboards and production design.
 
 ## Why it matters
 
+One of several Disney 'Art of' film books named in a thread about reference or art books people can't live without.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 95001355). The author is Stephen Rebello; the work was filed under Disney.
 
 ## Recommended in
 

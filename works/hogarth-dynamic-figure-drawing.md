@@ -2,11 +2,17 @@
 id: "hogarth-dynamic-figure-drawing"
 title: "Dynamic Figure Drawing"
 creator: "Burne Hogarth"
-year:
+year: 1970
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780823015757"
+lccn: "73087324"
+citation: "Hogarth, B. (1970) *Dynamic Figure Drawing*. Watson-Guptill Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780823015757"
+amazon: "https://www.amazon.co.uk/dp/0823015750?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823015757"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+Hogarth's guide to drawing the figure in deep space: foreshortening, twisting poses and the body seen from unusual angles.
 
 ## Why it matters
 
+Named in a thread asking for art book recommendations.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 73087324).
 
 ## Recommended in
 

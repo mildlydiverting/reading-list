@@ -3,10 +3,17 @@ id: "akino-kondoh"
 title: "Akino Kondoh"
 creator: ""
 year:
+born: 1980
+died:
+nationality: "Japanese"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://akinokondoh.com/"
+wikipedia:
+wikidata: "Q11638902"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Japanese manga artist and illustrator who also makes hand-drawn animation. Her quiet, finely drawn work often turns on memory and childhood.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q11638902) (“Japanese mangaka and illustrator”) and her site, checked 21 Dec 2026. #TODO - Kim: read first: check the description against her site; Wikidata does not describe the work.
 
 ## Recommended in
 

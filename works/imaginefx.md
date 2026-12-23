@@ -1,12 +1,13 @@
 ---
 id: "imaginefx"
 title: "ImagineFX"
-creator: ""
+creator: "Future plc"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.creativebloq.com/imaginefx"
 topics: []
 score: 3
 mentions: 2
@@ -24,11 +25,15 @@ topics_suggested:
 
 ## Description
 
+A magazine about digital art, with tutorials, interviews with artists and showcases of fantasy and science-fiction illustration.
 
 ## Why it matters
 
+Suggested in the Reddit thread “Looking for books to self study from that are available in EU” as a good introduction to digital art publishing, and in “What are some of your favorite art books?” for inspiration.
 
 ## Notes
+
+Checked 21 Dec 2026: Creative Bloq's ImagineFX page opened (Future plc). Still selling subscriptions, so still published.
 
 ## Recommended in
 

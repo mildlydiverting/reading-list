@@ -2,11 +2,13 @@
 id: "sun-ra-do-the-impossible"
 title: "Sun Ra: Do the Impossible"
 creator: "Christine Turner"
-year:
+year: 2025
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.pbs.org/wnet/americanmasters/sun-ra-do-the-impossible-documentary/37455"
+citation: "Turner, C. (dir.) (2025) *Sun Ra: Do the Impossible* [Film]. American Masters, PBS."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary on the jazz bandleader Sun Ra, who ran his own record label and is often called the godfather of Afrofuturism.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026: PBS American Masters page (director Christine Turner; broadcast 20 February 2026). Tribeca festival listing (found by search) dates the premiere to 2025.
 
 ## Recommended in
 

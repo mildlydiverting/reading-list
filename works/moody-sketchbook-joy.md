@@ -1,12 +1,18 @@
 ---
 id: "moody-sketchbook-joy"
-title: "Sketchbook Joy"
+title: "Sketchbook Joy: How to Embrace Your Creativity and Fill Your Sketchbooks with Colour"
 creator: "Katie Moody"
-year:
+year: 2025
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Sketchbook Joy"
+isbn: "9781836000679"
+citation: "Moody, K. (2025) *Sketchbook Joy: How to Embrace Your Creativity and Fill Your Sketchbooks with Colour*. Leaping Hare."
+bookshop: "https://uk.bookshop.org/a/18816/9781836000679"
+amazon: "https://www.amazon.co.uk/dp/1836000677?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781836000679"
 topics: []
 score: 2
 mentions: 1
@@ -20,15 +26,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# Sketchbook Joy
+# Sketchbook Joy: How to Embrace Your Creativity and Fill Your Sketchbooks with Colour
 
 ## Description
 
+A gentle guide to keeping a colourful sketchbook for pleasure and wellbeing, with prompts and ideas for enjoying the process rather than worrying about results.
 
 ## Why it matters
 
+Suggested in a thread about finding your creative spark again, as a calming book that helps bring back freedom and fun.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record (Leaping Hare, 2025).
 
 ## Recommended in
 

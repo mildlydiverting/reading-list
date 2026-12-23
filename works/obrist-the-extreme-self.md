@@ -1,13 +1,18 @@
 ---
 id: "obrist-the-extreme-self"
 title: "The Extreme Self"
-creator: "Douglas Coupland, Shumon Basar and Hans Ulrich Obrist"
-year:
+creator: "Shumon Basar, Douglas Coupland and Hans Ulrich Obrist"
+year: 2021
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "The Extreme Self"
+isbn: "9783960989738"
+citation: "Basar, S., Coupland, D. and Obrist, H.U. (2021) *The Extreme Self*. Walther König."
+bookshop: "https://uk.bookshop.org/a/18816/9783960989738"
+amazon: "https://www.amazon.co.uk/dp/3960989733?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783960989738"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+The follow-up to The Age of Earthquakes: a graphic book about how data, the pandemic and the internet are changing our sense of self. It draws on images by over seventy artists and others.
 
 ## Why it matters
 
+Named, alongside The Age of Earthquakes, by a commenter in a recommendations thread who had recently got into these books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record (Walther König, 2021).
 
 ## Recommended in
 

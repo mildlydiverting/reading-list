@@ -1,12 +1,19 @@
 ---
 id: "gury-color-painters"
-title: "Color for Painters"
+title: "Color for Painters: A Guide to Traditions and Practice"
 creator: "Al Gury"
-year:
+year: 2010
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Color for Painters"
+isbn: "9780823099306"
+lccn: "2010000199"
+citation: "Gury, A. (2010) *Color for Painters: A Guide to Traditions and Practice*. Watson-Guptill Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780823099306"
+amazon: "https://www.amazon.co.uk/dp/082309930X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823099306"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Color for Painters
+# Color for Painters: A Guide to Traditions and Practice
 
 ## Description
 
+A practical book on colour for painters, from pigments and mixing to the history of colour approaches in Western painting, with demonstrations.
 
 ## Why it matters
 
+Recommended in a thread for an advanced painter about to become a professional.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2010000199).
 
 ## Recommended in
 

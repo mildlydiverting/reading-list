@@ -3,11 +3,18 @@ id: "kathe-kollwitz"
 title: "Käthe Kollwitz"
 creator: ""
 year:
+born: 1867
+died: 1945
+nationality: "German"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Kollwitz"
+url:
+wikipedia: "https://en.wikipedia.org/wiki/K%C3%A4the_Kollwitz"
+wikidata: "Q142472"
+ulan: "500016751"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+German printmaker and sculptor. Her etchings, lithographs and woodcuts show poverty, war and grief with great directness.
 
 ## Why it matters
 
+Suggested in the Reddit thread “What are good / freely accessible online art courses about 19th / 20th century art”: spend two weeks with the Städel Museum's free online Kollwitz exhibition, especially the series A Weavers' Revolt.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q142472), checked 21 Dec 2026.
 
 ## Recommended in
 

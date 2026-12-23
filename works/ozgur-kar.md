@@ -3,10 +3,17 @@ id: "ozgur-kar"
 title: "Özgür Kar"
 creator: ""
 year:
+born: 1992
+died:
+nationality: "Dutch"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "http://www.ozgurkar.com/"
+wikipedia:
+wikidata: "Q108436266"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Turkish-Dutch artist who makes animated figures, often skeletal and drawn in black and white, shown on screens as sculpture.
 
 ## Why it matters
 
+Named by the person asking in the Reddit thread “Contemporary artists working with animation”, citing his exhibition at Kunsthalle Basel.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q108436266) (“Turkish-Dutch visual artist”, born 1992; citizenship Netherlands and Turkey), checked 21 Dec 2026.
 
 ## Recommended in
 

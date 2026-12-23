@@ -1,15 +1,16 @@
 ---
 id: "time-life-world-of-art-series"
-title: "Time-Life Library of Art (World of Art)"
+title: "Time-Life Library of Art"
 creator: "Time-Life Books"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Time-Life World of Art"
   - "World of Rembrandt"
   - "World of Picasso"
+  - "Time-Life Library of Art (World of Art)"
 topics: []
 score: 1
 mentions: 1
@@ -24,17 +25,21 @@ topics_suggested:
   - "survey"
 ---
 
-# Time-Life Library of Art (World of Art)
+# Time-Life Library of Art
 
 ## Description
 
+A series of illustrated books from Time-Life, published from the mid-1960s, each on one artist and their times: *The World of Rembrandt*, *The World of Michelangelo*, *The World of Vermeer* and so on. Plenty of pictures and background on each period.
 
 ## Why it matters
 
+The commenter in the Reddit thread “What are some good books to get an intro into the history of (western) art?” said these were their way into art as a child.
 
 ## Notes
 
-#TODO - 20 to 30 volumes (World of Rembrandt, World of Picasso, and so on): confirm the series title and add its volumes.
+#TODO - add the series volumes.
+
+Checked 21 Dec 2026: NYPL catalogue record for *The World of Rembrandt, 1606–1669* (Robert Wallace and the editors of Time-Life Books, 1968; series 'Time-Life library of art'); EBTH listing of five volumes dated 1966. Full list of volumes not found.
 
 ## Recommended in
 

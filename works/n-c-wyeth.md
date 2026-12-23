@@ -3,10 +3,17 @@ id: "n-c-wyeth"
 title: "N.C. Wyeth"
 creator: ""
 year:
+born: 1882
+died: 1945
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/N._C._Wyeth"
+wikidata: "Q983349"
+ulan: "500029772"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+American illustrator and painter, best known for his paintings for classic adventure books such as Treasure Island. Father of Andrew Wyeth.
 
 ## Why it matters
 
+Named in the Reddit thread “Favorite artist books”, for a monograph on his work.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q983349), checked 21 Dec 2026.
 
 ## Recommended in
 

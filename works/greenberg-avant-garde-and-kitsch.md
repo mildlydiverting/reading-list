@@ -36,7 +36,9 @@ One of the founding essays of American modernist criticism, and a standard targe
 
 ## Notes
 
-Partisan Review 6(5), Fall 1939, pp. 34–49. #TODO - check the end page. Scan in Boston University's Partisan Review archive, opened 13 Dec 2026.
+Partisan Review 6(5), Fall 1939, pp. 34–49. Scan in Boston University's Partisan Review archive, opened 13 Dec 2026.
+
+Checked 21 Dec 2026: Boston University's Partisan Review scan: the essay's text and notes end on printed p. 49, confirming pp. 34–49.
 
 ## Recommended in
 

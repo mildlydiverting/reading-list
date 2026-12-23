@@ -2,11 +2,16 @@
 id: "capcom-okami-official-complete-works"
 title: "Okami Official Complete Works"
 creator: "Capcom"
-year:
+year: 2008
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781897376027"
+citation: "Capcom (2008) *Okami Official Complete Works*. UDON Entertainment."
+bookshop: "https://uk.bookshop.org/a/18816/9781897376027"
+amazon: "https://www.amazon.co.uk/dp/1897376022?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781897376027"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+The art of the game Okami, whose look comes from Japanese ink and watercolour painting: character and location designs, concept sketches and notes from the creators.
 
 ## Why it matters
 
+Listed in a thread on favourite art books, for learning or for fun.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Google Books and Open Library. `year` is the first English edition; the Japanese original appeared in 2006.
 
 ## Recommended in
 

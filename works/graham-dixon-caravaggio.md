@@ -2,11 +2,17 @@
 id: "graham-dixon-caravaggio"
 title: "Caravaggio: A Life Sacred and Profane"
 creator: "Andrew Graham-Dixon"
-year:
+year: 2010
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780713996746"
+lccn: "2010497954"
+citation: "Graham-Dixon, A. (2010) *Caravaggio: A Life Sacred and Profane*. Allen Lane."
+bookshop: "https://uk.bookshop.org/a/18816/9780713996746"
+amazon: "https://www.amazon.co.uk/dp/0713996749?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780713996746"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A biography of Caravaggio that sets his paintings against his violent life in Counter-Reformation Rome, Naples and Malta.
 
 ## Why it matters
 
+Named in a thread asking for art history books, by someone who likes Graham-Dixon's artist biographies.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record of the UK edition (LCCN 2010497954).
 
 ## Recommended in
 

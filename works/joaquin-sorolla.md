@@ -3,11 +3,18 @@ id: "joaquin-sorolla"
 title: "Joaquín Sorolla"
 creator: ""
 year:
+born: 1863
+died: 1923
+nationality: "Spanish"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Sorolla"
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"
+wikidata: "Q351746"
+ulan: "500018256"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested: []
 
 ## Description
 
+Spanish painter famous for bright, sunlit scenes of beaches and the sea around Valencia, and for portraits.
 
 ## Why it matters
 
+Named in the Reddit thread “Favorite artist books”, for a monograph on his work.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q351746), checked 21 Dec 2026.
 
 ## Recommended in
 

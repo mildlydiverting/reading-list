@@ -1,12 +1,19 @@
 ---
 id: "osti-dynamic-human-anatomy"
-title: "Dynamic Human Anatomy"
+title: "Dynamic Human Anatomy: An Artist's Guide to Structure, Gesture, and the Figure in Motion"
 creator: "Roberto Osti"
-year:
+year: 2021
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Dynamic Human Anatomy"
+isbn: "9781580935517"
+lccn: "2020029793"
+citation: "Osti, R. (2021) *Dynamic Human Anatomy: An Artist's Guide to Structure, Gesture, and the Figure in Motion*. The Monacelli Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781580935517"
+amazon: "https://www.amazon.co.uk/dp/1580935516?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781580935517"
 topics: []
 score: 3
 mentions: 1
@@ -22,15 +29,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Dynamic Human Anatomy
+# Dynamic Human Anatomy: An Artist's Guide to Structure, Gesture, and the Figure in Motion
 
 ## Description
 
+The sequel to Basic Human Anatomy, on the body in motion: gesture, structure and how anatomy changes as the figure moves.
 
 ## Why it matters
 
+Recommended in a thread about advanced figure drawing books; the commenter called Osti the modern master of anatomical drawing and medical illustration.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2020029793).
 
 ## Recommended in
 

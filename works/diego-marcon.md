@@ -3,10 +3,17 @@ id: "diego-marcon"
 title: "Diego Marcon"
 creator: ""
 year:
+born: 1985
+died:
+nationality: "Italian"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata: "Q15648509"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Italian artist who makes films and installations, often using animation and computer-generated figures to unsettling effect.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q15648509) (“Italian artist”, born 1985), checked 21 Dec 2026.
 
 ## Recommended in
 

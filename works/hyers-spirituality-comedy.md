@@ -2,11 +2,17 @@
 id: "hyers-spirituality-comedy"
 title: "The Spirituality of Comedy: Comic Heroism in a Tragic World"
 creator: "Conrad Hyers"
-year:
+year: 1996
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781560002185"
+lccn: "95000499"
+citation: "Hyers, C. (1996) *The Spirituality of Comedy: Comic Heroism in a Tragic World*. Transaction Publishers."
+bookshop: "https://uk.bookshop.org/a/18816/9781560002185"
+amazon: "https://www.amazon.co.uk/dp/1560002182?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781560002185"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A scholar of comparative religion looks at comedy as a counterweight to tragedy, through figures such as the clown, trickster, fool and underdog.
 
 ## Why it matters
 
+On the original poster's own list in a thread on books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 95000499).
 
 ## Recommended in
 

@@ -1,12 +1,19 @@
 ---
 id: "heatherwick-humanise"
-title: "Humanise"
+title: "Humanise: A Maker's Guide to Building Our World"
 creator: "Thomas Heatherwick"
-year:
+year: 2023
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Humanise"
+isbn: "9781668034439"
+lccn: "2024403246"
+citation: "Heatherwick, T. (2023) *Humanize: A Maker's Guide to Designing Our Cities*. Scribner."
+bookshop: "https://uk.bookshop.org/a/18816/9781668034439"
+amazon: "https://www.amazon.co.uk/dp/1668034433?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781668034439"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Humanise
+# Humanise: A Maker's Guide to Building Our World
 
 ## Description
 
+The designer Thomas Heatherwick argues that too many modern buildings are boring and that this harms the people who live with them. Richly illustrated, it looks at streets and buildings around the world to show what makes places feel humane.
 
 ## Why it matters
 
+Suggested in a thread for beginners as a good layman's book on how to read buildings.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2024403246) for the US edition, titled Humanize. The UK edition (Viking, 2023) is titled Humanise; no UK print record was confirmed.
 
 ## Recommended in
 

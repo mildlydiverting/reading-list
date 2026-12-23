@@ -3,11 +3,18 @@ id: "georgia-okeeffe"
 title: "Georgia O'Keeffe"
 creator: ""
 year:
+born: 1887
+died: 1986
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Georgia O'Keefe"
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Georgia_O'Keeffe"
+wikidata: "Q46408"
+ulan: "500018666"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested: []
 
 ## Description
 
+American modernist painter, known for close-up flowers, New York skyscrapers and the landscapes of New Mexico.
 
 ## Why it matters
 
+Suggested in the Reddit thread “Book recommendations for an aspiring artist!”; the person asking said they might get a book of her flower paintings.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q46408), checked 21 Dec 2026.
 
 ## Recommended in
 

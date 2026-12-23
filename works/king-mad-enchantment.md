@@ -2,11 +2,17 @@
 id: "king-mad-enchantment"
 title: "Mad Enchantment: Claude Monet and the Painting of the Water Lilies"
 creator: "Ross King"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781632860125"
+lccn: "2015049404"
+citation: "King, R. (2016) *Mad Enchantment: Claude Monet and the Painting of the Water Lilies*. Bloomsbury."
+bookshop: "https://uk.bookshop.org/a/18816/9781632860125"
+amazon: "https://www.amazon.co.uk/dp/1632860120?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781632860125"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+An account of Monet's last decades at Giverny, as he worked on the great Water Lilies panels through grief, failing eyesight and the First World War.
 
 ## Why it matters
 
+Ross King was recommended in an r/ArtHistory thread for his book on Monet and his water lilies.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2015049404).
 
 ## Recommended in
 

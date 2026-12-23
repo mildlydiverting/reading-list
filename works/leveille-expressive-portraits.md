@@ -1,12 +1,19 @@
 ---
 id: "leveille-expressive-portraits"
-title: "Expressive Portraits"
+title: "Drawing Expressive Portraits"
 creator: "Paul Leveille"
-year:
+year: 1996
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Expressive Portraits"
+isbn: "9780891346142"
+lccn: "95021842"
+citation: "Leveille, P. (1996) *Drawing Expressive Portraits*. North Light Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780891346142"
+amazon: "https://www.amazon.co.uk/dp/0891346147?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780891346142"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Expressive Portraits
+# Drawing Expressive Portraits
 
 ## Description
 
+A step-by-step guide to portrait drawing: proportions and placing the features, light and value, expression, and working from a live model.
 
 ## Why it matters
 
+Recommended in a thread on art books worth having, by a commenter who said you will not find a better resource on portrait drawing.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 95021842). The thread says 'Expressive Portraits'; this drawing book fits the comment better than Leveille's painting titles.
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "seckel-masters-of-deception"
 title: "Masters of Deception: Escher, Dalí and the Artists of Optical Illusion"
 creator: "Al Seckel"
-year:
+year: 2004
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781402705779"
+lccn: "2004005348"
+citation: "Seckel, A. (2004) *Masters of Deception: Escher, Dalí and the Artists of Optical Illusion*. Sterling."
+bookshop: "https://uk.bookshop.org/a/18816/9781402705779"
+amazon: "https://www.amazon.co.uk/dp/1402705778?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781402705779"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A large illustrated survey of artists who play tricks on the eye, from Escher and Dalí to lesser-known makers of impossible figures and hidden images. Each artist gets a short essay and a selection of works.
 
 ## Why it matters
 
+Suggested in a Reddit recommendations thread, with no comment attached.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2004005348).
 
 ## Recommended in
 

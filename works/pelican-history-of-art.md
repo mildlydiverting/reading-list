@@ -1,12 +1,13 @@
 ---
 id: "pelican-history-of-art"
 title: "The Pelican History of Art"
-creator: ""
-year:
+creator: "Nikolaus Pevsner (founding editor)"
+year: 1953
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Pelican_History_of_Art"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +24,15 @@ topics_suggested: []
 
 ## Description
 
+A series of large, detailed surveys of art and architecture by period and region, founded by Nikolaus Pevsner for Penguin in 1953. Yale University Press took it over in 1993; around 48 volumes appeared.
 
 ## Why it matters
 
+Named in the Reddit thread “What’s a reference or art book you can’t live without” as basic survey textbooks.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia (Penguin's Pelican imprint from 1953; Yale from 1993; editors Pevsner then Peter Lasko; new volumes up to the mid-2010s).
 
 ## Recommended in
 

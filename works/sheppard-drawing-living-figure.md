@@ -2,11 +2,17 @@
 id: "sheppard-drawing-living-figure"
 title: "Drawing the Living Figure"
 creator: "Joseph Sheppard"
-year:
+year: 1984
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780486267234"
+lccn: "90025110"
+citation: "Sheppard, J. (1991) *Drawing the Living Figure*. Dover."
+bookshop: "https://uk.bookshop.org/a/18816/9780486267234"
+amazon: "https://www.amazon.co.uk/dp/0486267237?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780486267234"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A figure-drawing guide that sets drawings of posed models beside diagrams of the bones and muscles underneath. It works through the body region by region.
 
 ## Why it matters
 
+Recommended in an anatomy books thread for showing the posed figure alongside its anatomical structures. The commenter suggested buying it used.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 90025110); first published by Watson-Guptill in 1984 (LCCN 84005117).
 
 ## Recommended in
 

@@ -4,9 +4,10 @@ title: "The Archivist"
 creator: ""
 year:
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://thearchivist.co"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +24,15 @@ topics_suggested: []
 
 ## Description
 
+A screen-print studio in Bangkok, founded in 2013 by the artist-printmaker Minchaya Chayosumrit and the printer Kanaporn Phasuk. It makes editions with artists, designers and illustrators, and runs exhibitions.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Exploring contemporary art networks in Southeast Asia” for the many screen prints it makes for artists.
 
 ## Notes
+
+Checked 21 Dec 2026: Luxuo interview (founders, 2013, website). Website not opened.
 
 ## Recommended in
 

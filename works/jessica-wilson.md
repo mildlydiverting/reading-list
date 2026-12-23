@@ -3,10 +3,17 @@ id: "jessica-wilson"
 title: "Jessica Wilson"
 creator: ""
 year:
+born: 1991
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Artist born in New York in 1991, living in Amsterdam and New York. She uses computer-generated animation, sculpture and installation to make the effects of virtual systems felt in the body.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Sources: [diez gallery](https://diez.gallery/Jessica-Wilson) and [SculptureCenter](https://www.sculpture-center.org/exhibitions/15006/in-practice-jessica-wilson), checked 21 Dec 2026. #TODO - Kim: decide: the thread gives only the name; this is the animation artist who fits best (there is also a Glasgow painter of the same name).
 
 ## Recommended in
 

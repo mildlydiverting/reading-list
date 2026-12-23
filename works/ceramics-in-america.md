@@ -1,12 +1,13 @@
 ---
 id: "ceramics-in-america"
 title: "Ceramics in America"
-creator: ""
+creator: "Chipstone Foundation"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "http://www.chipstone.org/publications.php/2/Ceramics-in-America"
 topics: []
 score: 1
 mentions: 1
@@ -23,13 +24,15 @@ topics_suggested: []
 
 ## Description
 
+A journal on ceramics in America, edited by Robert Hunter and published by the Chipstone Foundation. It is written for collectors, archaeologists, curators, historians and potters, and its back issues can be read on Chipstone's website.
 
 ## Why it matters
 
+Named in the Reddit thread “What books are you accumulating right now for research?” as something published annually.
 
 ## Notes
 
-#TODO - annual publication (Chipstone Foundation); confirm and add the link.
+Checked 21 Dec 2026: Chipstone's 2019 editorial statement page (editor, readership, link to the publication page). 'Annual' not stated there but the issues are titled by year.
 
 ## Recommended in
 

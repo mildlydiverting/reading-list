@@ -2,11 +2,17 @@
 id: "gablik-reenchantment-of-art"
 title: "The Reenchantment of Art"
 creator: "Suzi Gablik"
-year:
+year: 1991
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780500236192"
+lccn: "90071571"
+citation: "Gablik, S. (1991) *The Reenchantment of Art*. Thames and Hudson."
+bookshop: "https://uk.bookshop.org/a/18816/9780500236192"
+amazon: "https://www.amazon.co.uk/dp/0500236194?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500236192"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+Gablik argues that modernist ideas of the autonomous artist have run their course, and calls for art that is connected, ecological and socially engaged.
 
 ## Why it matters
 
+Named in a thread asking for art history book suggestions.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 90071571).
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "gury-alla-prima"
 title: "Alla Prima: A Contemporary Guide to Traditional Direct Painting"
 creator: "Al Gury"
-year:
+year: 2008
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780823098347"
+lccn: "2008025029"
+citation: "Gury, A. (2008) *Alla Prima: A Contemporary Guide to Traditional Direct Painting*. Watson-Guptill."
+bookshop: "https://uk.bookshop.org/a/18816/9780823098347"
+amazon: "https://www.amazon.co.uk/dp/0823098346?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823098347"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A guide to painting directly, wet into wet, by a teacher at the Pennsylvania Academy of the Fine Arts. It covers the history of the method and step-by-step lessons in drawing, brushwork and colour.
 
 ## Why it matters
 
+Recommended in a thread for an advanced painter about to become a professional.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2008025029).
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "burke-philosophical-enquiry-sublime-and-beautiful"
 title: "A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful"
 creator: "Edmund Burke"
-year:
+year: 1757
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780140436259"
+lccn: "99226859"
+citation: "Burke, E. (1998) *A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful and Other Pre-Revolutionary Writings*. Edited by D. Womersley. Penguin."
+bookshop: "https://uk.bookshop.org/a/18816/9780140436259"
+amazon: "https://www.amazon.co.uk/dp/0140436251?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780140436259"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Burke's treatise separating the beautiful, which pleases, from the sublime, which thrills through terror and vastness. It fed directly into Romantic art and later aesthetics.
 
 ## Why it matters
 
+Named in an 'Essential reading?' thread, where the commenter argued that essential reading is the history of ideas.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records (first edition 1757, LCCN 82465682; this edition LCCN 99226859).
 
 ## Recommended in
 

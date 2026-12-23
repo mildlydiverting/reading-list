@@ -2,11 +2,13 @@
 id: "hawthorne-hawthorne-painting"
 title: "Hawthorne on Painting"
 creator: "Charles W. Hawthorne"
-year:
+year: 1938
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+lccn: "60050099"
+citation: "Hawthorne, C.W. (1960) *Hawthorne on Painting*. Dover Publications."
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Notes from Charles Hawthorne's painting classes at his Cape Cod School of Art, collected by his students after his death. Short, direct remarks on seeing colour, value and the big shapes before detail.
 
 ## Why it matters
 
+Recommended in a thread on books for an advanced painter as a collection of an artist's teachings to his students.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the Dover reprint (LCCN 60050099) and the first edition, Pitman, 1938 (LCCN 39000570). The Dover record gives no ISBN.
 
 ## Recommended in
 

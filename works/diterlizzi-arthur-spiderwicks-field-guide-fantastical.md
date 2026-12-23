@@ -2,11 +2,17 @@
 id: "diterlizzi-arthur-spiderwicks-field-guide-fantastical"
 title: "Arthur Spiderwick's Field Guide to the Fantastical World Around You"
 creator: "Tony DiTerlizzi and Holly Black"
-year:
+year: 2005
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780689859410"
+lccn: "2006295043"
+citation: "DiTerlizzi, T. and Black, H. (2005) *Arthur Spiderwick's Field Guide to the Fantastical World Around You*. Simon & Schuster Books for Young Readers."
+bookshop: "https://uk.bookshop.org/a/18816/9780689859410"
+amazon: "https://www.amazon.co.uk/dp/0689859414?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780689859410"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A companion to the Spiderwick Chronicles, presented as a naturalist's field guide to faeries, goblins and other creatures. DiTerlizzi's illustrations do most of the work.
 
 ## Why it matters
 
+Named in a thread asking for favourite art books, for learning or for fun.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2006295043).
 
 ## Recommended in
 

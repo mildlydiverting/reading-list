@@ -2,11 +2,17 @@
 id: "stangos-concepts-of-modern-art"
 title: "Concepts of Modern Art: From Fauvism to Postmodernism"
 creator: "Nikos Stangos (ed.)"
-year:
+year: 1974
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780500202685"
+lccn: "93060207"
+citation: "Stangos, N. (ed.) (1994) *Concepts of Modern Art: From Fauvism to Postmodernism*. 3rd edn. Thames and Hudson."
+bookshop: "https://uk.bookshop.org/a/18816/9780500202685"
+amazon: "https://www.amazon.co.uk/dp/0500202680?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500202685"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Essays by different writers on the main movements of modern art, from Fauvism and Cubism to Pop, Minimalism and after. Each explains the ideas behind a movement.
 
 ## Why it matters
 
+Suggested for modern art in an 'Essential reading?' thread, with the warning that it has no pictures.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 93060207); first published 1974, edited with Tony Richardson (LCCN 74185888).
 
 ## Recommended in
 

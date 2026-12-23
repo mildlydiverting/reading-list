@@ -2,13 +2,19 @@
 id: "goethe-theory-of-colours"
 title: "Theory of Colours"
 creator: "Johann Wolfgang von Goethe"
-year:
+year: 1840
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Zur Farbenlehre"
   - "Theory of Colors"
+isbn: "9780486448053"
+lccn: "2006045463"
+citation: "Goethe, J.W. von (2006) *Theory of Colours*. Translated by C.L. Eastlake. Dover Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780486448053"
+amazon: "https://www.amazon.co.uk/dp/0486448053?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780486448053"
 topics: []
 score: 2
 mentions: 2
@@ -27,11 +33,15 @@ topics_suggested:
 
 ## Description
 
+Goethe's study of how we perceive colour, written against Newton's optics. It is based on his own observations of after-images, shadows and prisms, and was much read by painters.
 
 ## Why it matters
 
+Named in a thread on essential reading as part of the history of ideas, and in another as a book any Western art student of 1890 would have known.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for Eastlake's first English translation (J. Murray, 1840; LCCN 13011178) and the Dover edition cited (LCCN 2006045463). `year` is the first English edition; the German original, Zur Farbenlehre, is earlier.
 
 ## Recommended in
 

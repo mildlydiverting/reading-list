@@ -2,11 +2,17 @@
 id: "mateu-mestre-framed-ink"
 title: "Framed Ink: Drawing and Composition for Visual Storytellers"
 creator: "Marcos Mateu-Mestre"
-year:
+year: 2010
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781933492957"
+lccn: "2010923308"
+citation: "Mateu-Mestre, M. (2010) *Framed Ink: Drawing and Composition for Visual Storytellers*. Design Studio Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781933492957"
+amazon: "https://www.amazon.co.uk/dp/1933492953?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781933492957"
 topics: []
 score: 5
 mentions: 4
@@ -27,11 +33,15 @@ topics_suggested:
 
 ## Description
 
+A guide to composing images that tell a story, from single frames to sequences, by an artist who has worked in animation and comics.
 
 ## Why it matters
 
+Recommended in two threads, for drawing and composition and as a workbook for seasoned artists.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2010923308).
 
 ## Recommended in
 

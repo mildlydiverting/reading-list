@@ -2,11 +2,17 @@
 id: "jacobs-light-artist"
 title: "Light for the Artist"
 creator: "Ted Seth Jacobs"
-year:
+year: 1988
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780486493046"
+lccn: "2013032900"
+citation: "Jacobs, T.S. (2014) *Light for the Artist*. Dover Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780486493046"
+amazon: "https://www.amazon.co.uk/dp/0486493040?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780486493046"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A study of how light behaves and how to paint it: form and shadow, reflected and coloured light, and atmosphere, applied to figures, still life and landscape.
 
 ## Why it matters
 
+Recommended in a thread on self-study books that are easy to get hold of.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the Dover edition (LCCN 2013032900); first published by Watson-Guptill in 1988 (LCCN 87034497).
 
 ## Recommended in
 

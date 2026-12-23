@@ -1,12 +1,19 @@
 ---
 id: "brooks-new-oil-painting"
-title: "The New Oil Painting"
+title: "The New Oil Painting: Your Essential Guide to Materials and Safe Practices"
 creator: "Kimberly Brooks"
-year:
+year: 2021
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The New Oil Painting"
+isbn: "9781452184791"
+lccn: "2021001855"
+citation: "Brooks, K. (2021) *The New Oil Painting: Your Essential Guide to Materials and Safe Practices*. Chronicle Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781452184791"
+amazon: "https://www.amazon.co.uk/dp/1452184798?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781452184791"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# The New Oil Painting
+# The New Oil Painting: Your Essential Guide to Materials and Safe Practices
 
 ## Description
 
+A short guide to oil painting materials and studio set-up, with a focus on working without toxic solvents.
 
 ## Why it matters
 
+Recommended in a thread for an advanced painter about to start art school, for contemporary studio safety.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2021001855).
 
 ## Recommended in
 

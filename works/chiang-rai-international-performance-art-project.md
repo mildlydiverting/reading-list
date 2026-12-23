@@ -4,7 +4,7 @@ title: "Chiang Rai International Performance Art Project"
 creator: ""
 year:
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 topics: []
@@ -23,11 +23,15 @@ topics_suggested: []
 
 ## Description
 
+A gathering of performance artists in Chiang Rai, northern Thailand. In March 2026 artists from eleven countries performed on the bank of the Kok River to draw attention to its pollution, which campaigners link to mining upstream in Myanmar.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Exploring contemporary art networks in Southeast Asia”, for its 2026 edition, 'River Resistance'; the commenter knows the group personally.
 
 ## Notes
+
+Checked 21 Dec 2026: INEB article of 17 March 2026 (from Transborder News) on the 14 March 2026 performances. Organisers and website not named; the title 'River Resistance' not confirmed. #TODO - add the organisers and a link.
 
 ## Recommended in
 

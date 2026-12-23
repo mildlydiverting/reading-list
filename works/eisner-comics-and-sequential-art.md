@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Notes
 
-#TODO - Kim: check: the commenter wrote only "books by Will Eisner". Assigned to his best-known book; Graphic Storytelling and Visual Narrative is the other likely one.
+#TODO - Kim: decide: the commenter wrote only "books by Will Eisner". Assigned to his best-known book; Graphic Storytelling and Visual Narrative is the other likely one.
 
 ## Recommended in
 

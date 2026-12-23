@@ -2,11 +2,17 @@
 id: "clark-painting-of-modern-life"
 title: "The Painting of Modern Life: Paris in the Art of Manet and His Followers"
 creator: "T. J. Clark"
-year:
+year: 1985
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780394495804"
+lccn: "84005670"
+citation: "Clark, T.J. (1985) *The Painting of Modern Life: Paris in the Art of Manet and His Followers*. Knopf."
+bookshop: "https://uk.bookshop.org/a/18816/9780394495804"
+amazon: "https://www.amazon.co.uk/dp/0394495802?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780394495804"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A social history of Impressionism, reading Manet and his circle against the rebuilding of Paris, its new leisure and its class tensions.
 
 ## Why it matters
 
+Suggested in a thread asking for art historical or biographical books with a narrative.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 84005670).
 
 ## Recommended in
 

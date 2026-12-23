@@ -1,12 +1,19 @@
 ---
 id: "holmes-designing-creatures-characters"
-title: "Designing Creatures and Characters"
+title: "Designing Creatures and Characters: How to Build an Artist's Portfolio for Video Games, Film, Animation and More"
 creator: "Marc Taro Holmes"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Designing Creatures and Characters"
+isbn: "9781440344091"
+lccn: "2017385941"
+citation: "Holmes, M.T. (2016) *Designing Creatures and Characters: How to Build an Artist's Portfolio for Video Games, Film, Animation and More*. Impact Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781440344091"
+amazon: "https://www.amazon.co.uk/dp/1440344094?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781440344091"
 topics: []
 score: 1
 mentions: 1
@@ -21,15 +28,19 @@ topics_suggested:
   - "illustration"
 ---
 
-# Designing Creatures and Characters
+# Designing Creatures and Characters: How to Build an Artist's Portfolio for Video Games, Film, Animation and More
 
 ## Description
 
+A self-study course in character and creature design, set out as a series of briefs at rising levels of difficulty, each with basic goals and stretch goals.
 
 ## Why it matters
 
+Recommended in a thread on character design books for its chapter notes and good/better/best homework, with lessons that carry over to cartoon styles.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2017385941).
 
 ## Recommended in
 

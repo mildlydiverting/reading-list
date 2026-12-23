@@ -1,12 +1,19 @@
 ---
 id: "bargue-drawing-course-cours-de-dessin"
-title: "Drawing Course (Cours de dessin)"
-creator: "Charles Bargue"
-year:
+title: "Charles Bargue Drawing Course"
+creator: "Charles Bargue, with Jean-Léon Gérôme"
+year: 2003
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Drawing Course (Cours de dessin)"
+isbn: "9782867702037"
+lccn: "2013431607"
+citation: "Bargue, C. and Gérôme, J.-L. (2011) *Charles Bargue Drawing Course*. Edited by G.M. Ackerman. ACR Edition."
+bookshop: "https://uk.bookshop.org/a/18816/9782867702037"
+amazon: "https://www.amazon.co.uk/dp/2867702038?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9782867702037"
 topics: []
 score: 4
 mentions: 3
@@ -23,15 +30,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Drawing Course (Cours de dessin)
+# Charles Bargue Drawing Course
 
 ## Description
 
+A complete reprint of the Cours de dessin, nearly 200 lithographs published in Paris in the 1860s and 1870s. Students copied the plates, from casts to figures, before drawing from life.
 
 ## Why it matters
 
+Named in two threads, on learning fundamentals and on historical techniques: practise with the Bargue plates, found as books or on the Internet Archive.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2013431607). `year` is the first ACR edition (2003); the original plates date from the 1860s and 1870s.
 
 ## Recommended in
 

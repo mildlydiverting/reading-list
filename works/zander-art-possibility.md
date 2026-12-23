@@ -2,11 +2,17 @@
 id: "zander-art-possibility"
 title: "The Art of Possibility"
 creator: "Benjamin Zander and Rosamund Stone Zander"
-year:
+year: 2000
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780875847702"
+lccn: "00033537"
+citation: "Zander, R.S. and Zander, B. (2000) *The Art of Possibility*. Harvard Business School Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780875847702"
+amazon: "https://www.amazon.co.uk/dp/0875847706?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780875847702"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A conductor and a therapist offer practices for seeing situations differently and opening up possibility, illustrated with stories from music and life.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 00033537).
 
 ## Recommended in
 

@@ -3,10 +3,17 @@ id: "robert-crumb"
 title: "R. Crumb"
 creator: ""
 year:
+born: 1943
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "http://www.rcrumb.com"
+wikipedia: "https://en.wikipedia.org/wiki/Robert_Crumb"
+wikidata: "Q435278"
+ulan: "500117024"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+American cartoonist and a founder of the underground comix movement. His crowded, cross-hatched drawings fill sketchbooks as well as comics.
 
 ## Why it matters
 
+Named in the Reddit thread “Favorite book of drawings/sketches”: the commenter keeps a book of his drawings.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q435278), checked 21 Dec 2026.
 
 ## Recommended in
 

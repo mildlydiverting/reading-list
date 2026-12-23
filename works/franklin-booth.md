@@ -3,11 +3,18 @@ id: "franklin-booth"
 title: "Franklin Booth"
 creator: ""
 year:
+born: 1874
+died: 1948
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Franklin Booth books"
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Franklin_Booth"
+wikidata: "Q5491311"
+ulan: "500010139"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested: []
 
 ## Description
 
+American illustrator whose pen-and-ink drawings imitate the look of wood engraving. His dense, finely lined work appeared in magazines and books in the early twentieth century.
 
 ## Why it matters
 
+One of the commenter's favourites in the Reddit thread “What’s a reference or art book you can’t live without”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q5491311), checked 21 Dec 2026.
 
 ## Recommended in
 

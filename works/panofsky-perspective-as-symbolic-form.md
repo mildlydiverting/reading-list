@@ -2,11 +2,17 @@
 id: "panofsky-perspective-as-symbolic-form"
 title: "Perspective as Symbolic Form"
 creator: "Erwin Panofsky"
-year:
+year: 1991
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780942299526"
+lccn: "91010716"
+citation: "Panofsky, E. (1991) *Perspective as Symbolic Form*. Zone Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780942299526"
+amazon: "https://www.amazon.co.uk/dp/0942299523?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780942299526"
 topics: []
 score: 2
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+Panofsky's essay arguing that linear perspective is not simply a correct way of seeing but a convention that expresses a culture's idea of space. He traces it from antiquity to the Renaissance.
 
 ## Why it matters
 
+Suggested in an r/ArtHistory thread as a dense read that might answer the original poster's questions about realism and perspective.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 91010716). `year` is the first English edition. #TODO - add the translator to the citation (not given in the record).
 
 ## Recommended in
 

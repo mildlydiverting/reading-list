@@ -33,7 +33,7 @@ topics_suggested:
 
 ## Notes
 
-#TODO - named in the thread as "Norton's History of Art, Global View"; the commenter confirmed it is the Thames & Hudson book by Robertson and Hutton. Several editions and a 2026 concise edition exist: choose which to cite.
+#TODO - Kim: choose an edition: named in the thread as "Norton's History of Art, Global View"; the commenter confirmed it is the Thames & Hudson book by Robertson and Hutton. Several editions and a 2026 concise edition exist: choose which to cite.
 
 ## Recommended in
 

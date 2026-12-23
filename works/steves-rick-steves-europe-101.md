@@ -1,12 +1,18 @@
 ---
 id: "steves-rick-steves-europe-101"
 title: "Rick Steves' Europe 101: History and Art for the Traveler"
-creator: "Rick Steves"
-year:
+creator: "Rick Steves and Gene Openshaw"
+year: 1984
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781562615352"
+lccn: "00057598"
+citation: "Steves, R. and Openshaw, G. (2000) *Rick Steves' Europe 101: History and Art for the Traveler*. 6th edn. Avalon Travel."
+bookshop: "https://uk.bookshop.org/a/18816/9781562615352"
+amazon: "https://www.amazon.co.uk/dp/1562615351?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781562615352"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,17 @@ topics_suggested: []
 
 ## Description
 
+A traveller's crash course in European history and art, from prehistory to the twentieth century, written to help visitors make sense of what they see.
 
 ## Why it matters
 
+Suggested for someone starting out in art and architecture.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 00057598).
+
+Checked 21 Dec 2026: LC record for the first edition, Europe 101: History, Art, and Culture for the Traveler (Back Door Press, Edmonds, Wash., 1984; LCCN 84070743). `year` set to 1984.
 
 ## Recommended in
 

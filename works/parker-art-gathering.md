@@ -1,12 +1,19 @@
 ---
 id: "parker-art-gathering"
-title: "The Art of Gathering"
+title: "The Art of Gathering: How We Meet and Why It Matters"
 creator: "Priya Parker"
-year:
+year: 2018
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Art of Gathering"
+isbn: "9781594634932"
+lccn: "2021304073"
+citation: "Parker, P. (2020) *The Art of Gathering: How We Meet and Why It Matters*. Riverhead Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781594634932"
+amazon: "https://www.amazon.co.uk/dp/1594634939?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781594634932"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# The Art of Gathering
+# The Art of Gathering: How We Meet and Why It Matters
 
 ## Description
 
+A book about how to host gatherings of every kind, from meetings to dinner parties, with a clear purpose and real connection between the people there.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the paperback (LCCN 2021304073); first published 2018 (LCCN 2017058605).
 
 ## Recommended in
 

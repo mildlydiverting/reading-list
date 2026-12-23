@@ -2,11 +2,17 @@
 id: "ernst-magic-mirror-m-c-escher"
 title: "The Magic Mirror of M.C. Escher"
 creator: "Bruno Ernst"
-year:
+year: 1976
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781886155008"
+lccn: "00267517"
+citation: "Ernst, B. (1994) *The Magic Mirror of M.C. Escher*. Evergreen."
+bookshop: "https://uk.bookshop.org/a/18816/9781886155008"
+amazon: "https://www.amazon.co.uk/dp/1886155003?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781886155008"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A study of M.C. Escher's prints by a mathematician who knew him well. It explains the geometry, perspective and tessellation behind the impossible worlds.
 
 ## Why it matters
 
+Named in a thread on favourite artist books; the commenter has the Tarquin edition.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the first American edition (Random House, 1976; LCCN 75000664) and the 1994 Evergreen edition cited (LCCN 00267517). The Dutch original, De toverspiegel van M.C. Escher, is also dated 1976 in Open Library. The Tarquin edition the commenter mentions wasn't found in a catalogue.
 
 ## Recommended in
 

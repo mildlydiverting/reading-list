@@ -30,7 +30,7 @@ topics_suggested:
 
 ## Notes
 
-#TODO - name as written by the commenter; not identified. Check the spelling and add a source.
+#TODO - Kim: identify: name as written by the commenter; not identified. Check the spelling and add a source.
 
 ## Recommended in
 

@@ -1,12 +1,17 @@
 ---
 id: "campbell-artists-at-court"
 title: "Artists at Court: Image-Making and Identity, 1300-1550"
-creator: "Stephen J. Campbell (ed.)"
-year:
+creator: "Stephen J. Campbell and Evelyn S. Welch (eds)"
+year: 2004
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780914660231"
+citation: "Campbell, S.J. and Welch, E.S. (eds) (2004) *Artists at Court: Image-Making and Identity, 1300-1550*. Isabella Stewart Gardner Museum."
+bookshop: "https://uk.bookshop.org/a/18816/9780914660231"
+amazon: "https://www.amazon.co.uk/dp/0914660233?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780914660231"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,17 @@ topics_suggested:
 
 ## Description
 
+Essays from a 2002 symposium at the Isabella Stewart Gardner Museum on artists who worked for European courts between 1300 and 1550, and how court service shaped their status.
 
 ## Why it matters
 
+Part of a specialist list, given in a thread, on the artist as a social category.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Google Books and Open Library.
+
+Checked 21 Dec 2026: Google Books record for ISBN 9780914660231 gives the publisher as Isabella Stewart Gardner and Evelyn S. Welch as co-editor.
 
 ## Recommended in
 

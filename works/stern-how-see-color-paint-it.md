@@ -2,11 +2,17 @@
 id: "stern-how-see-color-paint-it"
 title: "How to See Color and Paint It"
 creator: "Arthur Stern"
-year:
+year: 1984
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780823024698"
+lccn: "83023545"
+citation: "Stern, A. (1984) *How to See Color and Paint It*. Watson-Guptill."
+bookshop: "https://uk.bookshop.org/a/18816/9780823024698"
+amazon: "https://www.amazon.co.uk/dp/0823024695?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823024698"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A course of exercises for seeing colour accurately and putting it down in paint, building from simple still lifes.
 
 ## Why it matters
 
+Suggested in a beginners' drawing thread: not about drawing, but full of exercises and great for experimenting with colour.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 83023545).
 
 ## Recommended in
 

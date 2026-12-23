@@ -2,12 +2,18 @@
 id: "kleon-keep-going"
 title: "Keep Going: 10 Ways to Stay Creative in Good Times and Bad"
 creator: "Austin Kleon"
-year:
+year: 2019
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Keep Going"
+isbn: "9781523506644"
+lccn: "2019013067"
+citation: "Kleon, A. (2019) *Keep Going: 10 Ways to Stay Creative in Good Times and Bad*. Workman Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9781523506644"
+amazon: "https://www.amazon.co.uk/dp/1523506644?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781523506644"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A short, illustrated book of ten habits for keeping up a creative practice over the long run: routines, small daily work, walks and letting go of results.
 
 ## Why it matters
 
+Recommended alongside Steal Like an Artist in a thread on recovering imagination.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2019013067).
 
 ## Recommended in
 

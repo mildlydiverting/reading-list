@@ -1,12 +1,19 @@
 ---
 id: "finch-norman-rockwell-magazine-covers"
-title: "Norman Rockwell Magazine Covers"
+title: "Norman Rockwell: 332 Magazine Covers"
 creator: "Christopher Finch"
-year:
+year: 1979
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Norman Rockwell Magazine Covers"
+isbn: "9780896590601"
+lccn: "79011064"
+citation: "Finch, C. (1979) *Norman Rockwell: 332 Magazine Covers*. Abbeville Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780896590601"
+amazon: "https://www.amazon.co.uk/dp/0896590607?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780896590601"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Norman Rockwell Magazine Covers
+# Norman Rockwell: 332 Magazine Covers
 
 ## Description
 
+A large collection of Norman Rockwell's magazine covers, mostly for the Saturday Evening Post, reproduced in order with commentary.
 
 ## Why it matters
 
+Named in a thread on favourite reference books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 79011064). The thread gave the title as 'Norman Rockwell Magazine Covers'.
 
 ## Recommended in
 

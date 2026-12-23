@@ -3,10 +3,17 @@ id: "tabaimo"
 title: "Tabaimo"
 creator: ""
 year:
+born: 1975
+died:
+nationality: "Japanese"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Tabaimo"
+wikidata: "Q3512706"
+ulan: "500475303"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Japanese artist known for animated video installations drawn in the style of ukiyo-e prints, which turn everyday Japanese life strange.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q3512706), checked 21 Dec 2026.
 
 ## Recommended in
 

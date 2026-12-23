@@ -3,10 +3,17 @@ id: "samdoesarts"
 title: "SamdoesArts"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://samdoesarts.com"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Sam Yang, a Canada-based digital illustrator known for painterly portraits and lighting, and for tutorials and process videos on YouTube and Patreon. His first art book is The Art of Sam Yang (3dtotal).
 
 ## Why it matters
 
+Recommended in the Reddit thread “Do you know any good Character Design Books?” for his Patreon and Discord, for a painterly, realistic style.
 
 ## Notes
+
+- Sources: [samdoesarts.com](https://samdoesarts.com), his X profile (Canada) and [3dtotal](https://store.3dtotal.com/products/the-art-of-sam-yang), checked 21 Dec 2026.
 
 ## Recommended in
 

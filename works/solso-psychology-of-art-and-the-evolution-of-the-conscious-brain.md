@@ -2,11 +2,17 @@
 id: "solso-psychology-of-art-and-the-evolution-of-the-conscious-brain"
 title: "The Psychology of Art and the Evolution of the Conscious Brain"
 creator: "Robert L. Solso"
-year:
+year: 2003
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780262194846"
+lccn: "2003042131"
+citation: "Solso, R.L. (2003) *The Psychology of Art and the Evolution of the Conscious Brain*. MIT Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780262194846"
+amazon: "https://www.amazon.co.uk/dp/0262194848?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780262194846"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+Solso links the making and viewing of art to the evolution of human consciousness, drawing on perception research and neuroscience.
 
 ## Why it matters
 
+Suggested as a starting point, alongside the same author's earlier book, in an r/ArtHistory request for books on art and the mind.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2003042131).
 
 ## Recommended in
 

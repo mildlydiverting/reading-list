@@ -3,10 +3,17 @@ id: "jordan-wolfson"
 title: "Jordan Wolfson"
 creator: ""
 year:
+born: 1980
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Jordan_Wolfson"
+wikidata: "Q6277138"
+ulan: "500294191"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+American artist who works with animation, video, virtual reality and animatronic figures. His work is often deliberately disturbing, using cartoon and pop imagery to provoke.
 
 ## Why it matters
 
+Named by the person asking in the Reddit thread “Contemporary artists working with animation”, with his work 'Animation, Masks' as an example of what they meant.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q6277138), checked 21 Dec 2026.
 
 ## Recommended in
 

@@ -1,12 +1,20 @@
 ---
 id: "beard-how-do-we-look"
-title: "How Do We Look: The Eye of Faith"
+title: "How Do We Look: The Body, the Divine, and the Question of Civilisation"
 creator: "Mary Beard"
-year:
+year: 2018
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Civilisations: How Do We Look / The Eye of Faith"
+  - "How Do We Look: The Eye of Faith"
+isbn: "9781631494406"
+lccn: "2018027575"
+citation: "Beard, M. (2018) *How Do We Look: The Body, the Divine, and the Question of Civilisation*. Liveright."
+bookshop: "https://uk.bookshop.org/a/18816/9781631494406"
+amazon: "https://www.amazon.co.uk/dp/1631494406?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781631494406"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +27,19 @@ venues:
 topics_suggested: []
 ---
 
-# How Do We Look: The Eye of Faith
+# How Do We Look: The Body, the Divine, and the Question of Civilisation
 
 ## Description
 
+The book of Beard's two episodes of the BBC series Civilisations. It looks at how the human body was shown in ancient art and how religions have tried to picture the divine.
 
 ## Why it matters
 
+Recommended in a thread from someone wanting to stop being 'dumb about art and architecture'.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2018027575). The UK edition is Civilisations: How Do We Look / The Eye of Faith (Profile, 2018).
 
 ## Recommended in
 

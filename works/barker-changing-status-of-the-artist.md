@@ -2,11 +2,17 @@
 id: "barker-changing-status-of-the-artist"
 title: "The Changing Status of the Artist"
 creator: "Emma Barker, Nick Webb and Kim Woods (eds)"
-year:
+year: 1999
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780300077407"
+lccn: "98023734"
+citation: "Barker, E., Webb, N. and Woods, K. (eds) (1999) *The Changing Status of the Artist*. Yale University Press in association with the Open University."
+bookshop: "https://uk.bookshop.org/a/18816/9780300077407"
+amazon: "https://www.amazon.co.uk/dp/0300077408?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780300077407"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+An Open University textbook on how the artist's social position changed in Europe from the Middle Ages to the nineteenth century, from craftsman to independent genius.
 
 ## Why it matters
 
+Part of a specialist list, given in a thread, on the artist as a social category.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 98023734).
 
 ## Recommended in
 

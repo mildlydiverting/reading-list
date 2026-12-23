@@ -2,11 +2,17 @@
 id: "gertsman-worlds-within"
 title: "Worlds Within: Opening the Medieval Shrine Madonna"
 creator: "Elina Gertsman"
-year:
+year: 2015
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780271064017"
+lccn: "2014025590"
+citation: "Gertsman, E. (2015) *Worlds Within: Opening the Medieval Shrine Madonna*. Pennsylvania State University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780271064017"
+amazon: "https://www.amazon.co.uk/dp/0271064013?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780271064017"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A study of Shrine Madonnas, late medieval statues of the Virgin that open to reveal carved and painted scenes inside, and of how worshippers looked at and handled them.
 
 ## Why it matters
 
+Suggested for the medieval period in a thread asking for art history books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2014025590).
 
 ## Recommended in
 

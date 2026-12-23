@@ -2,11 +2,12 @@
 id: "edwards-guide-to-modelling-in-clay-and-wax"
 title: "A Guide to Modelling in Clay and Wax"
 creator: "Morton Edwards"
-year:
+year: 1879
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Edwards, M. (1879) *A Guide to Modelling in Clay and Wax, or Sculptural Art Made Easy for Beginners*."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +25,16 @@ topics_suggested:
 
 ## Description
 
+A short Victorian manual for beginners in sculpture. It covers studio set-up, tools and modelling in clay and wax, with notes on casting in plaster and carving.
 
 ## Why it matters
 
+Named in a thread asking what a student artist in 1890 would have read, as a sculpture manual of the time.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record of the 1879 edition (id emIDAAAAQAAJ) and Open Library (works/OL20485704W). Modern reprints exist, e.g. Read Books, 2016 (ISBN 9781473356702).
+#TODO - add the 1879 publisher; the records found don't give it.
 
 ## Recommended in
 

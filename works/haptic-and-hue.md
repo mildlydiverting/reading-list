@@ -1,13 +1,14 @@
 ---
 id: "haptic-and-hue"
 title: "Haptic & Hue"
-creator: ""
+creator: "Jo Andrews"
 year:
 type: "podcast"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Haptic and Hue"
+url: "https://hapticandhue.com/"
 topics: []
 score: 1
 mentions: 1
@@ -25,13 +26,15 @@ topics_suggested:
 
 ## Description
 
+A podcast about the history of textiles, hosted by Jo Andrews since 2020: how cloth is made, and what it has meant to the people who make and use it.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Looking for book/source recommendations on the colonial suppression & erasure of traditional crafts” for its episode on the dog hair blankets of the Coast Salish people, woven from specially bred woolly dogs and largely destroyed under colonial rule.
 
 ## Notes
 
-#TODO - the episode named is no. 65, on the dog hair blankets of the Coast Salish people; add the podcast link and host.
+Checked 21 Dec 2026: Apple Podcasts page (host, 2020–2026); Audible episode page for 'The Dog Hair Blankets of the Coast Salish People' (series 7). The episode number wasn't shown, so '65' is not confirmed. hapticandhue.com is from the Audible page and was not opened.
 
 ## Recommended in
 

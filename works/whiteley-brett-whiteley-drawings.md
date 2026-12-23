@@ -1,12 +1,18 @@
 ---
 id: "whiteley-brett-whiteley-drawings"
 title: "Brett Whiteley: Drawings"
-creator: "Brett Whiteley"
-year:
+creator: "Lou Klepac"
+year: 2014
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780646923574"
+url: "https://openlibrary.org/works/OL32661812W"
+citation: "Klepac, L. (2014) *Brett Whiteley Drawings*."
+bookshop: "https://uk.bookshop.org/a/18816/9780646923574"
+amazon: "https://www.amazon.co.uk/dp/0646923579?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780646923574"
 topics: []
 score: 1
 mentions: 1
@@ -24,13 +30,15 @@ topics_suggested:
 
 ## Description
 
+A 220-page book of Brett Whiteley's drawings, edited by Lou Klepac.
 
 ## Why it matters
 
+Named in a thread on favourite books of drawings; the commenter calls Whiteley Australia's best-known artist.
 
 ## Notes
 
-#TODO - title from the Beagle Press page the commenter linked; check publisher and year.
+Creator, year and ISBN from Google Books and Open Library, 21 Dec 2026. #TODO - publisher not in either record (the commenter linked a Beagle Press page); add it to the citation.
 
 ## Recommended in
 

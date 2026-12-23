@@ -3,11 +3,18 @@ id: "rene-magritte"
 title: "René Magritte"
 creator: ""
 year:
+born: 1898
+died: 1967
+nationality: "Belgian"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Magritte"
+url: "https://www.magritte.be/en/"
+wikipedia: "https://en.wikipedia.org/wiki/Ren%C3%A9_Magritte"
+wikidata: "Q7836"
+ulan: "500022967"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested: []
 
 ## Description
 
+Belgian Surrealist painter. His calmly painted pictures of everyday things in impossible situations question how images and words relate to the world.
 
 ## Why it matters
 
+Suggested in the Reddit thread “What shall I study next?”: “adored; very relevant”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q7836), checked 21 Dec 2026.
 
 ## Recommended in
 

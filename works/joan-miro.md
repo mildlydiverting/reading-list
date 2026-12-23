@@ -3,10 +3,17 @@ id: "joan-miro"
 title: "Joan Miró"
 creator: ""
 year:
+born: 1893
+died: 1983
+nationality: "Spanish"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Joan_Mir%C3%B3"
+wikidata: "Q152384"
+ulan: "500014094"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Catalan painter, sculptor and ceramicist. His playful signs, stars and biomorphic shapes made him one of the best-known artists linked to Surrealism.
 
 ## Why it matters
 
+Named in the Reddit thread “Favorite book of drawings/sketches”: the commenter keeps a book of his drawings.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q152384), checked 21 Dec 2026.
 
 ## Recommended in
 

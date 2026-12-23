@@ -2,11 +2,17 @@
 id: "baxandall-giotto-and-the-orators"
 title: "Giotto and the Orators: Humanist Observers of Painting in Italy and the Discovery of Pictorial Composition, 1350-1450"
 creator: "Michael Baxandall"
-year:
+year: 1971
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780198171782"
+lccn: "79851462"
+citation: "Baxandall, M. (1971) *Giotto and the Orators: Humanist Observers of Painting in Italy and the Discovery of Pictorial Composition, 1350-1450*. Clarendon Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780198171782"
+amazon: "https://www.amazon.co.uk/dp/0198171781?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780198171782"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A study of how Italian humanists wrote about painting, and how the language of rhetoric gave Alberti the idea of pictorial composition.
 
 ## Why it matters
 
+Part of a specialist list, given in a thread, on the artist as a social category.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 79851462).
 
 ## Recommended in
 

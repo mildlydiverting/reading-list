@@ -3,10 +3,17 @@ id: "shusaku-kaji"
 title: "Shusaku Kaji"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://shusakukaji.com"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Osaka-based artist who makes abstract audiovisual works with electrical signals, video synthesisers and modular systems, in a mix of analogue and digital processes.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”, for his work on Instagram.
 
 ## Notes
+
+- Sources: [the artist's site](https://shusakukaji.com) and [Kinomural](https://kinomural.com/en/artysta/shusaku-kaji/), checked 21 Dec 2026.
 
 ## Recommended in
 

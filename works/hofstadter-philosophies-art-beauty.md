@@ -2,11 +2,13 @@
 id: "hofstadter-philosophies-art-beauty"
 title: "Philosophies of Art and Beauty: Selected Readings in Aesthetics from Plato to Heidegger"
 creator: "Albert Hofstadter and Richard Kuhns (eds)"
-year:
+year: 1964
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+lccn: "64018941"
+citation: "Hofstadter, A. and Kuhns, R. (eds) (1964) *Philosophies of Art and Beauty: Selected Readings in Aesthetics from Plato to Heidegger*. Modern Library."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A large anthology of key writings on art and beauty, from Plato and Aristotle through Kant and Hegel to Heidegger, with introductions to each thinker.
 
 ## Why it matters
 
+Offered in a thread on the psychology of art as a dense, classic reader in aesthetic philosophy.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 64018941). The record gives no ISBN.
 
 ## Recommended in
 

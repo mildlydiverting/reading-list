@@ -2,11 +2,16 @@
 id: "nintendo-art-of-splatoon-3"
 title: "The Art of Splatoon 3"
 creator: "Nintendo"
-year:
+year: 2026
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781506754871"
+citation: "Nintendo (2026) *The Art of Splatoon 3*. Dark Horse Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781506754871"
+amazon: "https://www.amazon.co.uk/dp/1506754872?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781506754871"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+The official art book for the third Splatoon game: 400 pages of characters, weapons, gear, maps, storyboards and comics, with notes from the developers.
 
 ## Why it matters
 
+Recommended in a thread asking for video game art books, with the comment that the Splatoon 2 and 3 books are both good.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record (Dark Horse, 1 December 2026). #TODO - Google gives the publisher as Dark Horse Comics; check the imprint on the book.
 
 ## Recommended in
 

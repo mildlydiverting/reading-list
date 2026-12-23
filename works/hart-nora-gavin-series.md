@@ -4,10 +4,11 @@ title: "Nora Gavin series"
 creator: "Erin Hart"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Nora Gavin"
+url: "https://en.wikipedia.org/wiki/Erin_Hart"
 topics: []
 score: 1
 mentions: 1
@@ -24,13 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Four crime novels by Erin Hart, set mostly in Ireland, in which the pathologist Nora Gavin and the archaeologist Cormac Maguire investigate remains and objects found in Irish bogs: *Haunted Ground* (2003), *Lake of Sorrows* (2004), *False Mermaid* (2010) and *The Book of Killowen* (2013).
 
 ## Why it matters
 
+Offered in the Reddit thread “Art History Book Suggestions” as not quite what was asked, but loosely based on Irish archaeological and art-historical discoveries.
 
 ## Notes
 
-#TODO - fiction series (Erin Hart), not art history; the commenter says it is loosely based on Irish archaeological and art-historical discoveries. Confirm the first title (Haunted Ground) and whether it belongs on the list.
+Checked 21 Dec 2026 against Wikipedia (titles and years). First title confirmed as *Haunted Ground*. #TODO - Kim: decide whether fiction belongs on the list.
 
 ## Recommended in
 

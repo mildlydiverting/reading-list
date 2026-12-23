@@ -9,7 +9,11 @@ checked: false
 aliases: []
 series:
   - "vitamin-series"
-openlibrary: "https://openlibrary.org/works/OL17493239W"
+isbn: "9780714856421"
+citation: "Demos, T.J. (2009) *Vitamin Ph: New Perspectives in Photography*. Phaidon Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780714856421"
+amazon: "https://www.amazon.co.uk/dp/0714856428?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780714856421"
 topics: []
 score: 0
 mentions: 1
@@ -36,7 +40,7 @@ Part of Phaidon's Vitamin series on current art by medium; recommended in a guid
 
 ## Notes
 
-#TODO - no ISBN confirmed in a catalogue.
+Checked 21 Dec 2026: Google Books record for the Phaidon paperback (2009, ISBN 9780714856421, 352 pages, introduction by T.J. Demos); the hardback first appeared in 2006 (Open Library). New ISBN, so shop links need building.
 
 ## Recommended in
 

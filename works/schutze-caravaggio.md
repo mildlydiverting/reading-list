@@ -2,11 +2,16 @@
 id: "schutze-caravaggio"
 title: "Caravaggio: The Complete Works"
 creator: "Sebastian Schütze"
-year:
+year: 2009
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9783836555814"
+citation: "Schütze, S. (2015) *Caravaggio: The Complete Works*. Taschen."
+bookshop: "https://uk.bookshop.org/a/18816/9783836555814"
+amazon: "https://www.amazon.co.uk/dp/3836555816?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783836555814"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+A catalogue of all of Caravaggio's paintings, with large reproductions. Introductory chapters follow his career from training in Milan, through success in papal Rome, to his last years in Naples, Malta and Sicily.
 
 ## Why it matters
 
+The original poster of an r/ArtHistory thread named it as the reference book they use most.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Open Library record for ISBN 9783836555814 (Taschen, 2015) and Hardcover (first published 2009).
 
 ## Recommended in
 

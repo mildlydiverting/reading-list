@@ -2,11 +2,17 @@
 id: "taylor-condition-the-ageing-of-art"
 title: "Condition: The Ageing of Art"
 creator: "Paul Taylor"
-year:
+year: 2015
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781907372797"
+lccn: "2015510839"
+citation: "Taylor, P. (2015) *Condition: The Ageing of Art*. Paul Holberton Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9781907372797"
+amazon: "https://www.amazon.co.uk/dp/1907372792?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781907372797"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A guide, from the viewer's side, to how paintings change over centuries: cracking, darkening, fading and the effects of restoration. It helps readers judge how far a picture has altered since it was made.
 
 ## Why it matters
 
+Recommended as a good introduction to how paintings change over time.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2015510839).
 
 ## Recommended in
 

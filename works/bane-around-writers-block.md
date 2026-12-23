@@ -2,11 +2,17 @@
 id: "bane-around-writers-block"
 title: "Around the Writer's Block: Using Brain Science to Solve Writer's Resistance"
 creator: "Rosanne Bane"
-year:
+year: 2012
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781585428717"
+lccn: "2012014826"
+citation: "Bane, R. (2012) *Around the Writer's Block: Using Brain Science to Solve Writer's Resistance*. Jeremy P. Tarcher/Penguin."
+bookshop: "https://uk.bookshop.org/a/18816/9781585428717"
+amazon: "https://www.amazon.co.uk/dp/158542871X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781585428717"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A creativity coach explains procrastination and blocks as the brain's stress response, and sets out habits to get past them.
 
 ## Why it matters
 
+On the original poster's own list, in a thread asking for books and films that explain and enhance creativity; the poster is a coach building a bibliography.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2012014826).
 
 ## Recommended in
 

@@ -3,10 +3,17 @@ id: "jackson-pollock"
 title: "Jackson Pollock"
 creator: ""
 year:
+born: 1912
+died: 1956
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Jackson_Pollock"
+wikidata: "Q37571"
+ulan: "500015134"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+American painter and a leading Abstract Expressionist, known for poured and dripped paintings made on the floor.
 
 ## Why it matters
 
+Named in the Reddit thread “Favorite book of drawings/sketches”: the commenter keeps a book of his drawings.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q37571), checked 21 Dec 2026.
 
 ## Recommended in
 

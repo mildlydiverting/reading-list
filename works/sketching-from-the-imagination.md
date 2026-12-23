@@ -1,10 +1,10 @@
 ---
 id: "sketching-from-the-imagination"
 title: "Sketching from the Imagination"
-creator: ""
+creator: "3dtotal Publishing"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 topics: []
@@ -24,11 +24,15 @@ topics_suggested:
 
 ## Description
 
+A series from 3dtotal Publishing, each volume showing the sketchbooks of around fifty artists on a theme (such as fantasy, characters or creatures), with short insights into how they work.
 
 ## Why it matters
 
+The series as a whole was recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)”.
 
 ## Notes
+
+Checked 21 Dec 2026: LC record for *Sketching from the Imagination: Magic and Myth* (LCCN 2022481120; 3dtotal, Worcester, 2022; about fifty artists). Other volume themes from the series title pattern, not checked. #TODO - check the other volume titles.
 
 ## Recommended in
 

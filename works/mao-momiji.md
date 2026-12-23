@@ -3,10 +3,17 @@ id: "mao-momiji"
 title: "Mao Momiji"
 creator: ""
 year:
+born: 1982
+died:
+nationality: "Japanese"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "http://komorebi-note.com/"
+wikipedia:
+wikidata: "Q11280102"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Japanese manga artist and illustrator.
 
 ## Why it matters
 
+Recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)”: the commenter says she is amazing at drawing food.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q11280102) (“Japanese mangaka and illustrator”, born 1982), checked 21 Dec 2026.
 
 ## Recommended in
 

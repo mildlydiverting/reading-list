@@ -3,11 +3,18 @@ id: "patrick-j-jones"
 title: "Patrick J. Jones"
 creator: ""
 year:
+born:
+died:
+nationality: "British"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Patrick J. Jones books"
+url: "http://www.pjartworks.com"
+wikipedia: "https://en.wikipedia.org/wiki/Patrick_J._Jones"
+wikidata: "Q30673092"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+British fantasy artist and oil painter who also teaches figure drawing and painting through books and videos.
 
 ## Why it matters
 
+Recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)” for his fantasy oil paintings, and for his books on anatomy and oil painting.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q30673092), checked 21 Dec 2026.
 
 ## Recommended in
 

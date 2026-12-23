@@ -1,12 +1,19 @@
 ---
 id: "de-kooning-drawing-art-institute-of-chicago"
-title: "Willem de Kooning drawing exhibition book (Art Institute of Chicago)"
-creator: ""
-year:
+title: "Willem de Kooning Drawing"
+creator: "Kevin Salatino and Mel Becker Solomon (eds)"
+year: 2026
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Willem de Kooning drawing exhibition book (Art Institute of Chicago)"
+isbn: "9780300288544"
+lccn: "2026930824"
+citation: "Salatino, K. and Solomon, M. B. (eds) (2026) *Willem de Kooning Drawing*. The Art Institute of Chicago."
+bookshop: "https://uk.bookshop.org/a/18816/9780300288544"
+amazon: "https://www.amazon.co.uk/dp/0300288549?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780300288544"
 topics: []
 score: 1
 mentions: 1
@@ -20,17 +27,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Willem de Kooning drawing exhibition book (Art Institute of Chicago)
+# Willem de Kooning Drawing
 
 ## Description
 
+The catalogue of the Art Institute of Chicago and Rijksmuseum exhibition of more than 200 de Kooning works. It argues that drawing underlay everything he made, and that he blurred the line between drawing and painting.
 
 ## Why it matters
 
+Named in a thread on favourite books of drawings as the new book accompanying the exhibition.
 
 ## Notes
 
-#TODO - the commenter described it only as the new book accompanying the Art Institute of Chicago's de Kooning drawing show. Identify.
+Identified 21 Dec 2026 from the Library of Congress record (LCCN 2026930824; Art Institute of Chicago, first edition, 2026; distributed by Yale University Press). Contributors include Margaret Holben Ellis, Charlotte Healy and Robert Storr.
 
 ## Recommended in
 

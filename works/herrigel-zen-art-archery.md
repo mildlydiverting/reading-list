@@ -2,11 +2,17 @@
 id: "herrigel-zen-art-archery"
 title: "Zen in the Art of Archery"
 creator: "Eugen Herrigel"
-year:
+year: 1953
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780679722977"
+lccn: "89005319"
+citation: "Herrigel, E. (1989) *Zen in the Art of Archery*. Translated by R.F.C. Hull. Vintage Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780679722977"
+amazon: "https://www.amazon.co.uk/dp/0679722971?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780679722977"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A German philosopher's account of six years learning Japanese archery from a Zen master in the 1920s, and of trying to stop willing the shot. A short book that has been widely read as being about any discipline or craft.
 
 ## Why it matters
 
+On the original poster's own list in a thread on books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the Vintage edition (LCCN 89005319) and the first English edition, Pantheon, 1953 (LCCN 53009945). `year` is the first English edition; the German original is earlier.
 
 ## Recommended in
 

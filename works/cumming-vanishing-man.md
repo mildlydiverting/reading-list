@@ -2,11 +2,16 @@
 id: "cumming-vanishing-man"
 title: "The Vanishing Man: In Pursuit of Velázquez"
 creator: "Laura Cumming"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780701188450"
+citation: "Cumming, L. (2016) *The Vanishing Man: In Pursuit of Velázquez*. Penguin Random House."
+bookshop: "https://uk.bookshop.org/a/18816/9780701188450"
+amazon: "https://www.amazon.co.uk/dp/0701188456?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780701188450"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+The story of a Victorian bookseller who became obsessed with a portrait he believed was a lost Velázquez, told alongside Velázquez's own life.
 
 ## Why it matters
 
+Recommended in a thread asking for art books with a narrative: non-fiction by a proper art critic, very readable.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Open Library and Google Books (no LC record found).
 
 ## Recommended in
 

@@ -2,12 +2,18 @@
 id: "siegler-signs-of-resistance"
 title: "Signs of Resistance: A Visual History of Protest in America"
 creator: "Bonnie Siegler"
-year:
+year: 2018
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Signs of Resistance"
+isbn: "9781579658663"
+lccn: "2018285966"
+citation: "Siegler, B. (2018) *Signs of Resistance: A Visual History of Protest in America*. Artisan."
+bookshop: "https://uk.bookshop.org/a/18816/9781579658663"
+amazon: "https://www.amazon.co.uk/dp/1579658660?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781579658663"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+A visual history of American protest through its signs, posters and images, from the revolutionary period and women's suffrage to civil rights, Vietnam and the Women's March.
 
 ## Why it matters
 
+Suggested in a thread asking for books about art in protest as a gift; the commenter was buying it for their own father.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2018285966).
 
 ## Recommended in
 

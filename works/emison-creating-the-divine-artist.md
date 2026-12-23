@@ -2,11 +2,17 @@
 id: "emison-creating-the-divine-artist"
 title: "Creating the \"Divine\" Artist: From Dante to Michelangelo"
 creator: "Patricia A. Emison"
-year:
+year: 2004
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9789004137097"
+lccn: "2004043500"
+citation: "Emison, P.A. (2004) *Creating the \"Divine\" Artist: From Dante to Michelangelo*. Brill."
+bookshop: "https://uk.bookshop.org/a/18816/9789004137097"
+amazon: "https://www.amazon.co.uk/dp/9004137092?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9789004137097"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A scholarly study of how the idea of the artist as a divinely gifted genius took shape in Italy between Dante and Michelangelo, and how writers and artists built that reputation.
 
 ## Why it matters
 
+Part of a specialist list, given in a thread, on the artist as a social category in medieval and Renaissance Europe.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2004043500).
 
 ## Recommended in
 

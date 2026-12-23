@@ -1,12 +1,13 @@
 ---
 id: "edaya"
-title: "EDAYA"
+title: "EDAYA Crafts and Design Studio"
 creator: ""
 year:
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "EDAYA"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +20,19 @@ venues:
 topics_suggested: []
 ---
 
-# EDAYA
+# EDAYA Crafts and Design Studio
 
 ## Description
 
+A bamboo craft and design studio in Tuba, Benguet, in the Philippine Cordillera, founded by the Kalinga artisan Edgar Banasan and the Japanese researcher and cultural producer Ayaka Yamashita. It runs workshops, makes bamboo instruments and installations, and holds an annual Cordillera Bamboo Day.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Exploring contemporary art networks in Southeast Asia”; the commenter knows the group personally.
 
 ## Notes
+
+Checked 21 Dec 2026: Pressenza article, November 2026. Official website not found. #TODO - add the official website.
 
 ## Recommended in
 

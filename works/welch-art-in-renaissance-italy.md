@@ -2,12 +2,17 @@
 id: "welch-art-in-renaissance-italy"
 title: "Art in Renaissance Italy, 1350-1500"
 creator: "Evelyn Welch"
-year:
+year: 2000
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Art in Renaissance Italy"
+isbn: "9780192842794"
+citation: "Welch, E. (2000) *Art in Renaissance Italy, 1350–1500*. Oxford University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780192842794"
+amazon: "https://www.amazon.co.uk/dp/019284279X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780192842794"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A volume in the Oxford History of Art that looks at Italian Renaissance art through the people who made, paid for and used it, across the whole peninsula and not just Florence.
 
 ## Why it matters
 
+A commenter's course textbook, suggested in a thread asking for a book on the Renaissance; the original poster found it very readable.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Open Library and Google Books records for ISBN 9780192842794.
 
 ## Recommended in
 

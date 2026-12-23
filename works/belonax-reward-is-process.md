@@ -1,12 +1,14 @@
 ---
 id: "belonax-reward-is-process"
-title: "The Reward Is the Process"
+title: "The Reward Is in the Process"
 creator: "Tim Belonax"
-year:
+year: 2014
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Reward Is the Process"
+citation: "Belonax, T. (2014) *The Reward Is in the Process*. Blurb."
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +22,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# The Reward Is the Process
+# The Reward Is in the Process
 
 ## Description
 
+A self-published book of process-based creative assignments, made to be opened at random. It pays homage to John Baldessari's class assignments and Brian Eno's Oblique Strategies.
 
 ## Why it matters
 
+Named in a thread asking for books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Hardcover, the only record found. #TODO - no library or ISBN record; title and year from Hardcover only.
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "lord-art-and-queer-culture"
 title: "Art and Queer Culture"
 creator: "Catherine Lord and Richard Meyer"
-year:
+year: 2013
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780714878348"
+lccn: "2019007602"
+citation: "Lord, C. and Meyer, R. (2019) *Art & Queer Culture*. Rev. edn. Phaidon."
+bookshop: "https://uk.bookshop.org/a/18816/9780714878348"
+amazon: "https://www.amazon.co.uk/dp/0714878340?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780714878348"
 topics: []
 score: 2
 mentions: 2
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A survey of art that has shaped or responded to queer sexualities since the late nineteenth century, with an essay, over 200 works and a section of documents.
 
 ## Why it matters
 
+Recommended in two r/ArtHistory threads: for marginalised artists, and as good essential reading.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2019007602). First edition Phaidon, 2013 (LCCN 2013443831).
 
 ## Recommended in
 

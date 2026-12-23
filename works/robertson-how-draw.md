@@ -1,12 +1,19 @@
 ---
 id: "robertson-how-draw"
-title: "How to Draw"
-creator: "Scott Robertson"
-year:
+title: "How to Draw: Drawing and Sketching Objects and Environments from Your Imagination"
+creator: "Scott Robertson and Thomas Bertling"
+year: 2013
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "How to Draw"
+isbn: "9781933492735"
+lccn: "2013943344"
+citation: "Robertson, S. and Bertling, T. (2013) *How to Draw: Drawing and Sketching Objects and Environments from Your Imagination*. Design Studio Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781933492735"
+amazon: "https://www.amazon.co.uk/dp/1933492732?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781933492735"
 topics: []
 score: 10
 mentions: 7
@@ -22,15 +29,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# How to Draw
+# How to Draw: Drawing and Sketching Objects and Environments from Your Imagination
 
 ## Description
 
+A thorough course in perspective and construction drawing for designers and concept artists, building objects and environments from the imagination.
 
 ## Why it matters
 
+Named in two threads on fundamentals: one commenter called it useful but dry, another said it underpins many concept artists' careers.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2013943344).
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "kempers-painting-power-and-patronage"
 title: "Painting, Power and Patronage: The Rise of the Professional Artist in the Italian Renaissance"
 creator: "Bram Kempers"
-year:
+year: 1992
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780140124880"
+lccn: "95159908"
+citation: "Kempers, B. (1994) *Painting, Power and Patronage: The Rise of the Professional Artist in the Italian Renaissance*. Penguin Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780140124880"
+amazon: "https://www.amazon.co.uk/dp/0140124888?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780140124880"
 topics: []
 score: 2
 mentions: 2
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A sociological history of how painters in Renaissance Italy became professionals, through their dealings with religious orders, city governments, courts and the papacy.
 
 ## Why it matters
 
+Part of a specialist list in an r/ArtHistory thread on the artist as a social category, and suggested again in a thread on graduate school readings.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the Penguin paperback (LCCN 95159908). First English edition Allen Lane, 1992 (LCCN 92071575); the Dutch original, Kunst, macht en mecenaat, is 1987.
 
 ## Recommended in
 

@@ -3,10 +3,17 @@ id: "jon-gillie"
 title: "Jon Gillie"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://vimeo.com/jonathangillie"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Jonathan Gillie, an animator based in Nottingham who has worked in moving image since 1997. His layered, optically intense animations sit between figuration and abstraction and avoid narrative.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”, for his work on Instagram.
 
 ## Notes
+
+- Sources: [Kinomural](https://kinomural.com/en/artysta/jon-gillie/) and [Edge of Frame](https://edgeofframe.substack.com/p/jonathan-gillie), checked 21 Dec 2026. Full name Jonathan Gillie; the thread gave the handle only.
 
 ## Recommended in
 

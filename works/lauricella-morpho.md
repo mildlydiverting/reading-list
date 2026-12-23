@@ -4,11 +4,12 @@ title: "Morpho"
 creator: "Michel Lauricella"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Morpho (series)"
   - "Morpho: Simplified Anatomy for Artists"
+url: "https://lccn.loc.gov/2018955182"
 topics: []
 score: 10
 mentions: 9
@@ -29,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A series of small, inexpensive anatomy books by the French artist and teacher Michel Lauricella. They reduce the body to a few simple forms that can be combined into any pose, with clean drawings and very little text. Separate volumes cover topics such as hands and feet.
 
 ## Why it matters
 
+One of the most recommended anatomy books in these threads: praised for its interlocking forms, its simple, clean drawings, its small size and its price. Some debated it against Loomis.
 
 ## Notes
+
+Checked 21 Dec 2026: LC record for *Morpho: Anatomy for Artists: Simplified Forms* (LCCN 2018955182; Rocky Nook, 2019; ISBN 9781681984483). Other volumes named in the threads (hands and feet, skin folds) not checked in a catalogue.
 
 ## Recommended in
 

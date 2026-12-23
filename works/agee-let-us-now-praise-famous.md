@@ -7,8 +7,12 @@ type: "book"
 status: "enriched"
 checked: false
 aliases: []
+isbn: "9780618127498"
 lccn: "41013770"
-openlibrary: "https://openlibrary.org/works/OL116335W"
+citation: "Agee, J. and Evans, W. (2001) *Let Us Now Praise Famous Men: Three Tenant Families*. Houghton Mifflin."
+bookshop: "https://uk.bookshop.org/a/18816/9780618127498"
+amazon: "https://www.amazon.co.uk/dp/0618127496?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780618127498"
 lc_subjects:
   - "Alabama -- Social conditions"
 topics: []
@@ -37,7 +41,7 @@ A landmark of documentary writing and photography, and of the ethics of represen
 
 ## Notes
 
-#TODO - no in-print edition confirmed in a catalogue, so no ISBN or shop links yet.
+Checked 21 Dec 2026: Google Books record for the Houghton Mifflin paperback (2001, ISBN 9780618127498), the current in-print edition; first published 1941 (LC 41013770). New ISBN, so shop links need building.
 
 ## Recommended in
 

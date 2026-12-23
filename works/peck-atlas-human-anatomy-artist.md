@@ -2,11 +2,17 @@
 id: "peck-atlas-human-anatomy-artist"
 title: "Atlas of Human Anatomy for the Artist"
 creator: "Stephen Rogers Peck"
-year:
+year: 1951
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780195030952"
+lccn: "81016848"
+citation: "Peck, S.R. (1982) *Atlas of Human Anatomy for the Artist*. Oxford University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780195030952"
+amazon: "https://www.amazon.co.uk/dp/0195030958?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780195030952"
 topics: []
 score: 2
 mentions: 2
@@ -26,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+A long-standing anatomy reference for artists, with clear plates of bones and muscles and notes on how they shape the surface of the body.
 
 ## Why it matters
 
+In one commenter's top five anatomy books in a thread on learning to draw the human form, and assigned in college for another commenter in a thread on figure drawing references.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the 1982 printing (LCCN 81016848); first published 1951 (LCCN 51010735).
 
 ## Recommended in
 

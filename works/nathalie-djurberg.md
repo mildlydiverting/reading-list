@@ -3,10 +3,17 @@ id: "nathalie-djurberg"
 title: "Nathalie Djurberg"
 creator: ""
 year:
+born: 1978
+died:
+nationality: "Swedish"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Nathalie_Djurberg"
+wikidata: "Q275494"
+ulan: "500475059"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Swedish artist who makes clay stop-motion films, often unsettling fables about desire and violence, with music by her partner Hans Berg.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”, together with Hans Berg.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q275494), checked 21 Dec 2026.
 
 ## Recommended in
 

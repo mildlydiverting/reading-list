@@ -3,10 +3,17 @@ id: "ruby-wright"
 title: "Ruby Wright"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "http://www.rubywright.com/"
+wikipedia:
+wikidata: "Q73371085"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -26,11 +33,15 @@ topics_suggested:
 
 ## Description
 
+London-based illustrator who writes and illustrates picture books, after studying sculpture. She draws from life every day and shares her sketches online.
 
 ## Why it matters
 
+Named by the person asking in the Reddit thread “Trying to learn loose, illustrative ‘life drawing’”, as an artist they love.
 
 ## Notes
+
+- Source: [the artist's site](http://www.rubywright.com/), checked 21 Dec 2026. Wikidata Q73371085 has the same website and calls her a sawist, musician and artist. #TODO - Kim: decide: confirm this is the Ruby Wright meant (the thread gives only the name).
 
 ## Recommended in
 

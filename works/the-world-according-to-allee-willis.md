@@ -1,12 +1,14 @@
 ---
 id: "the-world-according-to-allee-willis"
 title: "The World According to Allee Willis"
-creator: "Anthony Fiorino"
-year:
+creator: "Alexis Spraic"
+year: 2024
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/The_World_According_to_Allee_Willis"
+citation: "Spraic, A. (dir.) (2024) *The World According to Allee Willis* [Film]. Magnolia Pictures."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary about Allee Willis, songwriter of hits such as 'September', who was also an artist, collector and maker of an exuberant home and online world.
 
 ## Why it matters
 
+Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia (director Alexis Manya Spraic; Magnolia Pictures) and KALW. Director corrected from Anthony Fiorino. 'September' from the NYT obituary title found via Wikidata.
 
 ## Recommended in
 

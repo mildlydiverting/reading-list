@@ -2,11 +2,17 @@
 id: "rank-art-artist"
 title: "Art and Artist: Creative Urge and Personality Development"
 creator: "Otto Rank"
-year:
+year: 1932
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780393305746"
+lccn: "89003254"
+citation: "Rank, O. (1989) *Art and Artist: Creative Urge and Personality Development*. Norton."
+bookshop: "https://uk.bookshop.org/a/18816/9780393305746"
+amazon: "https://www.amazon.co.uk/dp/0393305740?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780393305746"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A psychoanalytic study of the creative impulse, by a former colleague of Freud. Rank sees the artist's work as a struggle to shape an individual self against the pull of collective tradition.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the Norton edition (LCCN 89003254); first published in English by Knopf in 1932 (LCCN 32025675). `year` is the first English edition.
 
 ## Recommended in
 

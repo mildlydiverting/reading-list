@@ -1,13 +1,18 @@
 ---
 id: "storey-oil-and-marble"
-title: "Oil and Marble"
+title: "Oil and Marble: A Novel of Leonardo and Michelangelo"
 creator: "Stephanie Storey"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Oil and Marble"
+isbn: "9781628726404"
+citation: "Storey, S. (2016) *Oil and Marble: A Novel of Leonardo and Michelangelo*. Skyhorse."
+bookshop: "https://uk.bookshop.org/a/18816/9781628726404"
+amazon: "https://www.amazon.co.uk/dp/1628726407?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781628726404"
 topics: []
 score: 1
 mentions: 1
@@ -21,15 +26,19 @@ topics_suggested:
   - "biography"
 ---
 
-# Oil and Marble
+# Oil and Marble: A Novel of Leonardo and Michelangelo
 
 ## Description
 
+A historical novel about the rivalry between Leonardo and the young Michelangelo in Florence between 1501 and 1505, as one carves the David and the other begins the Mona Lisa.
 
 ## Why it matters
 
+Suggested in a thread asking for art-historical books with a narrative; the commenter found it a little kitschy but not bad.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Open Library record for ISBN 9781628726404.
 
 ## Recommended in
 

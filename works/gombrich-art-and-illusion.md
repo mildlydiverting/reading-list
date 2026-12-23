@@ -2,12 +2,18 @@
 id: "gombrich-art-and-illusion"
 title: "Art and Illusion: A Study in the Psychology of Pictorial Representation"
 creator: "E. H. Gombrich"
-year:
+year: 1960
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Art and Illusion"
+isbn: "9780714817903"
+lccn: "78303279"
+citation: "Gombrich, E.H. (1977) *Art and Illusion: A Study in the Psychology of Pictorial Representation*. 5th edn. Phaidon."
+bookshop: "https://uk.bookshop.org/a/18816/9780714817903"
+amazon: "https://www.amazon.co.uk/dp/0714817902?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780714817903"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+Gombrich asks why art has a history at all, using the psychology of perception. He argues that artists learn to represent the world by making and correcting schemas rather than by copying what they see.
 
 ## Why it matters
 
+Suggested in a thread asking for art history books: more academic, like a textbook, and it took rereading, but it helped the commenter's own work.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the first edition (Pantheon, 1960; LCCN 59013517) and the fifth edition cited (LCCN 78303279).
 
 ## Recommended in
 

@@ -3,10 +3,17 @@ id: "akihiko-yoshida"
 title: "Akihiko Yoshida"
 creator: ""
 year:
+born: 1967
+died:
+nationality: "Japanese"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Akihiko_Yoshida"
+wikidata: "Q2662037"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+Video game artist and character designer. His drawings defined the look of Final Fantasy Tactics, Tactics Ogre and Vagrant Story, and he later worked on Bravely Default and NieR: Automata.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Looking for video game art books recommendations!” for his work on the Tactics games and many others.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q2662037), checked 21 Dec 2026.
 
 ## Recommended in
 

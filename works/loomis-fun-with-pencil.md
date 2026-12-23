@@ -2,11 +2,17 @@
 id: "loomis-fun-with-pencil"
 title: "Fun with a Pencil"
 creator: "Andrew Loomis"
-year:
+year: 1939
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780857687609"
+lccn: "2013409901"
+citation: "Loomis, A. (2013) *Fun with a Pencil*. Titan Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780857687609"
+amazon: "https://www.amazon.co.uk/dp/0857687603?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780857687609"
 topics: []
 score: 1
 mentions: 1
@@ -26,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+A light-hearted beginner's book that builds heads and figures from circles and simple shapes, starting with cartoon characters.
 
 ## Why it matters
 
+Recommended in a thread on anatomy books for sketching as the easier of two fundamentals books, starting with a circle and building up to the whole figure.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2013409901). First published by Viking in 1939 (LCCN 39012710).
 
 ## Recommended in
 

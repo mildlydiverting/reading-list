@@ -1,12 +1,19 @@
 ---
 id: "casey-oil-painters-color-handbook"
-title: "The Oil Painter's Color Handbook"
+title: "The Oil Painter's Color Handbook: A Contemporary Guide to Color Mixing, Pigments, Palettes, and Harmony"
 creator: "Todd M. Casey"
-year:
+year: 2022
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Oil Painter's Color Handbook"
+isbn: "9781580935883"
+lccn: "2022935623"
+citation: "Casey, T.M. (2022) *The Oil Painter's Color Handbook: A Contemporary Guide to Color Mixing, Pigments, Palettes, and Harmony*. Monacelli Studio."
+bookshop: "https://uk.bookshop.org/a/18816/9781580935883"
+amazon: "https://www.amazon.co.uk/dp/1580935885?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781580935883"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# The Oil Painter's Color Handbook
+# The Oil Painter's Color Handbook: A Contemporary Guide to Color Mixing, Pigments, Palettes, and Harmony
 
 ## Description
 
+A course in colour for oil painters: its history in painting, then mixing, pigments, palettes and harmony, with demonstrations and exercises.
 
 ## Why it matters
 
+Recommended for an advanced painter about to start art school, as useful even for those who don't paint in oils.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2022935623).
 
 ## Recommended in
 

@@ -2,12 +2,18 @@
 id: "gayford-the-yellow-house"
 title: "The Yellow House: Van Gogh, Gauguin, and Nine Turbulent Weeks in Arles"
 creator: "Martin Gayford"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "The Yellow House"
+isbn: "9780316769013"
+lccn: "2006010538"
+citation: "Gayford, M. (2006) *The Yellow House: Van Gogh, Gauguin, and Nine Turbulent Weeks in Arles*. Little, Brown and Co."
+bookshop: "https://uk.bookshop.org/a/18816/9780316769013"
+amazon: "https://www.amazon.co.uk/dp/0316769010?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780316769013"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A close account of the two months in late 1888 when Van Gogh and Gauguin lived and painted together in Arles, ending in Van Gogh's breakdown.
 
 ## Why it matters
 
+Suggested in a thread asking for art history and biography with a narrative; the commenter found it very readable.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record of the first US edition (LCCN 2006010538).
 
 ## Recommended in
 

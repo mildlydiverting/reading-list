@@ -3,11 +3,18 @@ id: "stephen-quiller"
 title: "Stephen Quiller"
 creator: "Stephen Quiller"
 year:
+born:
+died:
+nationality:
 type: "writer"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Stephen Quiller colour books"
+url: "https://quillergallery.com"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -26,11 +33,15 @@ topics_suggested:
 
 ## Description
 
+Painter based in Creede, Colorado, who works mainly in water media and printmaking. He is known for his use of colour and has written six books, including Color Choices.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Best book to teach & learn color theory” for books on colour and painting that suit beginners and professionals.
 
 ## Notes
+
+- Source: [Quiller Gallery](https://quillergallery.com/about-stephen-quiller), checked 21 Dec 2026.
 
 ## Recommended in
 

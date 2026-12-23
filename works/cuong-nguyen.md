@@ -3,11 +3,18 @@ id: "cuong-nguyen"
 title: "Cuong Nguyen"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Cuong Nguyen drawing books"
+url: "https://www.icuong.com"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Artist who paints in oil and draws in pastel, and teaches his methods through ebooks, videos and workshops. His books show a verdaccio technique for realistic skin tones in pastel pencil.
 
 ## Why it matters
 
+Recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)” for his drawing book and his book on pastel pencils.
 
 ## Notes
+
+- Source: [the artist's site](https://www.icuong.com/books), checked 21 Dec 2026. Not the researchers of the same name on Wikidata.
 
 ## Recommended in
 

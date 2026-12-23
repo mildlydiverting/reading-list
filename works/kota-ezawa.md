@@ -3,10 +3,17 @@ id: "kota-ezawa"
 title: "Kota Ezawa"
 creator: ""
 year:
+born: 1969
+died:
+nationality: "German"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Kota_Ezawa"
+wikidata: "Q21292957"
+ulan: "500129330"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Japanese-German artist. He redraws news footage, films and artworks as simplified, flat animations.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q21292957), checked 21 Dec 2026. Wikidata gives German citizenship and describes him as Japanese-German.
 
 ## Recommended in
 

@@ -1,12 +1,13 @@
 ---
 id: "spectrum-fantastic-art"
 title: "Spectrum: The Best in Contemporary Fantastic Art"
-creator: ""
-year:
+creator: "Arnie Fenner and Cathy Fenner (founders); John Fleskes"
+year: 1994
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Spectrum:_The_Best_In_Contemporary_Fantastic_Art"
 topics: []
 score: 2
 mentions: 1
@@ -24,11 +25,15 @@ topics_suggested:
 
 ## Description
 
+An annual book of fantasy, science-fiction and horror art, chosen by a jury of artists and art directors from an open competition. Founded by Arnie and Cathy Fenner in 1994, it has been edited and published by John Fleskes since 2013.
 
 ## Why it matters
 
+The annuals were recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)”.
 
 ## Notes
+
+Checked 21 Dec 2026: Wikipedia (first volume 1994, Underwood Books; Flesk Publications since 2013) and LC records for Spectrum 25 to 27 (Flesk, 2018 to 2020).
 
 ## Recommended in
 

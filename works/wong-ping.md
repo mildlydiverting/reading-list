@@ -3,10 +3,17 @@ id: "wong-ping"
 title: "Wong Ping"
 creator: ""
 year:
+born: 1984
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://art21.org/artist/wong-ping/"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Hong Kong artist who has made animations since 2010 under the name Wong Ping Animation Lab. Deadpan Cantonese narration and bright, crude graphics carry stories about sex, family and repression.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Sources: [Art21](https://art21.org/artist/wong-ping/) (born 1984, Hong Kong) and [Kiang Malingue](https://kiangmalingue.com/artists/wong-ping/), checked 21 Dec 2026. Not the Wong Ping entries on Wikidata (a Han dynasty general and a Taiwanese actress).
 
 ## Recommended in
 

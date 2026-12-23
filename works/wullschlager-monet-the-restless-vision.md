@@ -2,11 +2,17 @@
 id: "wullschlager-monet-the-restless-vision"
 title: "Monet: The Restless Vision"
 creator: "Jackie Wullschläger"
-year:
+year: 2024
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781101875377"
+lccn: "2023053274"
+citation: "Wullschläger, J. (2024) *Monet: The Restless Vision*. Alfred A. Knopf."
+bookshop: "https://uk.bookshop.org/a/18816/9781101875377"
+amazon: "https://www.amazon.co.uk/dp/1101875372?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781101875377"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A biography of Monet drawing on many letters not translated before. It follows his life from early poverty to the late water lilies, and the people around him.
 
 ## Why it matters
 
+Suggested for Monet in an art history book suggestions thread.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2023053274, first US edition).
 
 ## Recommended in
 

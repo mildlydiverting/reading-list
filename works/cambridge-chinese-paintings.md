@@ -1,13 +1,19 @@
 ---
 id: "cambridge-chinese-paintings"
-title: "Chinese Paintings"
-creator: ""
-year:
+title: "Chinese Painting"
+creator: "Lin Ci"
+year: 2011
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Chinese Painting"
+  - "Chinese Paintings"
+isbn: "9780521186636"
+citation: "Lin, C. (2011) *Chinese Painting*. Cambridge University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780521186636"
+amazon: "https://www.amazon.co.uk/dp/0521186633?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780521186636"
 topics: []
 score: 1
 mentions: 1
@@ -21,17 +27,19 @@ topics_suggested:
   - "global-art"
 ---
 
-# Chinese Paintings
+# Chinese Painting
 
 ## Description
 
+A short illustrated introduction to the history, theory and styles of Chinese painting, from early scrolls and Buddhist cave paintings to modern work.
 
 ## Why it matters
 
+Recommended in a thread on non-Western art before 1750 as a short, illustrated and authoritative introduction; the commenter owns it.
 
 ## Notes
 
-#TODO - a Cambridge Introductions to Chinese Culture title named by the commenter; find the author and year.
+Enriched 21 Dec 2026 from Google Books (Cambridge University Press, 25 August 2011). Title corrected from 'Chinese Paintings'.
 
 ## Recommended in
 

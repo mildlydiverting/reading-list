@@ -2,11 +2,17 @@
 id: "rockwell-my-adventures-as-illustrator"
 title: "My Adventures as an Illustrator"
 creator: "Norman Rockwell"
-year:
+year: 1960
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780789213112"
+lccn: "2022439265"
+citation: "Rockwell, N. and Rockwell, T. (2019) *My Adventures as an Illustrator: The Definitive Edition*. Abbeville Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780789213112"
+amazon: "https://www.amazon.co.uk/dp/0789213117?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780789213112"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Rockwell's autobiography, written with his son Thomas: his childhood, training, his long years with the Saturday Evening Post, and how he made his pictures. This edition restores the original text and adds many illustrations.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the 2019 Abbeville edition (LCCN 2022439265); first published by Doubleday in 1960 (LCCN 60006904).
 
 ## Recommended in
 

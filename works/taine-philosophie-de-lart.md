@@ -2,11 +2,13 @@
 id: "taine-philosophie-de-lart"
 title: "Philosophie de l'art"
 creator: "Hippolyte Taine"
-year:
+year: 1865
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+lccn: "35023500"
+citation: "Taine, H. (1865) *Philosophie de l'art*. G. Baillière."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+Lectures given at the École des Beaux-Arts arguing that art is shaped by race, setting and moment: the people, place and time that produce it.
 
 ## Why it matters
 
+Named in a thread imagining an art student's reading in 1890, as the kind of book read at the École des Beaux-Arts.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 35023500). French; no ISBN.
 
 ## Recommended in
 

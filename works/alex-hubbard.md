@@ -3,10 +3,17 @@ id: "alex-hubbard"
 title: "Alex Hubbard"
 creator: ""
 year:
+born: 1975
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata: "Q43131745"
+ulan: "500294134"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+American artist who works across video and painting, often pouring and layering resin and pigment. His video and painting feed into each other.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”; the commenter said his recent show at Regen Projects was partly animation.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q43131745) (video artist and painter, born 1975), checked 21 Dec 2026.
 
 ## Recommended in
 

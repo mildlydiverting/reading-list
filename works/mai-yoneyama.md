@@ -3,11 +3,18 @@ id: "mai-yoneyama"
 title: "Mai Yoneyama"
 creator: ""
 year:
+born: 1988
+died:
+nationality: "Japanese"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Yoneyama Mai art book"
+url:
+wikipedia:
+wikidata: "Q24887479"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Japanese animator and illustrator, known for lively effects animation and for colourful illustration collected in art books.
 
 ## Why it matters
 
+Recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)”, “just for pretty pictures”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q24887479) (“Japanese animator and illustrator”, born 1988), checked 21 Dec 2026.
 
 ## Recommended in
 

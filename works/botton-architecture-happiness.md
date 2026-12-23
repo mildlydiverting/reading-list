@@ -2,11 +2,17 @@
 id: "botton-architecture-happiness"
 title: "The Architecture of Happiness"
 creator: "Alain de Botton"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780241142486"
+lccn: "2007531183"
+citation: "de Botton, A. (2006) *The Architecture of Happiness*. Hamish Hamilton."
+bookshop: "https://uk.bookshop.org/a/18816/9780241142486"
+amazon: "https://www.amazon.co.uk/dp/0241142482?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780241142486"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+An essay on why buildings move us and what we hope for when we call one beautiful. De Botton writes for general readers rather than architects.
 
 ## Why it matters
 
+Recommended in a beginners' thread as a good layperson's book on how to read buildings.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2007531183).
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "mullins-little-history-art"
 title: "A Little History of Art"
 creator: "Charlotte Mullins"
-year:
+year: 2022
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780300253665"
+lccn: "2021946783"
+citation: "Mullins, C. (2022) *A Little History of Art*. Yale University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780300253665"
+amazon: "https://www.amazon.co.uk/dp/0300253664?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780300253665"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A short, readable history of art from the first cave paintings to the present, told through the people who made it. It widens the usual story to include women artists and art from Africa, Asia and the Americas.
 
 ## Why it matters
 
+Suggested in a thread from someone who felt they knew nothing about art and architecture and wanted somewhere to start.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2021946783).
 
 ## Recommended in
 

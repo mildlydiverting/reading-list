@@ -2,11 +2,17 @@
 id: "livingstone-vision-art"
 title: "Vision and Art: The Biology of Seeing"
 creator: "Margaret Livingstone"
-year:
+year: 2002
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780810904064"
+lccn: "2001046508"
+citation: "Livingstone, M. (2002) *Vision and Art: The Biology of Seeing*. Harry N. Abrams."
+bookshop: "https://uk.bookshop.org/a/18816/9780810904064"
+amazon: "https://www.amazon.co.uk/dp/0810904063?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780810904064"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A neuroscientist explains how the eye and brain process light, colour and depth, and how painters have used this, from shimmering Impressionist colour to Op Art.
 
 ## Why it matters
 
+Named in a thread on art books worth having.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2001046508).
 
 ## Recommended in
 

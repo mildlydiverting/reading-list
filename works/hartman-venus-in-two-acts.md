@@ -2,11 +2,13 @@
 id: "hartman-venus-in-two-acts"
 title: "Venus in Two Acts"
 creator: "Saidiya Hartman"
-year:
+year: 2008
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://doi.org/10.1215/-12-2-1"
+citation: "Hartman, S. (2008) 'Venus in two acts', *Small Axe*, 12(2), pp. 1–14."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+Hartman writes about a girl called Venus who appears only fleetingly in the records of a slave ship, and about the failure of her own attempts to reconstruct her story. The essay introduced the idea of 'critical fabulation': working at the gaps in the archive without inventing a false closure.
 
 ## Why it matters
 
+In the Reddit thread “What is a book, essay, or chapter you think should be in all art history curriculums?”, the original poster said it struck them as illuminating.
 
 ## Notes
+
+Checked 21 Dec 2026: Crossref record (Small Axe 12(2), 2008, pp. 1–14; DOI 10.1215/-12-2-1, as Crossref gives it). Description checked against Wikipedia, 'Critical fabulation'.
 
 ## Recommended in
 

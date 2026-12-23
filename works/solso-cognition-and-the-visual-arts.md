@@ -2,11 +2,17 @@
 id: "solso-cognition-and-the-visual-arts"
 title: "Cognition and the Visual Arts"
 creator: "Robert L. Solso"
-year:
+year: 1994
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780262193467"
+lccn: "93048658"
+citation: "Solso, R.L. (1994) *Cognition and the Visual Arts*. MIT Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780262193467"
+amazon: "https://www.amazon.co.uk/dp/0262193469?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780262193467"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A cognitive psychologist explains how the eye and brain process images, and what that means for how we see and make art.
 
 ## Why it matters
 
+Suggested as a starting point in an r/ArtHistory request for books on art and the mind.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 93048658).
 
 ## Recommended in
 

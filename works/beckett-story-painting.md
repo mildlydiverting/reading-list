@@ -2,11 +2,17 @@
 id: "beckett-story-painting"
 title: "The Story of Painting"
 creator: "Sister Wendy Beckett"
-year:
+year: 1994
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781564586155"
+lccn: "94006322"
+citation: "Beckett, W. (1994) *The Story of Painting*. Dorling Kindersley."
+bookshop: "https://uk.bookshop.org/a/18816/9781564586155"
+amazon: "https://www.amazon.co.uk/dp/1564586154?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781564586155"
 topics: []
 score: 3
 mentions: 2
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A highly illustrated history of Western painting from cave art to the late twentieth century, told through individual works. It was later enlarged.
 
 ## Why it matters
 
+Called enjoyable, informative and comprehensive in a beginners' thread; in another, Sister Wendy's books are recommended for explaining the symbolism in religious and secular art.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 94006322). An enlarged edition followed in 2000.
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "kaupelis-experimental-drawing"
 title: "Experimental Drawing"
 creator: "Robert Kaupelis"
-year:
+year: 1980
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780823016228"
+lccn: "2009931354"
+citation: "Kaupelis, R. (2010) *Experimental Drawing*. 30th anniversary edn. Watson-Guptill."
+bookshop: "https://uk.bookshop.org/a/18816/9780823016228"
+amazon: "https://www.amazon.co.uk/dp/0823016226?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823016228"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A book of drawing exercises meant to loosen habits: blind drawing, unusual tools, chance and repetition, alongside drawings by artists past and present.
 
 ## Why it matters
 
+Recommended by a drawing teacher in a thread on favourite drawing assignments at college.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the 30th anniversary edition (LCCN 2009931354); first edition 1980 (LCCN 79027803).
 
 ## Recommended in
 

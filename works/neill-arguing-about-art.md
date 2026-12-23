@@ -2,12 +2,18 @@
 id: "neill-arguing-about-art"
 title: "Arguing about Art: Contemporary Philosophical Debates"
 creator: "Alex Neill and Aaron Ridley (eds)"
-year:
+year: 1995
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Arguing about Art"
+isbn: "9780415424509"
+lccn: "2007015397"
+citation: "Neill, A. and Ridley, A. (eds) (2008) *Arguing about Art: Contemporary Philosophical Debates*. 3rd edn. Routledge."
+bookshop: "https://uk.bookshop.org/a/18816/9780415424509"
+amazon: "https://www.amazon.co.uk/dp/041542450X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780415424509"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+An anthology of essays in the philosophy of art, arranged as debates on questions such as forgery, popular art, the value of art and sentimentality.
 
 ## Why it matters
 
+Given in a thread about the problems with sentimentality, because it includes essays on the subject by Savile, Newman and Pugmire.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the third edition (LCCN 2007015397); first edition 1995 (LCCN 94014036). #TODO - check the sentimentality essays are in the third edition.
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "white-canvases-and-careers"
 title: "Canvases and Careers: Institutional Change in the French Painting World"
 creator: "Harrison C. White and Cynthia A. White"
-year:
+year: 1965
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780226894874"
+lccn: "92031827"
+citation: "White, H.C. and White, C.A. (1993) *Canvases and Careers: Institutional Change in the French Painting World*. University of Chicago Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780226894874"
+amazon: "https://www.amazon.co.uk/dp/0226894878?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780226894874"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A sociological study of how the French Academy system gave way to the dealer-critic system in the nineteenth century, and what that meant for painters' careers.
 
 ## Why it matters
 
+Suggested in a thread on 'artist' as a social category, for how the Academy sought to raise the artist's standing in France.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 92031827); first published 1965 (LCCN 65019469).
 
 ## Recommended in
 

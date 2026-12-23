@@ -1,12 +1,19 @@
 ---
 id: "workshop-crafting-narnia"
-title: "The Crafting of Narnia"
+title: "The Crafting of Narnia: The Art, Creatures and Weapons from Weta Workshop"
 creator: "Weta Workshop"
-year:
+year: 2008
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Crafting of Narnia"
+isbn: "9780061456350"
+lccn: "2009286994"
+citation: "Weta Workshop (2008) *The Crafting of Narnia: The Art, Creatures and Weapons from Weta Workshop*. HarperOne."
+bookshop: "https://uk.bookshop.org/a/18816/9780061456350"
+amazon: "https://www.amazon.co.uk/dp/0061456357?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780061456350"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# The Crafting of Narnia
+# The Crafting of Narnia: The Art, Creatures and Weapons from Weta Workshop
 
 ## Description
 
+Concept drawings, sculptures and props made by Weta Workshop for the first two Narnia films, with commentary from the artists.
 
 ## Why it matters
 
+Named in a thread of favourite art books for learning, with no comment attached.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2009286994).
 
 ## Recommended in
 

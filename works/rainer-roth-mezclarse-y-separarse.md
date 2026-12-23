@@ -1,12 +1,19 @@
 ---
 id: "rainer-roth-mezclarse-y-separarse"
-title: "Mezclarse y separarse"
+title: "Arnulf Rainer, Dieter Roth: Mezclarse y separarse"
 creator: "Arnulf Rainer and Dieter Roth"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Mezclarse y separarse"
+isbn: "9788445128343"
+lccn: "2006486301"
+citation: "Rainer, A. and Roth, D. (2006) *Arnulf Rainer, Dieter Roth: Mezclarse y separarse*. Comunidad de Madrid."
+bookshop: "https://uk.bookshop.org/a/18816/9788445128343"
+amazon: "https://www.amazon.co.uk/dp/8445128345?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9788445128343"
 topics: []
 score: 1
 mentions: 1
@@ -19,17 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Mezclarse y separarse
+# Arnulf Rainer, Dieter Roth: Mezclarse y separarse
 
 ## Description
 
+A Spanish exhibition catalogue on the collaborations between Arnulf Rainer and Dieter Roth, published by the cultural department of the Comunidad de Madrid.
 
 ## Why it matters
 
+Named in a Guston thread for capturing the collaborations between Rainer and Roth.
 
 ## Notes
 
-#TODO - the commenter named the title only (about Rainer and Roth's collaborations); confirm the creator and publisher.
+Enriched 21 Dec 2026 from the Library of Congress record (LCCN 2006486301; Consejería de Cultura y Deportes, Comunidad de Madrid, 2006) and Google Books (full title).
 
 ## Recommended in
 

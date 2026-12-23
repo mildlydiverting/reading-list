@@ -3,10 +3,17 @@ id: "lilli-carre"
 title: "Lilli Carré"
 creator: ""
 year:
+born: 1983
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Lilli_Carr%C3%A9"
+wikidata: "Q6233884"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+American cartoonist, animator and artist. She makes comics, short animated films and installations with a quiet, pared-down line.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”, for her animation work on Instagram.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q6233884), checked 21 Dec 2026.
 
 ## Recommended in
 

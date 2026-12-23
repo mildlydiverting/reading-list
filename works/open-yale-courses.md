@@ -1,12 +1,13 @@
 ---
 id: "open-yale-courses"
 title: "Open Yale Courses"
-creator: ""
+creator: "Yale University"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://oyc.yale.edu/"
 topics: []
 score: 1
 mentions: 1
@@ -24,13 +25,15 @@ topics_suggested:
 
 ## Description
 
+Free recorded introductory courses taught by Yale faculty, with lectures and course materials under a Creative Commons licence. No registration needed and no credit given.
 
 ## Why it matters
 
+Suggested in the Reddit thread “What are good / freely accessible online art courses about 19the / 20th century art” as a spine, alongside Smarthistory, before branching out by theme.
 
 ## Notes
 
-#TODO - add the link and which courses are meant.
+Checked 21 Dec 2026: home page opened. The only art history course it lists is Roman Architecture (Diana Kleiner), which doesn't cover the period asked about. #TODO - Kim: decide: which courses the commenter meant is still not known.
 
 ## Recommended in
 

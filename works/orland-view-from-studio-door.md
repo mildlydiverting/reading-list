@@ -1,12 +1,19 @@
 ---
 id: "orland-view-from-studio-door"
-title: "The View from the Studio Door"
+title: "The View from the Studio Door: How Artists Find Their Way in an Uncertain World"
 creator: "Ted Orland"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The View from the Studio Door"
+isbn: "9780961454753"
+lccn: "2005907686"
+citation: "Orland, T. (2006) *The View from the Studio Door: How Artists Find Their Way in an Uncertain World*. Image Continuum Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780961454753"
+amazon: "https://www.amazon.co.uk/dp/096145475X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780961454753"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# The View from the Studio Door
+# The View from the Studio Door: How Artists Find Their Way in an Uncertain World
 
 ## Description
 
+A short follow-up to Art and Fear, about making art in the real world: art and society, art education, life after graduating, and finding an artistic community.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2005907686).
 
 ## Recommended in
 

@@ -2,12 +2,18 @@
 id: "danto-transfiguration-of-the-commonplace"
 title: "The Transfiguration of the Commonplace: A Philosophy of Art"
 creator: "Arthur C. Danto"
-year:
+year: 1981
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "The Transfiguration of the Commonplace"
+isbn: "9780674903456"
+lccn: "80018700"
+citation: "Danto, A.C. (1981) *The Transfiguration of the Commonplace: A Philosophy of Art*. Harvard University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780674903456"
+amazon: "https://www.amazon.co.uk/dp/0674903455?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780674903456"
 topics: []
 score: 2
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Danto asks what makes an object a work of art when it looks identical to an ordinary thing, as with Warhol's Brillo boxes.
 
 ## Why it matters
 
+Suggested in a thread trying to identify a half-remembered book of art theory: about what makes art art, published in 1981, so the timing fits.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 80018700).
 
 ## Recommended in
 

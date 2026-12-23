@@ -1,0 +1,616 @@
+[
+ {
+  "id": "american-movie",
+  "year": 1999,
+  "url": "https://en.wikipedia.org/wiki/American_Movie",
+  "citation": "Smith, C. (dir.) (1999) *American Movie* [Film]. USA.",
+  "desc": "A documentary following Mark Borchardt, an aspiring filmmaker in Menomonee Falls, Wisconsin, as he tries to finish a low-budget horror short, *Coven*, to fund a feature. Money, drink and a willing but untrained crew all get in the way.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”: a funny, painful portrait of making something with almost nothing.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q2886086). Link is the Wikipedia article; no official streaming page checked."
+ },
+ {
+  "id": "american-visions-film",
+  "year": 1997,
+  "url": "https://en.wikipedia.org/wiki/American_Visions",
+  "citation": "Hughes, R. (presenter) (1997) *American Visions* [Television series]. BBC and Time Inc., with WNET.",
+  "desc": "Robert Hughes's eight-part television history of American art, from the colonial period to the late twentieth century. It came out alongside his book of the same name.",
+  "why": "Recommended in a Reddit thread asking for books on art and protest, because it treats politics alongside the work; most episodes are on YouTube. Also suggested as a way into American art.",
+  "note": "Checked 21 Dec 2026: Wikipedia (eight parts, based on the 1997 book) and the Christian Science Monitor preview (BBC and Time Inc. co-production with WNET; PBS premiere 28 May 1997). YouTube copies not linked, as they may not be authorised."
+ },
+ {
+  "id": "anvil-the-story-of-anvil",
+  "year": 2008,
+  "url": "https://en.wikipedia.org/wiki/Anvil!_The_Story_of_Anvil",
+  "citation": "Gervasi, S. (dir.) (2008) *Anvil! The Story of Anvil* [Film].",
+  "desc": "A documentary about the Canadian metal band Anvil, decades past their brief promise. The members work day jobs, survive a disastrous European tour and keep going to make another album.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”: about persistence, and making work long after anyone expects you to.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q612994)."
+ },
+ {
+  "id": "basquiat-the-radiant-child",
+  "title": "Jean-Michel Basquiat: The Radiant Child",
+  "year": 2010,
+  "url": "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat:_The_Radiant_Child",
+  "citation": "Davis, T. (dir.) (2010) *Jean-Michel Basquiat: The Radiant Child* [Film].",
+  "desc": "A documentary built around Tamra Davis's own filmed interview with Jean-Michel Basquiat, cut with memories from his friends and associates. It was shown at Sundance in 2010.",
+  "why": "Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia (full title includes 'Jean-Michel')."
+ },
+ {
+  "id": "beauty-is-embarrassing",
+  "year": 2012,
+  "url": "https://www.pbs.org/independentlens/documentaries/beauty-is-embarrassing/",
+  "citation": "Berkeley, N. (dir.) (2012) *Beauty Is Embarrassing* [Film].",
+  "desc": "A documentary about the artist Wayne White, from underground cartoonist and designer on *Pee-wee's Playhouse* to painter of word paintings and maker of giant puppets.",
+  "why": "Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”: a warm portrait of an artist who refuses to take art too seriously.",
+  "note": "Checked 21 Dec 2026: PBS Independent Lens page (director Neil Berkeley; broadcast January 2013). Premiered at SXSW in 2012 (SXSW schedule and press, found by search)."
+ },
+ {
+  "id": "civilisations",
+  "creator": "Simon Schama, Mary Beard and David Olusoga",
+  "year": 2018,
+  "url": "https://en.wikipedia.org/wiki/Civilisations_(TV_series)",
+  "citation": "Schama, S., Beard, M. and Olusoga, D. (presenters) (2018) *Civilisations* [Television series]. BBC Two.",
+  "desc": "A nine-part BBC series on the role of art across world civilisations, presented by Simon Schama, Mary Beard and David Olusoga. It follows on from Kenneth Clark's *Civilisation* (1969) but looks well beyond Europe.",
+  "why": "Recommended in a Reddit thread for people who want to stop 'just nodding in museums'; called fascinating and broad in scope.",
+  "note": "Checked 21 Dec 2026 against Wikipedia (BBC Two with PBS; first shown 1 March 2018; nine episodes). Creator changed from 'BBC' to the presenters."
+ },
+ {
+  "id": "david-lynch-the-art-life",
+  "year": 2016,
+  "url": "https://en.wikipedia.org/wiki/David_Lynch:_The_Art_Life",
+  "citation": "Nguyen, J., Barnes, R. and Neergaard-Holm, O. (dirs) (2016) *David Lynch: The Art Life* [Film].",
+  "desc": "A documentary on David Lynch's early life and work as a painter, made over four years. Footage of him working in his studio runs alongside his own stories, up to the start of *Eraserhead*.",
+  "why": "Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q26824401). Premiered at Venice, September 2016."
+ },
+ {
+  "id": "dennis-hopper-create-or-die",
+  "creator": "Henning Lohner and Ariane Riecker",
+  "year": 2003,
+  "url": "https://www.youtube.com/watch?v=lwKrS2EHTG4",
+  "citation": "Lohner, H. and Riecker, A. (dirs) (2003) *Dennis Hopper: Create (or Die)* [Film]. Germany.",
+  "desc": "A 93-minute German documentary marking Dennis Hopper's fifty years in film. It covers his acting and directing and his work as a photographer and artist, with memories from David Lynch, Sean Penn and Wim Wenders.",
+  "why": "Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Identified from Kim's note (2003 ARTE documentary, original title *Spiel oder stirb*). Checked 21 Dec 2026 against the Film Fest Gent page (directors, Germany, 93 min); IMDb tt0359147 found by search. Kim's YouTube link kept; not opened (YouTube refused the automated check). Kim's earlier #TODO on this work can be closed."
+ },
+ {
+  "id": "dig",
+  "year": 2004,
+  "url": "https://en.wikipedia.org/wiki/Dig!",
+  "citation": "Timoner, O. (dir.) (2004) *Dig!* [Film].",
+  "desc": "A documentary about two psychedelic rock bands, the Dandy Warhols and the Brian Jonestown Massacre, and the rivalry between their frontmen. Shot over eight years, it shows art and commerce pulling in opposite directions.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q3025746)."
+ },
+ {
+  "id": "eno",
+  "year": 2024,
+  "url": "https://en.wikipedia.org/wiki/Eno_(2024_film)",
+  "citation": "Hustwit, G. (dir.) (2024) *Eno* [Film].",
+  "desc": "A documentary about the musician and producer Brian Eno. Software picks and orders the footage afresh for each screening, so no two showings are the same.",
+  "why": "Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”. Its form puts Eno's ideas about generative art into practice.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q124320668). Premiered at Sundance, January 2024."
+ },
+ {
+  "id": "from-nothing-something",
+  "creator": "Tim Cawley",
+  "year": 2012,
+  "url": "https://www.imdb.com/title/tt2273237",
+  "citation": "Cawley, T. (dir.) (2012) *From Nothing, Something: A Documentary on the Creative Process* [Film].",
+  "desc": "A documentary on the creative process that talks to people working in very different fields: composers, architects, a comedian, a game designer and cancer researchers, alongside artists.",
+  "why": "Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026: Southern Oregon University review of the Ashland festival screening, April 2013, names the director as Tim Cawley. The Harvard Crimson covered it in April 2012, so year given as 2012. #TODO - confirm the release year (2012 or 2013)."
+ },
+ {
+  "id": "inspirations",
+  "creator": "Michael Apted",
+  "year": 1997,
+  "url": "https://en.wikipedia.org/wiki/Inspirations_(film)",
+  "citation": "Apted, M. (dir.) (1997) *Inspirations* [Film].",
+  "desc": "A documentary on creativity, built from interviews with seven artists: Tadao Ando, David Bowie, Dale Chihuly, Louise Lecavalier, Roy Lichtenstein, Édouard Lock and Nora Naranjo-Morse.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q6038565). Director corrected from Michael Blackwood to Michael Apted."
+ },
+ {
+  "id": "pina",
+  "year": 2011,
+  "url": "https://en.wikipedia.org/wiki/Pina_(film)",
+  "citation": "Wenders, W. (dir.) (2011) *Pina* [Film].",
+  "desc": "Wim Wenders's 3D tribute to the choreographer Pina Bausch. Her Tanztheater Wuppertal dancers perform excerpts from four of her major works and new pieces staged around Wuppertal.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q327027)."
+ },
+ {
+  "id": "rivers-and-tides",
+  "year": 2001,
+  "url": "https://en.wikipedia.org/wiki/Rivers_and_Tides",
+  "citation": "Riedelsheimer, T. (dir.) (2001) *Rivers and Tides* [Film].",
+  "desc": "A documentary following Andy Goldsworthy as he makes temporary sculptures from stones, leaves, flowers and ice, and watches tide and weather take them apart.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q7338317)."
+ },
+ {
+  "id": "ryuichi-sakamoto-coda",
+  "year": 2017,
+  "url": "https://en.wikipedia.org/wiki/Ryuichi_Sakamoto:_Coda",
+  "citation": "Schible, S.N. (dir.) (2017) *Ryuichi Sakamoto: Coda* [Film].",
+  "desc": "A portrait of the composer Ryuichi Sakamoto during his treatment for cancer, his activism after Fukushima and his return to making music.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q55356128)."
+ },
+ {
+  "id": "some-kind-of-monster",
+  "title": "Metallica: Some Kind of Monster",
+  "year": 2004,
+  "url": "https://en.wikipedia.org/wiki/Metallica:_Some_Kind_of_Monster",
+  "citation": "Berlinger, J. and Sinofsky, B. (dirs) (2004) *Metallica: Some Kind of Monster* [Film].",
+  "desc": "A documentary following Metallica from 2001 to 2003 as they make *St. Anger*, with group therapy, James Hetfield's rehab and the bassist's departure along the way.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”: a close look at a creative partnership under strain.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q1321023)."
+ },
+ {
+  "id": "summer-of-soul",
+  "title": "Summer of Soul (...or, When the Revolution Could Not Be Televised)",
+  "creator": "Ahmir \"Questlove\" Thompson",
+  "year": 2021,
+  "url": "https://en.wikipedia.org/wiki/Summer_of_Soul",
+  "citation": "Thompson, A. (dir.) (2021) *Summer of Soul (...or, When the Revolution Could Not Be Televised)* [Film].",
+  "desc": "A documentary about the 1969 Harlem Cultural Festival, made from restored footage that sat unseen for fifty years, with new interviews. It asks why the festival was forgotten while Woodstock was not.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q104213699)."
+ },
+ {
+  "id": "sun-ra-do-the-impossible",
+  "year": 2025,
+  "url": "https://www.pbs.org/wnet/americanmasters/sun-ra-do-the-impossible-documentary/37455",
+  "citation": "Turner, C. (dir.) (2025) *Sun Ra: Do the Impossible* [Film]. American Masters, PBS.",
+  "desc": "A documentary on the jazz bandleader Sun Ra, who ran his own record label and is often called the godfather of Afrofuturism.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026: PBS American Masters page (director Christine Turner; broadcast 20 February 2026). Tribeca festival listing (found by search) dates the premiere to 2025."
+ },
+ {
+  "id": "swamp-dogg-gets-his-pool-painted",
+  "creator": "Isaac Gale, Ryan Olson and David McMurry",
+  "year": 2024,
+  "url": "https://en.wikipedia.org/wiki/Swamp_Dogg_Gets_His_Pool_Painted",
+  "citation": "Gale, I., Olson, R. and McMurry, D. (dirs) (2024) *Swamp Dogg Gets His Pool Painted* [Film].",
+  "desc": "A documentary about the cult soul musician Jerry 'Swamp Dogg' Williams and the friends and bandmates who share his San Fernando Valley house, kept as an artistic haven.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia (premiered SXSW March 2024; US release May 2025). David McMurry added as third director."
+ },
+ {
+  "id": "the-five-obstructions",
+  "year": 2003,
+  "url": "https://en.wikipedia.org/wiki/The_Five_Obstructions",
+  "citation": "von Trier, L. and Leth, J. (dirs) (2003) *The Five Obstructions* [Film].",
+  "desc": "Lars von Trier challenges his mentor Jørgen Leth to remake Leth's short film *The Perfect Human* five times, each under a new rule. The film is about constraint as a creative tool.",
+  "why": "Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q2632905)."
+ },
+ {
+  "id": "the-last-waltz",
+  "year": 1978,
+  "url": "https://en.wikipedia.org/wiki/The_Last_Waltz",
+  "citation": "Scorsese, M. (dir.) (1978) *The Last Waltz* [Film].",
+  "desc": "Martin Scorsese's film of the Band's farewell concert at Winterland, San Francisco, in November 1976, with guests including Bob Dylan, Eric Clapton and Neil Young, plus interviews and studio pieces.",
+  "why": "On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia and Wikidata (Q847599)."
+ },
+ {
+  "id": "the-world-according-to-allee-willis",
+  "creator": "Alexis Spraic",
+  "year": 2024,
+  "url": "https://en.wikipedia.org/wiki/The_World_According_to_Allee_Willis",
+  "citation": "Spraic, A. (dir.) (2024) *The World According to Allee Willis* [Film]. Magnolia Pictures.",
+  "desc": "A documentary about Allee Willis, songwriter of hits such as 'September', who was also an artist, collector and maker of an exuberant home and online world.",
+  "why": "Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia (director Alexis Manya Spraic; Magnolia Pictures) and KALW. Director corrected from Anthony Fiorino. 'September' from the NYT obituary title found via Wikidata."
+ },
+ {
+  "id": "waking-sleeping-beauty",
+  "year": 2009,
+  "url": "https://en.wikipedia.org/wiki/Waking_Sleeping_Beauty",
+  "citation": "Hahn, D. (dir.) (2009) *Waking Sleeping Beauty* [Film].",
+  "desc": "A documentary, made largely from archive footage and interviews, about Disney's feature animation studio from 1984 to 1994, from its slump to the run of hits known as the Disney Renaissance.",
+  "why": "In the Reddit thread “What Books and Movies Explain and Enhance Creativity?”, the commenter said they rewatch it for a boost.",
+  "note": "Checked 21 Dec 2026 against Wikipedia (premiered Telluride 2009; released March 2010) and Wikidata (Q3795562)."
+ },
+ {
+  "id": "spivey-how-art-made-the-world-film",
+  "year": 2005,
+  "url": "https://en.wikipedia.org/wiki/How_Art_Made_the_World",
+  "citation": "Spivey, N. (presenter) (2005) *How Art Made the World* [Television series]. BBC One.",
+  "desc": "A five-part BBC series presented by the classicist Nigel Spivey on how images shaped human society, from cave paintings and Ice Age figures to Egyptian and Greek bodies.",
+  "why": "Recommended in the Reddit thread “Art history-related book request” for linking art to perception and cognition; the commenter thought it better than reading about the subject.",
+  "note": "Checked 21 Dec 2026 against Wikipedia (BBC One, June to July 2005, five episodes). Also shown on PBS, per the mention."
+ },
+ {
+  "id": "great-art-explained-youtube-channel",
+  "creator": "James Payne",
+  "url": "https://www.youtube.com/@GreatArtExplained",
+  "citation": "Payne, J. (n.d.) *Great Art Explained* [YouTube channel]. Available at: https://www.youtube.com/@GreatArtExplained",
+  "desc": "A YouTube channel by the curator and gallerist James Payne. Each video, about fifteen minutes long, takes one famous artwork and explains it in plain language. Payne has since written books based on the series.",
+  "why": "Recommended in the Reddit thread “I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?”, and again in “Searching for Books to learn more about art”.",
+  "note": "Checked 21 Dec 2026: channel page opened (title 'Great Art Explained'); Colorado Springs Gazette, July 2021, for maker and format; Thames & Hudson and National Gallery pages (found by search) for the books."
+ },
+ {
+  "id": "james-gurney-youtube-channel",
+  "url": "https://www.youtube.com/@JamesGurney",
+  "citation": "Gurney, J. (n.d.) *James Gurney* [YouTube channel]. Available at: https://www.youtube.com/@JamesGurney",
+  "desc": "The YouTube channel of the painter and illustrator James Gurney, author of *Color and Light* and creator of Dinotopia. He films himself painting, often outdoors in gouache and casein, and explains his process.",
+  "why": "Recommended in the Reddit thread “Are there any pdfs / books that teach color like James Gurney's \"Color and Light\" but with a more grotesque style?” for painting and process.",
+  "note": "Checked 21 Dec 2026: channel page opened (title 'James Gurney'); his Substack post on making a YouTube video (gouache over casein). Video content not browsed."
+ },
+ {
+  "id": "proko-youtube-channel",
+  "url": "https://www.youtube.com/user/ProkoTV",
+  "citation": "Prokopenko, S. (2012–) *Proko* [YouTube channel]. Available at: https://www.youtube.com/user/ProkoTV",
+  "desc": "Stan Prokopenko's YouTube channel of drawing lessons, especially anatomy and figure drawing. The free videos, including a Drawing Basics playlist, sample the paid courses on proko.com.",
+  "why": "Recommended in the Reddit thread “Anatomy book recs for learning sketching? Maybe some advice on perfectionism?” for its Drawing Basics playlist and many free videos.",
+  "note": "Checked 21 Dec 2026: Creator Handbook profile (channel URL, created February 2012, free videos sample paid courses) and Class Central's Drawing Basics listing."
+ },
+ {
+  "id": "art-history-project",
+  "title": "Obelisk Art History",
+  "aliases": [
+   "Art History Project"
+  ],
+  "url": "https://arthistoryproject.com/",
+  "desc": "An art history learning site with pages on artists, artworks, movements, themes and media, short essays and practice quizzes. A quiz builder makes custom tests by movement, medium or date.",
+  "why": "Recommended in the Reddit thread “I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?” for its quizzes.",
+  "note": "Checked 21 Dec 2026: quizzes page opened. The site now calls itself Obelisk Art History; its newest copyright date is 2022, so it may not be updated often. Has a paid Patreon tier."
+ },
+ {
+  "id": "artle",
+  "creator": "National Gallery of Art",
+  "url": "https://www.nga.gov/artle.html",
+  "desc": "A daily game from the National Gallery of Art in Washington. You get four tries to name an artist from four of their works in the collection, with a few letters revealed after each guess.",
+  "why": "Recommended in the Reddit thread “I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?” as a game for learning artists.",
+  "note": "Checked 21 Dec 2026: Open Culture article of 3 June 2022 (how it works; game URL). NGA past-games page found by search, so still running in some form. Game page itself not opened."
+ },
+ {
+  "id": "castle-arts-free-drawing-course",
+  "creator": "Castle Arts",
+  "url": "https://castlearts.com/blogs/tutorials/tagged/graphite",
+  "desc": "Video tutorials and worksheets from the art-supplies brand Castle Arts. The graphite series covers shading light and shadow, hatching, stippling and blending.",
+  "why": "Recommended in the Reddit thread “Does anyone have any Book/Course recommendations for learning how to shade forms with a pencil?” as a free course that helps with graphite shading.",
+  "note": "Checked 21 Dec 2026: the Castle Arts graphite tutorials page opened. It doesn't say whether they are free, and many videos use the brand's own drawing set. #TODO - confirm this is the 'free drawing course' the commenter meant."
+ },
+ {
+  "id": "character-design-references",
+  "url": "https://characterdesignreferences.com/",
+  "desc": "A website, running since 2013, that showcases character art from animation, games, illustration and comics. It has artist portfolios, interviews, a visual library and a monthly character design challenge, plus links to paid courses.",
+  "why": "Recommended in the Reddit thread “What’s a reference or art book you can’t live without (just picked up the Oxford Companion to Art)” for its curated reference boards and business tips.",
+  "note": "Checked 21 Dec 2026: home page opened; active (November 2026 challenge). Some course links are affiliate links; a Patreon membership is offered. 'Business tips' not found as a section."
+ },
+ {
+  "id": "21-draw",
+  "url": "https://www.21-draw.com/",
+  "desc": "An online school for drawing and illustration, running since 2014. It sells video courses by industry artists (character design, anatomy, Procreate and more) on a membership, and publishes its own how-to-draw books.",
+  "why": "Suggested in the Reddit thread “Do you know any good Character Design Books?” for its courses and books.",
+  "note": "Checked 21 Dec 2026: home page opened. Mostly paid, with a free beginner preview and newsletter."
+ },
+ {
+  "id": "cool-stories-about-art",
+  "url": "https://www.coolstoriesabout.art",
+  "desc": "A Substack newsletter that tells the stories behind paintings and artists, aiming to make learning about art fun. It sends around ten stories a month.",
+  "why": "Recommended in the Reddit thread “I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?” as a Substack with new stories several times a week.",
+  "note": "Checked 21 Dec 2026: home page opened. The author isn't named on the site; Reletter lists Douglas Kennedy, which is not confirmed. Paid tiers exist."
+ },
+ {
+  "id": "drawabox",
+  "url": "https://drawabox.com/",
+  "desc": "A free online course in drawing fundamentals. It starts with mark-making and arm control, then moves on to form, three-dimensional space and construction, with homework that the community critiques.",
+  "why": "Called a free, popular fundamentals course in the Reddit thread “Anatomy book recs for learning sketching?”, and the best free resource for perspective in “Best Books For Learning Fundimentals”, though some argue about skipping its exercises.",
+  "note": "Checked 21 Dec 2026: home page opened; lessons free; community sections active. Its author is not named on the home page."
+ },
+ {
+  "id": "imaginefx",
+  "creator": "Future plc",
+  "url": "https://www.creativebloq.com/imaginefx",
+  "desc": "A magazine about digital art, with tutorials, interviews with artists and showcases of fantasy and science-fiction illustration.",
+  "why": "Suggested in the Reddit thread “Looking for books to self study from that are available in EU” as a good introduction to digital art publishing, and in “What are some of your favorite art books?” for inspiration.",
+  "note": "Checked 21 Dec 2026: Creative Bloq's ImagineFX page opened (Future plc). Still selling subscriptions, so still published."
+ },
+ {
+  "id": "smarthistory",
+  "creator": "Beth Harris and Steven Zucker",
+  "url": "https://smarthistory.org/",
+  "desc": "A non-profit centre for public art history, founded in 2005 by Beth Harris and Steven Zucker. It offers thousands of free videos and essays by specialists, arranged by period and region, including its *Reframing Art History* textbook. It also supplies Khan Academy's art history.",
+  "why": "The most often recommended free resource in these threads: praised for its YouTube videos, its intro essays by period, its deeper pieces on single works, and its non-European coverage.",
+  "note": "Checked 21 Dec 2026: Smarthistory's 'What is Smarthistory?' and 'About' pages opened (no ads or fees; CC BY-NC-SA licence)."
+ },
+ {
+  "id": "khan-academy-smarthistory",
+  "creator": "Khan Academy and Smarthistory",
+  "url": "https://www.khanacademy.org/humanities/art-history",
+  "desc": "Khan Academy's art history section, made with Smarthistory. Videos and essays are grouped into units by period, so it works as a ready-made course.",
+  "why": "Recommended in the Reddit thread “What are good / freely accessible online art courses about 19the / 20th century art” as a ready-made syllabus for the 1800s and 1900s.",
+  "note": "Checked 21 Dec 2026: Khan Academy blog post of October 2011 announcing art history with Smarthistory. The section URL answered but needs JavaScript, so its units could not be listed. Kim's earlier #TODO (add the link) can be closed."
+ },
+ {
+  "id": "moma-coursera-courses",
+  "creator": "Museum of Modern Art",
+  "url": "https://www.coursera.org/learn/modern-art-ideas",
+  "desc": "Free online courses from MoMA on Coursera. *Modern Art & Ideas* (about seven hours) looks at modern art through themes; *In the Studio: Postwar Abstract Painting* looks at the materials and methods of the New York School painters.",
+  "why": "Recommended in the Reddit thread “What are good / freely accessible online art courses about 19the / 20th century art”: short, with a sequence and readings.",
+  "note": "Checked 21 Dec 2026: both course pages opened (https://www.coursera.org/learn/modern-art-ideas, instructor Lisa Mazzola; https://www.coursera.org/learn/painting, instructors Corey D'Augustine and Alex Roediger). Both say 'Enroll for free'; certificates cost extra. Kim's earlier #TODO (add the links) can be closed."
+ },
+ {
+  "id": "open-yale-courses",
+  "creator": "Yale University",
+  "url": "https://oyc.yale.edu/",
+  "desc": "Free recorded introductory courses taught by Yale faculty, with lectures and course materials under a Creative Commons licence. No registration needed and no credit given.",
+  "why": "Suggested in the Reddit thread “What are good / freely accessible online art courses about 19the / 20th century art” as a spine, alongside Smarthistory, before branching out by theme.",
+  "note": "Checked 21 Dec 2026: home page opened. The only art history course it lists is Roman Architecture (Diana Kleiner), which doesn't cover the period asked about. #TODO - which courses the commenter meant is still not known."
+ },
+ {
+  "id": "national-gallery-of-ireland",
+  "url": "https://www.nationalgallery.ie/",
+  "desc": "Ireland's national collection of European and Irish art, in Dublin. Its education department runs online art appreciation courses: weekly evening classes over several weeks, each on a theme.",
+  "why": "Recommended in the Reddit thread “I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?” for its online art appreciation courses, mostly on classical art and mythology.",
+  "note": "Checked 21 Dec 2026: NGI page for the 2023 course 'Great Women Artists from the Renaissance to Romanticism' (eight weekly evening classes); the page also lists other 2023 courses. Prices not given."
+ },
+ {
+  "id": "ceramics-in-america",
+  "creator": "Chipstone Foundation",
+  "url": "http://www.chipstone.org/publications.php/2/Ceramics-in-America",
+  "desc": "A journal on ceramics in America, edited by Robert Hunter and published by the Chipstone Foundation. It is written for collectors, archaeologists, curators, historians and potters, and its back issues can be read on Chipstone's website.",
+  "why": "Named in the Reddit thread “What books are you accumulating right now for research?” as something published annually.",
+  "note": "Checked 21 Dec 2026: Chipstone's 2019 editorial statement page (editor, readership, link to the publication page). 'Annual' not stated there but the issues are titled by year. Kim's earlier #TODO can be closed."
+ },
+ {
+  "id": "bing-le-japon-artistique",
+  "url": "https://archive.org/details/artisticjapanill03bing",
+  "desc": "A monthly magazine edited by the dealer Siegfried Bing, published in 36 issues from 1888 to 1891, in French, English (*Artistic Japan*) and German editions. Each issue paired colour plates of Japanese prints, paintings and objects with essays by critics.",
+  "why": "In the Reddit thread “If I was a student artist in 1890 what key books would have been required reading?”, the commenter named it as the publication Van Gogh read, though he found it a little dry.",
+  "note": "Checked 21 Dec 2026: Wikipedia, 'Artistic Japan' (36 issues, three languages); Internet Archive scan of the English edition, vol. 3 (Getty Research Institute). The Archive gives the date as 1881, which is wrong. Also scanned by Cornell and the Deutsche Digitale Bibliothek. Type should be 'series' or 'article' rather than 'website'. #TODO - Kim: change the type if you agree."
+ },
+ {
+  "id": "haptic-and-hue",
+  "creator": "Jo Andrews",
+  "url": "https://hapticandhue.com/",
+  "desc": "A podcast about the history of textiles, hosted by Jo Andrews since 2020: how cloth is made, and what it has meant to the people who make and use it.",
+  "why": "Recommended in the Reddit thread “Looking for book/source recommendations on the colonial suppression & erasure of traditional crafts” for its episode on the dog hair blankets of the Coast Salish people, woven from specially bred woolly dogs and largely destroyed under colonial rule.",
+  "note": "Checked 21 Dec 2026: Apple Podcasts page (host, 2020–2026); Audible episode page for 'The Dog Hair Blankets of the Coast Salish People' (series 7). The episode number wasn't shown, so '65' is not confirmed. hapticandhue.com is from the Audible page and was not opened. Kim's earlier #TODO can be closed."
+ },
+ {
+  "id": "ideas-roadshow",
+  "title": "Exploring Art History (Ideas Roadshow)",
+  "aliases": [
+   "Ideas Roadshow"
+  ],
+  "creator": "Ideas Roadshow",
+  "url": "https://ideasroadshow.substack.com/",
+  "desc": "A Substack from Ideas Roadshow called *Exploring Art History*, with essays on art and beauty and a video podcast of conversations with art historians.",
+  "why": "Suggested in the Reddit thread “Searching for Books to learn more about art” for its essays and illustrated video podcasts.",
+  "note": "Checked 21 Dec 2026: the Substack home page opened, and AAANZ's notice of the new Substack (video podcast due March 2026). Kim's earlier #TODO can be closed."
+ },
+ {
+  "id": "eristavi-russian-colonialism-101",
+  "url": "https://endrussia.today/",
+  "desc": "A newsletter by the Ukrainian journalist Maksym Eristavi on Russian imperialism and colonialism, including its language policy, the war in Ukraine and its treatment of Crimean Tatars and Indigenous peoples of North Asia.",
+  "why": "Recommended in the Reddit thread “Looking for book/source recommendations on the colonial suppression & erasure of traditional crafts” on Soviet-era suppression of non-Russian cultural practices.",
+  "note": "Checked 21 Dec 2026: maksymeristavi.substack.com now redirects to endrussia.today; archive opened, posts in October and November 2026, so still publishing. Kim's earlier #TODO can be closed."
+ },
+ {
+  "id": "zorka-from-my-heart",
+  "url": "https://daryazorka.substack.com/",
+  "desc": "A weekly newsletter by Darya Zorka, a Belarusian writer, poet and documentary translator. She writes on the culture and history of Ukraine, Belarus and Eastern Europe, with poetry translations and family recipes.",
+  "why": "Recommended in the Reddit thread “Looking for book/source recommendations on the colonial suppression & erasure of traditional crafts” on Soviet-era suppression of non-Russian cultural practices.",
+  "note": "Checked 21 Dec 2026: the About page opened. No post dates visible there, so whether it is still publishing is not confirmed. Free and paid tiers. #TODO - check the latest post date."
+ },
+ {
+  "id": "electric-literature-in-defense-of-cheap-sentimentality",
+  "creator": "Manuel Betancourt",
+  "year": 2016,
+  "url": "https://electricliterature.com/in-defense-of-cheap-sentimentality/",
+  "citation": "Betancourt, M. (2016) 'In defense of cheap sentimentality', *Electric Literature*, 15 July. Available at: https://electricliterature.com/in-defense-of-cheap-sentimentality/",
+  "desc": "Betancourt answers a review that dismissed the tears in the film of *Extremely Loud and Incredibly Close* as unearned. He argues that even obvious emotional manipulation can let real personal and political feelings through, and that giving in to it has value.",
+  "why": "The original poster of the Reddit thread “Trying to understand the problems with sentimentality” found its explanation surprisingly clear.",
+  "note": "Checked 21 Dec 2026: article opened (author and date). It is about the film, not the novel. Kim's earlier #TODO can be closed."
+ },
+ {
+  "id": "ex-puritan-sentimental-literature",
+  "title": "On Reading and Feeling",
+  "aliases": [
+   "Sentimental Literature"
+  ],
+  "creator": "Kathryn Stagg",
+  "url": "https://ex-puritan.ca/blog/sentimental-literature",
+  "citation": "Stagg, K. (n.d.) 'On reading and feeling', *The Ex-Puritan*. Available at: https://ex-puritan.ca/blog/sentimental-literature",
+  "desc": "A blog essay on the shame readers can feel about being moved by sentimental books, and on how literary circles look down on that response. Stagg argues that feeling is central to reading and that caring about characters builds empathy.",
+  "why": "The original poster of the Reddit thread “Trying to understand the problems with sentimentality” said it describes a similar set of beliefs about sentimental reading.",
+  "note": "Checked 21 Dec 2026: post opened. Title is 'On Reading and Feeling'; the page shows no date (an image on it was uploaded in 2017). Kim's earlier #TODO (add author and date) can be closed apart from the date."
+ },
+ {
+  "id": "bazin-ontology-of-the-photographic-image",
+  "year": 1960,
+  "url": "https://doi.org/10.2307/1210183",
+  "citation": "Bazin, A. (1960) 'The ontology of the photographic image', trans. H. Gray, *Film Quarterly*, 13(4), pp. 4–9.",
+  "desc": "Bazin's essay on what sets a photograph apart from a painting, and how photography changed what painting and film are for. A founding text of film theory.",
+  "why": "Set as required reading on a course, the commenter said, because it places photography in the long history of painted image-making. Recommended in the Reddit thread “Recommendations?”.",
+  "note": "Checked 21 Dec 2026: Crossref record for the English translation by Hugh Gray (Film Quarterly 13(4), 1960, pp. 4–9; DOI 10.2307/1210183). `year` is this translation; the French original is earlier. #TODO - add the year of the French original and read before expanding the description."
+ },
+ {
+  "id": "campt-visual-frequency-of-black-life",
+  "year": 2019,
+  "url": "https://doi.org/10.1215/01642472-758503",
+  "citation": "Campt, T.M. (2019) 'The visual frequency of Black life: love, labor, and the practice of refusal', *Social Text*, 37(3), pp. 25–46.",
+  "desc": "Campt writes about how Black artists use photography and film to show Black life on its own terms, and about refusal as a creative practice against the ways Black people have been pictured.",
+  "why": "In the Reddit thread “What is a book, essay, or chapter you think should be in all art history curriculums?”, the original poster said it struck them as illuminating.",
+  "note": "Checked 21 Dec 2026: Crossref record (Social Text 37(3), September 2019, pp. 25–46; DOI 10.1215/01642472-758503). Crossref gives only the main title; subtitle as in the thread. Description written from the title and journal context, not from reading the essay. #TODO - read before relying on the description."
+ },
+ {
+  "id": "danto-the-artworld",
+  "year": 1964,
+  "url": "https://doi.org/10.2307/2022937",
+  "citation": "Danto, A. (1964) 'The artworld', *Journal of Philosophy*, 61(19), pp. 571ff.",
+  "desc": "Danto asks what makes Warhol's *Brillo Boxes* art when they look just like the boxes in a supermarket. His answer is that something becomes art through a theory and a history around it: an 'artworld'.",
+  "why": "Recommended in the Reddit thread “Looking for a book - An art theory, art history, art essay, or art criticism book exploring the question \"what is art?\"” for Danto's meeting with the Brillo Boxes and the role of the art world in making something art.",
+  "note": "Checked 21 Dec 2026: Crossref record (Journal of Philosophy 61(19), 15 October 1964; starts p. 571; DOI 10.2307/2022937). End page not in the record. #TODO - add the end page."
+ },
+ {
+  "id": "hartman-venus-in-two-acts",
+  "year": 2008,
+  "url": "https://doi.org/10.1215/-12-2-1",
+  "citation": "Hartman, S. (2008) 'Venus in two acts', *Small Axe*, 12(2), pp. 1–14.",
+  "desc": "Hartman writes about a girl called Venus who appears only fleetingly in the records of a slave ship, and about the failure of her own attempts to reconstruct her story. The essay introduced the idea of 'critical fabulation': working at the gaps in the archive without inventing a false closure.",
+  "why": "In the Reddit thread “What is a book, essay, or chapter you think should be in all art history curriculums?”, the original poster said it struck them as illuminating.",
+  "note": "Checked 21 Dec 2026: Crossref record (Small Axe 12(2), 2008, pp. 1–14; DOI 10.1215/-12-2-1, as Crossref gives it). Description checked against Wikipedia, 'Critical fabulation'."
+ },
+ {
+  "id": "kemp-the-super-artist-as-genius",
+  "year": 1989,
+  "citation": "Kemp, M. (1989) 'The \"super-artist\" as genius: the sixteenth-century view', in Murray, P. (ed.) *Genius: The History of an Idea*. Oxford: Basil Blackwell.",
+  "desc": "A chapter on how sixteenth-century writers came to describe some artists as divinely gifted, part of a book that traces the idea of genius from antiquity to the present.",
+  "why": "Part of a specialist list given in the Reddit thread “Books to understand \"artist\" as a social category”.",
+  "note": "Checked 21 Dec 2026: LC record for the book (LCCN 88035122; Blackwell, Oxford, 1989; ISBN 9780631157854); Google Books description mentions the Renaissance 'divino artista'. Chapter pages not found. #TODO - add the chapter's pages."
+ },
+ {
+  "id": "pater-the-school-of-giorgione",
+  "year": 1877,
+  "url": "https://www.gutenberg.org/cache/epub/4060/pg4060-images.html",
+  "citation": "Pater, W. (1877) 'The school of Giorgione', *Fortnightly Review*, new series, 22, pp. 526–538.",
+  "desc": "Pater's essay on Venetian painting, best known for the line that all art aspires towards the condition of music. He argues that each art should be judged by how fully its form and its subject become one.",
+  "why": "Called the spiritual predecessor of Sontag's *Against Interpretation* in the Reddit thread “What is a book, essay, or chapter you think should be in all art history curriculums?”.",
+  "note": "Checked 21 Dec 2026: Wuppertal 'Lyriktheorie' page (Fortnightly Review, 1 October 1877, pp. 526–538; added to the third edition of *The Renaissance*, 1888). Link is Project Gutenberg's free text of *The Renaissance*; that it includes this essay was not checked. #TODO - check the Gutenberg edition contains the essay."
+ },
+ {
+  "id": "sontag-notes-on-camp",
+  "year": 1964,
+  "url": "https://en.wikipedia.org/wiki/Notes_on_%22Camp%22",
+  "citation": "Sontag, S. (1964) 'Notes on \"camp\"', *Partisan Review*, 31(4), pp. 515–530.",
+  "desc": "Sontag's essay, written as a set of numbered notes and dedicated to Oscar Wilde, tries to pin down camp: a taste for artifice, exaggeration and style over content. It brought the word into mainstream criticism.",
+  "why": "Named in the Reddit thread “What is a book, essay, or chapter you think should be in all art history curriculums?”.",
+  "note": "Checked 21 Dec 2026: Wikipedia (Partisan Review 31(4), Fall 1964, pp. 515–530; collected in *Against Interpretation*, 1966). Boston University's digitised Partisan Review has the issue (found by search)."
+ },
+ {
+  "id": "capcom-monster-hunter-illustrations",
+  "desc": "Capcom's official art books for its Monster Hunter games, gathering concept art and designs for monsters, hunters, weapons and environments. Three volumes so far.",
+  "why": "Volumes I to III recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)”.",
+  "note": "Checked 21 Dec 2026: Open Library works records for Monster Hunter Illustrations (English editions dated 2011 or 2018), 2 (2014) and 3 (2020), all credited to Capcom. Contents described from the subject headings and the series title."
+ },
+ {
+  "id": "fromsoftware-art-books",
+  "url": "https://openlibrary.org/works/OL20802680W",
+  "desc": "The official 'Design Works' art books for FromSoftware games such as the Dark Souls series, with key visuals, concept art, character and monster designs, sketches and interviews with the game's creators.",
+  "why": "Recommended in the Reddit thread “Looking for video game art books recommendations!”: 'any of them is a masterclass'.",
+  "note": "Checked 21 Dec 2026: Google Books record for *Dark Souls: Design Works* (UDON, 2014; ISBN 9781926778891) and Hardcover records for *Dark Souls II* (2015) and *III* (2018) Design Works. Link is Open Library's *Dark Souls* works page. Which other FromSoftware games have English art books was not checked."
+ },
+ {
+  "id": "nintendo-fire-emblem-art-books",
+  "url": "https://lccn.loc.gov/2016008226",
+  "desc": "Art books for Nintendo and Intelligent Systems' Fire Emblem games. *The Art of Fire Emblem: Awakening* (Dark Horse, 2016) gathers character and weapon designs, storyboards, profiles and the game's full script.",
+  "why": "Recommended in the Reddit thread “Looking for video game art books recommendations!” for great art; the Awakening book was the commenter's first. Some are hard to find and expensive.",
+  "note": "Checked 21 Dec 2026: LC record for *The Art of Fire Emblem: Awakening* (LCCN 2016008226; Dark Horse, first English edition, 2016) and Google Books description. Other volumes not checked."
+ },
+ {
+  "id": "square-enix-final-fantasy-ultimania",
+  "title": "Final Fantasy Ultimania Archive",
+  "aliases": [
+   "Final Fantasy Ultimania"
+  ],
+  "url": "https://lccn.loc.gov/2017960483",
+  "desc": "Three large volumes of concept art, design notes and creator retrospectives from the Final Fantasy games, translated from Square Enix's Japanese originals. Volume 1 covers the first six games, volume 2 *VII* to *IX*, and volume 3 *X* to *XIV*.",
+  "why": "The commenter in the Reddit thread “Looking for video game art books recommendations!” was enjoying them.",
+  "note": "Checked 21 Dec 2026: LC record (LCCN 2017960483; Dark Horse, 2018) and Google Books records for volumes 1 (2018; ISBN 9781506706443), 2 (2018; 9781506706627) and 3 (2019; 9781506708010). 'Ultimania' is also used for Square Enix's Japanese strategy guides; the thread probably means the Archive volumes."
+ },
+ {
+  "id": "square-enix-final-fantasy-xiv-art-books",
+  "desc": "Square Enix's official art books for the online game Final Fantasy XIV, usually two volumes per expansion (*The Art of Ishgard*, *The Art of the Revolution*, *The Art of Reflection* and later). They collect character, environment, equipment and monster art, with comments from the art team.",
+  "why": "Recommended in the Reddit thread “Looking for video game art books recommendations!”: many volumes, with art from various Final Fantasy artists.",
+  "note": "Checked 21 Dec 2026: LC records for *The Art of Ishgard: Stone and Steel* and *The Scars of War* (2021), *The Art of Reflection: Histories Unwritten* (2021) and the Dawntrail volume (2025), all Square Enix Books, El Segundo."
+ },
+ {
+  "id": "atlus-persona-art-books",
+  "desc": "Official art books for Atlus's Persona games, such as *Persona 5 Art Book: The Aesthetics*, collecting illustrations, character designs, promotional art and concept art.",
+  "why": "Listed in the Reddit thread “Looking for video game art books recommendations!”.",
+  "note": "Checked 21 Dec 2026: Google Books record for *Persona 5 Art Book: The Aesthetics* (2016). Other volumes and English editions not checked. #TODO - check which Persona art books exist in English."
+ },
+ {
+  "id": "lauricella-morpho",
+  "url": "https://lccn.loc.gov/2018955182",
+  "desc": "A series of small, inexpensive anatomy books by the French artist and teacher Michel Lauricella. They reduce the body to a few simple forms that can be combined into any pose, with clean drawings and very little text. Separate volumes cover topics such as hands and feet.",
+  "why": "One of the most recommended anatomy books in these threads: praised for its interlocking forms, its simple, clean drawings, its small size and its price. Some debated it against Loomis.",
+  "note": "Checked 21 Dec 2026: LC record for *Morpho: Anatomy for Artists: Simplified Forms* (LCCN 2018955182; Rocky Nook, 2019; ISBN 9781681984483). Other volumes named in the threads (hands and feet, skin folds) not checked in a catalogue."
+ },
+ {
+  "id": "sketching-from-the-imagination",
+  "creator": "3dtotal Publishing",
+  "desc": "A series from 3dtotal Publishing, each volume showing the sketchbooks of around fifty artists on a theme (such as fantasy, characters or creatures), with short insights into how they work.",
+  "why": "The series as a whole was recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)”.",
+  "note": "Checked 21 Dec 2026: LC record for *Sketching from the Imagination: Magic and Myth* (LCCN 2022481120; 3dtotal, Worcester, 2022; about fifty artists). Other volume themes from the series title pattern, not checked. #TODO - check the other volume titles."
+ },
+ {
+  "id": "spectrum-fantastic-art",
+  "creator": "Arnie Fenner and Cathy Fenner (founders); John Fleskes",
+  "year": 1994,
+  "url": "https://en.wikipedia.org/wiki/Spectrum:_The_Best_In_Contemporary_Fantastic_Art",
+  "desc": "An annual book of fantasy, science-fiction and horror art, chosen by a jury of artists and art directors from an open competition. Founded by Arnie and Cathy Fenner in 1994, it has been edited and published by John Fleskes since 2013.",
+  "why": "The annuals were recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)”.",
+  "note": "Checked 21 Dec 2026: Wikipedia (first volume 1994, Underwood Books; Flesk Publications since 2013) and LC records for Spectrum 25 to 27 (Flesk, 2018 to 2020)."
+ },
+ {
+  "id": "oxford-history-of-art-series",
+  "url": "https://en.wikipedia.org/wiki/Oxford_History_of_Art",
+  "desc": "A series of more than thirty short illustrated books from Oxford University Press, published from 1997. Some cover a period (*Medieval Art*), others a theme or medium (*The Photograph*, *Fashion*), with volumes on world art, architecture and design.",
+  "why": "Simply called 'good' in the Reddit thread “Essential Reading?”.",
+  "note": "Checked 21 Dec 2026 against Wikipedia (OUP; over 30 volumes; earliest 1997)."
+ },
+ {
+  "id": "pelican-history-of-art",
+  "creator": "Nikolaus Pevsner (founding editor)",
+  "year": 1953,
+  "url": "https://en.wikipedia.org/wiki/Pelican_History_of_Art",
+  "desc": "A series of large, detailed surveys of art and architecture by period and region, founded by Nikolaus Pevsner for Penguin in 1953. Yale University Press took it over in 1993; around 48 volumes appeared.",
+  "why": "Named in the Reddit thread “What’s a reference or art book you can’t live without” as basic survey textbooks.",
+  "note": "Checked 21 Dec 2026 against Wikipedia (Penguin's Pelican imprint from 1953; Yale from 1993; editors Pevsner then Peter Lasko; new volumes up to the mid-2010s)."
+ },
+ {
+  "id": "time-life-world-of-art-series",
+  "title": "Time-Life Library of Art",
+  "creator": "Time-Life Books",
+  "desc": "A series of illustrated books from Time-Life, published from the mid-1960s, each on one artist and their times: *The World of Rembrandt*, *The World of Michelangelo*, *The World of Vermeer* and so on. Plenty of pictures and background on each period.",
+  "why": "The commenter in the Reddit thread “What are some good books to get an intro into the history of (western) art?” said these were their way into art as a child.",
+  "note": "Checked 21 Dec 2026: NYPL catalogue record for *The World of Rembrandt, 1606–1669* (Robert Wallace and the editors of Time-Life Books, 1968; series 'Time-Life library of art'); EBTH listing of five volumes dated 1966. Full list of volumes not found. Kim's earlier #TODO (confirm the series title) can be closed; adding its volumes is still open."
+ },
+ {
+  "id": "hart-nora-gavin-series",
+  "url": "https://en.wikipedia.org/wiki/Erin_Hart",
+  "desc": "Four crime novels by Erin Hart, set mostly in Ireland, in which the pathologist Nora Gavin and the archaeologist Cormac Maguire investigate remains and objects found in Irish bogs: *Haunted Ground* (2003), *Lake of Sorrows* (2004), *False Mermaid* (2010) and *The Book of Killowen* (2013).",
+  "why": "Offered in the Reddit thread “Art History Book Suggestions” as not quite what was asked, but loosely based on Irish archaeological and art-historical discoveries.",
+  "note": "Checked 21 Dec 2026 against Wikipedia (titles and years). First title confirmed as *Haunted Ground*. #TODO - Kim: decide whether fiction belongs on the list."
+ },
+ {
+  "id": "pangrok-sulap",
+  "url": "https://collection.qagoma.qld.gov.au/page/pangrok-sulap",
+  "desc": "A collective of Indigenous Dusun and Murut artists, musicians and activists, founded in 2010 in Ranau, Sabah, in Malaysian Borneo. Since 2012 it has made large woodcut prints on social and environmental issues such as logging and corruption. Its slogan means 'Don't buy, make it yourself'.",
+  "why": "Recommended in the Reddit thread “Exploring contemporary art networks in Southeast Asia” as an artist collective in Sabah, active for over a decade and running its own space.",
+  "note": "Checked 21 Dec 2026: QAGOMA collection page (founding, members, woodcut from 2012, aims). The Star (Malaysia) articles to 2024 found by search, so still active. Link is QAGOMA's page; no official site checked."
+ },
+ {
+  "id": "edaya",
+  "title": "EDAYA Crafts and Design Studio",
+  "aliases": [
+   "EDAYA"
+  ],
+  "desc": "A bamboo craft and design studio in Tuba, Benguet, in the Philippine Cordillera, founded by the Kalinga artisan Edgar Banasan and the Japanese researcher and cultural producer Ayaka Yamashita. It runs workshops, makes bamboo instruments and installations, and holds an annual Cordillera Bamboo Day.",
+  "why": "Recommended in the Reddit thread “Exploring contemporary art networks in Southeast Asia”; the commenter knows the group personally.",
+  "note": "Checked 21 Dec 2026: Pressenza article, November 2026. Official website not found. #TODO - add the official website."
+ },
+ {
+  "id": "chiang-rai-international-performance-art-project",
+  "desc": "A gathering of performance artists in Chiang Rai, northern Thailand. In March 2026 artists from eleven countries performed on the bank of the Kok River to draw attention to its pollution, which campaigners link to mining upstream in Myanmar.",
+  "why": "Recommended in the Reddit thread “Exploring contemporary art networks in Southeast Asia”, for its 2026 edition, 'River Resistance'; the commenter knows the group personally.",
+  "note": "Checked 21 Dec 2026: INEB article of 17 March 2026 (from Transborder News) on the 14 March 2026 performances. Organisers and website not named; the title 'River Resistance' not confirmed. #TODO - add the organisers and a link."
+ },
+ {
+  "id": "the-archivist",
+  "url": "https://thearchivist.co",
+  "desc": "A screen-print studio in Bangkok, founded in 2013 by the artist-printmaker Minchaya Chayosumrit and the printer Kanaporn Phasuk. It makes editions with artists, designers and illustrators, and runs exhibitions.",
+  "why": "Recommended in the Reddit thread “Exploring contemporary art networks in Southeast Asia” for the many screen prints it makes for artists.",
+  "note": "Checked 21 Dec 2026: Luxuo interview (founders, 2013, website). Website not opened."
+ }
+]

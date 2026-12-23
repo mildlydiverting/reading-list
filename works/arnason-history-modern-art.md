@@ -2,11 +2,13 @@
 id: "arnason-history-modern-art"
 title: "History of Modern Art: Painting, Sculpture, Architecture"
 creator: "H. Harvard Arnason"
-year:
+year: 1968
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+lccn: "68026863"
+citation: "Arnason, H.H. (1968) *History of Modern Art: Painting, Sculpture, Architecture*. H.N. Abrams."
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+A large survey of modern art from the mid-nineteenth century onwards, covering painting, sculpture and architecture. It has been revised many times since, with photography added in later editions.
 
 ## Why it matters
 
+Recommended in a thread from someone wanting to stop being 'dumb about art and architecture'; the commenter said it taught them a great deal.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 68026863). The first edition has no ISBN; later editions are revised.
 
 ## Recommended in
 

@@ -2,11 +2,13 @@
 id: "american-movie"
 title: "American Movie"
 creator: "Chris Smith"
-year:
+year: 1999
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/American_Movie"
+citation: "Smith, C. (dir.) (1999) *American Movie* [Film]. USA."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary following Mark Borchardt, an aspiring filmmaker in Menomonee Falls, Wisconsin, as he tries to finish a low-budget horror short, *Coven*, to fund a feature. Money, drink and a willing but untrained crew all get in the way.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”: a funny, painful portrait of making something with almost nothing.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q2886086). Link is the Wikipedia article; no official streaming page checked.
 
 ## Recommended in
 

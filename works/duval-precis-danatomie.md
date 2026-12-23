@@ -2,11 +2,12 @@
 id: "duval-precis-danatomie"
 title: "Précis d'anatomie à l'usage des artistes"
 creator: "Mathias Duval"
-year:
+year: 1881
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Duval, M. (1881) *Précis d'anatomie à l'usage des artistes*."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +25,16 @@ topics_suggested:
 
 ## Description
 
+A handbook of anatomy for artists by the professor of anatomy at the École des Beaux-Arts in Paris. It was translated into English as *Artistic Anatomy* a few years later.
 
 ## Why it matters
 
+Named in a thread asking what a student artist in 1890 would have read: the standard anatomy text of the École des Beaux-Arts.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Open Library (works/OL17335987W) and Google Books records of the 1881 edition. An English translation, Artistic Anatomy, has an Open Library record dated 1884.
+#TODO - add the 1881 publisher; neither record gives it.
 
 ## Recommended in
 

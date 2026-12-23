@@ -2,11 +2,16 @@
 id: "graham-dixon-art-the-definitive-visual-guide"
 title: "Art: The Definitive Visual Guide"
 creator: "Andrew Graham-Dixon (ed.)"
-year:
+year: 2008
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781405322430"
+citation: "Graham-Dixon, A. (ed.) (2008) *Art: The Definitive Visual Guide*. Dorling Kindersley."
+bookshop: "https://uk.bookshop.org/a/18816/9781405322430"
+amazon: "https://www.amazon.co.uk/dp/1405322438?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781405322430"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+A large illustrated survey of more than 2,500 paintings and sculptures, from cave art to the present, arranged by period with close readings of key works.
 
 ## Why it matters
 
+Suggested for the whole history of art in a thread asking where to find books that explain art movements.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record of the 2008 UK edition (id INRQPQAACAAJ). A 2018 US edition has an LC record (LCCN 2018400993).
 
 ## Recommended in
 

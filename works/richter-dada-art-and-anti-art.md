@@ -2,11 +2,17 @@
 id: "richter-dada-art-and-anti-art"
 title: "Dada: Art and Anti-Art"
 creator: "Hans Richter"
-year:
+year: 1965
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780500200391"
+lccn: "2016933411"
+citation: "Richter, H. (2016) *Dada: Art and Anti-Art*. Thames and Hudson."
+bookshop: "https://uk.bookshop.org/a/18816/9780500200391"
+amazon: "https://www.amazon.co.uk/dp/0500200394?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500200391"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A history of Dada by one of its members, from Zurich in 1916 to Paris in the early 1920s, full of documents, pictures and texts by fellow Dadaists.
 
 ## Why it matters
 
+Recommended in a thread asking for art history or biography with a narrative, as a history, memoir and manifesto in one.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the 2016 Thames and Hudson edition (LCCN 2016933411); first English edition McGraw-Hill, 1965 (LCCN 65019077).
 
 ## Recommended in
 

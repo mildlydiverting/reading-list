@@ -3,10 +3,17 @@ id: "waldemar-januszczak"
 title: "Waldemar Januszczak"
 creator: "Waldemar Januszczak"
 year:
+born: 1954
+died:
+nationality: "British"
 type: "writer"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "http://www.waldemar.tv/"
+wikipedia: "https://en.wikipedia.org/wiki/Waldemar_Januszczak"
+wikidata: "Q7961415"
+ulan: "500211543"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+British art critic and television presenter who has written and presented many art documentaries.
 
 ## Why it matters
 
+Recommended in the Reddit thread “I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?” for his irreverent but informative documentaries.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q7961415), checked 21 Dec 2026.
 
 ## Recommended in
 

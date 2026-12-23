@@ -1,13 +1,15 @@
 ---
 id: "great-art-explained-youtube-channel"
 title: "Great Art Explained (YouTube channel)"
-creator: ""
+creator: "James Payne"
 year:
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Great Art Explained"
+url: "https://www.youtube.com/@GreatArtExplained"
+citation: "Payne, J. (n.d.) *Great Art Explained* [YouTube channel]. Available at: https://www.youtube.com/@GreatArtExplained"
 topics: []
 score: 3
 mentions: 2
@@ -25,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+A YouTube channel by the curator and gallerist James Payne. Each video, about fifteen minutes long, takes one famous artwork and explains it in plain language. Payne has since written books based on the series.
 
 ## Why it matters
 
+Recommended in the Reddit thread “I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?”, and again in “Searching for Books to learn more about art”.
 
 ## Notes
+
+Checked 21 Dec 2026: channel page opened (title 'Great Art Explained'); Colorado Springs Gazette, July 2021, for maker and format; Thames & Hudson and National Gallery pages (found by search) for the books.
 
 ## Recommended in
 

@@ -1,14 +1,21 @@
 ---
 id: "schmid-alla-prima-ii"
-title: "Alla Prima II: Everything I Know About Painting and More"
+title: "Alla Prima II: Everything I Know about Painting - and More"
 creator: "Richard Schmid"
-year:
+year: 2013
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Alla Prima"
   - "Alla Prima II"
+  - "Alla Prima II: Everything I Know About Painting and More"
+isbn: "9780966211740"
+lccn: "2016429417"
+citation: "Schmid, R. and Swatland, K. (2013) *Alla Prima II: Everything I Know about Painting - and More*. Expanded edn. Stove Prairie Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780966211740"
+amazon: "https://www.amazon.co.uk/dp/096621174X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780966211740"
 topics: []
 score: 6
 mentions: 4
@@ -24,15 +31,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Alla Prima II: Everything I Know About Painting and More
+# Alla Prima II: Everything I Know about Painting - and More
 
 ## Description
 
+A revised and expanded version of Schmid's Alla Prima, on direct painting from life: seeing, drawing, colour, edges and materials.
 
 ## Why it matters
 
+Named in a thread on art workbooks for seasoned artists, and in another as one of the best books for colour theory; that commenter prefers the printed book.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2016429417).
 
 ## Recommended in
 

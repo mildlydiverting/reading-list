@@ -2,11 +2,17 @@
 id: "daly-pre-raphaelites-in-love"
 title: "Pre-Raphaelites in Love"
 creator: "Gay Daly"
-year:
+year: 1989
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780899194509"
+lccn: "88028172"
+citation: "Daly, G. (1989) *Pre-Raphaelites in Love*. Ticknor & Fields."
+bookshop: "https://uk.bookshop.org/a/18816/9780899194509"
+amazon: "https://www.amazon.co.uk/dp/0899194508?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780899194509"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A group biography of the Pre-Raphaelite painters through their marriages and love affairs, and the women who modelled for them.
 
 ## Why it matters
 
+Recommended in a thread on Pre-Raphaelite books and gifts: 'terrible title, great read'.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 88028172).
 
 ## Recommended in
 

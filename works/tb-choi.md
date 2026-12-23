@@ -3,11 +3,18 @@ id: "tb-choi"
 title: "TB Choi"
 creator: "TB Choi"
 year:
+born:
+died:
+nationality:
 type: "writer"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "TB Choi anime and manga character books"
+url: "https://www.artstation.com/tbchoi"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -27,11 +34,15 @@ topics_suggested:
 
 ## Description
 
+Storyboard and character concept artist and teacher. His book Design Your Own Anime and Manga Characters covers anatomy, simplified forms for poses, expression and costume.
 
 ## Why it matters
 
+An honourable mention in the Reddit thread “Best Books For Learning Fundimentals”, as great for stylisation.
 
 ## Notes
+
+- Sources: [ArtStation](https://www.artstation.com/tbchoi) and [Google Books](https://books.google.com/books/about/Design_Your_Own_Anime_and_Manga_Characte.html?id=eP18EAAAQBAJ), checked 21 Dec 2026.
 
 ## Recommended in
 

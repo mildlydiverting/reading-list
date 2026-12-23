@@ -2,12 +2,17 @@
 id: "ball-bright-earth"
 title: "Bright Earth: The Invention of Colour"
 creator: "Philip Ball"
-year:
+year: 2001
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Bright Earth"
+isbn: "9781845952020"
+citation: "Ball, P. (2013) *Bright Earth: The Invention of Colour*. Pimlico."
+bookshop: "https://uk.bookshop.org/a/18816/9781845952020"
+amazon: "https://www.amazon.co.uk/dp/1845952022?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781845952020"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,17 @@ topics_suggested: []
 
 ## Description
 
+A history of the pigments painters have used, from the ancient world to synthetic paints. Ball shows how chemistry, trade and cost shaped what artists could paint.
 
 ## Why it matters
 
+Named in a thread on the single art history book that changed how people look at art: a history of pigments and the cost behind a painting, written for general readers.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Google Books (Pimlico edition) and the Library of Congress records for the US edition.
+
+Checked 21 Dec 2026: Open Library's earliest edition is 2001 and the LC record for the Farrar, Straus and Giroux edition (2002, LCCN 2001041820) calls itself the '1st American ed', so 2001 stands as the first (UK) publication. Only Hardcover gives 1999.
 
 ## Recommended in
 

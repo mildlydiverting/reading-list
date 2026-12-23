@@ -1,12 +1,19 @@
 ---
 id: "coyle-talent-code"
-title: "The Talent Code"
+title: "The Talent Code: Greatness Isn't Born. It's Grown. Here's How"
 creator: "Daniel Coyle"
-year:
+year: 2009
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Talent Code"
+isbn: "9780553806847"
+lccn: "2008047674"
+citation: "Coyle, D. (2009) *The Talent Code: Greatness Isn't Born. It's Grown. Here's How*. Bantam Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780553806847"
+amazon: "https://www.amazon.co.uk/dp/055380684X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780553806847"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# The Talent Code
+# The Talent Code: Greatness Isn't Born. It's Grown. Here's How
 
 ## Description
 
+A journalist visits 'talent hotbeds' around the world and argues that skill grows from deep, deliberate practice, good coaching and motivation.
 
 ## Why it matters
 
+On the original poster's own list, in a thread asking for books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2008047674).
 
 ## Recommended in
 

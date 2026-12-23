@@ -2,12 +2,18 @@
 id: "marsh-pre-raphaelite-sisterhood"
 title: "The Pre-Raphaelite Sisterhood"
 creator: "Jan Marsh"
-year:
+year: 1985
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "The Preraphaelite Sisterhood"
+isbn: "9780312637385"
+lccn: "85011813"
+citation: "Marsh, J. (1985) *The Pre-Raphaelite Sisterhood*. St. Martin's Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780312637385"
+amazon: "https://www.amazon.co.uk/dp/0312637381?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780312637385"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+A group biography of the women in the Pre-Raphaelite circle, among them Elizabeth Siddal, Jane Morris and Christina Rossetti, as models, artists and partners.
 
 ## Why it matters
 
+Recommended in a thread on Pre-Raphaelite books as being about the women behind and among the painters; the original poster said it was the one they bought.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 85011813). This is the first US edition; the book also appeared in London in 1985.
 
 ## Recommended in
 

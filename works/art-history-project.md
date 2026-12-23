@@ -1,12 +1,14 @@
 ---
 id: "art-history-project"
-title: "Art History Project"
+title: "Obelisk Art History"
 creator: ""
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Art History Project"
+url: "https://arthistoryproject.com/"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +21,19 @@ venues:
 topics_suggested: []
 ---
 
-# Art History Project
+# Obelisk Art History
 
 ## Description
 
+An art history learning site with pages on artists, artworks, movements, themes and media, short essays and practice quizzes. A quiz builder makes custom tests by movement, medium or date.
 
 ## Why it matters
 
+Recommended in the Reddit thread “I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?” for its quizzes.
 
 ## Notes
+
+Checked 21 Dec 2026: quizzes page opened. The site now calls itself Obelisk Art History; its newest copyright date is 2022, so it may not be updated often. Has a paid Patreon tier.
 
 ## Recommended in
 

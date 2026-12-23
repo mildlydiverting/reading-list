@@ -3,10 +3,17 @@ id: "matt-bollinger"
 title: "Matt Bollinger"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://mattbollinger.com"
+wikipedia:
+wikidata: "Q110781511"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Painter who also makes hand-painted stop-motion animations. His paintings and films look at the in-between moments of working-class life in middle America.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Sources: [the artist's site](https://mattbollinger.com/animation), [Juxtapoz](https://www.juxtapoz.com/news/magazine/features/matt-bollinger-the-realist-of-fantasy/) and [Wikidata](https://www.wikidata.org/wiki/Q110781511), checked 21 Dec 2026.
 
 ## Recommended in
 

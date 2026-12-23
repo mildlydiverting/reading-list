@@ -2,11 +2,17 @@
 id: "solnit-river-of-shadows"
 title: "River of Shadows: Eadweard Muybridge and the Technological Wild West"
 creator: "Rebecca Solnit"
-year:
+year: 2003
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780670031764"
+lccn: "2002066384"
+citation: "Solnit, R. (2003) *River of Shadows: Eadweard Muybridge and the Technological Wild West*. Viking."
+bookshop: "https://uk.bookshop.org/a/18816/9780670031764"
+amazon: "https://www.amazon.co.uk/dp/0670031763?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780670031764"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A biography of the photographer Eadweard Muybridge, whose studies of motion led towards cinema. Solnit sets his life against the railways, telegraph and industry that were reshaping California.
 
 ## Why it matters
 
+Called 'a must' in a thread about books people are collecting for research; the original poster agreed it is a great book.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2002066384).
 
 ## Recommended in
 

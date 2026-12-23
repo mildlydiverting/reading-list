@@ -2,12 +2,18 @@
 id: "hauser-social-history-of-art"
 title: "The Social History of Art"
 creator: "Arnold Hauser"
-year:
+year: 1951
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Social History of Literature and Art"
+isbn: "9780415199469"
+lccn: "98054602"
+citation: "Hauser, A. (1999) *The Social History of Art*. 3rd edn. Routledge."
+bookshop: "https://uk.bookshop.org/a/18816/9780415199469"
+amazon: "https://www.amazon.co.uk/dp/0415199468?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780415199469"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A Marxist history of Western art from prehistory to the age of film, reading each period's art through its economics, class structure and patrons. First published in 1951 and long used as a textbook.
 
 ## Why it matters
 
+Called a must in an r/ArtHistory thread on books for understanding the artist as a social category.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 98054602) for the third edition; first published by Routledge & Kegan Paul in 1951 (LCCN 52001365). The third edition is in four volumes; the ISBN is the one the LC record gives.
 
 ## Recommended in
 

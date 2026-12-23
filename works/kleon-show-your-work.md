@@ -1,12 +1,19 @@
 ---
 id: "kleon-show-your-work"
-title: "Show Your Work!"
+title: "Show Your Work! 10 Ways to Share Your Creativity and Get Discovered"
 creator: "Austin Kleon"
-year:
+year: 2014
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Show Your Work!"
+isbn: "9780761178972"
+lccn: "2013046696"
+citation: "Kleon, A. (2014) *Show Your Work! 10 Ways to Share Your Creativity and Get Discovered*. Workman Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9780761178972"
+amazon: "https://www.amazon.co.uk/dp/076117897X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780761178972"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# Show Your Work!
+# Show Your Work! 10 Ways to Share Your Creativity and Get Discovered
 
 ## Description
 
+Austin Kleon argues for sharing your process as you go, not just finished work, and gives practical ways to do it without self-promotion taking over.
 
 ## Why it matters
 
+Named in a thread on books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2013046696).
 
 ## Recommended in
 

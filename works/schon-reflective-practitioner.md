@@ -1,12 +1,19 @@
 ---
 id: "schon-reflective-practitioner"
-title: "The Reflective Practitioner"
+title: "The Reflective Practitioner: How Professionals Think in Action"
 creator: "Donald Schön"
-year:
+year: 1983
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Reflective Practitioner"
+isbn: "9780465068746"
+lccn: "82070855"
+citation: "Schön, D.A. (1983) *The Reflective Practitioner: How Professionals Think in Action*. Basic Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780465068746"
+amazon: "https://www.amazon.co.uk/dp/046506874X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780465068746"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# The Reflective Practitioner
+# The Reflective Practitioner: How Professionals Think in Action
 
 ## Description
 
+Schön argues that skilled practitioners, from architects to therapists, think through doing, reflecting in the middle of action rather than applying theory from a book.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 82070855); ISBN-13 worked out from the record's ISBN-10.
 
 ## Recommended in
 

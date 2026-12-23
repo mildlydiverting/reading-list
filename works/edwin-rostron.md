@@ -3,10 +3,17 @@ id: "edwin-rostron"
 title: "Edwin Rostron"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.lateworks.co.uk/collaborators/edwin-rostron"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+London-based artist and animator. His films grow out of drawing and improvised, rule-based processes, and he runs Edge of Frame, a project on experimental animation.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”, for his work on Instagram.
 
 ## Notes
+
+- Sources: [Lateworks](https://www.lateworks.co.uk/collaborators/edwin-rostron) and [Animate Projects](https://www.animateprojectsarchive-org.animateprojects.org/films/by_artist/r/e_rostron), checked 21 Dec 2026.
 
 ## Recommended in
 

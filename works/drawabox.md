@@ -4,9 +4,10 @@ title: "Drawabox"
 creator: ""
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://drawabox.com/"
 topics: []
 score: 2
 mentions: 2
@@ -26,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+A free online course in drawing fundamentals. It starts with mark-making and arm control, then moves on to form, three-dimensional space and construction, with homework that the community critiques.
 
 ## Why it matters
 
+Called a free, popular fundamentals course in the Reddit thread “Anatomy book recs for learning sketching?”, and the best free resource for perspective in “Best Books For Learning Fundimentals”, though some argue about skipping its exercises.
 
 ## Notes
+
+Checked 21 Dec 2026: home page opened; lessons free; community sections active. Its author is not named on the home page.
 
 ## Recommended in
 

@@ -1,12 +1,19 @@
 ---
 id: "demartin-drawing-atelier"
-title: "Drawing Atelier: The Figure"
+title: "Drawing Atelier: The Figure: How to Draw in a Classical Style"
 creator: "Jon DeMartin"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Drawing Atelier: The Figure"
+isbn: "9781440342851"
+lccn: "2016440456"
+citation: "DeMartin, J. (2016) *Drawing Atelier: The Figure: How to Draw in a Classical Style*. North Light Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781440342851"
+amazon: "https://www.amazon.co.uk/dp/1440342857?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781440342851"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# Drawing Atelier: The Figure
+# Drawing Atelier: The Figure: How to Draw in a Classical Style
 
 ## Description
 
+A course in drawing the human figure in the classical tradition, by a figurative artist and teacher. It works through copying master drawings, proportion and measurement, the head and its features, and the figure in motion, with step-by-step demonstrations.
 
 ## Why it matters
 
+Suggested in a Reddit thread from someone looking for books to teach themselves from.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2016440456).
 
 ## Recommended in
 

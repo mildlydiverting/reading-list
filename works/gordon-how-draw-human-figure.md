@@ -1,12 +1,19 @@
 ---
 id: "gordon-how-draw-human-figure"
-title: "How to Draw the Human Figure"
+title: "How to Draw the Human Figure: An Anatomical Approach"
 creator: "Louise Gordon"
-year:
+year: 1979
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "How to Draw the Human Figure"
+isbn: "9780670383290"
+lccn: "78012863"
+citation: "Gordon, L. (1979) *How to Draw the Human Figure: An Anatomical Approach*. Viking Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780670383290"
+amazon: "https://www.amazon.co.uk/dp/0670383295?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780670383290"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "anatomy"
 ---
 
-# How to Draw the Human Figure
+# How to Draw the Human Figure: An Anatomical Approach
 
 ## Description
 
+A figure-drawing book that builds the body from its anatomy, with step-by-step instruction for the head, torso and limbs.
 
 ## Why it matters
 
+Recommended in a thread on improving anatomy, with the advice 'anything by Louise Gordon'.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 78012863).
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "vallejo-fantastic-art-boris-vallejo"
 title: "The Fantastic Art of Boris Vallejo"
 creator: "Boris Vallejo"
-year:
+year: 1978
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780345275219"
+lccn: "77082693"
+citation: "Vallejo, B. (1978) *The Fantastic Art of Boris*. Ballantine Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780345275219"
+amazon: "https://www.amazon.co.uk/dp/0345275217?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780345275219"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+The first collection of Vallejo's fantasy and science-fiction paintings, many made as paperback covers.
 
 ## Why it matters
 
+Named in a thread of favourite artist books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 77082693). The LC title is 'The fantastic art of Boris'.
 
 ## Recommended in
 

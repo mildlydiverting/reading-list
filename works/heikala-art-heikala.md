@@ -1,12 +1,18 @@
 ---
 id: "heikala-art-heikala"
-title: "The Art of Heikala"
+title: "The Art of Heikala: Works and Thoughts"
 creator: "Heikala"
-year:
+year: 2019
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Art of Heikala"
+isbn: "9781909414815"
+citation: "Heikala (2019) *The Art of Heikala: Works and Thoughts*. 3dtotal Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9781909414815"
+amazon: "https://www.amazon.co.uk/dp/1909414816?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781909414815"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +25,19 @@ venues:
 topics_suggested: []
 ---
 
-# The Art of Heikala
+# The Art of Heikala: Works and Thoughts
 
 ## Description
 
+A hardback collection of illustrations by the Finnish artist Heikala, known for gentle, Japanese-influenced watercolour and ink work, with her notes on process and ideas.
 
 ## Why it matters
 
+Listed in an r/ArtistLounge thread on favourite artist books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record (no Library of Congress record found). Hardcover.app gives 2018 for this edition; Google gives February 2019.
 
 ## Recommended in
 

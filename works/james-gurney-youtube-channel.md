@@ -4,9 +4,11 @@ title: "James Gurney (YouTube channel)"
 creator: "James Gurney"
 year:
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.youtube.com/@JamesGurney"
+citation: "Gurney, J. (n.d.) *James Gurney* [YouTube channel]. Available at: https://www.youtube.com/@JamesGurney"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+The YouTube channel of the painter and illustrator James Gurney, author of *Color and Light* and creator of Dinotopia. He films himself painting, often outdoors in gouache and casein, and explains his process.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Are there any pdfs / books that teach color like James Gurney's "Color and Light" but with a more grotesque style?” for painting and process.
 
 ## Notes
+
+Checked 21 Dec 2026: channel page opened (title 'James Gurney'); his Substack post on making a YouTube video (gouache over casein). Video content not browsed.
 
 ## Recommended in
 

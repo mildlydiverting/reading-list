@@ -2,11 +2,17 @@
 id: "norling-perspective-made-easy"
 title: "Perspective Made Easy"
 creator: "Ernest R. Norling"
-year:
+year: 1939
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780486404738"
+lccn: "99010310"
+citation: "Norling, E.R. (1999) *Perspective Made Easy*. Dover Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780486404738"
+amazon: "https://www.amazon.co.uk/dp/0486404730?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780486404738"
 topics: []
 score: 1
 mentions: 1
@@ -26,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+A short, step-by-step course in perspective drawing for beginners, with over two hundred simple diagrams.
 
 ## Why it matters
 
+Recommended for perspective in a thread on the best books for learning fundamentals.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the Dover reprint (LCCN 99010310); first published by Macmillan in 1939 (LCCN 39015371).
 
 ## Recommended in
 

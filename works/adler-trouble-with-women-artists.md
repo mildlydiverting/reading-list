@@ -38,7 +38,7 @@ Offered in an r/ArtHistory thread as a possible fit for the question; the commen
 
 ## Notes
 
-Enriched as a book on 20 December 2026, from the Library of Congress record (LCCN 2022303903). #TODO - the LC record is for the English edition; check which edition the commenter meant.
+Enriched as a book on 20 December 2026, from the Library of Congress record (LCCN 2022303903). #TODO - Kim: decide: the LC record is for the English edition; check which edition the commenter meant.
 
 ## Recommended in
 

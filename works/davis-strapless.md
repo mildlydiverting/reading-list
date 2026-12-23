@@ -2,12 +2,18 @@
 id: "davis-strapless"
 title: "Strapless: John Singer Sargent and the Fall of Madame X"
 creator: "Deborah Davis"
-year:
+year: 2003
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Strapless"
+isbn: "9781585422210"
+lccn: "2003050724"
+citation: "Davis, D. (2003) *Strapless: John Singer Sargent and the Fall of Madame X*. Jeremy P. Tarcher/Penguin."
+bookshop: "https://uk.bookshop.org/a/18816/9781585422210"
+amazon: "https://www.amazon.co.uk/dp/1585422215?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781585422210"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+The story of Sargent's portrait of Madame Gautreau, the scandal it caused at the 1884 Salon and what it did to both their lives.
 
 ## Why it matters
 
+Recommended in a thread asking for art books with a narrative: well researched and not dry.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2003050724).
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "galenson-old-masters-young-geniuses"
 title: "Old Masters and Young Geniuses: The Two Life Cycles of Artistic Creativity"
 creator: "David W. Galenson"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780691121093"
+lccn: "2005046571"
+citation: "Galenson, D.W. (2006) *Old Masters and Young Geniuses: The Two Life Cycles of Artistic Creativity*. Princeton University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780691121093"
+amazon: "https://www.amazon.co.uk/dp/0691121095?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780691121093"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+An economist's study of when artists do their best work. Galenson contrasts experimental innovators, who peak late after long trial and error, with conceptual innovators, who make their breakthroughs young.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2005046571).
 
 ## Recommended in
 

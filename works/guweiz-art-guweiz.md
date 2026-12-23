@@ -1,12 +1,18 @@
 ---
 id: "guweiz-art-guweiz"
-title: "The Art of Guweiz"
-creator: "Guweiz"
-year:
+title: "Guweiz: The Art of Gu Zheng Wei"
+creator: "Gu Zheng Wei (Guweiz)"
+year: 2020
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Art of Guweiz"
+isbn: "9781912843169"
+citation: "Gu, Z.W. (2020) *Guweiz: The Art of Gu Zheng Wei*. 3dtotal Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9781912843169"
+amazon: "https://www.amazon.co.uk/dp/1912843161?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781912843169"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +25,19 @@ venues:
 topics_suggested: []
 ---
 
-# The Art of Guweiz
+# Guweiz: The Art of Gu Zheng Wei
 
 ## Description
 
+A collection of the Singaporean digital artist Guweiz's manga-influenced illustrations, with notes on his process.
 
 ## Why it matters
 
+Recommended in a thread asking for art books, because it explains canvas set-up, colour, shading and composition.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record (id j1MxzQEACAAJ) and Hardcover. The thread called it 'The Art of Guweiz'.
 
 ## Recommended in
 

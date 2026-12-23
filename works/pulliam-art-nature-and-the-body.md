@@ -2,11 +2,17 @@
 id: "pulliam-art-nature-and-the-body"
 title: "Art, Nature, and the Body in Early Medieval Britain and Ireland"
 creator: "Heather Pulliam"
-year:
+year: 2026
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781009407458"
+lccn: "2025032406"
+citation: "Pulliam, H. (2026) *Art, Nature, and the Body in Early Medieval Britain and Ireland*. Cambridge University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781009407458"
+amazon: "https://www.amazon.co.uk/dp/1009407457?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781009407458"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A study of how bodies, time, movement and the natural world shaped early medieval art in Britain and Ireland, drawing on phenomenology and ecocriticism.
 
 ## Why it matters
 
+Recommended for Celtic art in an r/ArtHistory thread asking for book suggestions.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2025032406). Google Books dates it November 2025.
 
 ## Recommended in
 

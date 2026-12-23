@@ -2,11 +2,13 @@
 id: "david-lynch-the-art-life"
 title: "David Lynch: The Art Life"
 creator: "Rick Barnes, Jon Nguyen and Olivia Neergaard-Holm"
-year:
+year: 2016
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/David_Lynch:_The_Art_Life"
+citation: "Nguyen, J., Barnes, R. and Neergaard-Holm, O. (dirs) (2016) *David Lynch: The Art Life* [Film]."
 topics: []
 score: 2
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary on David Lynch's early life and work as a painter, made over four years. Footage of him working in his studio runs alongside his own stories, up to the start of *Eraserhead*.
 
 ## Why it matters
 
+Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q26824401). Premiered at Venice, September 2016.
 
 ## Recommended in
 

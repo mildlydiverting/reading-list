@@ -1,12 +1,19 @@
 ---
 id: "hagen-what-great-paintings-say"
-title: "What Great Paintings Say"
+title: "What Paintings Say: 100 Masterpieces in Detail"
 creator: "Rose-Marie Hagen and Rainer Hagen"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "What Great Paintings Say"
+isbn: "9783836559263"
+lccn: "2017394670"
+citation: "Hagen, R.-M. and Hagen, R. (2016) *What Paintings Say: 100 Masterpieces in Detail*. Taschen."
+bookshop: "https://uk.bookshop.org/a/18816/9783836559263"
+amazon: "https://www.amazon.co.uk/dp/3836559269?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783836559263"
 topics: []
 score: 1
 mentions: 1
@@ -20,17 +27,19 @@ topics_suggested:
   - "introduction"
 ---
 
-# What Great Paintings Say
+# What Paintings Say: 100 Masterpieces in Detail
 
 ## Description
 
+One hundred famous paintings, from ancient Egypt to the twentieth century, examined through enlarged details. The Hagens read clothes, objects and gestures for what they say about the people and times shown.
 
 ## Why it matters
 
+Suggested to someone wanting to learn more about art, as it covers different styles and their contexts.
 
 ## Notes
 
-#TODO - the commenter gave ISBN 978-3-8365-5926-3 (Taschen); check it against a catalogue before using.
+ISBN checked 21 Dec 2026 against the Library of Congress record (LCCN 2017394670; Taschen, 2016; Bibliotheca Universalis). Open Library lists the same ISBN as 'What Great Paintings Say'. #TODO - the book first appeared earlier in other editions; confirm the first publication year in a catalogue.
 
 ## Recommended in
 

@@ -1,12 +1,15 @@
 ---
 id: "oliver-visceral-pleasures"
-title: "Visceral Pleasures"
-creator: "Vaughan Oliver"
-year:
+title: "Vaughan Oliver: Visceral Pleasures"
+creator: "Rick Poynor and Vaughan Oliver"
+year: 2000
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Visceral Pleasures"
+url: "https://openlibrary.org/works/OL4808530W"
+citation: "Poynor, R. (2000) *Vaughan Oliver: Visceral Pleasures*. Booth-Clibborn."
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +22,19 @@ venues:
 topics_suggested: []
 ---
 
-# Visceral Pleasures
+# Vaughan Oliver: Visceral Pleasures
 
 ## Description
 
+A monograph on the graphic designer Vaughan Oliver, best known for his record sleeves for the 4AD label, with text by the design critic Rick Poynor.
 
 ## Why it matters
 
+Named in an r/ArtistLounge thread about favourite artist books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Google Books and Open Library. #TODO - no ISBN found in a catalogue; Open Library works page linked.
 
 ## Recommended in
 

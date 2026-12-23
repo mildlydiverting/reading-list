@@ -2,11 +2,12 @@
 id: "wada-dictionary-color-combinations"
 title: "A Dictionary of Color Combinations"
 creator: "Sanzo Wada"
-year:
+year: 1933
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Wada, S. (2010) *A Dictionary of Color Combinations*. Seigensha."
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +24,15 @@ topics_suggested: []
 
 ## Description
 
+A small book of 348 colour combinations, in twos, threes and fours, first published by the Japanese artist and colour researcher in the 1930s.
 
 ## Why it matters
 
+Recommended as useful for any artist, and a good gift, in a thread for an advanced painter.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Hardcover (348 combinations; the 2010 Seigensha reprint of Wada's 1933–34 work). #TODO - no ISBN confirmed in a catalogue; add one if found.
 
 ## Recommended in
 

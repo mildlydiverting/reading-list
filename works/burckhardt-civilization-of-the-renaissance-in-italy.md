@@ -2,11 +2,17 @@
 id: "burckhardt-civilization-of-the-renaissance-in-italy"
 title: "The Civilization of the Renaissance in Italy"
 creator: "Jacob Burckhardt"
-year:
+year: 1860
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780140445343"
+lccn: "91124412"
+citation: "Burckhardt, J. (1990) *The Civilization of the Renaissance in Italy*. Translated by S.G.C. Middlemore. Penguin."
+bookshop: "https://uk.bookshop.org/a/18816/9780140445343"
+amazon: "https://www.amazon.co.uk/dp/014044534X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780140445343"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+Burckhardt's essay of 1860 on Renaissance Italy: the state as a work of art, the revival of antiquity and the rise of the individual. It shaped how the period has been seen ever since.
 
 ## Why it matters
 
+Called crucial in a thread about grad school readings.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 91124412). `year` is the German original (Open Library); the first English year is not confirmed.
 
 ## Recommended in
 

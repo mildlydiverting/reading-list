@@ -2,12 +2,18 @@
 id: "smee-paris-in-ruins"
 title: "Paris in Ruins: Love, War and the Birth of Impressionism"
 creator: "Sebastian Smee"
-year:
+year: 2024
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Paris in Ruins"
+isbn: "9781324006954"
+lccn: "2025399274"
+citation: "Smee, S. (2024) *Paris in Ruins: Love, War, and the Birth of Impressionism*. W.W. Norton."
+bookshop: "https://uk.bookshop.org/a/18816/9781324006954"
+amazon: "https://www.amazon.co.uk/dp/1324006951?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781324006954"
 topics: []
 score: 3
 mentions: 2
@@ -24,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+The story of the Prussian siege of Paris and the Commune in 1870 and 1871, told through the Impressionist painters who lived through it. At its centre are Manet and Morisot.
 
 ## Why it matters
 
+Named in two threads. One commenter suggested it for Impressionism; another said they learned a lot about how the movement was born in one of the worst years in French history.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2025399274).
 
 ## Recommended in
 

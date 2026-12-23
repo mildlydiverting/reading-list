@@ -3,10 +3,17 @@ id: "andy-holden"
 title: "Andy Holden"
 creator: ""
 year:
+born: 1982
+died:
+nationality: "British"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://andyholdenartist.com/"
+wikipedia: "https://en.wikipedia.org/wiki/Andy_Holden_(artist)"
+wikidata: "Q4760822"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+British artist who works across sculpture, film, music and lecture-performance. His film 'Laws of Motion in a Cartoon Landscape' uses cartoon physics to think about the world we live in.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q4760822), checked 21 Dec 2026. Not the footballer or the athlete of the same name.
 
 ## Recommended in
 

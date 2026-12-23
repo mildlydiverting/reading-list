@@ -3,10 +3,17 @@ id: "griz-and-norm"
 title: "Griz and Norm"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://grizandnorm.squarespace.com/tuesday-tips/"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Normand Lemay and Griselda Sastrawinata-Lemay, a husband-and-wife team of artists. Their weekly Tuesday Tips share short lessons on drawing, painting, animation and illustration, collected in self-published books.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Do you know any good Character Design Books?”: the commenter bought both Tuesday Tips books.
 
 ## Notes
+
+- Sources: [Griz and Norm](https://grizandnorm.squarespace.com/tuesday-tips/) and [Google Books](https://books.google.com/books/about/100_Tuesday_Tips_Volume_2.html?id=murkvQEACAAJ), checked 21 Dec 2026. A duo filed as one artist.
 
 ## Recommended in
 

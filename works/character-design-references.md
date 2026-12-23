@@ -4,10 +4,11 @@ title: "Character Design References"
 creator: ""
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Character Design References visual library"
+url: "https://characterdesignreferences.com/"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+A website, running since 2013, that showcases character art from animation, games, illustration and comics. It has artist portfolios, interviews, a visual library and a monthly character design challenge, plus links to paid courses.
 
 ## Why it matters
 
+Recommended in the Reddit thread “What’s a reference or art book you can’t live without (just picked up the Oxford Companion to Art)” for its curated reference boards and business tips.
 
 ## Notes
+
+Checked 21 Dec 2026: home page opened; active (November 2026 challenge). Some course links are affiliate links; a Patreon membership is offered. 'Business tips' not found as a section.
 
 ## Recommended in
 

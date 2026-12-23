@@ -2,11 +2,16 @@
 id: "freeman-games-with-feeling"
 title: "Games with Feeling: Writing and Storyboarding Secrets"
 creator: "David Freeman"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780536200976"
+citation: "Freeman, D. (2006) *Games with Feeling: Writing and Storyboarding Secrets*."
+bookshop: "https://uk.bookshop.org/a/18816/9780536200976"
+amazon: "https://www.amazon.co.uk/dp/0536200971?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780536200976"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +30,16 @@ topics_suggested:
 
 ## Description
 
+A textbook on writing and storyboarding emotion into video games, drawn from Freeman's earlier book *Creating Emotion in Games*.
 
 ## Why it matters
 
+Recommended in a thread about books that inspire through art and storytelling: aimed at game designers, but the commenter found the principles universal.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record (id HF5QygAACAAJ) and Open Library (works/OL26198493W).
+#TODO - add the publisher; Google Books doesn't give it (the ISBN suggests a Pearson custom edition).
 
 ## Recommended in
 

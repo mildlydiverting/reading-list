@@ -1,12 +1,19 @@
 ---
 id: "joyes-monets-table"
-title: "Monet's Table"
+title: "Monet's Table: The Cooking Journals of Claude Monet"
 creator: "Claire Joyes"
-year:
+year: 1989
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Monet's Table"
+isbn: "9780671692599"
+lccn: "89019695"
+citation: "Joyes, C. (1989) *Monet's Table: The Cooking Journals of Claude Monet*. Photographs by J.-B. Naudin. Simon and Schuster."
+bookshop: "https://uk.bookshop.org/a/18816/9780671692599"
+amazon: "https://www.amazon.co.uk/dp/0671692593?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780671692599"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Monet's Table
+# Monet's Table: The Cooking Journals of Claude Monet
 
 ## Description
 
+Recipes from the household notebooks kept at Giverny, with an account of meals and guests in Monet's house, illustrated with his paintings and photographs of the house and garden.
 
 ## Why it matters
 
+Named in an r/ArtistLounge thread on favourite artist books as both a cookbook and an art book.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 89019695).
 
 ## Recommended in
 

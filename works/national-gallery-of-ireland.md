@@ -4,10 +4,11 @@ title: "National Gallery of Ireland"
 creator: ""
 year:
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "National Gallery of Ireland online courses"
+url: "https://www.nationalgallery.ie/"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Ireland's national collection of European and Irish art, in Dublin. Its education department runs online art appreciation courses: weekly evening classes over several weeks, each on a theme.
 
 ## Why it matters
 
+Recommended in the Reddit thread “I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?” for its online art appreciation courses, mostly on classical art and mythology.
 
 ## Notes
+
+Checked 21 Dec 2026: NGI page for the 2023 course 'Great Women Artists from the Renaissance to Romanticism' (eight weekly evening classes); the page also lists other 2023 courses. Prices not given.
 
 ## Recommended in
 

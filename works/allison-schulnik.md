@@ -3,10 +3,17 @@ id: "allison-schulnik"
 title: "Allison Schulnik"
 creator: ""
 year:
+born: 1978
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Allison_Schulnik"
+wikidata: "Q43136673"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+American artist who makes thickly painted canvases and clay-animation films. Both are peopled with melancholy, slightly grotesque characters.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q43136673), checked 21 Dec 2026.
 
 ## Recommended in
 

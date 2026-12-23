@@ -1,12 +1,19 @@
 ---
 id: "goldwater-artists-art"
-title: "Artists on Art"
+title: "Artists on Art: From the 14th to the 20th Century"
 creator: "Robert Goldwater and Marco Treves (eds)"
-year:
+year: 1945
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Artists on Art"
+isbn: "9780719533129"
+lccn: "78318136"
+citation: "Goldwater, R. and Treves, M. (eds) (1976) *Artists on Art: From the 14th to the 20th Century*. J. Murray."
+bookshop: "https://uk.bookshop.org/a/18816/9780719533129"
+amazon: "https://www.amazon.co.uk/dp/0719533120?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780719533129"
 topics: []
 score: 2
 mentions: 2
@@ -20,15 +27,19 @@ venues:
 topics_suggested: []
 ---
 
-# Artists on Art
+# Artists on Art: From the 14th to the 20th Century
 
 ## Description
 
+An anthology of artists' own writings on their work, from the fourteenth to the twentieth century, in short extracts from letters, treatises and statements.
 
 ## Why it matters
 
+Named twice: once among basic survey texts, and once as an old compendium of artists' writings from the Renaissance to the modern era, a good starting point.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the first edition (Pantheon, 1945; LCCN 45011131) and the 1976 John Murray edition cited (LCCN 78318136).
 
 ## Recommended in
 

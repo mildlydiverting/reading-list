@@ -4,10 +4,11 @@ title: "Russian Colonialism 101"
 creator: "Maksym Eristavi"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Russian Colonialism 101 (Substack)"
+url: "https://endrussia.today/"
 topics: []
 score: 1
 mentions: 1
@@ -25,13 +26,15 @@ topics_suggested:
 
 ## Description
 
+A newsletter by the Ukrainian journalist Maksym Eristavi on Russian imperialism and colonialism, including its language policy, the war in Ukraine and its treatment of Crimean Tatars and Indigenous peoples of North Asia.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Looking for book/source recommendations on the colonial suppression & erasure of traditional crafts” on Soviet-era suppression of non-Russian cultural practices.
 
 ## Notes
 
-#TODO - Substack newsletter; add the link and check it is still publishing.
+Checked 21 Dec 2026: maksymeristavi.substack.com now redirects to endrussia.today; archive opened, posts in October and November 2026, so still publishing.
 
 ## Recommended in
 

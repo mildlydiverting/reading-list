@@ -3,10 +3,17 @@ id: "maira-kalman"
 title: "Maira Kalman"
 creator: ""
 year:
+born: 1949
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "http://www.mairakalman.com/"
+wikipedia: "https://en.wikipedia.org/wiki/Maira_Kalman"
+wikidata: "Q6736888"
+ulan: "500279514"
 topics: []
 score: 1
 mentions: 1
@@ -26,11 +33,15 @@ topics_suggested:
 
 ## Description
 
+Israeli-born American illustrator and writer. Her loose, colourful gouache paintings and handwritten text fill children's books, illustrated essays and magazine covers.
 
 ## Why it matters
 
+Named by the person asking in the Reddit thread “Trying to learn loose, illustrative ‘life drawing’”, as an artist they love.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q6736888), checked 21 Dec 2026. Wikidata gives Israeli and American citizenship.
 
 ## Recommended in
 

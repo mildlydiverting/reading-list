@@ -2,11 +2,17 @@
 id: "blue-period"
 title: "Blue Period"
 creator: "Tsubasa Yamaguchi"
-year:
+year: 2020
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781646511129"
+lccn: "2021285741"
+citation: "Yamaguchi, T. (2020) *Blue Period*. Kodansha Comics."
+bookshop: "https://uk.bookshop.org/a/18816/9781646511129"
+amazon: "https://www.amazon.co.uk/dp/1646511123?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781646511129"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A manga series about a high-school student who discovers painting and sets his sights on Japan's most competitive art university. It follows his studies, exams and doubts.
 
 ## Why it matters
 
+Recommended, as the anime adaptation, in a thread asking for books and films that explain and enhance creativity: great for the self-taught.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2021285741) for the English edition of volume 1. `year` is the first English edition.
 
 ## Recommended in
 

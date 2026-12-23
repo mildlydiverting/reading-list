@@ -2,11 +2,17 @@
 id: "heller-women-artists-an-illustrated-history"
 title: "Women Artists: An Illustrated History"
 creator: "Nancy G. Heller"
-year:
+year: 1987
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780789207685"
+lccn: "2004269241"
+citation: "Heller, N.G. (2003) *Women Artists: An Illustrated History*. 4th edn. Abbeville Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780789207685"
+amazon: "https://www.amazon.co.uk/dp/0789207680?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780789207685"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+An illustrated survey of women artists in the West from the Renaissance to the present, with short accounts of each artist set against the barriers they faced.
 
 ## Why it matters
 
+Rated good in an r/ArtHistory thread on essential reading.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the fourth edition (LCCN 2004269241); first edition 1987 (LCCN 87000904).
 
 ## Recommended in
 

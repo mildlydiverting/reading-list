@@ -2,11 +2,17 @@
 id: "patitsas-ethics-beauty"
 title: "The Ethics of Beauty"
 creator: "Timothy G. Patitsas"
-year:
+year: 2020
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781635511000"
+lccn: "2019943423"
+citation: "Patitsas, T.G. (2020) *The Ethics of Beauty*. St. Nicholas Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781635511000"
+amazon: "https://www.amazon.co.uk/dp/1635511003?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781635511000"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+An Orthodox Christian theologian argues for putting beauty first in how we think about living well, alongside goodness and truth. The book ranges over trauma, art, architecture, cities and prayer.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2019943423).
 
 ## Recommended in
 

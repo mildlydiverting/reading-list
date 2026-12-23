@@ -4,7 +4,7 @@ title: "Monster Hunter Illustrations"
 creator: "Capcom"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 topics: []
@@ -24,11 +24,15 @@ topics_suggested:
 
 ## Description
 
+Capcom's official art books for its Monster Hunter games, gathering concept art and designs for monsters, hunters, weapons and environments. Three volumes so far.
 
 ## Why it matters
 
+Volumes I to III recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)”.
 
 ## Notes
+
+Checked 21 Dec 2026: Open Library works records for Monster Hunter Illustrations (English editions dated 2011 or 2018), 2 (2014) and 3 (2020), all credited to Capcom. Contents described from the subject headings and the series title.
 
 ## Recommended in
 

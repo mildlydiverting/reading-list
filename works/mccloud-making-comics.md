@@ -1,12 +1,19 @@
 ---
 id: "mccloud-making-comics"
-title: "Making Comics"
+title: "Making Comics: Storytelling Secrets of Comics, Manga and Graphic Novels"
 creator: "Scott McCloud"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Making Comics"
+isbn: "9780060780944"
+lccn: "2006287667"
+citation: "McCloud, S. (2006) *Making Comics: Storytelling Secrets of Comics, Manga and Graphic Novels*. Harper."
+bookshop: "https://uk.bookshop.org/a/18816/9780060780944"
+amazon: "https://www.amazon.co.uk/dp/0060780940?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780060780944"
 topics: []
 score: 2
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "comics"
 ---
 
-# Making Comics
+# Making Comics: Storytelling Secrets of Comics, Manga and Graphic Novels
 
 ## Description
 
+The practical companion to McCloud's Understanding Comics, itself drawn as a comic. It works through choosing moments, framing, drawing faces and bodies, words and pictures together, and building a believable world.
 
 ## Why it matters
 
+Recommended in a thread asking for good books, for anyone who wants to learn to make comics.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2006287667).
 
 ## Recommended in
 

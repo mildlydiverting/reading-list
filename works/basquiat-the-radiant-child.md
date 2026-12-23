@@ -1,12 +1,15 @@
 ---
 id: "basquiat-the-radiant-child"
-title: "Basquiat: The Radiant Child"
+title: "Jean-Michel Basquiat: The Radiant Child"
 creator: "Tamra Davis"
-year:
+year: 2010
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Basquiat: The Radiant Child"
+url: "https://en.wikipedia.org/wiki/Jean-Michel_Basquiat:_The_Radiant_Child"
+citation: "Davis, T. (dir.) (2010) *Jean-Michel Basquiat: The Radiant Child* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +23,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# Basquiat: The Radiant Child
+# Jean-Michel Basquiat: The Radiant Child
 
 ## Description
 
+A documentary built around Tamra Davis's own filmed interview with Jean-Michel Basquiat, cut with memories from his friends and associates. It was shown at Sundance in 2010.
 
 ## Why it matters
 
+Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia (full title includes 'Jean-Michel').
 
 ## Recommended in
 

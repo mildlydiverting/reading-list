@@ -2,11 +2,17 @@
 id: "de-hamel-meetings-with-remarkable-manuscripts"
 title: "Meetings with Remarkable Manuscripts"
 creator: "Christopher de Hamel"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780241003046"
+lccn: "2016435043"
+citation: "de Hamel, C. (2016) *Meetings with Remarkable Manuscripts*. Allen Lane."
+bookshop: "https://uk.bookshop.org/a/18816/9780241003046"
+amazon: "https://www.amazon.co.uk/dp/0241003040?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780241003046"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+Twelve famous medieval manuscripts, from the Book of Kells to the Hengwrt Chaucer, visited one by one and explored for what they reveal about their makers and owners.
 
 ## Why it matters
 
+Suggested for the medieval period in a thread asking for art history books; the commenter's favourite of de Hamel's books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2016435043).
 
 ## Recommended in
 

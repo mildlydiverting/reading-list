@@ -2,11 +2,17 @@
 id: "stein-picasso"
 title: "Picasso"
 creator: "Gertrude Stein"
-year:
+year: 1938
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780486247151"
+lccn: "84005934"
+citation: "Stein, G. (1984) *Picasso*. Dover."
+bookshop: "https://uk.bookshop.org/a/18816/9780486247151"
+amazon: "https://www.amazon.co.uk/dp/0486247155?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780486247151"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A short, personal book on Picasso by his friend and early collector, written in Stein's distinctive repeating style. It traces his work and character up to the late 1930s.
 
 ## Why it matters
 
+Suggested for someone starting out in art, as a short, personal way into Picasso's work, life and personality.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 84005934); first published in French in 1938 (LCCN 39012716).
 
 ## Recommended in
 

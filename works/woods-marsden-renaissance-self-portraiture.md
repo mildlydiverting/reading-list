@@ -2,11 +2,17 @@
 id: "woods-marsden-renaissance-self-portraiture"
 title: "Renaissance Self-Portraiture: The Visual Construction of Identity and the Social Status of the Artist"
 creator: "Joanna Woods-Marsden"
-year:
+year: 1998
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780300075960"
+lccn: "98007688"
+citation: "Woods-Marsden, J. (1998) *Renaissance Self-Portraiture: The Visual Construction of Identity and the Social Status of the Artist*. Yale University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780300075960"
+amazon: "https://www.amazon.co.uk/dp/0300075960?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780300075960"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A study of how Italian Renaissance artists used self-portraits to claim a higher social standing for themselves and their profession.
 
 ## Why it matters
 
+Part of a specialist list, given in a thread on 'artist' as a social category.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 98007688).
 
 ## Recommended in
 

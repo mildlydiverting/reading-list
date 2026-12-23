@@ -3,11 +3,18 @@ id: "superani"
 title: "Superani"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Superani books"
+url: "https://superanius.com"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested: []
 
 ## Description
 
+Korean creative studio and publisher, opened in 2001, that includes the artist Kim Jung Gi. It publishes art books and sketchbooks by Korean and Japanese artists such as Peter Han and Dong Ho Kim.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Art Books for Holiday Gifts!” for books that offer both visual inspiration and technique.
 
 ## Notes
+
+- Sources: [Playgrounds](https://weareplaygrounds.nl/artist/superani-artists/) (opened 2001) and [Superani US](https://superanius.com/collections/superani), checked 21 Dec 2026. #TODO - Kim: decide: superani is a studio and publisher, not a person; decide whether to refile it as an organisation.
 
 ## Recommended in
 

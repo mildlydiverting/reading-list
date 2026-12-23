@@ -1,12 +1,14 @@
 ---
 id: "civilisations"
 title: "Civilisations"
-creator: "BBC"
-year:
+creator: "Simon Schama, Mary Beard and David Olusoga"
+year: 2018
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Civilisations_(TV_series)"
+citation: "Schama, S., Beard, M. and Olusoga, D. (presenters) (2018) *Civilisations* [Television series]. BBC Two."
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+A nine-part BBC series on the role of art across world civilisations, presented by Simon Schama, Mary Beard and David Olusoga. It follows on from Kenneth Clark's *Civilisation* (1969) but looks well beyond Europe.
 
 ## Why it matters
 
+Recommended in a Reddit thread for people who want to stop 'just nodding in museums'; called fascinating and broad in scope.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia (BBC Two with PBS; first shown 1 March 2018; nine episodes). Creator changed from 'BBC' to the presenters.
 
 ## Recommended in
 

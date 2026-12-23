@@ -3,10 +3,17 @@ id: "chuck-close"
 title: "Chuck Close"
 creator: ""
 year:
+born: 1940
+died: 2021
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "http://chuckclose.com/"
+wikipedia: "https://en.wikipedia.org/wiki/Chuck_Close"
+wikidata: "Q453883"
+ulan: "500031023"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+American painter and photographer known for huge, close-up portraits built from photographs. His later grid paintings break faces into small cells of colour.
 
 ## Why it matters
 
+Named under photorealism in the Reddit thread “Book recommendations for an aspiring artist!”, as “rather incredible”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q453883), checked 21 Dec 2026. Wikidata also gives 1941 as a birth year; 1940 is the usual date.
 
 ## Recommended in
 

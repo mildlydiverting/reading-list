@@ -2,11 +2,17 @@
 id: "staniszewski-believing-is-seeing"
 title: "Believing Is Seeing: Creating the Culture of Art"
 creator: "Mary Anne Staniszewski"
-year:
+year: 1995
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780140168242"
+lccn: "94001449"
+citation: "Staniszewski, M.A. (1995) *Believing Is Seeing: Creating the Culture of Art*. Penguin."
+bookshop: "https://uk.bookshop.org/a/18816/9780140168242"
+amazon: "https://www.amazon.co.uk/dp/0140168249?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780140168242"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+An introduction to how the idea of 'art' itself was made, showing that museums, markets and writers shaped what we now treat as art.
 
 ## Why it matters
 
+Suggested in a thread on 'artist' as a social category.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 94001449).
 
 ## Recommended in
 

@@ -1,12 +1,14 @@
 ---
 id: "from-nothing-something"
 title: "From Nothing, Something"
-creator: ""
-year:
+creator: "Tim Cawley"
+year: 2012
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.imdb.com/title/tt2273237"
+citation: "Cawley, T. (dir.) (2012) *From Nothing, Something: A Documentary on the Creative Process* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,17 @@ topics_suggested:
 
 ## Description
 
+A documentary on the creative process that talks to people working in very different fields: composers, architects, a comedian, a game designer and cancer researchers, alongside artists.
 
 ## Why it matters
 
+Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026: Southern Oregon University review of the Ashland festival screening, April 2013, names the director as Tim Cawley. The Harvard Crimson covered it in April 2012, so year given as 2012.
+
+Checked 21 Dec 2026: IMDb (tt2273237) gives 2012.
 
 ## Recommended in
 

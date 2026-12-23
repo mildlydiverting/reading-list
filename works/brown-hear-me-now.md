@@ -2,12 +2,18 @@
 id: "brown-hear-me-now"
 title: "Hear Me Now: The Black Potters of Old Edgefield, South Carolina"
 creator: "Vincent Brown et al."
-year:
+year: 2022
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Hear Me Now"
+isbn: "9781588397263"
+lccn: "2023286284"
+citation: "Brown, V. et al. (2022) *Hear Me Now: The Black Potters of Old Edgefield, South Carolina*. The Metropolitan Museum of Art."
+bookshop: "https://uk.bookshop.org/a/18816/9781588397263"
+amazon: "https://www.amazon.co.uk/dp/1588397262?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781588397263"
 topics: []
 score: 2
 mentions: 2
@@ -24,13 +30,15 @@ topics_suggested: []
 
 ## Description
 
+A book on the Black potters, enslaved and free, of Old Edgefield, South Carolina, and the stoneware they made in the nineteenth century.
 
 ## Why it matters
 
+Named in an r/ArtHistory thread on what to study next, and matched to a comment about art made under oppression.
 
 ## Notes
 
-#TODO - matched from "Winterthur's book on Dave the Potter" (1p9x6rj) and "Hear me now" (167m20c). Confirm and add the full author list.
+Enriched 21 Dec 2026 from the Library of Congress record (LCCN 2023286284; contributors Vincent Brown, Michael J. Bramwell, Ethan W. Lasser, Jason R. Young). The record is published by the Met, not Winterthur. #TODO - Kim: decide: the comment in 1p9x6rj ('Winterthur's book on Dave the Potter') may mean a different book; move that mention if so.
 
 ## Recommended in
 

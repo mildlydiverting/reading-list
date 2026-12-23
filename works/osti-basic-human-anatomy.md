@@ -1,12 +1,19 @@
 ---
 id: "osti-basic-human-anatomy"
-title: "Basic Human Anatomy"
+title: "Basic Human Anatomy: An Essential Visual Guide for Artists"
 creator: "Roberto Osti"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Basic Human Anatomy"
+isbn: "9781580934381"
+lccn: "2016002506"
+citation: "Osti, R. (2016) *Basic Human Anatomy: An Essential Visual Guide for Artists*. Monacelli Studio."
+bookshop: "https://uk.bookshop.org/a/18816/9781580934381"
+amazon: "https://www.amazon.co.uk/dp/1580934382?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781580934381"
 topics: []
 score: 1
 mentions: 1
@@ -22,15 +29,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Basic Human Anatomy
+# Basic Human Anatomy: An Essential Visual Guide for Artists
 
 ## Description
 
+A course in anatomy for artists, building the figure from proportion and simple shapes through the skeleton and muscles to finished drawings.
 
 ## Why it matters
 
+Recommended in a thread about intermediate and advanced books for refining figure drawing; the commenter learned a lot from both of Osti's books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2016002506).
 
 ## Recommended in
 

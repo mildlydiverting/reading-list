@@ -2,11 +2,13 @@
 id: "barringer-pre-raphaelites-victorian-avant-garde"
 title: "Pre-Raphaelites: Victorian Avant-Garde"
 creator: "Tim Barringer, Jason Rosenfeld and Alison Smith (eds)"
-year:
+year: 2012
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://openlibrary.org/works/OL37484763W"
+citation: "Barringer, T., Rosenfeld, J. and Smith, A. (eds) (2012) *Pre-Raphaelites: Victorian Avant-Garde*. Tate Publishing."
 topics: []
 score: 1
 mentions: 1
@@ -23,13 +25,15 @@ topics_suggested: []
 
 ## Description
 
+The catalogue of Tate Britain's 2012 Pre-Raphaelite exhibition. It presents the Brotherhood as Britain's first modern art movement, covering painting, photography, sculpture and the applied arts as well as the famous canvases.
 
 ## Why it matters
 
+Recommended in a thread on Pre-Raphaelite books and gifts as the big-picture book.
 
 ## Notes
 
-#TODO - the Tate 2012 exhibition catalogue; named by title only. Check editors and edition.
+Enriched 21 Dec 2026 from Google Books (Tate Publishing, 2012; 'Edited by Tim Barringer, Jason Rosenfeld and Alison Smith') and the Open Library works page. The US edition is titled 'Pre-Raphaelites: Victorian Art and Design' (2013). #TODO - no ISBN in the records found; add the Tate edition's ISBN.
 
 ## Recommended in
 

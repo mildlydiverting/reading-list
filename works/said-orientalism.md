@@ -2,11 +2,17 @@
 id: "said-orientalism"
 title: "Orientalism"
 creator: "Edward W. Said"
-year:
+year: 1978
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780394428147"
+lccn: "78051803"
+citation: "Said, E.W. (1978) *Orientalism*. Pantheon Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780394428147"
+amazon: "https://www.amazon.co.uk/dp/0394428145?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780394428147"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Said's founding text of postcolonial studies. It argues that Western scholarship, literature and art built an image of 'the Orient' that served imperial power.
 
 ## Why it matters
 
+Suggested as a starting point in a thread asking for books on colonialism.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 78051803).
 
 ## Recommended in
 

@@ -2,11 +2,12 @@
 id: "ball-drawing-and-painting-people"
 title: "Drawing and Painting People: A Fresh Approach"
 creator: "Emily Ball"
-year:
+year: 2009
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Ball, E. (2009) *Drawing and Painting People: A Fresh Approach*. Crowood."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +25,15 @@ topics_suggested:
 
 ## Description
 
+A painter and teacher's guide to drawing and painting the figure with more confidence and risk. It favours personal, expressive work over formulas, with exercises and examples from other artists.
 
 ## Why it matters
 
+Recommended by a drawing teacher, in a thread about favourite college drawing assignments, for when inspiration needs a kick.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Open Library (first edition 2009) and Google Books (publisher). #TODO - only an ebook ISBN found (Crowood, 2014); add a print ISBN if one turns up.
 
 ## Recommended in
 

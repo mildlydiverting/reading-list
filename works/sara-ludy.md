@@ -3,10 +3,17 @@ id: "sara-ludy"
 title: "Sara Ludy"
 creator: ""
 year:
+born: 1980
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.saraludy.com"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+American artist working across painting, video, animation, VR and other digital media. Her work explores dream states, perception and immaterial space.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”, for her work on Instagram.
 
 ## Notes
+
+- Source: [the artist's biography](https://www.saraludy.com/bio) (born 1980, Orange, California), checked 21 Dec 2026.
 
 ## Recommended in
 

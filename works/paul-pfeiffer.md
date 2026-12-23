@@ -3,10 +3,17 @@ id: "paul-pfeiffer"
 title: "Paul Pfeiffer"
 creator: ""
 year:
+born: 1966
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Paul_Pfeiffer_(artist)"
+wikidata: "Q4384934"
+ulan: "500114660"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+American artist who works with video, sculpture and photography. He digitally edits sports and entertainment footage, removing players or bodies to show the spectacle around them.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q4384934), checked 21 Dec 2026.
 
 ## Recommended in
 

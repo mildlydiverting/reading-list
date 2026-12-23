@@ -3,11 +3,18 @@ id: "juliette-aristides"
 title: "Juliette Aristides"
 creator: "Juliette Aristides"
 year:
+born:
+died:
+nationality:
 type: "writer"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Juliette Aristides books"
+url: "https://www.aristidesarts.com"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 4
 mentions: 3
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Seattle-based classical realist painter, author and teacher. She founded the Aristides Atelier and has written several books on drawing and painting in the atelier tradition, starting with Classical Drawing Atelier.
 
 ## Why it matters
 
+Recommended in three Reddit threads, including “Book recommendations for an advanced painter / soon-to-be art graduate?” (“academic in nature; gorgeous”) and “What books do you really recommend related to art?” (“a living master”).
 
 ## Notes
+
+- Sources: [the artist's site](https://www.aristidesarts.com/about/) and [Aristides Atelier](https://www.aristidesarts.com/aristides-atelier), checked 21 Dec 2026.
 
 ## Recommended in
 

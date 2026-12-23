@@ -1,12 +1,19 @@
 ---
 id: "barron-creators-creating"
-title: "Creators on Creating"
+title: "Creators on Creating: Awakening and Cultivating the Imaginative Mind"
 creator: "Frank Barron, Alfonso Montuori and Anthea Barron (eds)"
-year:
+year: 1997
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Creators on Creating"
+isbn: "9780874778540"
+lccn: "96038805"
+citation: "Barron, F., Montuori, A. and Barron, A. (eds) (1997) *Creators on Creating: Awakening and Cultivating the Imaginative Mind*. Putnam."
+bookshop: "https://uk.bookshop.org/a/18816/9780874778540"
+amazon: "https://www.amazon.co.uk/dp/0874778549?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780874778540"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# Creators on Creating
+# Creators on Creating: Awakening and Cultivating the Imaginative Mind
 
 ## Description
 
+An anthology of short pieces by artists, writers and scientists on how they work and where ideas come from, edited by a pioneer of creativity research.
 
 ## Why it matters
 
+On the original poster's own list, in a thread asking for books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 96038805).
 
 ## Recommended in
 

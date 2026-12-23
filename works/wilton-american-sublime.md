@@ -2,12 +2,18 @@
 id: "wilton-american-sublime"
 title: "American Sublime: Landscape Painting in the United States, 1820-1880"
 creator: "Andrew Wilton and Tim Barringer"
-year:
+year: 2002
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "American Sublime"
+isbn: "9780691096704"
+lccn: "2001098792"
+citation: "Wilton, A. and Barringer, T. (2002) *American Sublime: Landscape Painting in the United States, 1820–1880*. Princeton University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780691096704"
+amazon: "https://www.amazon.co.uk/dp/0691096708?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780691096704"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+The catalogue of a Tate exhibition of American landscape painting, from Thomas Cole and the Hudson River School to the painters of the West.
 
 ## Why it matters
 
+One of two Hudson River School books the original poster of a thread was choosing between.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2001098792).
 
 ## Recommended in
 

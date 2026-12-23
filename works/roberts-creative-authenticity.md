@@ -1,12 +1,19 @@
 ---
 id: "roberts-creative-authenticity"
-title: "Creative Authenticity"
+title: "Creative Authenticity: 16 Principles to Clarify and Deepen Your Artistic Vision"
 creator: "Ian Roberts"
-year:
+year: 2004
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Creative Authenticity"
+isbn: "9780972872324"
+lccn: "2003096034"
+citation: "Roberts, I. (2004) *Creative Authenticity: 16 Principles to Clarify and Deepen Your Artistic Vision*. Atelier Saint-Luc Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780972872324"
+amazon: "https://www.amazon.co.uk/dp/0972872329?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780972872324"
 topics: []
 score: 2
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# Creative Authenticity
+# Creative Authenticity: 16 Principles to Clarify and Deepen Your Artistic Vision
 
 ## Description
 
+Short essays for working artists on fears and problems such as cliché, self-doubt and finding an authentic voice.
 
 ## Why it matters
 
+Recommended for finding your style in a thread asking for favourite art books for learning.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2003096034).
 
 ## Recommended in
 

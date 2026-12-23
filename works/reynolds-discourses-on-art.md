@@ -4,9 +4,14 @@ title: "Discourses on Art"
 creator: "Sir Joshua Reynolds"
 year:
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780300073270"
+citation: "Reynolds, J. (1997) *Discourses on Art*. Edited by R.R. Wark. Yale University Press for the Paul Mellon Centre for Studies in British Art."
+bookshop: "https://uk.bookshop.org/a/18816/9780300073270"
+amazon: "https://www.amazon.co.uk/dp/0300073275?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780300073270"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Fifteen lectures given to students of the Royal Academy by its first President. Reynolds sets out an ideal of the 'grand style' and argues that artists learn by close study of the old masters.
 
 ## Why it matters
 
+Named in a thread imagining the key books for an art student in 1890: the commenter dated the lectures 1769 to 1790 and noted their use at the Royal Academy Schools.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record for Robert Wark's edition (ISBN 9780300073270); LC holds Wark's edition from 1959 (LCCN 59010148). #TODO - confirm the year of this Yale printing (Google gives 1975) and set `year` to the first collected edition.
 
 ## Recommended in
 

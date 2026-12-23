@@ -2,11 +2,17 @@
 id: "byrne-how-music-works"
 title: "How Music Works"
 creator: "David Byrne"
-year:
+year: 2012
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780857862501"
+lccn: "2012545183"
+citation: "Byrne, D. (2012) *How Music Works*. Canongate."
+bookshop: "https://uk.bookshop.org/a/18816/9780857862501"
+amazon: "https://www.amazon.co.uk/dp/0857862502?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780857862501"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+David Byrne on how music is shaped by the places it is played, the technology that records it and the business that sells it, drawing on his own career.
 
 ## Why it matters
 
+Named in a thread asking for books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2012545183).
 
 ## Recommended in
 

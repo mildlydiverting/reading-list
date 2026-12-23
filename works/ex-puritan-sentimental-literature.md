@@ -1,12 +1,15 @@
 ---
 id: "ex-puritan-sentimental-literature"
-title: "Sentimental Literature"
-creator: ""
+title: "On Reading and Feeling"
+creator: "Kathryn Stagg"
 year:
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Sentimental Literature"
+url: "https://ex-puritan.ca/blog/sentimental-literature"
+citation: "Stagg, K. (n.d.) 'On reading and feeling', *The Ex-Puritan*. Available at: https://ex-puritan.ca/blog/sentimental-literature"
 topics: []
 score: 1
 mentions: 1
@@ -20,17 +23,21 @@ topics_suggested:
   - "theory"
 ---
 
-# Sentimental Literature
+# On Reading and Feeling
 
 ## Description
 
+A blog essay on the shame readers can feel about being moved by sentimental books, and on how literary circles look down on that response. Stagg argues that feeling is central to reading and that caring about characters builds empathy.
 
 ## Why it matters
 
+The original poster of the Reddit thread “Trying to understand the problems with sentimentality” said it describes a similar set of beliefs about sentimental reading.
 
 ## Notes
 
-#TODO - blog post at ex-puritan.ca/blog/sentimental-literature; add the author and date.
+#TODO - add the date (the page shows none).
+
+Checked 21 Dec 2026: post opened. Title is 'On Reading and Feeling'; the page shows no date (an image on it was uploaded in 2017).
 
 ## Recommended in
 

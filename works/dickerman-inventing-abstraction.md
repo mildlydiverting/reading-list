@@ -1,12 +1,19 @@
 ---
 id: "dickerman-inventing-abstraction"
-title: "Inventing Abstraction"
+title: "Inventing Abstraction, 1910-1925: How a Radical Idea Changed Modern Art"
 creator: "Leah Dickerman (ed.)"
-year:
+year: 2012
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Inventing Abstraction"
+isbn: "9780870708282"
+lccn: "2012950682"
+citation: "Dickerman, L. (ed.) (2012) *Inventing Abstraction, 1910-1925: How a Radical Idea Changed Modern Art*. Museum of Modern Art."
+bookshop: "https://uk.bookshop.org/a/18816/9780870708282"
+amazon: "https://www.amazon.co.uk/dp/0870708287?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780870708282"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Inventing Abstraction
+# Inventing Abstraction, 1910-1925: How a Radical Idea Changed Modern Art
 
 ## Description
 
+The catalogue of a Museum of Modern Art exhibition on the first abstract art. It follows the idea as it spread through a network of artists across Europe and across media, from painting and sculpture to film, sound poetry and dance.
 
 ## Why it matters
 
+Named in a thread on favourite reference books; the commenter liked its fold-out pages showing several works side by side.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2012950682).
 
 ## Recommended in
 

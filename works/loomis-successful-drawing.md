@@ -2,11 +2,17 @@
 id: "loomis-successful-drawing"
 title: "Successful Drawing"
 creator: "Andrew Loomis"
-year:
+year: 1951
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780857687616"
+lccn: "2011294651"
+citation: "Loomis, A. (2012) *Successful Drawing*. Titan Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780857687616"
+amazon: "https://www.amazon.co.uk/dp/0857687611?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780857687616"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+Loomis on the basics underneath all drawing: perspective, form, light and shadow, and how to see and simplify what is in front of you.
 
 ## Why it matters
 
+Named in a thread on art books worth having.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2011294651). First published by Viking in 1951 (LCCN 51011036).
 
 ## Recommended in
 

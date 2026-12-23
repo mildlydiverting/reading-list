@@ -2,11 +2,17 @@
 id: "simblet-anatomy-artist"
 title: "Anatomy for the Artist"
 creator: "Sarah Simblet"
-year:
+year: 2001
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781465494221"
+lccn: "2021286570"
+citation: "Simblet, S. (2020) *Anatomy for the Artist*. DK."
+bookshop: "https://uk.bookshop.org/a/18816/9781465494221"
+amazon: "https://www.amazon.co.uk/dp/1465494227?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781465494221"
 topics: []
 score: 2
 mentions: 2
@@ -26,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+A guide to drawing the human body that combines photographs of models, drawn overlays of the anatomy beneath, and life-drawing lessons. It covers both surface form and underlying structure.
 
 ## Why it matters
 
+Named in two threads: one commenter said it belongs on every serious artist's shelf, and the poster of another listed it among their top two for its reference photos and overlay pages.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2021286570); first published 2001 (LCCN 2001277481).
 
 ## Recommended in
 

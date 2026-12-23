@@ -2,11 +2,13 @@
 id: "the-five-obstructions"
 title: "The Five Obstructions"
 creator: "Lars von Trier and Jørgen Leth"
-year:
+year: 2003
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/The_Five_Obstructions"
+citation: "von Trier, L. and Leth, J. (dirs) (2003) *The Five Obstructions* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+Lars von Trier challenges his mentor Jørgen Leth to remake Leth's short film *The Perfect Human* five times, each under a new rule. The film is about constraint as a creative tool.
 
 ## Why it matters
 
+Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q2632905).
 
 ## Recommended in
 

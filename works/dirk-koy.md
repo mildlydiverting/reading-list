@@ -3,10 +3,17 @@ id: "dirk-koy"
 title: "Dirk Koy"
 creator: ""
 year:
+born: 1977
+died:
+nationality: "Swiss"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata: "Q112198762"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Swiss artist and filmmaker based in Basel. He combines drawing, video, drone footage and 3D scans into experimental animations, and teaches time-based media at the Basel Academy of Art and Design.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”, for his work on Instagram.
 
 ## Notes
+
+- Sources: [Wikidata](https://www.wikidata.org/wiki/Q112198762), [FHNW](https://www.fhnw.ch/en/art-design/about/portrait-organisation/people/dirk-koy) (born 1977, Basel-based) and [Swiss Films](https://www.swissfilms.ch/en/person/dirk-koy/931f1b75938d4366a9aa7a0366d3f50c), checked 21 Dec 2026.
 
 ## Recommended in
 

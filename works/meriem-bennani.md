@@ -3,10 +3,17 @@ id: "meriem-bennani"
 title: "Meriem Bennani"
 creator: ""
 year:
+born: 1988
+died:
+nationality: "Moroccan"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "http://meriembennani.com/"
+wikipedia: "https://en.wikipedia.org/wiki/Meriem_Bennani"
+wikidata: "Q28870756"
+ulan: "500782952"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Moroccan artist based in New York who makes fast-moving video installations that mix animation, documentary and reality TV, often with humour.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q28870756), checked 21 Dec 2026.
 
 ## Recommended in
 

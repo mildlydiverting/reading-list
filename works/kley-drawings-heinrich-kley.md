@@ -2,11 +2,13 @@
 id: "kley-drawings-heinrich-kley"
 title: "The Drawings of Heinrich Kley"
 creator: "Heinrich Kley"
-year:
+year: 1941
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+lccn: "41014832"
+citation: "Kley, H. (1941) *The Drawings of Heinrich Kley*. Borden Publishing Company."
 topics: []
 score: 2
 mentions: 2
@@ -25,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+A collection of pen drawings by the German illustrator Heinrich Kley: crowded, satirical scenes of animals, giants and industry, drawn with great fluency.
 
 ## Why it matters
 
+Named in two threads on favourite drawing books; one commenter called it extraordinary and suggested looking for the old Dover edition.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 41014832). The record gives no ISBN. A Dover reprint also exists; edition not checked.
 
 ## Recommended in
 

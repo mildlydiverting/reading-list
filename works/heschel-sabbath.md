@@ -1,12 +1,19 @@
 ---
 id: "heschel-sabbath"
-title: "The Sabbath"
+title: "The Sabbath: Its Meaning for Modern Man"
 creator: "Abraham Joshua Heschel"
-year:
+year: 1951
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Sabbath"
+isbn: "9780374529758"
+lccn: "2005926224"
+citation: "Heschel, A.J. (2005) *The Sabbath: Its Meaning for Modern Man*. Farrar, Straus and Giroux."
+bookshop: "https://uk.bookshop.org/a/18816/9780374529758"
+amazon: "https://www.amazon.co.uk/dp/0374529752?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780374529758"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# The Sabbath
+# The Sabbath: Its Meaning for Modern Man
 
 ## Description
 
+A short meditation by the rabbi and theologian Abraham Joshua Heschel on the Sabbath as a 'palace in time': a day set apart from making and getting. Often read as an argument for rest.
 
 ## Why it matters
 
+On the original poster's own list in a thread on books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the 2005 paperback (LCCN 2005926224) and the first edition, 1951 (LCCN 51008400).
 
 ## Recommended in
 

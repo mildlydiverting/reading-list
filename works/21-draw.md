@@ -4,9 +4,10 @@ title: "21 Draw"
 creator: ""
 year:
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.21-draw.com/"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+An online school for drawing and illustration, running since 2014. It sells video courses by industry artists (character design, anatomy, Procreate and more) on a membership, and publishes its own how-to-draw books.
 
 ## Why it matters
 
+Suggested in the Reddit thread “Do you know any good Character Design Books?” for its courses and books.
 
 ## Notes
+
+Checked 21 Dec 2026: home page opened. Mostly paid, with a free beginner preview and newsletter.
 
 ## Recommended in
 

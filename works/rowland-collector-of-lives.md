@@ -1,13 +1,20 @@
 ---
 id: "rowland-collector-of-lives"
-title: "Collector of Lives: Giorgio Vasari and the Invention of Art"
+title: "The Collector of Lives: Giorgio Vasari and the Invention of Art"
 creator: "Ingrid D. Rowland and Noah Charney"
-year:
+year: 2017
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Collector of Lives"
+  - "Collector of Lives: Giorgio Vasari and the Invention of Art"
+isbn: "9780393241310"
+lccn: "2017026667"
+citation: "Rowland, I.D. and Charney, N. (2017) *The Collector of Lives: Giorgio Vasari and the Invention of Art*. W.W. Norton."
+bookshop: "https://uk.bookshop.org/a/18816/9780393241310"
+amazon: "https://www.amazon.co.uk/dp/0393241319?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780393241310"
 topics: []
 score: 1
 mentions: 1
@@ -21,15 +28,19 @@ topics_suggested:
   - "art-world"
 ---
 
-# Collector of Lives: Giorgio Vasari and the Invention of Art
+# The Collector of Lives: Giorgio Vasari and the Invention of Art
 
 ## Description
 
+A biography of Giorgio Vasari, the painter and architect whose Lives of the Artists helped invent the idea of the artist as genius, and of art history itself.
 
 ## Why it matters
 
+Mentioned in a thread on books about the artist as a social category, through a New York Times review quoted by the commenter.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2017026667).
 
 ## Recommended in
 

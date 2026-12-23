@@ -1,12 +1,15 @@
 ---
 id: "frazetta-fantastic-art-frank-frazetta"
-title: "Fantastic Art of Frank Frazetta"
+title: "The Fantastic Art of Frank Frazetta"
 creator: "Frank Frazetta"
-year:
+year: 1975
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Fantastic Art of Frank Frazetta"
+lccn: "75011192"
+citation: "Frazetta, F. (1975) *The Fantastic Art of Frank Frazetta*. Rufus Publications."
 topics: []
 score: 2
 mentions: 2
@@ -20,15 +23,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# Fantastic Art of Frank Frazetta
+# The Fantastic Art of Frank Frazetta
 
 ## Description
 
+The first large collection of Frank Frazetta's fantasy and science-fiction paintings and drawings, including his book-cover work.
 
 ## Why it matters
 
+Named in two threads on favourite art books; one commenter's advice was 'anything with Frank Frazetta or Mark Schultz'.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 75011192). No ISBN on the 1975 edition.
 
 ## Recommended in
 

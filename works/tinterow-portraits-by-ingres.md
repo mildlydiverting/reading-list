@@ -2,11 +2,17 @@
 id: "tinterow-portraits-by-ingres"
 title: "Portraits by Ingres: Image of an Epoch"
 creator: "Gary Tinterow and Philip Conisbee"
-year:
+year: 1999
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780870998904"
+lccn: "98048508"
+citation: "Tinterow, G. and Conisbee, P. (1999) *Portraits by Ingres: Image of an Epoch*. Metropolitan Museum of Art."
+bookshop: "https://uk.bookshop.org/a/18816/9780870998904"
+amazon: "https://www.amazon.co.uk/dp/0870998900?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780870998904"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+The catalogue of a major exhibition of Ingres's portrait paintings and drawings, with essays on his sitters and his place in French society.
 
 ## Why it matters
 
+Named in a thread of favourite artist books, with no comment attached.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 98048508).
 
 ## Recommended in
 

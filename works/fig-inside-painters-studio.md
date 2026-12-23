@@ -2,11 +2,17 @@
 id: "fig-inside-painters-studio"
 title: "Inside the Painter's Studio"
 creator: "Joe Fig"
-year:
+year: 2009
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781568988528"
+lccn: "2008053197"
+citation: "Fig, J. (2009) *Inside the Painter's Studio*. Princeton Architectural Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781568988528"
+amazon: "https://www.amazon.co.uk/dp/1568988524?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781568988528"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Interviews with twenty-four painters about their studios, routines and materials, illustrated with photographs and Fig's miniature replicas of the studios.
 
 ## Why it matters
 
+Named in a thread asking for books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2008053197).
 
 ## Recommended in
 

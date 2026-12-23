@@ -2,12 +2,18 @@
 id: "bull-mirror-of-the-gods"
 title: "The Mirror of the Gods: How Renaissance Artists Rediscovered the Pagan Past"
 creator: "Malcolm Bull"
-year:
+year: 2005
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "The Mirror of the Gods"
+isbn: "9780195219234"
+lccn: "2004063136"
+citation: "Bull, M. (2005) *The Mirror of the Gods: How Renaissance Artists Rediscovered the Pagan Past*. Oxford University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780195219234"
+amazon: "https://www.amazon.co.uk/dp/0195219236?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780195219234"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+A study of how Renaissance artists brought the classical gods back into painting and sculpture, god by god, and what these images meant to their patrons.
 
 ## Why it matters
 
+Recommended in a thread asking for books on Renaissance mythological art; the commenter had heard it was good.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2004063136).
 
 ## Recommended in
 

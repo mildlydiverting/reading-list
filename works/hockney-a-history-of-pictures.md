@@ -2,12 +2,18 @@
 id: "hockney-a-history-of-pictures"
 title: "A History of Pictures: From the Cave to the Computer Screen"
 creator: "David Hockney and Martin Gayford"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "History of Pictures"
+isbn: "9781419722752"
+lccn: "2016932042"
+citation: "Hockney, D. and Gayford, M. (2016) *A History of Pictures: From the Cave to the Computer Screen*. Abrams."
+bookshop: "https://uk.bookshop.org/a/18816/9781419722752"
+amazon: "https://www.amazon.co.uk/dp/1419722751?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781419722752"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+David Hockney and the critic Martin Gayford talk through how pictures of every kind have been made, from cave painting to film and phone screens. It moves freely between painting, photography and cinema, led by an artist's questions about how we show the world on a flat surface.
 
 ## Why it matters
 
+One of the books the original poster had already read, in a thread asking for free online art courses.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2016932042) for the US edition; the UK edition is Thames & Hudson.
 
 ## Recommended in
 

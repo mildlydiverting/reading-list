@@ -3,10 +3,17 @@ id: "arshile-gorky"
 title: "Arshile Gorky"
 creator: ""
 year:
+born: 1904
+died: 1948
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Arshile_Gorky"
+wikidata: "Q165648"
+ulan: "500021392"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Armenian-born American painter who came to the United States as a refugee. His loose, biomorphic paintings and drawings bridged Surrealism and Abstract Expressionism.
 
 ## Why it matters
 
+Named in the Reddit thread “Favorite book of drawings/sketches”: the commenter keeps a book of his drawings.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q165648), checked 21 Dec 2026. Wikidata gives several citizenships (Ottoman Empire, First Republic of Armenia, United States); American used here.
 
 ## Recommended in
 

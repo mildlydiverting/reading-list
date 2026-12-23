@@ -2,12 +2,14 @@
 id: "american-visions-film"
 title: "American Visions"
 creator: "Robert Hughes"
-year:
+year: 1997
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "American Visions (TV series)"
+url: "https://en.wikipedia.org/wiki/American_Visions"
+citation: "Hughes, R. (presenter) (1997) *American Visions* [Television series]. BBC and Time Inc., with WNET."
 topics: []
 score: 2
 mentions: 2
@@ -26,11 +28,17 @@ topics_suggested:
 
 ## Description
 
+Robert Hughes's eight-part television history of American art, from the colonial period to the late twentieth century. It came out alongside his book of the same name.
 
 ## Why it matters
 
+Recommended in a Reddit thread asking for books on art and protest, because it treats politics alongside the work; most episodes are on YouTube. Also suggested as a way into American art.
 
 ## Notes
+
+Checked 21 Dec 2026: Wikipedia (eight parts, based on the 1997 book) and the Christian Science Monitor preview (BBC and Time Inc. co-production with WNET; PBS premiere 28 May 1997). YouTube copies not linked, as they may not be authorised.
+
+#TODO - Kim: decide: the commenter says most episodes are on YouTube; those copies may not be authorised, so none is linked. Link one, or find a legal source?
 
 ## Recommended in
 

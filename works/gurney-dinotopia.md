@@ -1,12 +1,19 @@
 ---
 id: "gurney-dinotopia"
-title: "Dinotopia"
+title: "Dinotopia: A Land Apart from Time"
 creator: "James Gurney"
-year:
+year: 1992
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Dinotopia"
+isbn: "9781878685230"
+lccn: "92080108"
+citation: "Gurney, J. (1992) *Dinotopia: A Land Apart from Time*. Turner Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9781878685230"
+amazon: "https://www.amazon.co.uk/dp/1878685236?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781878685230"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Dinotopia
+# Dinotopia: A Land Apart from Time
 
 ## Description
 
+An illustrated fantasy, written as the journal of a shipwrecked Victorian scientist who finds an island where people and dinosaurs live together. Gurney's painted reconstructions made it famous.
 
 ## Why it matters
 
+Named in a thread on favourite artist books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record of the first edition (LCCN 92080108). The thread said only 'Dinotopia'; this is the first book.
 
 ## Recommended in
 

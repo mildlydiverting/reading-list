@@ -2,11 +2,13 @@
 id: "dig"
 title: "Dig!"
 creator: "Ondi Timoner"
-year:
+year: 2004
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Dig!"
+citation: "Timoner, O. (dir.) (2004) *Dig!* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary about two psychedelic rock bands, the Dandy Warhols and the Brian Jonestown Massacre, and the rivalry between their frontmen. Shot over eight years, it shows art and commerce pulling in opposite directions.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q3025746).
 
 ## Recommended in
 

@@ -1,12 +1,14 @@
 ---
 id: "dennis-hopper-create-or-die"
 title: "Dennis Hopper: Create (Or Die)"
-creator: ""
-year:
+creator: "Henning Lohner and Ariane Riecker"
+year: 2003
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.youtube.com/watch?v=lwKrS2EHTG4"
+citation: "Lohner, H. and Riecker, A. (dirs) (2003) *Dennis Hopper: Create (or Die)* [Film]. Germany."
 topics: []
 score: 1
 mentions: 1
@@ -24,15 +26,18 @@ topics_suggested:
 
 ## Description
 
+A 93-minute German documentary marking Dennis Hopper's fifty years in film. It covers his acting and directing and his work as a photographer and artist, with memories from David Lynch, Sean Penn and Wim Wenders.
 
 ## Why it matters
 
+Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
 
-#TODO - Kim: decide: creator or exact title not identified from the thread; check before enriching.
 https://www.youtube.com/watch?v=lwKrS2EHTG4
 **Dennis Hopper: Create (or Die)** ==refers primarily to the 2003 ARTE documentary (original title _Spiel oder stirb_) directed by Henning Lohner and Ariane Riecker==, and it also shares a motto with Stephen Lee Naish’s 2016 essay collection, _Create or Die: Essays on the Artistry of Dennis Hopper_.
+
+Identified from Kim's note (2003 ARTE documentary, original title *Spiel oder stirb*). Checked 21 Dec 2026 against the Film Fest Gent page (directors, Germany, 93 min); IMDb tt0359147 found by search. Kim's YouTube link kept; not opened (YouTube refused the automated check).
 
 ## Recommended in
 

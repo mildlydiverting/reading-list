@@ -2,11 +2,17 @@
 id: "ruskin-elements-of-drawing"
 title: "The Elements of Drawing"
 creator: "John Ruskin"
-year:
+year: 1857
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780486227306"
+lccn: "79132553"
+citation: "Ruskin, J. (1971) *The Elements of Drawing*. Dover Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780486227306"
+amazon: "https://www.amazon.co.uk/dp/0486227308?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780486227306"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,17 @@ topics_suggested:
 
 ## Description
 
+Ruskin's course of drawing lessons, written as letters to beginners, which teaches close observation of nature through careful exercises.
 
 ## Why it matters
 
+Named in a thread imagining the key books for an art student in 1890; the commenter dated it 1857 and noted its use at the Royal Academy Schools.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the Dover edition (LCCN 79132553).
+
+Checked 21 Dec 2026: LC record for the Smith, Elder & Co. second edition, London, 1857 (LCCN 00526073); Google Books also has the 1857 Smith, Elder edition. `year` set to 1857.
 
 ## Recommended in
 

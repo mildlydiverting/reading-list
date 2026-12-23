@@ -1,12 +1,19 @@
 ---
 id: "beckett-1000-masterpieces"
-title: "1000 Masterpieces"
+title: "Sister Wendy's 1000 Masterpieces"
 creator: "Sister Wendy Beckett"
-year:
+year: 1999
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "1000 Masterpieces"
+isbn: "9780789446039"
+lccn: "99020355"
+citation: "Beckett, W. (1999) *Sister Wendy's 1000 Masterpieces*. DK."
+bookshop: "https://uk.bookshop.org/a/18816/9780789446039"
+amazon: "https://www.amazon.co.uk/dp/0789446030?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780789446039"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# 1000 Masterpieces
+# Sister Wendy's 1000 Masterpieces
 
 ## Description
 
+A thousand paintings from Western art, one to a page, arranged by artist. Each comes with a short, personal commentary by Sister Wendy.
 
 ## Why it matters
 
+Listed in a thread on favourite art books, for learning or for fun.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 99020355).
 
 ## Recommended in
 

@@ -2,11 +2,13 @@
 id: "danto-the-artworld"
 title: "The Artworld"
 creator: "Arthur C. Danto"
-year:
+year: 1964
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://doi.org/10.2307/2022937"
+citation: "Danto, A. (1964) 'The artworld', *Journal of Philosophy*, 61(19), pp. 571–584."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,17 @@ topics_suggested:
 
 ## Description
 
+Danto asks what makes Warhol's *Brillo Boxes* art when they look just like the boxes in a supermarket. His answer is that something becomes art through a theory and a history around it: an 'artworld'.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Looking for a book - An art theory, art history, art essay, or art criticism book exploring the question "what is art?"” for Danto's meeting with the Brillo Boxes and the role of the art world in making something art.
 
 ## Notes
+
+Checked 21 Dec 2026: Crossref record (Journal of Philosophy 61(19), 15 October 1964; starts p. 571; DOI 10.2307/2022937). End page not in the record.
+
+Checked 21 Dec 2026: a scan of the article hosted by the University of Helsinki shows pp. 571–584.
 
 ## Recommended in
 

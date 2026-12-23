@@ -2,11 +2,17 @@
 id: "bridgman-bridgmans-complete-guide-drawing-from"
 title: "Bridgman's Complete Guide to Drawing from Life"
 creator: "George B. Bridgman"
-year:
+year: 1952
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781454926535"
+lccn: "2020303450"
+citation: "Bridgman, G.B. (2017) *Bridgman's Complete Guide to Drawing from Life*. 5th edn. Sterling."
+bookshop: "https://uk.bookshop.org/a/18816/9781454926535"
+amazon: "https://www.amazon.co.uk/dp/1454926538?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781454926535"
 topics: []
 score: 2
 mentions: 1
@@ -26,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Bridgman's smaller books on construction, proportion and anatomy, gathered into one volume. His drawings show the body as interlocking masses in movement.
 
 ## Why it matters
 
+One of the original poster's top two in a list of anatomy books: lessons on construction, proportion and anatomy, combining his smaller books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records (first edition 1952, LCCN a53009832; this edition LCCN 2020303450).
 
 ## Recommended in
 

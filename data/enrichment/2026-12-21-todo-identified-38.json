@@ -1,0 +1,318 @@
+[
+ {
+  "id": "art-annotated-dk",
+  "set": {
+   "title": "Art, Annotated: The World's 500 Greatest Paintings Explained",
+   "creator": "DK",
+   "year": 2024,
+   "isbn": "9780593844090",
+   "citation": "DK (2024) *Art, Annotated: The World's 500 Greatest Paintings Explained*. DK."
+  },
+  "desc": "A chronological visual survey of around 500 works across more than 3,000 years. Each reproduction comes with annotations pointing out composition, colour, technique and symbolism, and sets the work in its historical context.",
+  "why": "Suggested to someone looking for art books that explain what you are seeing rather than just showing the picture.",
+  "remove_todo": [
+   "#TODO - DK, September 2024, per the commenter; check the creator and edition."
+  ],
+  "add_note": "Enriched 21 Dec 2026 from Google Books (US edition, 10 September 2024, matching the commenter's date) and Hardcover (credits DK Publishing). The UK edition (29 August 2024, ISBN 9780241679388) has the subtitle 'Your Expert Guide to 500 of the World's Greatest Works of Art'. #TODO - publisher name not stated in the US record; check the imprint.",
+  "enrich": true
+ },
+ {
+  "id": "barringer-pre-raphaelites-victorian-avant-garde",
+  "set": {
+   "year": 2012,
+   "url": "https://openlibrary.org/works/OL37484763W",
+   "citation": "Barringer, T., Rosenfeld, J. and Smith, A. (eds) (2012) *Pre-Raphaelites: Victorian Avant-Garde*. Tate Publishing."
+  },
+  "desc": "The catalogue of Tate Britain's 2012 Pre-Raphaelite exhibition. It presents the Brotherhood as Britain's first modern art movement, covering painting, photography, sculpture and the applied arts as well as the famous canvases.",
+  "why": "Recommended in a thread on Pre-Raphaelite books and gifts as the big-picture book.",
+  "remove_todo": [
+   "#TODO - the Tate 2012 exhibition catalogue; named by title only. Check editors and edition."
+  ],
+  "add_note": "Enriched 21 Dec 2026 from Google Books (Tate Publishing, 2012; 'Edited by Tim Barringer, Jason Rosenfeld and Alison Smith') and the Open Library works page. The US edition is titled 'Pre-Raphaelites: Victorian Art and Design' (2013). #TODO - no ISBN in the records found; add the Tate edition's ISBN.",
+  "enrich": true
+ },
+ {
+  "id": "barringer-truth-and-beauty",
+  "set": {
+   "title": "Truth & Beauty: The Pre-Raphaelites and the Old Masters",
+   "creator": "Melissa E. Buron",
+   "year": 2018,
+   "isbn": "9783791357287",
+   "lccn": "2017060616",
+   "citation": "Buron, M. E. (2018) *Truth & Beauty: The Pre-Raphaelites and the Old Masters*. Fine Arts Museums of San Francisco."
+  },
+  "desc": "The catalogue of a San Francisco exhibition setting Pre-Raphaelite paintings beside the early Italian and Netherlandish works that inspired them. It also covers stained glass, tapestry and other decorative arts.",
+  "why": "Recommended in a thread on Pre-Raphaelite books for its colour plates and its essays.",
+  "remove_todo": [
+   "#TODO - the San Francisco exhibition catalogue (2018); named by title only. Add editors and edition."
+  ],
+  "add_note": "Enriched 21 Dec 2026 from the Library of Congress record (LCCN 2017060616; Fine Arts Museums of San Francisco, Legion of Honor, 2018).",
+  "enrich": true
+ },
+ {
+  "id": "brown-hear-me-now",
+  "set": {
+   "year": 2022,
+   "isbn": "9781588397263",
+   "lccn": "2023286284",
+   "citation": "Brown, V. et al. (2022) *Hear Me Now: The Black Potters of Old Edgefield, South Carolina*. The Metropolitan Museum of Art."
+  },
+  "desc": "A book on the Black potters, enslaved and free, of Old Edgefield, South Carolina, and the stoneware they made in the nineteenth century.",
+  "why": "Named in an r/ArtHistory thread on what to study next, and matched to a comment about art made under oppression.",
+  "remove_todo": [
+   "#TODO - matched from \"Winterthur's book on Dave the Potter\" (1p9x6rj) and \"Hear me now\" (167m20c). Confirm and add the full author list."
+  ],
+  "add_note": "Enriched 21 Dec 2026 from the Library of Congress record (LCCN 2023286284; contributors Vincent Brown, Michael J. Bramwell, Ethan W. Lasser, Jason R. Young). The record is published by the Met, not Winterthur. #TODO - Kim: the comment in 1p9x6rj ('Winterthur's book on Dave the Potter') may mean a different book; move that mention if so.",
+  "enrich": true
+ },
+ {
+  "id": "cambridge-chinese-paintings",
+  "set": {
+   "title": "Chinese Painting",
+   "creator": "Lin Ci",
+   "year": 2011,
+   "isbn": "9780521186636",
+   "citation": "Lin, C. (2011) *Chinese Painting*. Cambridge University Press."
+  },
+  "desc": "A short illustrated introduction to the history, theory and styles of Chinese painting, from early scrolls and Buddhist cave paintings to modern work.",
+  "why": "Recommended in a thread on non-Western art before 1750 as a short, illustrated and authoritative introduction; the commenter owns it.",
+  "remove_todo": [
+   "#TODO - a Cambridge Introductions to Chinese Culture title named by the commenter; find the author and year."
+  ],
+  "add_note": "Enriched 21 Dec 2026 from Google Books (Cambridge University Press, 25 August 2011). Title corrected from 'Chinese Paintings'.",
+  "enrich": true
+ },
+ {
+  "id": "cooper-philip-guston-now",
+  "set": {
+   "creator": "Harry Cooper",
+   "year": 2020,
+   "isbn": "9781942884569",
+   "lccn": "2019053998",
+   "citation": "Cooper, H. (2020) *Philip Guston Now*. National Gallery of Art."
+  },
+  "desc": "The catalogue of the first American retrospective of Philip Guston in over fifteen years. Essays follow his whole career, with close attention to the 1960s and 1970s, when he left abstraction for a comic, unsettling figurative style.",
+  "why": "Named in a thread on the best Guston books of reproductions as a very good overview, a little smaller than the alternative.",
+  "remove_todo": [
+   "#TODO - editors and year from memory of the 2020 catalogue; confirm."
+  ],
+  "add_note": "Enriched 21 Dec 2026 from the Library of Congress record (LCCN 2019053998; National Gallery of Art, 2020). The record names Harry Cooper only, so co-editors are not listed.",
+  "enrich": true
+ },
+ {
+  "id": "de-kooning-drawing-art-institute-of-chicago",
+  "set": {
+   "title": "Willem de Kooning Drawing",
+   "creator": "Kevin Salatino and Mel Becker Solomon (eds)",
+   "year": 2026,
+   "isbn": "9780300288544",
+   "lccn": "2026930824",
+   "citation": "Salatino, K. and Solomon, M. B. (eds) (2026) *Willem de Kooning Drawing*. The Art Institute of Chicago."
+  },
+  "desc": "The catalogue of the Art Institute of Chicago and Rijksmuseum exhibition of more than 200 de Kooning works. It argues that drawing underlay everything he made, and that he blurred the line between drawing and painting.",
+  "why": "Named in a thread on favourite books of drawings as the new book accompanying the exhibition.",
+  "remove_todo": [
+   "#TODO - the commenter described it only as the new book accompanying the Art Institute of Chicago's de Kooning drawing show. Identify."
+  ],
+  "add_note": "Identified 21 Dec 2026 from the Library of Congress record (LCCN 2026930824; Art Institute of Chicago, first edition, 2026; distributed by Yale University Press). Contributors include Margaret Holben Ellis, Charlotte Healy and Robert Storr.",
+  "enrich": true
+ },
+ {
+  "id": "glimcher-sketchbooks-of-picasso",
+  "set": {
+   "title": "Je Suis le Cahier: The Sketchbooks of Picasso",
+   "creator": "Arnold Glimcher and Marc Glimcher (eds)",
+   "year": 1986,
+   "isbn": "9780871130815",
+   "lccn": "86047536",
+   "citation": "Glimcher, A. and Glimcher, M. (eds) (1986) *Je Suis le Cahier: The Sketchbooks of Picasso*. Atlantic Monthly Press."
+  },
+  "desc": "A record of Picasso's private sketchbooks, kept from 1894 into the 1960s, with leaves reproduced in sequence. Essays by art historians accompany the sections.",
+  "why": "Named in a thread on favourite books of drawings and sketches as very good.",
+  "remove_todo": [
+   "#TODO - creator is a guess from the title; confirm."
+  ],
+  "add_note": "Confirmed 21 Dec 2026 from the Library of Congress record (LCCN 86047536; Atlantic Monthly Press, first edition, 1986). A 1996 reissue is titled 'The Sketchbooks of Picasso' (ISBN 9780871136725, Google Books).",
+  "enrich": true
+ },
+ {
+  "id": "guston-retrospective",
+  "set": {
+   "creator": "Michael Auping",
+   "year": 2003,
+   "isbn": "9780500093085",
+   "lccn": "2002015962",
+   "citation": "Auping, M. (2003) *Philip Guston Retrospective*. Modern Art Museum of Fort Worth."
+  },
+  "desc": "The catalogue of the 2003 Philip Guston retrospective organised by the Modern Art Museum of Fort Worth, surveying his career.",
+  "why": "Named in a thread on Guston books of reproductions as an earlier retrospective catalogue, now superseded but still a good overview.",
+  "remove_todo": [
+   "#TODO - the commenter says only \"an earlier Retrospective\", superseded by the two above. Identify (editors, year)."
+  ],
+  "add_note": "Identified 21 Dec 2026 from the Library of Congress record (LCCN 2002015962), the only catalogue record titled 'Philip Guston Retrospective'.",
+  "enrich": true
+ },
+ {
+  "id": "hagen-what-great-paintings-say",
+  "set": {
+   "title": "What Paintings Say: 100 Masterpieces in Detail",
+   "year": 2016,
+   "isbn": "9783836559263",
+   "lccn": "2017394670",
+   "citation": "Hagen, R.-M. and Hagen, R. (2016) *What Paintings Say: 100 Masterpieces in Detail*. Taschen."
+  },
+  "desc": "One hundred famous paintings, from ancient Egypt to the twentieth century, examined through enlarged details. The Hagens read clothes, objects and gestures for what they say about the people and times shown.",
+  "why": "Suggested to someone wanting to learn more about art, as it covers different styles and their contexts.",
+  "remove_todo": [
+   "#TODO - the commenter gave ISBN 978-3-8365-5926-3 (Taschen); check it against a catalogue before using."
+  ],
+  "add_note": "ISBN checked 21 Dec 2026 against the Library of Congress record (LCCN 2017394670; Taschen, 2016; Bibliotheca Universalis). Open Library lists the same ISBN as 'What Great Paintings Say'. #TODO - the book first appeared earlier in other editions; confirm the first publication year in a catalogue.",
+  "enrich": true
+ },
+ {
+  "id": "koerner-art-in-a-state-of-siege",
+  "set": {
+   "year": 2025,
+   "isbn": "9780691267210",
+   "lccn": "2024018746",
+   "citation": "Koerner, J. L. (2025) *Art in a State of Siege*. Princeton University Press."
+  },
+  "desc": "Koerner follows three images made in dangerous times: Bosch's Garden of Earthly Delights, a 1927 self-portrait by Max Beckmann, and William Kentridge's animated drawings from apartheid South Africa. He asks what art does when the rule of law breaks down.",
+  "why": "Offered in a thread on art and protest; the commenter hadn't finished it but thought it might fit exactly.",
+  "remove_todo": [
+   "#TODO - 2025 book named by title only; confirm subtitle and publisher."
+  ],
+  "add_note": "Enriched 21 Dec 2026 from the Library of Congress record (LCCN 2024018746; Princeton University Press, 2025, 364 pages). No subtitle in the record.",
+  "enrich": true
+ },
+ {
+  "id": "li-chinese-bronze-wares",
+  "set": {
+   "title": "Chinese Bronze Ware",
+   "year": 2011,
+   "isbn": "9780521186858",
+   "citation": "Li, S. (2011) *Chinese Bronze Ware*. Cambridge University Press."
+  },
+  "desc": "A short, fully illustrated introduction to the bronze culture of ancient China.",
+  "why": "Recommended in a thread on non-Western art before 1750 as a short, authoritative introduction; the commenter owns it.",
+  "remove_todo": [
+   "#TODO - Cambridge Introductions to Chinese Culture; catalogue lists \"Chinese Bronze Ware\" by Song Li (2011): confirm it is the same book."
+  ],
+  "add_note": "Confirmed 21 Dec 2026 from Google Books (Cambridge University Press, 3 March 2011) and Open Library. Title corrected from 'Chinese Bronze Wares'.",
+  "enrich": true
+ },
+ {
+  "id": "luijten-jo-van-gogh-bonger",
+  "set": {
+   "year": 2022,
+   "url": "https://openlibrary.org/works/OL27820756W",
+   "citation": "Luijten, H. (2022) *Jo van Gogh-Bonger: The Woman Who Made Vincent Famous*. Translated by L. Richards. Bloomsbury."
+  },
+  "desc": "A biography of Jo van Gogh-Bonger, Theo's widow, who after 1891 published Vincent's letters, organised exhibitions and placed his work with dealers and museums. It also covers her own life in socialist and women's movements.",
+  "why": "Recommended in a thread on the artist as a social category, for the woman who kept Van Gogh's work in the public eye.",
+  "remove_todo": [
+   "#TODO - identified from the description (\"a great book recently written on Van Gogh's sister in law\"); confirm."
+  ],
+  "add_note": "Confirmed 21 Dec 2026: Open Library works page (English edition 2022, translated by Lynne Richards; Dutch original 'Alles voor Vincent', 2019) and Google Books (Bloomsbury, 2022). #TODO - the Google ISBN (9781350299597) may be an ebook; add a print ISBN.",
+  "enrich": true
+ },
+ {
+  "id": "rainer-roth-mezclarse-y-separarse",
+  "set": {
+   "title": "Arnulf Rainer, Dieter Roth: Mezclarse y separarse",
+   "year": 2006,
+   "isbn": "9788445128343",
+   "lccn": "2006486301",
+   "citation": "Rainer, A. and Roth, D. (2006) *Arnulf Rainer, Dieter Roth: Mezclarse y separarse*. Comunidad de Madrid."
+  },
+  "desc": "A Spanish exhibition catalogue on the collaborations between Arnulf Rainer and Dieter Roth, published by the cultural department of the Comunidad de Madrid.",
+  "why": "Named in a Guston thread for capturing the collaborations between Rainer and Roth.",
+  "remove_todo": [
+   "#TODO - the commenter named the title only (about Rainer and Roth's collaborations); confirm the creator and publisher."
+  ],
+  "add_note": "Enriched 21 Dec 2026 from the Library of Congress record (LCCN 2006486301; Consejería de Cultura y Deportes, Comunidad de Madrid, 2006) and Google Books (full title).",
+  "enrich": true
+ },
+ {
+  "id": "resilience-philip-guston-in-1971",
+  "set": {
+   "creator": "Musa Mayer",
+   "year": 2019,
+   "isbn": "9783906915470",
+   "url": "https://openlibrary.org/works/OL21878357W",
+   "citation": "Mayer, M. (2019) *Resilience: Philip Guston in 1971*. Hauser & Wirth Publishers."
+  },
+  "desc": "A book on the work Guston made in 1971, the year after critics savaged his first figurative show. He spent much of it in Rome, looking again at the art of the past, and came back to the hooded figures and stories of his late style.",
+  "why": "Recommended in a Guston thread as very good once you have the career overview, though limited to one contentious year.",
+  "remove_todo": [
+   "#TODO - creator and publisher not given."
+  ],
+  "add_note": "Enriched 21 Dec 2026 from Google Books (Hauser & Wirth Publishers, 22 October 2019) and the Open Library works page.",
+  "enrich": true
+ },
+ {
+  "id": "robinson-pre-raphaelites-lives-and-works-in-500-images",
+  "set": {
+   "year": 2012,
+   "citation": "Robinson, M. (2012) *The Pre-Raphaelites: Their Lives and Works in 500 Images*."
+  },
+  "desc": "An illustrated introduction to the Pre-Raphaelite Brotherhood, their lives and contexts, with a gallery of around 290 of their paintings.",
+  "why": "Named as a favourite in a thread on Pre-Raphaelite books and gifts.",
+  "remove_todo": [
+   "#TODO - creator is a catalogue guess (a 2012 Southwater title by Michael Robinson); confirm."
+  ],
+  "add_note": "Creator and year confirmed 21 Dec 2026 from Google Books (Michael Robinson, 2012). #TODO - publisher and ISBN not in that record; a 2012 Robinson record titled 'The Lives and Works of the Pre-Raphaelites' has ISBN 9780857238986 and may be the same book.",
+  "enrich": true
+ },
+ {
+  "id": "stein-the-killing-cycle",
+  "set": {
+   "title": "Alfred Leslie: The Killing Cycle",
+   "year": 1991,
+   "isbn": "9780891780366",
+   "lccn": "91061002",
+   "citation": "Stein, J. E. (1991) *Alfred Leslie: The Killing Cycle*. Saint Louis Art Museum."
+  },
+  "desc": "The catalogue of a Saint Louis Art Museum exhibition of Alfred Leslie's Killing Cycle, a series of large narrative paintings, with an essay by David Shapiro.",
+  "why": "Offered in a thread on art and protest; Leslie painted the series after several traumatic events, which makes it useful for artists dealing with trauma.",
+  "remove_todo": [
+   "#TODO - title and subtitle from memory; confirm."
+  ],
+  "add_note": "Confirmed 21 Dec 2026 from the Library of Congress record (LCCN 91061002; Saint Louis Art Museum, 1991; ISBN-10 089178036X). Title corrected.",
+  "enrich": true
+ },
+ {
+  "id": "thompson-practice-of-tempera-painting",
+  "set": {
+   "creator": "Daniel V. Thompson",
+   "year": 1936,
+   "isbn": "9780486203430",
+   "lccn": "36007972",
+   "citation": "Thompson, D. V. (1962) *The Practice of Tempera Painting*. Dover."
+  },
+  "desc": "A careful manual of authentic tempera technique: its history, step-by-step method, materials and how to make the work last.",
+  "why": "Recommended in a thread on grad-school readings for Renaissance techniques.",
+  "remove_todo": [
+   "#TODO - creator is a guess from the title (Thompson's Dover reprint); confirm."
+  ],
+  "add_note": "Confirmed 21 Dec 2026 from the Library of Congress records (Yale University Press, 1936, LCCN 36007972; Dover reprint, 1962, LCCN 63000299) and Google Books for the Dover ISBN. It is the only book of this title in the catalogues searched.",
+  "enrich": true
+ },
+ {
+  "id": "whiteley-brett-whiteley-drawings",
+  "set": {
+   "creator": "Lou Klepac",
+   "year": 2014,
+   "isbn": "9780646923574",
+   "url": "https://openlibrary.org/works/OL32661812W",
+   "citation": "Klepac, L. (2014) *Brett Whiteley Drawings*."
+  },
+  "desc": "A 220-page book of Brett Whiteley's drawings, edited by Lou Klepac.",
+  "why": "Named in a thread on favourite books of drawings; the commenter calls Whiteley Australia's best-known artist.",
+  "remove_todo": [
+   "#TODO - title from the Beagle Press page the commenter linked; check publisher and year."
+  ],
+  "add_note": "Creator, year and ISBN from Google Books and Open Library, 21 Dec 2026. #TODO - publisher not in either record (the commenter linked a Beagle Press page); add it to the citation.",
+  "enrich": true
+ }
+]

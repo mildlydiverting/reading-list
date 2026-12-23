@@ -1,12 +1,14 @@
 ---
 id: "inspirations"
 title: "Inspirations"
-creator: "Michael Blackwood"
-year:
+creator: "Michael Apted"
+year: 1997
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Inspirations_(film)"
+citation: "Apted, M. (dir.) (1997) *Inspirations* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary on creativity, built from interviews with seven artists: Tadao Ando, David Bowie, Dale Chihuly, Louise Lecavalier, Roy Lichtenstein, Édouard Lock and Nora Naranjo-Morse.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q6038565). Director corrected from Michael Blackwood to Michael Apted.
 
 ## Recommended in
 

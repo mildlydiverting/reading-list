@@ -1,12 +1,14 @@
 ---
 id: "square-enix-final-fantasy-ultimania"
-title: "Final Fantasy Ultimania"
+title: "Final Fantasy Ultimania Archive"
 creator: "Square Enix"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Final Fantasy Ultimania"
+url: "https://lccn.loc.gov/2017960483"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +21,19 @@ venues:
 topics_suggested: []
 ---
 
-# Final Fantasy Ultimania
+# Final Fantasy Ultimania Archive
 
 ## Description
 
+Three large volumes of concept art, design notes and creator retrospectives from the Final Fantasy games, translated from Square Enix's Japanese originals. Volume 1 covers the first six games, volume 2 *VII* to *IX*, and volume 3 *X* to *XIV*.
 
 ## Why it matters
 
+The commenter in the Reddit thread “Looking for video game art books recommendations!” was enjoying them.
 
 ## Notes
+
+Checked 21 Dec 2026: LC record (LCCN 2017960483; Dark Horse, 2018) and Google Books records for volumes 1 (2018; ISBN 9781506706443), 2 (2018; 9781506706627) and 3 (2019; 9781506708010). 'Ultimania' is also used for Square Enix's Japanese strategy guides; the thread probably means the Archive volumes.
 
 ## Recommended in
 

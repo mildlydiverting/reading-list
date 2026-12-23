@@ -1,12 +1,19 @@
 ---
 id: "michalko-cracking-creativity"
-title: "Cracking Creativity"
+title: "Cracking Creativity: The Secrets of Creative Genius"
 creator: "Michael Michalko"
-year:
+year: 1998
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Cracking Creativity"
+isbn: "9781580083119"
+lccn: "2001280252"
+citation: "Michalko, M. (2001) *Cracking Creativity: The Secrets of Creative Genius*. Ten Speed Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781580083119"
+amazon: "https://www.amazon.co.uk/dp/1580083110?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781580083119"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# Cracking Creativity
+# Cracking Creativity: The Secrets of Creative Genius
 
 ## Description
 
+A book of thinking techniques drawn from how famous artists, scientists and inventors worked, with exercises for looking at a problem in new ways.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2001280252); first published 1998 (LCCN 97039273).
 
 ## Recommended in
 

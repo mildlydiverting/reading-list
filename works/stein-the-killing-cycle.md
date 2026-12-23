@@ -1,12 +1,19 @@
 ---
 id: "stein-the-killing-cycle"
-title: "The Killing Cycle: Alfred Leslie's Paintings"
+title: "Alfred Leslie: The Killing Cycle"
 creator: "Judith E. Stein"
-year:
+year: 1991
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Killing Cycle: Alfred Leslie's Paintings"
+isbn: "9780891780366"
+lccn: "91061002"
+citation: "Stein, J. E. (1991) *Alfred Leslie: The Killing Cycle*. Saint Louis Art Museum."
+bookshop: "https://uk.bookshop.org/a/18816/9780891780366"
+amazon: "https://www.amazon.co.uk/dp/089178036X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780891780366"
 topics: []
 score: 1
 mentions: 1
@@ -19,17 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# The Killing Cycle: Alfred Leslie's Paintings
+# Alfred Leslie: The Killing Cycle
 
 ## Description
 
+The catalogue of a Saint Louis Art Museum exhibition of Alfred Leslie's Killing Cycle, a series of large narrative paintings, with an essay by David Shapiro.
 
 ## Why it matters
 
+Offered in a thread on art and protest; Leslie painted the series after several traumatic events, which makes it useful for artists dealing with trauma.
 
 ## Notes
 
-#TODO - title and subtitle from memory; confirm.
+Confirmed 21 Dec 2026 from the Library of Congress record (LCCN 91061002; Saint Louis Art Museum, 1991; ISBN-10 089178036X). Title corrected.
 
 ## Recommended in
 

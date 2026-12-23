@@ -1,12 +1,19 @@
 ---
 id: "faragasso-mastering-drawing-human-figure"
-title: "Mastering Drawing the Human Figure"
+title: "Mastering Drawing the Human Figure: From Life, Memory and Imagination"
 creator: "Jack Faragasso"
-year:
+year: 1998
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Mastering Drawing the Human Figure"
+isbn: "9780486841243"
+lccn: "2019050719"
+citation: "Faragasso, J. (2020) *Mastering Drawing the Human Figure: From Life, Memory and Imagination*. Dover Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780486841243"
+amazon: "https://www.amazon.co.uk/dp/0486841243?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780486841243"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,20 @@ topics_suggested:
   - "drawing"
 ---
 
-# Mastering Drawing the Human Figure
+# Mastering Drawing the Human Figure: From Life, Memory and Imagination
 
 ## Description
 
+A figure-drawing handbook by a long-serving instructor at the Art Students League. It covers the structure of head and body, light and shade, movement and drapery.
 
 ## Why it matters
 
+Named in a thread asking for the best figure-drawing reference books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record of the Dover edition (LCCN 2019050719). Year from the earliest Open Library edition (works/OL6568469W).
+#TODO - check the first publication year; the book may be older than 1998.
 
 ## Recommended in
 

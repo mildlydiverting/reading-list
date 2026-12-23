@@ -1,12 +1,19 @@
 ---
 id: "lent-selling-luxury"
-title: "Selling Luxury"
-creator: "Robin Lent and Genevieve Tour"
-year:
+title: "Selling Luxury: Connect with Affluent Customers, Create Unique Experiences Through Impeccable Service, and Close the Sale"
+creator: "Robin Lent and Geneviève Tour"
+year: 2009
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Selling Luxury"
+isbn: "9780470457993"
+lccn: "2008054901"
+citation: "Lent, R. and Tour, G. (2009) *Selling Luxury: Connect with Affluent Customers, Create Unique Experiences Through Impeccable Service, and Close the Sale*. Wiley."
+bookshop: "https://uk.bookshop.org/a/18816/9780470457993"
+amazon: "https://www.amazon.co.uk/dp/0470457996?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780470457993"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Selling Luxury
+# Selling Luxury: Connect with Affluent Customers, Create Unique Experiences Through Impeccable Service, and Close the Sale
 
 ## Description
 
+A guide to selling high-end goods by building relationships and offering personal service rather than hard selling, drawn from luxury brands.
 
 ## Why it matters
 
+On a list of business books for artists, in a thread of recommendations for an advanced painter.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2008054901).
 
 ## Recommended in
 

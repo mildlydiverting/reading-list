@@ -29,7 +29,7 @@ topics_suggested: []
 
 ## Notes
 
-#TODO - may be a topic rather than a book. Candidates: Beth Irwin Lewis, George Grosz: Art and Politics in the Weimar Republic; John Willett, Art and Politics in the Weimar Period.
+#TODO - Kim: decide: may be a topic rather than a book. Candidates: Beth Irwin Lewis, George Grosz: Art and Politics in the Weimar Republic; John Willett, Art and Politics in the Weimar Period.
 
 ## Recommended in
 

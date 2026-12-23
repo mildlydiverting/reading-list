@@ -2,12 +2,18 @@
 id: "king-peruvian-featherworks"
 title: "Peruvian Featherworks: Art of the Precolumbian Era"
 creator: "Heidi King"
-year:
+year: 2012
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Peruvian Featherwork"
+isbn: "9781588394682"
+lccn: "2012025300"
+citation: "King, H. (2012) *Peruvian Featherworks: Art of the Precolumbian Era*. Metropolitan Museum of Art."
+bookshop: "https://uk.bookshop.org/a/18816/9781588394682"
+amazon: "https://www.amazon.co.uk/dp/1588394689?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781588394682"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A Metropolitan Museum of Art catalogue of feathered textiles and objects from ancient Peru, covering how they were made, what they show and recent finds.
 
 ## Why it matters
 
+Recommended in an r/ArtHistory thread on colour and materials for its technical detail on how featherwork was made and how colonisation changed it. The commenter notes a free PDF on the Met's website.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2012025300). Free PDF via MetPublications, per the commenter; link not checked.
 
 ## Recommended in
 

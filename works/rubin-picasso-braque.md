@@ -2,11 +2,17 @@
 id: "rubin-picasso-braque"
 title: "Picasso and Braque: Pioneering Cubism"
 creator: "William Rubin"
-year:
+year: 1989
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780870706752"
+lccn: "89061920"
+citation: "Rubin, W. (1989) *Picasso and Braque: Pioneering Cubism*. Museum of Modern Art."
+bookshop: "https://uk.bookshop.org/a/18816/9780870706752"
+amazon: "https://www.amazon.co.uk/dp/0870706756?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780870706752"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+The catalogue of MoMA's 1989 exhibition tracing how Picasso and Braque worked side by side to invent Cubism between 1907 and 1914.
 
 ## Why it matters
 
+Named in an r/ArtistLounge thread about favourite artist books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 89061920).
 
 ## Recommended in
 

@@ -2,11 +2,12 @@
 id: "kemp-the-super-artist-as-genius"
 title: "The 'Super-artist' as Genius: The Sixteenth-Century View"
 creator: "Martin Kemp"
-year:
+year: 1989
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Kemp, M. (1989) 'The \"super-artist\" as genius: the sixteenth-century view', in Murray, P. (ed.) *Genius: The History of an Idea*. Oxford: Basil Blackwell."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +25,15 @@ topics_suggested:
 
 ## Description
 
+A chapter on how sixteenth-century writers came to describe some artists as divinely gifted, part of a book that traces the idea of genius from antiquity to the present.
 
 ## Why it matters
 
+Part of a specialist list given in the Reddit thread “Books to understand "artist" as a social category”.
 
 ## Notes
+
+Checked 21 Dec 2026: LC record for the book (LCCN 88035122; Blackwell, Oxford, 1989; ISBN 9780631157854); Google Books description mentions the Renaissance 'divino artista'. Chapter pages not found. #TODO - add the chapter's pages.
 
 ## Recommended in
 

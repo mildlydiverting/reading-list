@@ -4,9 +4,10 @@ title: "FromSoftware art books"
 creator: "FromSoftware"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://openlibrary.org/works/OL20802680W"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +24,15 @@ topics_suggested: []
 
 ## Description
 
+The official 'Design Works' art books for FromSoftware games such as the Dark Souls series, with key visuals, concept art, character and monster designs, sketches and interviews with the game's creators.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Looking for video game art books recommendations!”: 'any of them is a masterclass'.
 
 ## Notes
+
+Checked 21 Dec 2026: Google Books record for *Dark Souls: Design Works* (UDON, 2014; ISBN 9781926778891) and Hardcover records for *Dark Souls II* (2015) and *III* (2018) Design Works. Link is Open Library's *Dark Souls* works page. Which other FromSoftware games have English art books was not checked.
 
 ## Recommended in
 

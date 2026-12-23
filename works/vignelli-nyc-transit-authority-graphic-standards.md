@@ -1,12 +1,18 @@
 ---
 id: "vignelli-nyc-transit-authority-graphic-standards"
-title: "NYC Transit Authority Graphic Standards Manual"
+title: "New York City Transit Authority Graphics Standards Manual"
 creator: "Massimo Vignelli and Bob Noorda"
-year:
+year: 1970
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "NYC Transit Authority Graphic Standards Manual"
+isbn: "9780692299241"
+citation: "Vignelli, M. and Noorda, B. (2014) *New York City Transit Authority Graphics Standards Manual*. Standards Manual."
+bookshop: "https://uk.bookshop.org/a/18816/9780692299241"
+amazon: "https://www.amazon.co.uk/dp/0692299246?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780692299241"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +25,19 @@ venues:
 topics_suggested: []
 ---
 
-# NYC Transit Authority Graphic Standards Manual
+# New York City Transit Authority Graphics Standards Manual
 
 ## Description
 
+A facsimile of the 1970 manual that set out the signage system for the New York subway, with its typefaces, colours and rules for every sign.
 
 ## Why it matters
 
+Suggested as a holiday gift for anyone who loves design and typography.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Open Library record for ISBN 9780692299241 (Standards Manual reissue, 2014).
 
 ## Recommended in
 

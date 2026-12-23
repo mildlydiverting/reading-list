@@ -30,7 +30,7 @@ topics_suggested:
 
 ## Notes
 
-#TODO - an entry in the Dictionary of Untranslatables (Barbara Cassin, ed.; Princeton University Press, 2014), given as a PDF chapter link; confirm the details.
+#TODO - Kim: open by hand: an entry in the Dictionary of Untranslatables (Barbara Cassin, ed.; Princeton University Press, 2014), given as a PDF chapter link; confirm the details. Open the PDF link in the thread for the author and pages.
 
 ## Recommended in
 

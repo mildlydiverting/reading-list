@@ -2,11 +2,17 @@
 id: "campbell-hero-with-a-thousand-faces"
 title: "The Hero with a Thousand Faces"
 creator: "Joseph Campbell"
-year:
+year: 1949
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781577315933"
+lccn: "2008014990"
+citation: "Campbell, J. (2008) *The Hero with a Thousand Faces*. 3rd edn. New World Library."
+bookshop: "https://uk.bookshop.org/a/18816/9781577315933"
+amazon: "https://www.amazon.co.uk/dp/1577315936?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781577315933"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Campbell's comparative study of myths from around the world, which finds in them a shared pattern of the hero's journey. It became a template for storytellers and film-makers.
 
 ## Why it matters
 
+Suggested in a thread looking for books to learn more about art, for universal symbols and archetypes in mythology.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records (first edition 1949, LCCN 49008590; this edition LCCN 2008014990).
 
 ## Recommended in
 

@@ -2,11 +2,16 @@
 id: "vilppu-vilppu-drawing-manual"
 title: "Vilppu Drawing Manual"
 creator: "Glenn Vilppu"
-year:
+year: 1997
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781892053114"
+citation: "Vilppu, G. (1997) *Vilppu Drawing Manual*. Vilppu Studio."
+bookshop: "https://uk.bookshop.org/a/18816/9781892053114"
+amazon: "https://www.amazon.co.uk/dp/189205311X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781892053114"
 topics: []
 score: 1
 mentions: 1
@@ -26,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A figure-drawing manual built on gesture: catching the movement of a pose first, then building it up with simple forms and light.
 
 ## Why it matters
 
+Named in a list of top anatomy books as a classic, though usually out of print and hard to find.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Open Library record for ISBN 9781892053114.
 
 ## Recommended in
 

@@ -1,12 +1,15 @@
 ---
 id: "stone-agony-ecstasy"
-title: "The Agony and the Ecstasy"
+title: "The Agony and the Ecstasy: A Novel of Michelangelo"
 creator: "Irving Stone"
-year:
+year: 1961
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Agony and the Ecstasy"
+lccn: "61006520"
+citation: "Stone, I. (1961) *The Agony and the Ecstasy: A Novel of Michelangelo*. Doubleday."
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +23,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# The Agony and the Ecstasy
+# The Agony and the Ecstasy: A Novel of Michelangelo
 
 ## Description
 
+A biographical novel of Michelangelo's life, from his training in Florence to the Sistine Chapel and St Peter's.
 
 ## Why it matters
 
+Suggested, half joking, in a thread about recovering imagination: 'read or watch'.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 61006520). No ISBN on the first edition.
 
 ## Recommended in
 

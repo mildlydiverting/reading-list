@@ -2,11 +2,17 @@
 id: "rosenberg-the-de-definition-of-art"
 title: "The De-definition of Art"
 creator: "Harold Rosenberg"
-year:
+year: 1972
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780226726731"
+lccn: "83001101"
+citation: "Rosenberg, H. (1983) *The De-definition of Art*. University of Chicago Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780226726731"
+amazon: "https://www.amazon.co.uk/dp/0226726738?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780226726731"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Essays on how art after Abstract Expressionism, from Pop to earthworks, kept dissolving the boundaries of what counted as art.
 
 ## Why it matters
 
+Suggested in a thread on books about the artist as a social category; the commenter said a few essays touch on the question.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the Chicago edition (LCCN 83001101); first published by Horizon Press in 1972 (LCCN 73170944).
 
 ## Recommended in
 

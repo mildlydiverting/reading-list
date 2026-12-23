@@ -2,11 +2,17 @@
 id: "metzger-enliven-your-paintings-with-light"
 title: "Enliven Your Paintings with Light"
 creator: "Phil Metzger"
-year:
+year: 1993
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780891345145"
+lccn: "93015098"
+citation: "Metzger, P. (1993) *Enliven Your Paintings with Light*. North Light Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780891345145"
+amazon: "https://www.amazon.co.uk/dp/0891345140?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780891345145"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A painting guide to seeing and painting light: how it falls, reflects and changes colour, worked through in step-by-step demonstrations in several media.
 
 ## Why it matters
 
+Offered in a thread looking for books that teach colour; the commenter said it isn't stylised, but the ideas carry over to most styles.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 93015098).
 
 ## Recommended in
 

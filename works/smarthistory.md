@@ -1,12 +1,13 @@
 ---
 id: "smarthistory"
 title: "Smarthistory"
-creator: ""
+creator: "Beth Harris and Steven Zucker"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://smarthistory.org/"
 topics: []
 score: 7
 mentions: 6
@@ -26,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+A non-profit centre for public art history, founded in 2005 by Beth Harris and Steven Zucker. It offers thousands of free videos and essays by specialists, arranged by period and region, including its *Reframing Art History* textbook. It also supplies Khan Academy's art history.
 
 ## Why it matters
 
+The most often recommended free resource in these threads: praised for its YouTube videos, its intro essays by period, its deeper pieces on single works, and its non-European coverage.
 
 ## Notes
+
+Checked 21 Dec 2026: Smarthistory's 'What is Smarthistory?' and 'About' pages opened (no ads or fees; CC BY-NC-SA licence).
 
 ## Recommended in
 

@@ -1,13 +1,19 @@
 ---
 id: "cooper-philip-guston-now"
 title: "Philip Guston Now"
-creator: "Harry Cooper and Mark Godfrey (eds)"
-year:
+creator: "Harry Cooper"
+year: 2020
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "PHILIP GUSTON NOW"
+isbn: "9781942884569"
+lccn: "2019053998"
+citation: "Cooper, H. (2020) *Philip Guston Now*. National Gallery of Art."
+bookshop: "https://uk.bookshop.org/a/18816/9781942884569"
+amazon: "https://www.amazon.co.uk/dp/1942884567?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781942884569"
 topics: []
 score: 2
 mentions: 2
@@ -24,13 +30,15 @@ topics_suggested: []
 
 ## Description
 
+The catalogue of the first American retrospective of Philip Guston in over fifteen years. Essays follow his whole career, with close attention to the 1960s and 1970s, when he left abstraction for a comic, unsettling figurative style.
 
 ## Why it matters
 
+Named in a thread on the best Guston books of reproductions as a very good overview, a little smaller than the alternative.
 
 ## Notes
 
-#TODO - editors and year from memory of the 2020 catalogue; confirm.
+Enriched 21 Dec 2026 from the Library of Congress record (LCCN 2019053998; National Gallery of Art, 2020). The record names Harry Cooper only, so co-editors are not listed.
 
 ## Recommended in
 

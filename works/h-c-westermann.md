@@ -3,10 +3,17 @@ id: "h-c-westermann"
 title: "H. C. Westermann"
 creator: ""
 year:
+born: 1922
+died: 1981
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/H._C._Westermann"
+wikidata: "Q1553678"
+ulan: "500022770"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+American sculptor and printmaker, and a former marine. He made finely crafted, darkly funny objects in wood and metal, and illustrated letters full of drawings.
 
 ## Why it matters
 
+Named in the Reddit thread “Favorite book of drawings/sketches”: the commenter keeps a book of his drawings.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q1553678), checked 21 Dec 2026.
 
 ## Recommended in
 

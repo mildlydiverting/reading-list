@@ -2,11 +2,16 @@
 id: "pressfield-artists-journey"
 title: "The Artist's Journey: The Wake of the Hero's Journey and the Lifelong Pursuit of Meaning"
 creator: "Steven Pressfield"
-year:
+year: 2018
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781936891542"
+citation: "Pressfield, S. (2018) *The Artist's Journey: The Wake of the Hero's Journey and the Lifelong Pursuit of Meaning*. Black Irish Entertainment."
+bookshop: "https://uk.bookshop.org/a/18816/9781936891542"
+amazon: "https://www.amazon.co.uk/dp/1936891549?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781936891542"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,17 @@ topics_suggested:
 
 ## Description
 
+A short book from the author of The War of Art, about what comes after the hero's journey: finding your calling and doing the work over a lifetime.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record (ISBN 9781936891542).
+
+Checked 21 Dec 2026: Open Library edition record for ISBN 9781936891542 gives the publisher as Black Irish Entertainment LLC (26 May 2018).
 
 ## Recommended in
 

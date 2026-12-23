@@ -1,12 +1,18 @@
 ---
 id: "taschen-masterpieces-fantasy-art"
 title: "Masterpieces of Fantasy Art"
-creator: "Taschen"
-year:
+creator: "Dian Hanson"
+year: 2020
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9783836572101"
+lccn: "2025410278"
+citation: "Hanson, D. (2020) *Masterpieces of Fantasy Art*. Taschen."
+bookshop: "https://uk.bookshop.org/a/18816/9783836572101"
+amazon: "https://www.amazon.co.uk/dp/3836572109?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783836572101"
 topics: []
 score: 2
 mentions: 2
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A very large survey of fantasy illustration, pairing original paintings by artists such as Frazetta, Vallejo and Giger with sketches, sculptures and the paperbacks and magazines they appeared in.
 
 ## Why it matters
 
+Suggested as a holiday gift (pricey, but Taschen halves its prices twice a year) and in a thread of favourite art books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2025410278). #TODO - Kim: decide: taschen also published a smaller book of this title (Eckart Sackmann, 1991); 'pricey' suggests this one. Confirm.
 
 ## Recommended in
 

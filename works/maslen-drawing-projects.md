@@ -2,11 +2,16 @@
 id: "maslen-drawing-projects"
 title: "Drawing Projects: An Exploration of the Language of Drawing"
 creator: "Mick Maslen and Jack Southern"
-year:
+year: 2011
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781907317255"
+citation: "Maslen, M. and Southern, J. (2011) *Drawing Projects: An Exploration of the Language of Drawing*. Black Dog Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9781907317255"
+amazon: "https://www.amazon.co.uk/dp/1907317252?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781907317255"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+A book of drawing projects built around interviews with contemporary artists, including Cornelia Parker, Julie Mehretu and William Kentridge, on how they use drawing.
 
 ## Why it matters
 
+Recommended by a drawing teacher in a thread on favourite drawing assignments at college; out of print, but cheap copies turn up second-hand.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record (no Library of Congress record found).
 
 ## Recommended in
 

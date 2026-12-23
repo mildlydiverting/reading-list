@@ -1,12 +1,15 @@
 ---
 id: "summer-of-soul"
-title: "Summer of Soul"
-creator: "Questlove"
-year:
+title: "Summer of Soul (...or, When the Revolution Could Not Be Televised)"
+creator: "Ahmir \"Questlove\" Thompson"
+year: 2021
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Summer of Soul"
+url: "https://en.wikipedia.org/wiki/Summer_of_Soul"
+citation: "Thompson, A. (dir.) (2021) *Summer of Soul (...or, When the Revolution Could Not Be Televised)* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +23,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# Summer of Soul
+# Summer of Soul (...or, When the Revolution Could Not Be Televised)
 
 ## Description
 
+A documentary about the 1969 Harlem Cultural Festival, made from restored footage that sat unseen for fifty years, with new interviews. It asks why the festival was forgotten while Woodstock was not.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q104213699).
 
 ## Recommended in
 

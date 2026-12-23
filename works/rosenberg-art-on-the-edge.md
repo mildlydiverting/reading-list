@@ -2,11 +2,17 @@
 id: "rosenberg-art-on-the-edge"
 title: "Art on the Edge: Creators and Situations"
 creator: "Harold Rosenberg"
-year:
+year: 1975
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780226726748"
+lccn: "82024807"
+citation: "Rosenberg, H. (1983) *Art on the Edge: Creators and Situations*. University of Chicago Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780226726748"
+amazon: "https://www.amazon.co.uk/dp/0226726746?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780226726748"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Essays by the critic who coined 'action painting', on artists and the situations art found itself in during the 1960s and 70s.
 
 ## Why it matters
 
+Suggested in a thread on books about the artist as a social category; the commenter said a few essays touch on the question.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the Chicago edition (LCCN 82024807); first published by Macmillan in 1975 (LCCN 75016128).
 
 ## Recommended in
 

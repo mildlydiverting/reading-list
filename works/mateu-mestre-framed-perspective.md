@@ -2,11 +2,17 @@
 id: "mateu-mestre-framed-perspective"
 title: "Framed Perspective"
 creator: "Marcos Mateu-Mestre"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781624650307"
+lccn: "2016949360"
+citation: "Mateu-Mestre, M. (2016) *Framed Perspective*. Design Studio Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781624650307"
+amazon: "https://www.amazon.co.uk/dp/1624650309?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781624650307"
 topics: []
 score: 1
 mentions: 1
@@ -26,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+A clear course in perspective for illustrators and storyboard artists, aimed at making scenes feel real and convincing.
 
 ## Why it matters
 
+Named in a thread on books for learning fundamentals, as part of a perspective series.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2016949360). This is volume 1; a second volume exists.
 
 ## Recommended in
 

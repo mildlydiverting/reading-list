@@ -1,0 +1,208 @@
+[
+ {
+  "id": "agee-let-us-now-praise-famous",
+  "set": {
+   "isbn": "9780618127498",
+   "citation": "Agee, J. and Evans, W. (2001) *Let Us Now Praise Famous Men: Three Tenant Families*. Houghton Mifflin."
+  },
+  "remove_todo": [
+   "#TODO - no in-print edition confirmed in a catalogue, so no ISBN or shop links yet."
+  ],
+  "add_note": "Checked 21 Dec 2026: Google Books record for the Houghton Mifflin paperback (2001, ISBN 9780618127498), the current in-print edition; first published 1941 (LC 41013770). New ISBN, so shop links need building."
+ },
+ {
+  "id": "ball-bright-earth",
+  "set": {},
+  "remove_todo": [
+   "#TODO - first-publication year: Open Library's earliest edition is 2001, but other sources give 1999 or 2000."
+  ],
+  "add_note": "Checked 21 Dec 2026: Open Library's earliest edition is 2001 and the LC record for the Farrar, Straus and Giroux edition (2002, LCCN 2001041820) calls itself the '1st American ed', so 2001 stands as the first (UK) publication. Only Hardcover gives 1999."
+ },
+ {
+  "id": "guptill-rendering-pen-ink",
+  "set": {
+   "year": 1928
+  },
+  "remove_todo": [
+   "#TODO - the book first appeared well before 1976; find the first edition year in a catalogue."
+  ],
+  "add_note": "Checked 21 Dec 2026: Google Books notes the book was 'originally published as: Drawing with pen and ink'; LC has that title from Pencil Points Press, 1928 (LCCN 85230786, microform record). `year` set to 1928."
+ },
+ {
+  "id": "read-meaning-art",
+  "set": {
+   "year": 1931
+  },
+  "remove_todo": [
+   "#TODO - first publication year not confirmed in a catalogue (earliest records seen: Open Library 1945, LC 1951)."
+  ],
+  "add_note": "Checked 21 Dec 2026: LC record for the first edition, Faber & Faber, London, 1931 (LCCN 32001726). `year` set to 1931."
+ },
+ {
+  "id": "ruskin-elements-of-drawing",
+  "set": {
+   "year": 1857
+  },
+  "remove_todo": [
+   "#TODO - first publication year not confirmed in a catalogue (the commenter gives 1857)."
+  ],
+  "add_note": "Checked 21 Dec 2026: LC record for the Smith, Elder & Co. second edition, London, 1857 (LCCN 00526073); Google Books also has the 1857 Smith, Elder edition. `year` set to 1857."
+ },
+ {
+  "id": "marshall-anatomy-for-artists",
+  "set": {},
+  "remove_todo": [
+   "#TODO - first edition year (1878, from the thread) not confirmed in a catalogue."
+  ],
+  "add_note": "Checked 21 Dec 2026: Google Books holds a scan of the 1878 edition (id lsPYeLwFEh4C), confirming 1878 as the first year."
+ },
+ {
+  "id": "steves-rick-steves-europe-101",
+  "set": {
+   "year": 1984
+  },
+  "remove_todo": [
+   "#TODO - first edition year not found (4th edition 1990); later editions exist."
+  ],
+  "add_note": "Checked 21 Dec 2026: LC record for the first edition, Europe 101: History, Art, and Culture for the Traveler (Back Door Press, Edmonds, Wash., 1984; LCCN 84070743). `year` set to 1984."
+ },
+ {
+  "id": "richer-artistic-anatomy",
+  "set": {
+   "citation": "Richer, P. (1971) *Artistic Anatomy*. Translated and edited by R.B. Hale. Watson-Guptill Publications."
+  },
+  "remove_todo": [
+   "#TODO - translator and first French edition year not in the record."
+  ],
+  "add_note": "Checked 21 Dec 2026: Google Books record for the English edition names Robert Beverly Hale as translator and editor; Google Books and Open Library hold the French original, Anatomie artistique (1890). `year` stays as the English edition."
+ },
+ {
+  "id": "pressfield-artists-journey",
+  "set": {
+   "creator": "Steven Pressfield",
+   "citation": "Pressfield, S. (2018) *The Artist's Journey: The Wake of the Hero's Journey and the Lifelong Pursuit of Meaning*. Black Irish Entertainment."
+  },
+  "remove_todo": [
+   "#TODO - add the publisher to the citation (not given in the record)."
+  ],
+  "add_note": "Checked 21 Dec 2026: Open Library edition record for ISBN 9781936891542 gives the publisher as Black Irish Entertainment LLC (26 May 2018)."
+ },
+ {
+  "id": "vitamin-ph",
+  "set": {
+   "isbn": "9780714856421",
+   "citation": "Demos, T.J. (2009) *Vitamin Ph: New Perspectives in Photography*. Phaidon Press."
+  },
+  "remove_todo": [
+   "#TODO - no ISBN confirmed in a catalogue."
+  ],
+  "add_note": "Checked 21 Dec 2026: Google Books record for the Phaidon paperback (2009, ISBN 9780714856421, 352 pages, introduction by T.J. Demos); the hardback first appeared in 2006 (Open Library). New ISBN, so shop links need building."
+ },
+ {
+  "id": "mccloud-reinventing-comics",
+  "set": {
+   "isbn": "9781563896958"
+  },
+  "remove_todo": [
+   "#TODO - the LC record has no ISBN; find a print ISBN (Open Library works page linked meanwhile)."
+  ],
+  "add_note": "Checked 21 Dec 2026: Google Books record for the 2000 edition (ISBN 9781563896958, 237 pages, matching the Paradox Press LC record). New ISBN, so shop links need building."
+ },
+ {
+  "id": "prettejohn-art-of-the-pre-raphaelites",
+  "set": {},
+  "remove_todo": [
+   "#TODO - the LC record is the US (Princeton) edition; Tate Publishing published it in the UK."
+  ],
+  "add_note": "Checked 21 Dec 2026: Google Books record for the Tate UK edition (2007, ISBN 9781854377265). The Princeton edition is kept, as US editions are fine to cite."
+ },
+ {
+  "id": "danto-the-artworld",
+  "set": {
+   "citation": "Danto, A. (1964) 'The artworld', *Journal of Philosophy*, 61(19), pp. 571–584."
+  },
+  "remove_todo": [
+   "#TODO - add the end page."
+  ],
+  "add_note": "Checked 21 Dec 2026: a scan of the article hosted by the University of Helsinki shows pp. 571–584."
+ },
+ {
+  "id": "bazin-ontology-of-the-photographic-image",
+  "set": {},
+  "remove_todo": [
+   "#TODO - add the year of the French original and read before expanding the description."
+  ],
+  "add_note": "Checked 21 Dec 2026: Yale's Ouvrir Bazin database gives the first French publication as 'Ontologie de l'image photographique', *Confluences*, January 1945. #TODO - read before expanding the description."
+ },
+ {
+  "id": "greenberg-avant-garde-and-kitsch",
+  "set": {},
+  "remove_todo": [
+   "#TODO - check the end page."
+  ],
+  "add_note": "Checked 21 Dec 2026: Boston University's Partisan Review scan: the essay's text and notes end on printed p. 49, confirming pp. 34–49."
+ },
+ {
+  "id": "juxtapoz",
+  "set": {},
+  "remove_todo": [
+   "#TODO - check whether Juxtapoz has stopped publishing."
+  ],
+  "add_note": "Checked 21 Dec 2026: the home page now says it is 'the historical static archive' of Juxtapoz, preserved read-only; newest post 13 May 2026. Treat it as stopped publishing; the archive is still worth linking."
+ },
+ {
+  "id": "pater-the-school-of-giorgione",
+  "set": {},
+  "remove_todo": [
+   "#TODO - check the Gutenberg edition contains the essay."
+  ],
+  "add_note": "Checked 21 Dec 2026: the Gutenberg text is the 1910 Library Edition; its contents list 'The School of Giorgione' at pp. 130–154."
+ },
+ {
+  "id": "sloterdijk-spheres",
+  "set": {},
+  "remove_todo": [
+   "#TODO - the commenter meant the whole trilogy; this record is the first English volume (2011). Add the other two volumes or the German first year if wanted."
+  ],
+  "add_note": "Checked 21 Dec 2026: the other two volumes in English, from Google Books: *Globes: Spheres Volume II: Macrospherology* (Semiotext(e), 2014, ISBN 9781584351603) and *Foams: Spheres Volume III: Plural Spherology* (2016, ISBN 9781584351870). Open Library dates the German *Globen* to 1999."
+ },
+ {
+  "id": "janson-history-art-young-people",
+  "set": {
+   "year": 1971
+  },
+  "remove_todo": [
+   "#TODO - first edition year not found in a catalogue; `year` is the fourth edition's."
+  ],
+  "add_note": "Checked 21 Dec 2026: Open Library's earliest edition is 1971 (H. W. Janson alone, 412 pages; works OL1719864W). `year` set to 1971; the citation stays on the fourth edition."
+ },
+ {
+  "id": "goldin-love-sex-art-and-death",
+  "set": {
+   "citation": "Goldin, N. and Wojnarowicz, D. (1994) 'Love, sex, art, and death', *Aperture*, 137, pp. 56–69."
+  },
+  "remove_todo": [
+   "#TODO - check the citation against Aperture's archive."
+  ],
+  "add_note": "Checked 21 Dec 2026: Aperture's online archive lists the piece in the Fall 1994 issue (no. 137), a conversation recorded in September 1990. #TODO - confirm pp. 56–69 (from the Modern Art Oxford list; the archive shows no page numbers)."
+ },
+ {
+  "id": "from-nothing-something",
+  "set": {},
+  "remove_todo": [
+   "#TODO - confirm the release year (2012 or 2013)."
+  ],
+  "add_note": "Checked 21 Dec 2026: IMDb (tt2273237) gives 2012."
+ },
+ {
+  "id": "campbell-artists-at-court",
+  "set": {
+   "creator": "Stephen J. Campbell and Evelyn S. Welch (eds)",
+   "citation": "Campbell, S.J. and Welch, E.S. (eds) (2004) *Artists at Court: Image-Making and Identity, 1300-1550*. Isabella Stewart Gardner Museum."
+  },
+  "remove_todo": [
+   "#TODO - publisher not given in the records found (probably the Isabella Stewart Gardner Museum); add to the citation."
+  ],
+  "add_note": "Checked 21 Dec 2026: Google Books record for ISBN 9780914660231 gives the publisher as Isabella Stewart Gardner and Evelyn S. Welch as co-editor."
+ }
+]

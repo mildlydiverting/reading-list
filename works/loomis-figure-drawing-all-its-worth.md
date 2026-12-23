@@ -2,11 +2,17 @@
 id: "loomis-figure-drawing-all-its-worth"
 title: "Figure Drawing for All It's Worth"
 creator: "Andrew Loomis"
-year:
+year: 1943
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780857680983"
+lccn: "2011381456"
+citation: "Loomis, A. (2011) *Figure Drawing for All It's Worth*. Titan Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780857680983"
+amazon: "https://www.amazon.co.uk/dp/0857680986?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780857680983"
 topics: []
 score: 12
 mentions: 11
@@ -27,11 +33,15 @@ topics_suggested:
 
 ## Description
 
+Loomis's classic course in drawing the figure: proportion, the mannikin frame, anatomy, foreshortening and light, aimed at working illustrators.
 
 ## Why it matters
 
+Recommended in two threads: as a comprehensive foundation that teaches foreshortening, and for proportions.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2011381456). First published by Viking in 1943 (LCCN 43010148).
 
 ## Recommended in
 

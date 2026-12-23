@@ -2,11 +2,17 @@
 id: "isaacson-leonardo-da-vinci"
 title: "Leonardo da Vinci"
 creator: "Walter Isaacson"
-year:
+year: 2017
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781501139154"
+lccn: "2017020817"
+citation: "Isaacson, W. (2017) *Leonardo da Vinci*. Simon & Schuster."
+bookshop: "https://uk.bookshop.org/a/18816/9781501139154"
+amazon: "https://www.amazon.co.uk/dp/1501139150?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781501139154"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A biography of Leonardo built from his notebooks, linking his painting to his studies of anatomy, water, flight and machines, and to his restless curiosity.
 
 ## Why it matters
 
+Recommended in a thread on books about the creative process as a page-turner that traces Leonardo's process and thinking.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2017020817).
 
 ## Recommended in
 

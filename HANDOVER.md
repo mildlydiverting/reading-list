@@ -2,6 +2,15 @@
 
 For whoever picks this up next (person or model). Read `README.md` for the routine and `SCHEMA.md` for the fields; this file covers state, decisions and pitfalls. `LOG.md` has the history.
 
+## 2026-12-21: enrichment pass and todo clean-up
+
+- **State:** 1,954 works; 1,861 enriched, 93 still `to enrich` (81 books, 3 websites, 3 films, 2 artists, 2 articles, 2 series). TODO.md has 192 items: 114 need Kim, 78 are catalogue gaps that are fine to leave.
+- **Kim's list is TODO.md.** Project-wide tasks live in `data/project-todo.md` (new; `todo.py` copies unticked lines to a Project section at the top). Per-work decisions are `#TODO - Kim: decide|identify|choose an edition|open by hand|read first: …` notes; `todo.py` now also files `Kim: identify/choose` and `best guess` notes under Needs you. Almost every remaining `to enrich` work now has a `#TODO - Kim: identify/choose an edition` note with candidates.
+- **How it was done:** worklists of to-enrich works with their mention context were split into batches and enriched in parallel, each worker writing only its own batch file (`data/enrichment/2026-12-21-*`, batches 30 to 38); one session then applied them with `enrich-batch.py`, `enrich-people.py` and a throwaway `outputs/apply-changes.py` (handles `set`, `remove_todo`, `add_note`, `enrich` records for todo fixes), then ran `build.py`. This works well; reuse it.
+- **Not committed or pushed.** Kim reviews, runs `get-covers.sh` and `update-lc-subjects.py`, then commits and pushes.
+- New ISBN-based Bookshop links (about 300) are untested; run `check-bookshop.py --browser` at some point.
+- Kim's six ticked items in the Workflowy to-do snapshot were already resolved in the files.
+
 ## 2026-12-20 (night): 33 clips processed, duplicate check, enrichment started
 
 - **State:** 1,954 works, 2,781 mentions, 201 lists (187 scored), 12 venues, 68 topics. Inbox is empty. TODO.md has 142 items.
@@ -38,7 +47,7 @@ For whoever picks this up next (person or model). Read `README.md` for the routi
 | Covers | 633 in `sources/covers/` |
 | LC records | 404 in `sources/lc-records/` |
 
-**The page is live at https://mildlydiverting.github.io/dt-readinglist/** and republishes itself on every push to `main` (GitHub Actions runs `build.py`). To check changes before pushing: `python3 scripts/build.py`, then `python3 -m http.server 8000 -d outputs/page` and open http://localhost:8000.
+**The page is live at https://mildlydiverting.github.io/reading-list/** and republishes itself on every push to `main` (GitHub Actions runs `build.py`). To check changes before pushing: `python3 scripts/build.py`, then `python3 -m http.server 8000 -d outputs/page` and open http://localhost:8000.
 
 ## 2026-12-09 (evening): Bookshop link check done
 
@@ -94,8 +103,8 @@ For whoever picks this up next (person or model). Read `README.md` for the routi
 ## 2026-12-08 (later still): own repo and GitHub Pages
 
 - Folder moved again, to `~/Development/dt-readinglist`, to be its own public repo (the dt-knowledge-base repo is private). `OBSIDIAN_ROOT` updated.
-- `.github/workflows/pages.yml` builds and publishes `outputs/page/` to https://mildlydiverting.github.io/dt-readinglist/ on every push to `main`.
-- Done by Kim: repo created at https://github.com/mildlydiverting/dt-readinglist, Pages set to GitHub Actions, page live.
+- `.github/workflows/pages.yml` builds and publishes `outputs/page/` to https://mildlydiverting.github.io/reading-list/ on every push to `main`.
+- Done by Kim: repo created at https://github.com/mildlydiverting/reading-list, Pages set to GitHub Actions, page live.
 - Plan for mildlydiverting.github.io: the `mildlydiverting.github.io` repo holds only a small home page linking to each project; each project repo publishes itself at its own path.
 
 ## 2026-12-08 (later): folder moved
@@ -131,7 +140,7 @@ Update, later on 8 Dec: 22 of the 23 leftover people are now enriched (batch 10,
 
 ## Where things live outside this folder
 
-- **Web page:** https://mildlydiverting.github.io/dt-readinglist/, published by `.github/workflows/pages.yml` from the public repo https://github.com/mildlydiverting/dt-readinglist.
+- **Web page:** https://mildlydiverting.github.io/reading-list/, published by `.github/workflows/pages.yml` from the public repo https://github.com/mildlydiverting/reading-list.
 - **Old web page (Claude artifact, stale since 2026-12-05):** "Reddit art reading list", slug `32d24b6b-c24f-4e34-871e-999003c42e1a`, https://claude.ai/artifact/7GzHowRyyy8YyhYTupM3nH. Published from `outputs/page/` (index.html, data.json, covers/). Republish with the artifact tool's `publish_files`, mode `patch`, after `build.py`. Remote images are blocked on artifact pages, so covers must be shipped as files.
 - **Claude Sheet (artifact):** "Reddit art reading list", slug `4653ed25-985e-45c2-a6f7-71bd12aa5575`. **Stale**: it predates the move to files. Either re-import `outputs/reading-list.xlsx` into it or leave it; don't edit it as a source.
 - **Original clips:** `~/Library/Mobile Documents/iCloud~md~obsidian/Documents/art-reference/_inbox/reading list/`. Its `_covers/` subfolder is a now-redundant copy; Kim can delete it.

@@ -2,11 +2,17 @@
 id: "kelly-memory-code"
 title: "The Memory Code"
 creator: "Lynne Kelly"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781782399056"
+lccn: "2016436915"
+citation: "Kelly, L. (2017) *The Memory Code: Unlocking the Secrets of the Lives of the Ancients and the Power of the Human Mind*. Atlantic Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781782399056"
+amazon: "https://www.amazon.co.uk/dp/1782399054?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781782399056"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Lynne Kelly argues that monuments such as Stonehenge worked as memory places, part of the techniques non-literate cultures used to hold large amounts of knowledge. She draws on Aboriginal Australian songlines.
 
 ## Why it matters
 
+Offered in a thread on finding your creative spark again, for the 'why', or a strong reason to make things.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the UK edition (LCCN 2016436915). First published in Australia in 2016 (Google Books record).
 
 ## Recommended in
 

@@ -1,12 +1,19 @@
 ---
 id: "goswamy-painters-at-the-sikh-court"
-title: "Painters at the Sikh Court"
+title: "Painters at the Sikh Court: A Study Based on Twenty Documents"
 creator: "B. N. Goswamy"
-year:
+year: 1975
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Painters at the Sikh Court"
+isbn: "9783515020978"
+lccn: "76478163"
+citation: "Goswamy, B.N. (1975) *Painters at the Sikh Court: A Study Based on Twenty Documents*. F. Steiner."
+bookshop: "https://uk.bookshop.org/a/18816/9783515020978"
+amazon: "https://www.amazon.co.uk/dp/3515020977?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783515020978"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "global-art"
 ---
 
-# Painters at the Sikh Court
+# Painters at the Sikh Court: A Study Based on Twenty Documents
 
 ## Description
 
+A study of the Pahari painters who worked for Sikh patrons in the Punjab, built around twenty archival documents about their lives and commissions.
 
 ## Why it matters
 
+Named, by author and subject only, in a thread asking for very specific, niche book recommendations.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 76478163).
 
 ## Recommended in
 

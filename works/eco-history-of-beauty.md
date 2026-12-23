@@ -2,12 +2,18 @@
 id: "eco-history-of-beauty"
 title: "History of Beauty"
 creator: "Umberto Eco"
-year:
+year: 2004
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "On Beauty"
+isbn: "9780847826469"
+lccn: "2007296528"
+citation: "Eco, U. (2005) *History of Beauty*. Translated by A. McEwen. 2nd edn. Rizzoli."
+bookshop: "https://uk.bookshop.org/a/18816/9780847826469"
+amazon: "https://www.amazon.co.uk/dp/0847826465?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780847826469"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+An illustrated anthology of how Western ideas of beauty have changed, from ancient Greece to the twentieth century. Eco links images with extracts from philosophers and writers of each period.
 
 ## Why it matters
 
+Named in a thread asking for essential reading.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the English edition (LCCN 2007296528) and the Italian original, Storia della bellezza (Bompiani, 2004; LCCN 2004624600).
 
 ## Recommended in
 

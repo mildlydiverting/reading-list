@@ -8,7 +8,9 @@ It:
      lists, platforms, venues and topics_suggested
   3. rewrites the "Recommended in" block at the end of each work file
   4. writes data/works.csv (one row per work, for spreadsheets)
-  5. writes outputs/page/ (site/ copied, plus the page's data and covers)
+  5. writes outputs/page/ (site/ copied, plus the page's data and covers, and
+     reading-list.md: every entry as plain Markdown, for agents and people without JavaScript,
+     with the same text as reading-list.txt)
   6. writes outputs/reading-list.xlsx if openpyxl is installed
   7. writes TODO.md from the #TODO notes in works/*.md
 
@@ -24,6 +26,7 @@ from collections import defaultdict
 
 from rl import (CATEGORIES, DATA, OUTPUTS, ROOT, SOURCES, TYPE_LABELS, load_works,
                 read_csv, replace_generated, section, set_build_fields, write_csv)
+import markdown_list
 import todo
 
 WORK_COLS = ["id", "title", "creator", "year", "born", "died", "nationality", "type", "series", "status", "checked", "score",
@@ -188,6 +191,7 @@ def main():
         "works": page,
     }
     (out / "data.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    markdown_list.write(out, page, payload["venues"], len(lists))
     for p in page:
         if p["img"]:
             src = SOURCES / p["img"]

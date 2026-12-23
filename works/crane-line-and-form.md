@@ -39,7 +39,7 @@ A classic of design teaching, still useful on how line carries feeling and struc
 
 ## Notes
 
-#TODO - no modern ISBN chosen; many reprints exist
+#TODO - Kim: choose an edition: no modern ISBN chosen; many reprints exist
 
 ## Recommended in
 

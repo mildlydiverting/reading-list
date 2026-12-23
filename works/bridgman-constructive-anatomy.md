@@ -2,11 +2,17 @@
 id: "bridgman-constructive-anatomy"
 title: "Constructive Anatomy"
 creator: "George B. Bridgman"
-year:
+year: 1928
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780486211046"
+lccn: "72095434"
+citation: "Bridgman, G.B. (1973) *Constructive Anatomy*. Dover."
+bookshop: "https://uk.bookshop.org/a/18816/9780486211046"
+amazon: "https://www.amazon.co.uk/dp/0486211045?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780486211046"
 topics: []
 score: 10
 mentions: 8
@@ -26,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+A book of Bridgman's anatomy drawings, showing the body built from blocks and wedges, with short notes. It was made for his students at the Art Students League.
 
 ## Why it matters
 
+Named in two threads on anatomy and fundamentals; one commenter says it shows what a good anatomy sketch looks like.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 72095434). `year` is the earliest edition in the LC catalogue (1928, LCCN 29030551); there may be an earlier one.
 
 ## Recommended in
 

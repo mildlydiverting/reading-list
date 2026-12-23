@@ -2,11 +2,17 @@
 id: "barry-what-it-is"
 title: "What It Is"
 creator: "Lynda Barry"
-year:
+year: 2008
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781897299357"
+lccn: "2018295782"
+citation: "Barry, L. (2008) *What It Is*. Drawn & Quarterly."
+bookshop: "https://uk.bookshop.org/a/18816/9781897299357"
+amazon: "https://www.amazon.co.uk/dp/1897299354?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781897299357"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A collaged workbook about images, memory and making things. Barry asks questions, tells her own story and gives exercises to get writing and drawing moving.
 
 ## Why it matters
 
+Called really useful in a thread asking for books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2018295782); first-publication date from Open Library.
 
 ## Recommended in
 

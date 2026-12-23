@@ -1,12 +1,19 @@
 ---
 id: "spicer-figure-drawing"
-title: "Figure Drawing"
+title: "Figure Drawing: A Complete Guide to Drawing the Human Body"
 creator: "Jake Spicer"
-year:
+year: 2021
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Figure Drawing"
+isbn: "9781781577028"
+lccn: "2022465319"
+citation: "Spicer, J. (2021) *Figure Drawing: A Complete Guide to Drawing the Human Body*. ILEX."
+bookshop: "https://uk.bookshop.org/a/18816/9781781577028"
+amazon: "https://www.amazon.co.uk/dp/1781577021?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781781577028"
 topics: []
 score: 2
 mentions: 2
@@ -22,15 +29,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Figure Drawing
+# Figure Drawing: A Complete Guide to Drawing the Human Body
 
 ## Description
 
+A course in figure drawing, from life or from a screen, that moves from careful observation to gesture and form. It ends with an anatomy reference broken into regions.
 
 ## Why it matters
 
+Named in two threads: one commenter's favourite book, covering beginner material too; another called it a good introduction.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2022465319).
 
 ## Recommended in
 

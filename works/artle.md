@@ -1,12 +1,13 @@
 ---
 id: "artle"
 title: "Artle"
-creator: ""
+creator: "National Gallery of Art"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.nga.gov/artle.html"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +24,15 @@ topics_suggested: []
 
 ## Description
 
+A daily game from the National Gallery of Art in Washington. You get four tries to name an artist from four of their works in the collection, with a few letters revealed after each guess.
 
 ## Why it matters
 
+Recommended in the Reddit thread “I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?” as a game for learning artists.
 
 ## Notes
+
+Checked 21 Dec 2026: Open Culture article of 3 June 2022 (how it works; game URL). NGA past-games page found by search, so still running in some form. Game page itself not opened.
 
 ## Recommended in
 

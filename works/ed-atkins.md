@@ -3,10 +3,17 @@ id: "ed-atkins"
 title: "Ed Atkins"
 creator: ""
 year:
+born: 1982
+died:
+nationality: "British"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Ed_Atkins"
+wikidata: "Q19938358"
+ulan: "500470853"
 topics: []
 score: 2
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+British artist who makes videos with computer-generated figures, often his own digital double. The work deals with loss, the body and how feeling survives in digital images.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”; the commenter singled out his 2025 show at Tate Britain.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q19938358), checked 21 Dec 2026.
 
 ## Recommended in
 

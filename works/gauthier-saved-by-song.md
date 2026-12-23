@@ -2,11 +2,17 @@
 id: "gauthier-saved-by-song"
 title: "Saved by a Song: The Art and Healing Power of Songwriting"
 creator: "Mary Gauthier"
-year:
+year: 2021
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781250202116"
+lccn: "2020057553"
+citation: "Gauthier, M. (2021) *Saved by a Song: The Art and Healing Power of Songwriting*. St. Martin's Essentials."
+bookshop: "https://uk.bookshop.org/a/18816/9781250202116"
+amazon: "https://www.amazon.co.uk/dp/1250202116?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781250202116"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Part memoir and part songwriting manual, by a folk singer who began writing songs after getting sober. She writes about craft, honesty and what songs can do for people.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2020057553).
 
 ## Recommended in
 

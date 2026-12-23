@@ -1,12 +1,19 @@
 ---
 id: "barlowe-barlowes-expedition"
-title: "Barlowe's Expedition"
+title: "Expedition: Being an Account in Words and Artwork of the A.D. 2358 Voyage to Darwin IV"
 creator: "Wayne Barlowe"
-year:
+year: 1990
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Barlowe's Expedition"
+isbn: "9780894809828"
+lccn: "88040228"
+citation: "Barlowe, W.D. (1990) *Expedition: Being an Account in Words and Artwork of the A.D. 2358 Voyage to Darwin IV*. Workman."
+bookshop: "https://uk.bookshop.org/a/18816/9780894809828"
+amazon: "https://www.amazon.co.uk/dp/0894809822?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780894809828"
 topics: []
 score: 2
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# Barlowe's Expedition
+# Expedition: Being an Account in Words and Artwork of the A.D. 2358 Voyage to Darwin IV
 
 ## Description
 
+An imagined field journal from a voyage to an alien planet, with paintings and sketches of the creatures found there. A landmark of speculative creature design.
 
 ## Why it matters
 
+Listed in a thread on favourite art books, for learning or for fun.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 88040228).
 
 ## Recommended in
 

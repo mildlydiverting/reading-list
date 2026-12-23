@@ -1,12 +1,18 @@
 ---
 id: "guggenheim-hilma-af-klint"
 title: "Hilma af Klint: Paintings for the Future"
-creator: "Guggenheim"
-year:
+creator: "Tracey R. Bashkoff (ed.)"
+year: 2018
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780892075430"
+lccn: "2020277217"
+citation: "Bashkoff, T.R. (ed.) (2018) *Hilma af Klint: Paintings for the Future*. Guggenheim."
+bookshop: "https://uk.bookshop.org/a/18816/9780892075430"
+amazon: "https://www.amazon.co.uk/dp/0892075430?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780892075430"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+The catalogue of the Guggenheim's 2018 survey of Hilma af Klint, the Swedish painter whose abstract, spiritually driven work predates Kandinsky's. Essays place her in Swedish modernism, science and the occult.
 
 ## Why it matters
 
+Called the crown jewel of one commenter's library in a thread on favourite artist books, for its reproductions.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2020277217). Filed under Guggenheim; the editor is Tracey R. Bashkoff.
 
 ## Recommended in
 

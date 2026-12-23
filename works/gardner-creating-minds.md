@@ -1,12 +1,19 @@
 ---
 id: "gardner-creating-minds"
-title: "Creating Minds"
+title: "Creating Minds: An Anatomy of Creativity Seen Through the Lives of Freud, Einstein, Picasso, Stravinsky, Eliot, Graham, and Gandhi"
 creator: "Howard Gardner"
-year:
+year: 1993
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Creating Minds"
+isbn: "9780465014552"
+lccn: "92056172"
+citation: "Gardner, H. (1993) *Creating Minds: An Anatomy of Creativity Seen Through the Lives of Freud, Einstein, Picasso, Stravinsky, Eliot, Graham, and Gandhi*. BasicBooks."
+bookshop: "https://uk.bookshop.org/a/18816/9780465014552"
+amazon: "https://www.amazon.co.uk/dp/0465014550?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780465014552"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# Creating Minds
+# Creating Minds: An Anatomy of Creativity Seen Through the Lives of Freud, Einstein, Picasso, Stravinsky, Eliot, Graham, and Gandhi
 
 ## Description
 
+A psychologist looks at seven creative figures of the early twentieth century, one for each of his 'multiple intelligences', to ask what their breakthroughs had in common.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 92056172).
 
 ## Recommended in
 

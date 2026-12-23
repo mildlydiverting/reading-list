@@ -3,10 +3,17 @@ id: "tala-madani"
 title: "Tala Madani"
 creator: ""
 year:
+born: 1981
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Tala_Madani"
+wikidata: "Q4703730"
+ulan: "500356201"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Iranian-born painter based in Los Angeles. Her quick, darkly funny paintings and animations show men and children in absurd, often grotesque situations.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q4703730), checked 21 Dec 2026. Wikidata gives Iranian and American citizenship.
 
 ## Recommended in
 

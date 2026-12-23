@@ -1,12 +1,18 @@
 ---
 id: "yot-light-visual-artists"
-title: "Light for Visual Artists"
+title: "Light for Visual Artists: Understanding and Using Light in Art and Design"
 creator: "Richard Yot"
-year:
+year: 2011
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Light for Visual Artists"
+isbn: "9781786274519"
+citation: "Yot, R. (2019) *Light for Visual Artists: Understanding and Using Light in Art & Design*. 2nd edn. Laurence King."
+bookshop: "https://uk.bookshop.org/a/18816/9781786274519"
+amazon: "https://www.amazon.co.uk/dp/1786274515?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781786274519"
 topics: []
 score: 1
 mentions: 1
@@ -21,15 +27,19 @@ topics_suggested:
   - "colour"
 ---
 
-# Light for Visual Artists
+# Light for Visual Artists: Understanding and Using Light in Art and Design
 
 ## Description
 
+An introduction to how light behaves, natural and artificial, and how to use it to make images convincing or dramatic, for painters, illustrators and animators.
 
 ## Why it matters
 
+Recommended in a thread about learning light as more specific in some ways than James Gurney's book.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record for ISBN 9781786274519 (2nd edition); first published 2011 (Open Library).
 
 ## Recommended in
 

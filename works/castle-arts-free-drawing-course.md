@@ -1,12 +1,13 @@
 ---
 id: "castle-arts-free-drawing-course"
 title: "Castle Arts free drawing course"
-creator: ""
+creator: "Castle Arts"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://castlearts.com/blogs/tutorials/tagged/graphite"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+Video tutorials and worksheets from the art-supplies brand Castle Arts. The graphite series covers shading light and shadow, hatching, stippling and blending.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Does anyone have any Book/Course recommendations for learning how to shade forms with a pencil?” as a free course that helps with graphite shading.
 
 ## Notes
+
+Checked 21 Dec 2026: the Castle Arts graphite tutorials page opened. It doesn't say whether they are free, and many videos use the brand's own drawing set. #TODO - Kim: decide: confirm this is the 'free drawing course' the commenter meant.
 
 ## Recommended in
 

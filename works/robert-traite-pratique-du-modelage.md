@@ -2,11 +2,13 @@
 id: "robert-traite-pratique-du-modelage"
 title: "Traité pratique du modelage et de la sculpture"
 creator: "Karl Robert"
-year:
+year: 1889
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://openlibrary.org/works/OL17013041W"
+citation: "Robert, K. (1889) *Traité pratique du modelage et de la sculpture*."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A nineteenth-century French manual of modelling and sculpture, covering work in clay, marble and terracotta, and casting.
 
 ## Why it matters
 
+Named in a thread imagining the key books for an art student in 1890, as a sculpture manual of the time.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Open Library and Google Books (1889). #TODO - publisher not given in the records; no modern edition.
 
 ## Recommended in
 

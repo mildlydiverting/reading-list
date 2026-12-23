@@ -1,12 +1,14 @@
 ---
 id: "swamp-dogg-gets-his-pool-painted"
 title: "Swamp Dogg Gets His Pool Painted"
-creator: "Isaac Gale and Ryan Olson"
-year:
+creator: "Isaac Gale, Ryan Olson and David McMurry"
+year: 2024
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Swamp_Dogg_Gets_His_Pool_Painted"
+citation: "Gale, I., Olson, R. and McMurry, D. (dirs) (2024) *Swamp Dogg Gets His Pool Painted* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary about the cult soul musician Jerry 'Swamp Dogg' Williams and the friends and bandmates who share his San Fernando Valley house, kept as an artistic haven.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia (premiered SXSW March 2024; US release May 2025). David McMurry added as third director.
 
 ## Recommended in
 

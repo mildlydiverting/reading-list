@@ -2,11 +2,16 @@
 id: "bammes-artists-guide-human-anatomy"
 title: "The Artist's Guide to Human Anatomy"
 creator: "Gottfried Bammes"
-year:
+year: 2004
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780486436418"
+citation: "Bammes, G. (2004) *The Artist's Guide to Human Anatomy*. Dover."
+bookshop: "https://uk.bookshop.org/a/18816/9780486436418"
+amazon: "https://www.amazon.co.uk/dp/0486436411?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780486436418"
 topics: []
 score: 2
 mentions: 2
@@ -26,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A compact course in figure drawing by the German anatomist and teacher Gottfried Bammes. It works through the skeleton, muscles and proportions of each part of the body, with many drawings.
 
 ## Why it matters
 
+Named in two anatomy threads; one commenter suggests learning human proportions through 'the Bammes canon'.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Google Books (Dover edition) and Open Library. #TODO - Kim: decide: the comment names only the author; Bammes wrote several anatomy books, and the first English year of this one is not confirmed (Open Library lists a 1973 record).
 
 ## Recommended in
 

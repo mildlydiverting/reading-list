@@ -3,11 +3,18 @@ id: "felicia-chiao"
 title: "Felicia Chiao"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Felicia Chiao sketchbook series"
+url: "https://paragon-books.com/collections/felicia-chiao"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested: []
 
 ## Description
 
+San Francisco-based artist and illustrator. Her detailed, dreamlike drawings are published as facsimile sketchbooks, and she designs puzzles for the Magic Puzzle Company.
 
 ## Why it matters
 
+Named in the Reddit thread “Favorite artist books”.
 
 ## Notes
+
+- Sources: [Paragon Books](https://paragon-books.com/products/sketchbook-6) and the publisher's note for Sketchbook 6 on Amazon UK, checked 21 Dec 2026.
 
 ## Recommended in
 

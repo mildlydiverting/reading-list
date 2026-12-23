@@ -1,12 +1,19 @@
 ---
 id: "lovatt-drawing-degree-zero"
-title: "Drawing Degree Zero"
+title: "Drawing Degree Zero: The Line from Minimal to Conceptual Art"
 creator: "Anna Lovatt"
-year:
+year: 2019
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Drawing Degree Zero"
+isbn: "9780271082431"
+lccn: "2019007009"
+citation: "Lovatt, A. (2019) *Drawing Degree Zero: The Line from Minimal to Conceptual Art*. Pennsylvania State University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780271082431"
+amazon: "https://www.amazon.co.uk/dp/0271082437?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780271082431"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Drawing Degree Zero
+# Drawing Degree Zero: The Line from Minimal to Conceptual Art
 
 ## Description
 
+A study of how central drawing was to art of the late 1960s and early 1970s, through Mel Bochner, Rosemarie Castoro, Sol LeWitt, Dorothea Rockburne and Richard Tuttle.
 
 ## Why it matters
 
+Named in a thread on favourite reference books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2019007009).
 
 ## Recommended in
 

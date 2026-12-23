@@ -4,7 +4,7 @@ title: "Persona art books"
 creator: "Atlus"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 topics: []
@@ -23,11 +23,15 @@ topics_suggested: []
 
 ## Description
 
+Official art books for Atlus's Persona games, such as *Persona 5 Art Book: The Aesthetics*, collecting illustrations, character designs, promotional art and concept art.
 
 ## Why it matters
 
+Listed in the Reddit thread “Looking for video game art books recommendations!”.
 
 ## Notes
+
+Checked 21 Dec 2026: Google Books record for *Persona 5 Art Book: The Aesthetics* (2016). Other volumes and English editions not checked. #TODO - check which Persona art books exist in English.
 
 ## Recommended in
 

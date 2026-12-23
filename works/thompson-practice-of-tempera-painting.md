@@ -2,11 +2,17 @@
 id: "thompson-practice-of-tempera-painting"
 title: "The Practice of Tempera Painting"
 creator: "Daniel V. Thompson"
-year:
+year: 1936
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780486203430"
+lccn: "36007972"
+citation: "Thompson, D. V. (1962) *The Practice of Tempera Painting*. Dover."
+bookshop: "https://uk.bookshop.org/a/18816/9780486203430"
+amazon: "https://www.amazon.co.uk/dp/0486203433?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780486203430"
 topics: []
 score: 1
 mentions: 1
@@ -23,13 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A careful manual of authentic tempera technique: its history, step-by-step method, materials and how to make the work last.
 
 ## Why it matters
 
+Recommended in a thread on grad-school readings for Renaissance techniques.
 
 ## Notes
 
-#TODO - creator is a guess from the title (Thompson's Dover reprint); confirm.
+Confirmed 21 Dec 2026 from the Library of Congress records (Yale University Press, 1936, LCCN 36007972; Dover reprint, 1962, LCCN 63000299) and Google Books for the Dover ISBN. It is the only book of this title in the catalogues searched.
 
 ## Recommended in
 

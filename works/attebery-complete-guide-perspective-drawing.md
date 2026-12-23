@@ -1,12 +1,19 @@
 ---
 id: "attebery-complete-guide-perspective-drawing"
-title: "Complete Guide to Perspective Drawing: One to Six Points"
+title: "The Complete Guide to Perspective Drawing: From One-Point to Six-Point"
 creator: "Craig Attebery"
-year:
+year: 2018
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Complete Guide to Perspective Drawing: One to Six Points"
+isbn: "9781138215603"
+lccn: "2017042917"
+citation: "Attebery, C. (2018) *The Complete Guide to Perspective Drawing: From One-Point to Six-Point*. Routledge."
+bookshop: "https://uk.bookshop.org/a/18816/9781138215603"
+amazon: "https://www.amazon.co.uk/dp/1138215600?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781138215603"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Complete Guide to Perspective Drawing: One to Six Points
+# The Complete Guide to Perspective Drawing: From One-Point to Six-Point
 
 ## Description
 
+A step-by-step course in linear perspective, from one-point up to six-point, with exercises. It also covers ellipses, shadows and reflections, for artists, designers and architects.
 
 ## Why it matters
 
+Recommended in a thread asking which books people really rate for art.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2017042917). A second edition appeared in 2026.
 
 ## Recommended in
 

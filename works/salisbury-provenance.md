@@ -2,11 +2,17 @@
 id: "salisbury-provenance"
 title: "Provenance: How a Con Man and a Forger Rewrote the History of Modern Art"
 creator: "Laney Salisbury and Aly Sujo"
-year:
+year: 2009
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781594202209"
+lccn: "2009003552"
+citation: "Salisbury, L. and Sujo, A. (2009) *Provenance: How a Con Man and a Forger Rewrote the History of Modern Art*. Penguin Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781594202209"
+amazon: "https://www.amazon.co.uk/dp/1594202206?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781594202209"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+The true story of John Drewe and John Myatt, who faked paintings and doctored archive records in Britain to give the fakes a believable history.
 
 ## Why it matters
 
+Recommended in a thread asking for art history with a narrative, for its story, flow and suspense.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2009003552).
 
 ## Recommended in
 

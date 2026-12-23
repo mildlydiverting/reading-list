@@ -30,7 +30,7 @@ topics_suggested: []
 
 ## Notes
 
-#TODO - the commenter named the Folio Society edition, out of print. Catalogues list a book of this title by Rachel Barnes (1998) and one by W. M. Rossetti (1995): check which the Folio edition is.
+#TODO - Kim: identify: the commenter named the Folio Society edition, out of print. Catalogues list a book of this title by Rachel Barnes (1998) and one by W. M. Rossetti (1995): check which the Folio edition is.
 
 ## Recommended in
 

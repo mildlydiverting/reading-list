@@ -2,11 +2,13 @@
 id: "pater-the-school-of-giorgione"
 title: "The School of Giorgione"
 creator: "Walter Pater"
-year:
+year: 1877
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.gutenberg.org/cache/epub/4060/pg4060-images.html"
+citation: "Pater, W. (1877) 'The school of Giorgione', *Fortnightly Review*, new series, 22, pp. 526–538."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,17 @@ topics_suggested:
 
 ## Description
 
+Pater's essay on Venetian painting, best known for the line that all art aspires towards the condition of music. He argues that each art should be judged by how fully its form and its subject become one.
 
 ## Why it matters
 
+Called the spiritual predecessor of Sontag's *Against Interpretation* in the Reddit thread “What is a book, essay, or chapter you think should be in all art history curriculums?”.
 
 ## Notes
+
+Checked 21 Dec 2026: Wuppertal 'Lyriktheorie' page (Fortnightly Review, 1 October 1877, pp. 526–538; added to the third edition of *The Renaissance*, 1888). Link is Project Gutenberg's free text of *The Renaissance*; that it includes this essay was not checked.
+
+Checked 21 Dec 2026: the Gutenberg text is the 1910 Library Edition; its contents list 'The School of Giorgione' at pp. 130–154.
 
 ## Recommended in
 

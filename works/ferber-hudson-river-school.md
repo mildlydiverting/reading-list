@@ -2,12 +2,18 @@
 id: "ferber-hudson-river-school"
 title: "The Hudson River School: Nature and the American Vision"
 creator: "Linda S. Ferber (ed.)"
-year:
+year: 2009
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "The Hudson River School"
+isbn: "9780847832644"
+lccn: "2009925262"
+citation: "Ferber, L.S. (2009) *The Hudson River School: Nature and the American Vision*. Skira Rizzoli."
+bookshop: "https://uk.bookshop.org/a/18816/9780847832644"
+amazon: "https://www.amazon.co.uk/dp/0847832643?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780847832644"
 topics: []
 score: 2
 mentions: 2
@@ -24,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+A catalogue of Hudson River School landscape paintings from the New-York Historical Society's collection, with essays on the painters and their vision of American nature.
 
 ## Why it matters
 
+One of two books the original poster of a Hudson River School thread was choosing between. A commenter said both read well without prior knowledge.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2009925262).
 
 ## Recommended in
 

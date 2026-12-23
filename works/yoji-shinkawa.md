@@ -3,10 +3,17 @@ id: "yoji-shinkawa"
 title: "Yoji Shinkawa"
 creator: ""
 year:
+born: 1971
+died:
+nationality: "Japanese"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Yoji_Shinkawa"
+wikidata: "Q509721"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+Japanese artist and illustrator, best known as the character and mechanical designer of the Metal Gear Solid games, drawn with loose, brushy ink.
 
 ## Why it matters
 
+Called “incredible” in the Reddit thread “Looking for video game art books recommendations!”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q509721), checked 21 Dec 2026.
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "prettejohn-art-of-the-pre-raphaelites"
 title: "The Art of the Pre-Raphaelites"
 creator: "Elizabeth Prettejohn"
-year:
+year: 2000
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780691070575"
+lccn: "00103168"
+citation: "Prettejohn, E. (2000) *The Art of the Pre-Raphaelites*. Princeton University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780691070575"
+amazon: "https://www.amazon.co.uk/dp/0691070571?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780691070575"
 topics: []
 score: 2
 mentions: 1
@@ -23,11 +29,17 @@ topics_suggested: []
 
 ## Description
 
+A well-illustrated introduction to Pre-Raphaelite painting, looking at the artists' ideas, techniques and subjects rather than their private lives.
 
 ## Why it matters
 
+Suggested in a thread asking for books about the Pre-Raphaelites as a good general book: readable without background, with many colour plates, and still in print.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 00103168).
+
+Checked 21 Dec 2026: Google Books record for the Tate UK edition (2007, ISBN 9781854377265). The Princeton edition is kept, as US editions are fine to cite.
 
 ## Recommended in
 

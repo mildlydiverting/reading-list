@@ -2,11 +2,13 @@
 id: "bazin-ontology-of-the-photographic-image"
 title: "The Ontology of the Photographic Image"
 creator: "André Bazin"
-year:
+year: 1960
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://doi.org/10.2307/1210183"
+citation: "Bazin, A. (1960) 'The ontology of the photographic image', trans. H. Gray, *Film Quarterly*, 13(4), pp. 4–9."
 topics: []
 score: 2
 mentions: 1
@@ -24,11 +26,17 @@ topics_suggested:
 
 ## Description
 
+Bazin's essay on what sets a photograph apart from a painting, and how photography changed what painting and film are for. A founding text of film theory.
 
 ## Why it matters
 
+Set as required reading on a course, the commenter said, because it places photography in the long history of painted image-making. Recommended in the Reddit thread “Recommendations?”.
 
 ## Notes
+
+Checked 21 Dec 2026: Crossref record for the English translation by Hugh Gray (Film Quarterly 13(4), 1960, pp. 4–9; DOI 10.2307/1210183). `year` is this translation; the French original is earlier.
+
+Checked 21 Dec 2026: Yale's Ouvrir Bazin database gives the first French publication as 'Ontologie de l'image photographique', *Confluences*, January 1945. #TODO - read before expanding the description.
 
 ## Recommended in
 

@@ -2,11 +2,16 @@
 id: "mather-psychology-of-visual-art"
 title: "The Psychology of Visual Art: Eye, Brain and Art"
 creator: "George Mather"
-year:
+year: 2014
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781107005983"
+citation: "Mather, G. (2014) *The Psychology of Visual Art: Eye, Brain and Art*. Cambridge University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781107005983"
+amazon: "https://www.amazon.co.uk/dp/1107005981?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781107005983"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +28,15 @@ topics_suggested: []
 
 ## Description
 
+A textbook on what vision science can tell us about art, and what art can tell us about the brain. It covers how artists handle space, motion and colour, the effect of eye and brain disorders on artists' work, and evolutionary accounts of taste.
 
 ## Why it matters
 
+Suggested in an r/ArtHistory thread as a starting point for the science of looking at art, a field the commenter called neuroarthistory.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record (Cambridge University Press, 2014).
 
 ## Recommended in
 

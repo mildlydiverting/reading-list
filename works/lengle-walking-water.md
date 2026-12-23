@@ -2,11 +2,17 @@
 id: "lengle-walking-water"
 title: "Walking on Water: Reflections on Faith and Art"
 creator: "Madeleine L'Engle"
-year:
+year: 1980
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780865474871"
+lccn: "94047655"
+citation: "L'Engle, M. (1995) *Walking on Water: Reflections on Faith and Art*. North Point Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780865474871"
+amazon: "https://www.amazon.co.uk/dp/0865474877?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780865474871"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+The author of A Wrinkle in Time reflects on writing, faith and the artist's calling, arguing that making art is a form of listening and service.
 
 ## Why it matters
 
+On the original poster's own list in a thread on books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 94047655). First published by Harold Shaw in 1980 (LCCN 80021066).
 
 ## Recommended in
 

@@ -2,11 +2,16 @@
 id: "gaiman-art-matters"
 title: "Art Matters: Because Your Imagination Can Change the World"
 creator: "Neil Gaiman"
-year:
+year: 2018
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781472260093"
+citation: "Gaiman, N. (2018) *Art Matters: Because Your Imagination Can Change the World*. Illustrated by C. Riddell. Hachette UK."
+bookshop: "https://uk.bookshop.org/a/18816/9781472260093"
+amazon: "https://www.amazon.co.uk/dp/1472260090?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781472260093"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+A small illustrated book of Gaiman's speeches and short pieces on reading, imagining and making art, including his 'Make Good Art' address. Chris Riddell's drawings run throughout.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record (id _NhVDwAAQBAJ) and Hardcover; publisher as Google Books gives it.
 
 ## Recommended in
 

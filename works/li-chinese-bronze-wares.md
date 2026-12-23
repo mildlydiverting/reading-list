@@ -1,13 +1,19 @@
 ---
 id: "li-chinese-bronze-wares"
-title: "Chinese Bronze Wares"
+title: "Chinese Bronze Ware"
 creator: "Song Li"
-year:
+year: 2011
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Chinese Bronze Ware"
+  - "Chinese Bronze Wares"
+isbn: "9780521186858"
+citation: "Li, S. (2011) *Chinese Bronze Ware*. Cambridge University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780521186858"
+amazon: "https://www.amazon.co.uk/dp/0521186854?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780521186858"
 topics: []
 score: 1
 mentions: 1
@@ -21,17 +27,19 @@ topics_suggested:
   - "global-art"
 ---
 
-# Chinese Bronze Wares
+# Chinese Bronze Ware
 
 ## Description
 
+A short, fully illustrated introduction to the bronze culture of ancient China.
 
 ## Why it matters
 
+Recommended in a thread on non-Western art before 1750 as a short, authoritative introduction; the commenter owns it.
 
 ## Notes
 
-#TODO - Cambridge Introductions to Chinese Culture; catalogue lists "Chinese Bronze Ware" by Song Li (2011): confirm it is the same book.
+Confirmed 21 Dec 2026 from Google Books (Cambridge University Press, 3 March 2011) and Open Library. Title corrected from 'Chinese Bronze Wares'.
 
 ## Recommended in
 

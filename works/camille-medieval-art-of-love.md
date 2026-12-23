@@ -2,11 +2,17 @@
 id: "camille-medieval-art-of-love"
 title: "The Medieval Art of Love: Objects and Subjects of Desire"
 creator: "Michael Camille"
-year:
+year: 1998
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780810915442"
+lccn: "98017485"
+citation: "Camille, M. (1998) *The Medieval Art of Love: Objects and Subjects of Desire*. Abrams."
+bookshop: "https://uk.bookshop.org/a/18816/9780810915442"
+amazon: "https://www.amazon.co.uk/dp/0810915448?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780810915442"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+An illustrated study of how love and desire were pictured in medieval art, from manuscripts to mirrors, caskets and other gifts.
 
 ## Why it matters
 
+Suggested for the medieval period in a thread asking for art history book suggestions.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 98017485).
 
 ## Recommended in
 

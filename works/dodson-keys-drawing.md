@@ -2,11 +2,17 @@
 id: "dodson-keys-drawing"
 title: "Keys to Drawing"
 creator: "Bert Dodson"
-year:
+year: 1985
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780891341130"
+lccn: "85008939"
+citation: "Dodson, B. (1985) *Keys to Drawing*. North Light."
+bookshop: "https://uk.bookshop.org/a/18816/9780891341130"
+amazon: "https://www.amazon.co.uk/dp/0891341137?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780891341130"
 topics: []
 score: 1
 mentions: 1
@@ -26,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+A drawing course built around exercises in looking: measuring, proportion, tone and texture, aimed at drawing what you see rather than what you think you see.
 
 ## Why it matters
 
+Suggested in a thread asking for anatomy books for learning to sketch, as more complete on drawing from observation.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 85008939).
 
 ## Recommended in
 

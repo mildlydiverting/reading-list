@@ -2,11 +2,12 @@
 id: "collier-manual-of-oil-painting"
 title: "A Manual of Oil Painting"
 creator: "John Collier"
-year:
+year: 1886
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Collier, J. (1886) *A Manual of Oil Painting*."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +25,15 @@ topics_suggested:
 
 ## Description
 
+A Victorian painter's short handbook on oil technique, covering materials, painting from life by the sight-size method and colour.
 
 ## Why it matters
 
+Named in a thread on what a student artist in 1890 would have read: 1886, used at the Royal Academy Schools.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Open Library. #TODO - publisher not given in the records found; many reprints exist but none confirmed as the one to link.
 
 ## Recommended in
 

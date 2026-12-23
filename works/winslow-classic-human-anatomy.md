@@ -1,12 +1,19 @@
 ---
 id: "winslow-classic-human-anatomy"
-title: "Classic Human Anatomy"
+title: "Classic Human Anatomy: The Artist's Guide to Form, Function and Movement"
 creator: "Valerie L. Winslow"
-year:
+year: 2009
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Classic Human Anatomy"
+isbn: "9780823024155"
+lccn: "2009280099"
+citation: "Winslow, V.L. (2009) *Classic Human Anatomy: The Artist's Guide to Form, Function, and Movement*. Watson-Guptill."
+bookshop: "https://uk.bookshop.org/a/18816/9780823024155"
+amazon: "https://www.amazon.co.uk/dp/0823024156?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823024155"
 topics: []
 score: 2
 mentions: 2
@@ -22,15 +29,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Classic Human Anatomy
+# Classic Human Anatomy: The Artist's Guide to Form, Function and Movement
 
 ## Description
 
+A thorough anatomy course for artists, with diagrams and drawings of each bone and muscle group and how they move.
 
 ## Why it matters
 
+Named in two threads: as one of the classic books, technical and complete, and for its clear definitions and examples of muscle action.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2009280099).
 
 ## Recommended in
 

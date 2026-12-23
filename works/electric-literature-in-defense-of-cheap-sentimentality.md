@@ -1,12 +1,14 @@
 ---
 id: "electric-literature-in-defense-of-cheap-sentimentality"
 title: "In Defense of Cheap Sentimentality"
-creator: ""
-year:
+creator: "Manuel Betancourt"
+year: 2016
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://electricliterature.com/in-defense-of-cheap-sentimentality/"
+citation: "Betancourt, M. (2016) 'In defense of cheap sentimentality', *Electric Literature*, 15 July. Available at: https://electricliterature.com/in-defense-of-cheap-sentimentality/"
 topics: []
 score: 1
 mentions: 1
@@ -24,13 +26,15 @@ topics_suggested:
 
 ## Description
 
+Betancourt answers a review that dismissed the tears in the film of *Extremely Loud and Incredibly Close* as unearned. He argues that even obvious emotional manipulation can let real personal and political feelings through, and that giving in to it has value.
 
 ## Why it matters
 
+The original poster of the Reddit thread “Trying to understand the problems with sentimentality” found its explanation surprisingly clear.
 
 ## Notes
 
-#TODO - Electric Literature review of Extremely Loud and Incredibly Close (electricliterature.com/in-defense-of-cheap-sentimentality/); add the author and date.
+Checked 21 Dec 2026: article opened (author and date). It is about the film, not the novel.
 
 ## Recommended in
 

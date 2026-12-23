@@ -2,12 +2,18 @@
 id: "tomkins-off-the-wall"
 title: "Off the Wall: Robert Rauschenberg and the Art World of Our Time"
 creator: "Calvin Tomkins"
-year:
+year: 1980
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Off the Wall"
+isbn: "9780385124706"
+lccn: "79007510"
+citation: "Tomkins, C. (1980) *Off the Wall: Robert Rauschenberg and the Art World of Our Time*. Doubleday."
+bookshop: "https://uk.bookshop.org/a/18816/9780385124706"
+amazon: "https://www.amazon.co.uk/dp/0385124708?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780385124706"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A portrait of Robert Rauschenberg and the New York art world around him, from Black Mountain College to Pop, based on the author's interviews.
 
 ## Why it matters
 
+Recommended in a thread asking for art-historical books with a narrative, as a very readable portrait of the young Rauschenberg.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 79007510).
 
 ## Recommended in
 

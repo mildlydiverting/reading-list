@@ -1,12 +1,14 @@
 ---
 id: "ideas-roadshow"
-title: "Ideas Roadshow"
-creator: ""
+title: "Exploring Art History (Ideas Roadshow)"
+creator: "Ideas Roadshow"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Ideas Roadshow"
+url: "https://ideasroadshow.substack.com/"
 topics: []
 score: 1
 mentions: 1
@@ -20,17 +22,19 @@ topics_suggested:
   - "introduction"
 ---
 
-# Ideas Roadshow
+# Exploring Art History (Ideas Roadshow)
 
 ## Description
 
+A Substack from Ideas Roadshow called *Exploring Art History*, with essays on art and beauty and a video podcast of conversations with art historians.
 
 ## Why it matters
 
+Suggested in the Reddit thread “Searching for Books to learn more about art” for its essays and illustrated video podcasts.
 
 ## Notes
 
-#TODO - Substack of essays and illustrated video podcasts; add the link and a description.
+Checked 21 Dec 2026: the Substack home page opened, and AAANZ's notice of the new Substack (video podcast due March 2026).
 
 ## Recommended in
 

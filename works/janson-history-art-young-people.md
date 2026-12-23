@@ -2,11 +2,17 @@
 id: "janson-history-art-young-people"
 title: "History of Art for Young People"
 creator: "H. W. Janson and Anthony F. Janson"
-year:
+year: 1971
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780810934054"
+lccn: "91002506"
+citation: "Janson, H.W. and Janson, A.F. (1992) *History of Art for Young People*. 4th edn. Abrams."
+bookshop: "https://uk.bookshop.org/a/18816/9780810934054"
+amazon: "https://www.amazon.co.uk/dp/0810934051?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780810934054"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,17 @@ topics_suggested: []
 
 ## Description
 
+A shorter, plainer version of Janson's classic survey, covering painting, sculpture, architecture and photography from cave art to the modern period.
 
 ## Why it matters
 
+Suggested, in its Thames & Hudson edition, in a thread for beginners who want to start learning about art and architecture.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the fourth edition (LCCN 91002506).
+
+Checked 21 Dec 2026: Open Library's earliest edition is 1971 (H. W. Janson alone, 412 pages; works OL1719864W). `year` set to 1971; the citation stays on the fourth edition.
 
 ## Recommended in
 

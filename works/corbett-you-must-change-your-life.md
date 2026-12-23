@@ -2,11 +2,17 @@
 id: "corbett-you-must-change-your-life"
 title: "You Must Change Your Life: The Story of Rainer Maria Rilke and Auguste Rodin"
 creator: "Rachel Corbett"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780393245059"
+lccn: "2016013563"
+citation: "Corbett, R. (2016) *You Must Change Your Life: The Story of Rainer Maria Rilke and Auguste Rodin*. W.W. Norton."
+bookshop: "https://uk.bookshop.org/a/18816/9780393245059"
+amazon: "https://www.amazon.co.uk/dp/0393245055?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780393245059"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A double biography of the young Rilke and the ageing Rodin, from Rilke's time as the sculptor's secretary to their break and reconciliation.
 
 ## Why it matters
 
+In a thread asking for art books with a narrative, a commenter called it absolutely wonderful.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2016013563).
 
 ## Recommended in
 

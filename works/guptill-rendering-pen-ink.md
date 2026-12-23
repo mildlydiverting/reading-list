@@ -2,11 +2,17 @@
 id: "guptill-rendering-pen-ink"
 title: "Rendering in Pen and Ink"
 creator: "Arthur L. Guptill"
-year:
+year: 1928
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780823045303"
+lccn: "76018759"
+citation: "Guptill, A.L. (1976) *Rendering in Pen and Ink*. New edn. Watson-Guptill Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780823045303"
+amazon: "https://www.amazon.co.uk/dp/0823045307?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823045303"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,17 @@ topics_suggested:
 
 ## Description
 
+A classic manual of pen-and-ink drawing: tools, line and tone, textures, and rendering buildings and landscapes, with examples by many illustrators.
 
 ## Why it matters
 
+A pen-and-ink artist's pick in a thread for people who make a living from art, though they added that classes and workshops beat books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record of the new edition (LCCN 76018759).
+
+Checked 21 Dec 2026: Google Books notes the book was 'originally published as: Drawing with pen and ink'; LC has that title from Pencil Points Press, 1928 (LCCN 85230786, microform record). `year` set to 1928.
 
 ## Recommended in
 

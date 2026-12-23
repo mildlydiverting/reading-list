@@ -2,11 +2,13 @@
 id: "luijten-jo-van-gogh-bonger"
 title: "Jo van Gogh-Bonger: The Woman Who Made Vincent Famous"
 creator: "Hans Luijten"
-year:
+year: 2022
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://openlibrary.org/works/OL27820756W"
+citation: "Luijten, H. (2022) *Jo van Gogh-Bonger: The Woman Who Made Vincent Famous*. Translated by L. Richards. Bloomsbury."
 topics: []
 score: 1
 mentions: 1
@@ -24,13 +26,15 @@ topics_suggested:
 
 ## Description
 
+A biography of Jo van Gogh-Bonger, Theo's widow, who after 1891 published Vincent's letters, organised exhibitions and placed his work with dealers and museums. It also covers her own life in socialist and women's movements.
 
 ## Why it matters
 
+Recommended in a thread on the artist as a social category, for the woman who kept Van Gogh's work in the public eye.
 
 ## Notes
 
-#TODO - identified from the description ("a great book recently written on Van Gogh's sister in law"); confirm.
+Confirmed 21 Dec 2026: Open Library works page (English edition 2022, translated by Lynne Richards; Dutch original 'Alles voor Vincent', 2019) and Google Books (Bloomsbury, 2022). #TODO - the Google ISBN (9781350299597) may be an ebook; add a print ISBN.
 
 ## Recommended in
 

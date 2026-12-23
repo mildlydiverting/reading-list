@@ -2,11 +2,17 @@
 id: "dk-art"
 title: "Art: Over 2,500 Works from Cave to Contemporary"
 creator: "DK"
-year:
+year: 2008
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780756639723"
+lccn: "2008301471"
+citation: "DK (2008) *Art: Over 2,500 Works from Cave to Contemporary*. DK Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9780756639723"
+amazon: "https://www.amazon.co.uk/dp/0756639727?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780756639723"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,16 @@ topics_suggested: []
 
 ## Description
 
+A heavily illustrated survey of art from cave painting to the present, arranged by period. It covers painting, sculpture and other media, with short artist biographies and closer looks at key works.
 
 ## Why it matters
 
+Named in a thread on favourite reference books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2008301471), the US edition.
+#TODO - Kim: decide: this looks like the US title of the same DK book as graham-dixon-art-the-definitive-visual-guide (Art: The Definitive Visual Guide, also 612 pages, 2008). Merge? Merge?
 
 ## Recommended in
 

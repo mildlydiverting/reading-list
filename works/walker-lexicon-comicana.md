@@ -2,11 +2,17 @@
 id: "walker-lexicon-comicana"
 title: "The Lexicon of Comicana"
 creator: "Mort Walker"
-year:
+year: 1980
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781681379562"
+lccn: "2025024929"
+citation: "Walker, M. (2025) *The Lexicon of Comicana*. New edn. New York Review Comics."
+bookshop: "https://uk.bookshop.org/a/18816/9781681379562"
+amazon: "https://www.amazon.co.uk/dp/1681379562?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781681379562"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+The Beetle Bailey cartoonist's mock-serious dictionary of comic-strip symbols, naming the sweat drops, speed lines and smells cartoonists draw. It is both a joke and a genuine guide.
 
 ## Why it matters
 
+Recommended as 'pretty famous' in a thread asking for good books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2025024929); first published 1980.
 
 ## Recommended in
 

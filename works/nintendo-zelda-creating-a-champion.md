@@ -1,12 +1,19 @@
 ---
 id: "nintendo-zelda-creating-a-champion"
-title: "The Legend of Zelda: Creating a Champion"
+title: "The Legend of Zelda: Breath of the Wild: Creating a Champion"
 creator: "Nintendo"
-year:
+year: 2018
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Legend of Zelda: Creating a Champion"
+isbn: "9781506710105"
+lccn: "2018287888"
+citation: "Nintendo (2018) *The Legend of Zelda: Breath of the Wild: Creating a Champion*. Dark Horse Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781506710105"
+amazon: "https://www.amazon.co.uk/dp/1506710107?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781506710105"
 topics: []
 score: 2
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# The Legend of Zelda: Creating a Champion
+# The Legend of Zelda: Breath of the Wild: Creating a Champion
 
 ## Description
 
+The official art book for Breath of the Wild: illustrations and character art, around three hundred pages of concept art with developers' notes, a history of Hyrule, and interviews with the game's makers.
 
 ## Why it matters
 
+Called amazing in a thread asking for video game art books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2018287888).
 
 ## Recommended in
 

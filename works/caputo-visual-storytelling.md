@@ -1,12 +1,19 @@
 ---
 id: "caputo-visual-storytelling"
-title: "Visual Storytelling"
+title: "Visual Storytelling: The Art and Technique"
 creator: "Tony C. Caputo"
-year:
+year: 2003
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Visual Storytelling"
+isbn: "9780823003174"
+lccn: "2002115387"
+citation: "Caputo, T.C. (2003) *Visual Storytelling: The Art and Technique*. Watson-Guptill."
+bookshop: "https://uk.bookshop.org/a/18816/9780823003174"
+amazon: "https://www.amazon.co.uk/dp/0823003175?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823003174"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "comics"
 ---
 
-# Visual Storytelling
+# Visual Storytelling: The Art and Technique
 
 ## Description
 
+A comics publisher's guide to sequential art: the production process, figure drawing and anatomy, and page composition and layout.
 
 ## Why it matters
 
+Recommended in a thread asking for good books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2002115387).
 
 ## Recommended in
 

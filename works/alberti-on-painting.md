@@ -2,11 +2,13 @@
 id: "alberti-on-painting"
 title: "On Painting"
 creator: "Leon Battista Alberti"
-year:
+year: 1956
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+lccn: "56058458"
+citation: "Alberti, L.B. (1956) *On Painting*. Translated by J.R. Spencer. Yale University Press."
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Alberti's treatise of 1435, the first written account of how to construct linear perspective. It also sets out what a painter should know and how a picture should tell its story.
 
 ## Why it matters
 
+Called crucial in a thread about grad school readings.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 56058458). `year` is the first English translation (Spencer). #TODO - Kim: choose an edition: this edition has no ISBN; pick an in-print translation to link if wanted.
 
 ## Recommended in
 

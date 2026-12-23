@@ -2,11 +2,17 @@
 id: "berger-about-looking"
 title: "About Looking"
 creator: "John Berger"
-year:
+year: 1980
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780679736554"
+lccn: "91050099"
+citation: "Berger, J. (1991) *About Looking*. Vintage International."
+bookshop: "https://uk.bookshop.org/a/18816/9780679736554"
+amazon: "https://www.amazon.co.uk/dp/0679736557?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780679736554"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Essays on looking: at animals in zoos, at photographs of war and of loved ones, and at painters from Turner and Courbet to Bacon and Giacometti.
 
 ## Why it matters
 
+Suggested in a 'Recommendations?' thread, with the caveat that Berger's ideas may be the inverse of what the original poster asked for.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records (first edition 1980, LCCN 79003615; this edition LCCN 91050099).
 
 ## Recommended in
 

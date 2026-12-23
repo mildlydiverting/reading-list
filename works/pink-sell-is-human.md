@@ -1,12 +1,19 @@
 ---
 id: "pink-sell-is-human"
-title: "To Sell Is Human"
+title: "To Sell Is Human: The Surprising Truth about Moving Others"
 creator: "Daniel H. Pink"
-year:
+year: 2012
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "To Sell Is Human"
+isbn: "9781594487156"
+lccn: "2012039889"
+citation: "Pink, D.H. (2012) *To Sell Is Human: The Surprising Truth about Moving Others*. Riverhead Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781594487156"
+amazon: "https://www.amazon.co.uk/dp/1594487154?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781594487156"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# To Sell Is Human
+# To Sell Is Human: The Surprising Truth about Moving Others
 
 ## Description
 
+Pink argues that most of us spend our working days persuading others, whether or not we have 'sales' in our job title. He draws on social science to suggest how to do it well and honestly.
 
 ## Why it matters
 
+On a list of business books for artists, in a thread asking for recommendations for an advanced painter.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2012039889).
 
 ## Recommended in
 

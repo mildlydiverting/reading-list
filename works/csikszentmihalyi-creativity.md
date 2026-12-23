@@ -2,11 +2,17 @@
 id: "csikszentmihalyi-creativity"
 title: "Creativity: Flow and the Psychology of Discovery and Invention"
 creator: "Mihaly Csikszentmihalyi"
-year:
+year: 1996
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780060171339"
+lccn: "96004116"
+citation: "Csikszentmihalyi, M. (1996) *Creativity: Flow and the Psychology of Discovery and Invention*. HarperCollins."
+bookshop: "https://uk.bookshop.org/a/18816/9780060171339"
+amazon: "https://www.amazon.co.uk/dp/0060171332?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780060171339"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Based on interviews with nearly a hundred creative people, a psychologist's account of how creative work happens and how it feels.
 
 ## Why it matters
 
+On the original poster's own list, in a thread asking for books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 96004116).
 
 ## Recommended in
 

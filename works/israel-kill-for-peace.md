@@ -2,11 +2,17 @@
 id: "israel-kill-for-peace"
 title: "Kill for Peace: American Artists Against the Vietnam War"
 creator: "Matthew Israel"
-year:
+year: 2013
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780292745421"
+lccn: "2012042868"
+citation: "Israel, M. (2013) *Kill for Peace: American Artists Against the Vietnam War*. University of Texas Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780292745421"
+amazon: "https://www.amazon.co.uk/dp/0292745427?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780292745421"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+The first book-length survey of American artists' protest against the Vietnam War, from individual works by Leon Golub, Nancy Spero and Martha Rosler to collective actions by the Art Workers' Coalition.
 
 ## Why it matters
 
+Named in a thread asking for books about art in protest.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2012042868).
 
 ## Recommended in
 

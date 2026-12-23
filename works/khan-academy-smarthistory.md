@@ -1,12 +1,13 @@
 ---
 id: "khan-academy-smarthistory"
 title: "Khan Academy (Smarthistory units)"
-creator: ""
+creator: "Khan Academy and Smarthistory"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.khanacademy.org/humanities/art-history"
 topics: []
 score: 1
 mentions: 1
@@ -24,13 +25,15 @@ topics_suggested:
 
 ## Description
 
+Khan Academy's art history section, made with Smarthistory. Videos and essays are grouped into units by period, so it works as a ready-made course.
 
 ## Why it matters
 
+Recommended in the Reddit thread “What are good / freely accessible online art courses about 19the / 20th century art” as a ready-made syllabus for the 1800s and 1900s.
 
 ## Notes
 
-#TODO - add the link.
+Checked 21 Dec 2026: Khan Academy blog post of October 2011 announcing art history with Smarthistory. The section URL answered but needs JavaScript, so its units could not be listed.
 
 ## Recommended in
 

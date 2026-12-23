@@ -1,12 +1,19 @@
 ---
 id: "goldfinger-human-anatomy-artists"
-title: "Human Anatomy for Artists"
+title: "Human Anatomy for Artists: The Elements of Form"
 creator: "Eliot Goldfinger"
-year:
+year: 1991
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Human Anatomy for Artists"
+isbn: "9780195052060"
+lccn: "91002891"
+citation: "Goldfinger, E. (1991) *Human Anatomy for Artists: The Elements of Form*. Oxford University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780195052060"
+amazon: "https://www.amazon.co.uk/dp/0195052064?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780195052060"
 topics: []
 score: 5
 mentions: 5
@@ -22,15 +29,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Human Anatomy for Artists
+# Human Anatomy for Artists: The Elements of Form
 
 ## Description
 
+A detailed anatomy reference for artists, showing each bone and muscle and how it shapes the surface of the body, in diagrams and photographs.
 
 ## Why it matters
 
+Recommended in several anatomy threads as a classic, more complete and technical than most. One commenter said they learned the most from it, as the anatomy 'seeps in slowly'.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 91002891).
 
 ## Recommended in
 

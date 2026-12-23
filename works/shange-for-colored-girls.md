@@ -2,12 +2,18 @@
 id: "shange-for-colored-girls"
 title: "for colored girls who have considered suicide / when the rainbow is enuf"
 creator: "Ntozake Shange"
-year:
+year: 1975
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "for colored girls"
+isbn: "9781439186817"
+lccn: "2011381105"
+citation: "Shange, N. (2010) *For Colored Girls Who Have Considered Suicide, When the Rainbow Is Enuf: A Choreopoem*. Scribner."
+bookshop: "https://uk.bookshop.org/a/18816/9781439186817"
+amazon: "https://www.amazon.co.uk/dp/1439186812?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781439186817"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A 'choreopoem': a sequence of poems for seven women, meant to be spoken, danced and sung. It gives voice to Black women's experiences of love, violence, loss and survival.
 
 ## Why it matters
 
+Named by the original poster of a thread asking for a book, essay or chapter everyone should read. They loved how it explores Black women's experience through poetry, movement and embodiment.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2011381105); first published 1975 (LCCN 76364135).
 
 ## Recommended in
 

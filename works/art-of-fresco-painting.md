@@ -29,7 +29,7 @@ topics_suggested: []
 
 ## Notes
 
-#TODO - named by title only. Possibly Merrifield's The Art of Fresco Painting in the Middle Ages and the Renaissance (1846); confirm.
+#TODO - Kim: decide: named by title only. Possibly Merrifield's The Art of Fresco Painting in the Middle Ages and the Renaissance (1846); confirm. Other candidate: R. La Montagne Saint Hubert, The Art of Fresco Painting (1924; LC 25019235).
 
 ## Recommended in
 

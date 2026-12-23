@@ -3,10 +3,17 @@ id: "rawsueshii"
 title: "Rawsueshii"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://shop.rawsueshii.com"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Online drawing brand run by the artist Christina Lorre', selling tutorials, reference books, colouring books and digital brushes. Its Warm Up & Sketch books give templates for practising faces.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Do you know any good Character Design Books?” for a book on drawing faces and a Patreon.
 
 ## Notes
+
+- Sources: [RawSueshii shop](https://shop.rawsueshii.com/collections/face-tutorials) and the Amazon UK listing for Warm Up & Sketch: Faces Edition (author given as Christina Lorre'), checked 21 Dec 2026.
 
 ## Recommended in
 

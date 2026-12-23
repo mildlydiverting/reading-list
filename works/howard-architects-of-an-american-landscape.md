@@ -1,12 +1,19 @@
 ---
 id: "howard-architects-of-an-american-landscape"
-title: "Architects of an American Landscape"
+title: "Architects of an American Landscape: Henry Hobson Richardson, Frederick Law Olmsted, and the Reimagining of America's Public and Private Spaces"
 creator: "Hugh Howard"
-year:
+year: 2022
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Architects of an American Landscape"
+isbn: "9780802159236"
+lccn: "2021060481"
+citation: "Howard, H. (2022) *Architects of an American Landscape: Henry Hobson Richardson, Frederick Law Olmsted, and the Reimagining of America's Public and Private Spaces*. Atlantic Monthly Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780802159236"
+amazon: "https://www.amazon.co.uk/dp/0802159230?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780802159236"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "biography"
 ---
 
-# Architects of an American Landscape
+# Architects of an American Landscape: Henry Hobson Richardson, Frederick Law Olmsted, and the Reimagining of America's Public and Private Spaces
 
 ## Description
 
+A double portrait of the architect H. H. Richardson and the landscape designer Frederick Law Olmsted, friends and sometime collaborators who shaped American buildings and parks after the Civil War.
 
 ## Why it matters
 
+Offered in a thread asking for art-historical or biographical books with a narrative, with the warning that it is more history than art or architecture.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2021060481).
 
 ## Recommended in
 

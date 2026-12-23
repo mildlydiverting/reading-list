@@ -1,12 +1,19 @@
 ---
 id: "chelsea-perspective-comic-book-artists"
-title: "Perspective for Comic Book Artists"
+title: "Perspective! for Comic Book Artists: How to Achieve a Professional Look in Your Artwork"
 creator: "David Chelsea"
-year:
+year: 1997
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Perspective for Comic Book Artists"
+isbn: "9780823005673"
+lccn: "97028757"
+citation: "Chelsea, D. (1997) *Perspective! for Comic Book Artists: How to Achieve a Professional Look in Your Artwork*. Watson-Guptill."
+bookshop: "https://uk.bookshop.org/a/18816/9780823005673"
+amazon: "https://www.amazon.co.uk/dp/0823005674?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823005673"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# Perspective for Comic Book Artists
+# Perspective! for Comic Book Artists: How to Achieve a Professional Look in Your Artwork
 
 ## Description
 
+A perspective course told as a comic, in which the cartoonist and a pupil build landscapes and interiors step by step.
 
 ## Why it matters
 
+Recommended for perspective in a thread asking for books and resources on fundamentals.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 97028757).
 
 ## Recommended in
 

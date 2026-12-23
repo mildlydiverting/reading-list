@@ -2,11 +2,13 @@
 id: "klee-pedagogical-sketchbook"
 title: "Pedagogical Sketchbook"
 creator: "Paul Klee"
-year:
+year: 1953
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+lccn: "52013103"
+citation: "Klee, P. (1953) *Pedagogical Sketchbook*. Translated by S. Moholy-Nagy. F.A. Praeger."
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Paul Klee's short illustrated notes from his Bauhaus teaching, on line, movement, balance and how forms grow from simple elements.
 
 ## Why it matters
 
+Recommended in a thread for someone wanting to get better at art: from the Bauhaus curriculum, with simple language and drawings, and a first half that helps with understanding shapes and forms.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 52013103). `year` is this English edition; the German original (Pädagogisches Skizzenbuch) is earlier. The record gives no ISBN.
 
 ## Recommended in
 

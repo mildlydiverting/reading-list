@@ -4,9 +4,10 @@ title: "Group of Seven"
 creator: ""
 year:
 type: "movement"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Group_of_Seven_(artists)"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +24,15 @@ topics_suggested: []
 
 ## Description
 
+A group of Canadian landscape painters who first showed together in Toronto in 1920. They painted the northern Ontario wilderness in bold colour and simplified forms, aiming for a distinctly Canadian art.
 
 ## Why it matters
 
+Named in the Reddit thread “Favorite artist books”: the commenter collects books on the group.
 
 ## Notes
+
+Source: [Wikidata](https://www.wikidata.org/wiki/Q1547741) (“group of Canadian landscape painters”), checked 21 Dec 2026. Wikipedia: https://en.wikipedia.org/wiki/Group_of_Seven_(artists)
 
 ## Recommended in
 

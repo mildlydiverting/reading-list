@@ -4,10 +4,11 @@ title: "From My Heart"
 creator: "Darya Zorka"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "From My Heart (Substack)"
+url: "https://daryazorka.substack.com/"
 topics: []
 score: 1
 mentions: 1
@@ -25,13 +26,15 @@ topics_suggested:
 
 ## Description
 
+A weekly newsletter by Darya Zorka, a Belarusian writer, poet and documentary translator. She writes on the culture and history of Ukraine, Belarus and Eastern Europe, with poetry translations and family recipes.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Looking for book/source recommendations on the colonial suppression & erasure of traditional crafts” on Soviet-era suppression of non-Russian cultural practices.
 
 ## Notes
 
-#TODO - Substack newsletter; add the link and check it is still publishing.
+Checked 21 Dec 2026: the About page opened. No post dates visible there, so whether it is still publishing is not confirmed. Free and paid tiers. #TODO - check the latest post date.
 
 ## Recommended in
 

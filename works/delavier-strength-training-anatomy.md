@@ -2,11 +2,17 @@
 id: "delavier-strength-training-anatomy"
 title: "Strength Training Anatomy"
 creator: "Frédéric Delavier"
-year:
+year: 2001
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781718214866"
+lccn: "2022004789"
+citation: "Delavier, F. (2022) *Strength Training Anatomy*. 4th edn. Human Kinetics."
+bookshop: "https://uk.bookshop.org/a/18816/9781718214866"
+amazon: "https://www.amazon.co.uk/dp/1718214863?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781718214866"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A weight-training guide illustrated with detailed anatomical drawings of the muscles at work in each exercise.
 
 ## Why it matters
 
+In a thread on reference books, a commenter said this fitness book's illustrations helped a lot with muscle anatomy.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records (first English edition 2001, LCCN 2001024513; this edition LCCN 2022004789).
 
 ## Recommended in
 

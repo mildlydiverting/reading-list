@@ -1,12 +1,19 @@
 ---
 id: "barringer-truth-and-beauty"
-title: "Truth and Beauty: The Pre-Raphaelites and the Old Masters"
-creator: ""
-year:
+title: "Truth & Beauty: The Pre-Raphaelites and the Old Masters"
+creator: "Melissa E. Buron"
+year: 2018
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Truth and Beauty: The Pre-Raphaelites and the Old Masters"
+isbn: "9783791357287"
+lccn: "2017060616"
+citation: "Buron, M. E. (2018) *Truth & Beauty: The Pre-Raphaelites and the Old Masters*. Fine Arts Museums of San Francisco."
+bookshop: "https://uk.bookshop.org/a/18816/9783791357287"
+amazon: "https://www.amazon.co.uk/dp/379135728X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783791357287"
 topics: []
 score: 1
 mentions: 1
@@ -19,17 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Truth and Beauty: The Pre-Raphaelites and the Old Masters
+# Truth & Beauty: The Pre-Raphaelites and the Old Masters
 
 ## Description
 
+The catalogue of a San Francisco exhibition setting Pre-Raphaelite paintings beside the early Italian and Netherlandish works that inspired them. It also covers stained glass, tapestry and other decorative arts.
 
 ## Why it matters
 
+Recommended in a thread on Pre-Raphaelite books for its colour plates and its essays.
 
 ## Notes
 
-#TODO - the San Francisco exhibition catalogue (2018); named by title only. Add editors and edition.
+Enriched 21 Dec 2026 from the Library of Congress record (LCCN 2017060616; Fine Arts Museums of San Francisco, Legion of Honor, 2018).
 
 ## Recommended in
 

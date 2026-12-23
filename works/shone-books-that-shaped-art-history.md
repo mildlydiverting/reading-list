@@ -2,11 +2,17 @@
 id: "shone-books-that-shaped-art-history"
 title: "The Books That Shaped Art History: From Gombrich and Greenberg to Alpers and Krauss"
 creator: "Richard Shone and John-Paul Stonard (eds)"
-year:
+year: 2013
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780500238950"
+lccn: "2012932200"
+citation: "Shone, R. and Stonard, J.-P. (eds) (2013) *The Books That Shaped Art History: From Gombrich and Greenberg to Alpers and Krauss*. Thames & Hudson."
+bookshop: "https://uk.bookshop.org/a/18816/9780500238950"
+amazon: "https://www.amazon.co.uk/dp/0500238952?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500238950"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Sixteen essays, each on one key book of twentieth-century art history, from Pevsner and Barr to Greenberg and Krauss. Each sets out the book's argument, how it was received and what it left behind.
 
 ## Why it matters
 
+Recommended in an 'Essential reading?' thread as a map of the discipline: read it, then the books it discusses.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2012932200).
 
 ## Recommended in
 

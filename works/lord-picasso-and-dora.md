@@ -2,11 +2,17 @@
 id: "lord-picasso-and-dora"
 title: "Picasso and Dora: A Personal Memoir"
 creator: "James Lord"
-year:
+year: 1993
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780374232085"
+lccn: "93000671"
+citation: "Lord, J. (1993) *Picasso and Dora: A Personal Memoir*. Farrar Straus Giroux."
+bookshop: "https://uk.bookshop.org/a/18816/9780374232085"
+amazon: "https://www.amazon.co.uk/dp/0374232083?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780374232085"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+James Lord's memoir of the years after the war when, as a young American soldier in Paris, he befriended Picasso and Dora Maar.
 
 ## Why it matters
 
+Recommended in an r/ArtHistory thread as a memoir that is more about the people around Picasso than the man himself.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 93000671).
 
 ## Recommended in
 

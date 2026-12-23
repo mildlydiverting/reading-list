@@ -1,12 +1,18 @@
 ---
 id: "3dtotal-composition-and-narrative"
-title: "Composition and Narrative"
+title: "Artists' Master Series: Composition and Narrative"
 creator: "3dtotal Publishing"
-year:
+year: 2023
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Composition and Narrative"
+isbn: "9781912843596"
+citation: "3dtotal Publishing (2023) *Artists' Master Series: Composition and Narrative*. 3dtotal Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9781912843596"
+amazon: "https://www.amazon.co.uk/dp/1912843595?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781912843596"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +26,19 @@ topics_suggested:
   - "colour"
 ---
 
-# Composition and Narrative
+# Artists' Master Series: Composition and Narrative
 
 ## Description
 
+The second volume in 3dtotal's Artists' Master Series. Working illustrators and concept artists show, step by step, how they plan composition and build a story into a single image.
 
 ## Why it matters
 
+Suggested in a thread asking for good books on light, colour and composition, as 3dtotal's book on composition and narrative.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Google Books and Open Library (no LC record found).
 
 ## Recommended in
 

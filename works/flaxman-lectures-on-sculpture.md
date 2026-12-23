@@ -2,11 +2,13 @@
 id: "flaxman-lectures-on-sculpture"
 title: "Lectures on Sculpture"
 creator: "John Flaxman"
-year:
+year: 1829
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+lccn: "10018174"
+citation: "Flaxman, J. (1829) *Lectures on Sculpture*. J. Murray."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+The lectures the sculptor John Flaxman gave as the Royal Academy's first professor of sculpture, published after his death. They cover ancient and modern sculpture, anatomy, composition and beauty.
 
 ## Why it matters
 
+Named in a thread asking what a student artist in 1890 would have read, as a sculpture text of the time.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record of the first edition (LCCN 10018174). A new edition followed in 1865 (Bell & Daldy; LCCN 22025193).
 
 ## Recommended in
 

@@ -2,12 +2,18 @@
 id: "king-writing"
 title: "On Writing: A Memoir of the Craft"
 creator: "Stephen King"
-year:
+year: 2000
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "On Writing"
+isbn: "9780684853529"
+lccn: "00030105"
+citation: "King, S. (2000) *On Writing: A Memoir of the Craft*. Scribner."
+bookshop: "https://uk.bookshop.org/a/18816/9780684853529"
+amazon: "https://www.amazon.co.uk/dp/0684853523?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780684853529"
 topics: []
 score: 3
 mentions: 3
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Part memoir, part manual: Stephen King on how he became a writer, and his plain advice on daily practice, reading widely and cutting.
 
 ## Why it matters
 
+Named in two threads on creativity. One commenter said King's work ethic and frame of mind apply to art too; it was also on the original poster's own list in a thread on books that explain creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 00030105).
 
 ## Recommended in
 

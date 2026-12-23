@@ -3,10 +3,17 @@ id: "edward-gorey"
 title: "Edward Gorey"
 creator: ""
 year:
+born: 1925
+died: 2000
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://edwardgorey.org/"
+wikipedia: "https://en.wikipedia.org/wiki/Edward_Gorey"
+wikidata: "Q982401"
+ulan: "500069917"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+American writer and illustrator. His small books of finely cross-hatched pen drawings tell darkly comic, Edwardian-looking tales.
 
 ## Why it matters
 
+Recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)”: “all things Edward Gorey”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q982401), checked 21 Dec 2026. The commenter spelled the name “Gory”.
 
 ## Recommended in
 

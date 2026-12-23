@@ -3,11 +3,18 @@ id: "ed-emberley"
 title: "Ed Emberley"
 creator: ""
 year:
+born: 1931
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Ed Emberley's drawing books"
+url: "http://www.edemberley.com/pages/main.aspx"
+wikipedia: "https://en.wikipedia.org/wiki/Ed_Emberley"
+wikidata: "Q1282332"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested: []
 
 ## Description
 
+American children's illustrator and writer. His drawing books show how to build animals, people and things from a handful of simple shapes.
 
 ## Why it matters
 
+Suggested in the Reddit thread “Does anyone know of a book that focuses on how to simplify shapes?”: aimed at children, but called master classes in reducing things to solid shapes.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q1282332), checked 21 Dec 2026.
 
 ## Recommended in
 

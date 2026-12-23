@@ -1,12 +1,18 @@
 ---
 id: "guston-retrospective"
 title: "Philip Guston: Retrospective"
-creator: ""
-year:
+creator: "Michael Auping"
+year: 2003
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780500093085"
+lccn: "2002015962"
+citation: "Auping, M. (2003) *Philip Guston Retrospective*. Modern Art Museum of Fort Worth."
+bookshop: "https://uk.bookshop.org/a/18816/9780500093085"
+amazon: "https://www.amazon.co.uk/dp/0500093083?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500093085"
 topics: []
 score: 1
 mentions: 1
@@ -23,13 +29,15 @@ topics_suggested: []
 
 ## Description
 
+The catalogue of the 2003 Philip Guston retrospective organised by the Modern Art Museum of Fort Worth, surveying his career.
 
 ## Why it matters
 
+Named in a thread on Guston books of reproductions as an earlier retrospective catalogue, now superseded but still a good overview.
 
 ## Notes
 
-#TODO - the commenter says only "an earlier Retrospective", superseded by the two above. Identify (editors, year).
+Identified 21 Dec 2026 from the Library of Congress record (LCCN 2002015962), the only catalogue record titled 'Philip Guston Retrospective'.
 
 ## Recommended in
 

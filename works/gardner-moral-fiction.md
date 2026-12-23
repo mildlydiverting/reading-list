@@ -2,11 +2,17 @@
 id: "gardner-moral-fiction"
 title: "On Moral Fiction"
 creator: "John Gardner"
-year:
+year: 1978
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780465052257"
+lccn: "77020409"
+citation: "Gardner, J. (1978) *On Moral Fiction*. Basic Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780465052257"
+amazon: "https://www.amazon.co.uk/dp/0465052258?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780465052257"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+The novelist John Gardner argues that serious art should affirm life and test values, and attacks much contemporary fiction for cynicism and empty technique.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 77020409).
 
 ## Recommended in
 

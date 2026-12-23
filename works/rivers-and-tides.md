@@ -2,11 +2,13 @@
 id: "rivers-and-tides"
 title: "Rivers and Tides"
 creator: "Thomas Riedelsheimer"
-year:
+year: 2001
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Rivers_and_Tides"
+citation: "Riedelsheimer, T. (dir.) (2001) *Rivers and Tides* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary following Andy Goldsworthy as he makes temporary sculptures from stones, leaves, flowers and ice, and watches tide and weather take them apart.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q7338317).
 
 ## Recommended in
 

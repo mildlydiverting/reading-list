@@ -2,11 +2,12 @@
 id: "capcom-design-works"
 title: "Capcom Design Works"
 creator: "Capcom"
-year:
+year: 2001
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Capcom (2001) *Capcom Design Works*."
 topics: []
 score: 2
 mentions: 1
@@ -23,11 +24,15 @@ topics_suggested: []
 
 ## Description
 
+A Japanese collection of Capcom's game illustration and character art up to 2001, with new drawings, unpublished work and staff interviews.
 
 ## Why it matters
 
+Called the definitive video game art book, now out of print, in a thread asking for game art book recommendations; another commenter recommends any Capcom art book by the original in-house artists.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Open Library and Hardcover. #TODO - publisher and ISBN not confirmed (Japanese edition only; Hardcover credits the Famitsu editorial department).
 
 ## Recommended in
 

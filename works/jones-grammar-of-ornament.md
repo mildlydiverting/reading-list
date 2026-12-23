@@ -2,11 +2,17 @@
 id: "jones-grammar-of-ornament"
 title: "The Grammar of Ornament"
 creator: "Owen Jones"
-year:
+year: 1856
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780789476463"
+lccn: "00066020"
+citation: "Jones, O. (2001) *The Grammar of Ornament*. Dorling Kindersley."
+bookshop: "https://uk.bookshop.org/a/18816/9780789476463"
+amazon: "https://www.amazon.co.uk/dp/0789476460?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780789476463"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Owen Jones's great Victorian sourcebook of ornament from many cultures and periods, in colour plates, with his principles for good design.
 
 ## Why it matters
 
+Named in a thread on the books an art student in 1890 would have used, as a standard at the Royal Academy Schools.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the 2001 facsimile (LCCN 00066020); first published by Day and Son in 1856 (LCCN 13004609).
 
 ## Recommended in
 

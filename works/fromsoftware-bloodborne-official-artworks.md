@@ -2,11 +2,16 @@
 id: "fromsoftware-bloodborne-official-artworks"
 title: "Bloodborne Official Artworks"
 creator: "FromSoftware"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781772940367"
+citation: "FromSoftware (2017) *Bloodborne Official Artworks*. UDON Entertainment."
+bookshop: "https://uk.bookshop.org/a/18816/9781772940367"
+amazon: "https://www.amazon.co.uk/dp/1772940364?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781772940367"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Concept art from the video game Bloodborne: characters, creatures, locations, weapons and items from its gothic city.
 
 ## Why it matters
 
+Named in a thread asking for favourite art books, for learning or for fun.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Google Books records of the English edition (UDON, 2017) and the Japanese original (Kadokawa, 2016).
 
 ## Recommended in
 

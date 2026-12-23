@@ -2,11 +2,17 @@
 id: "hale-anatomy-lessons-from-great-masters"
 title: "Anatomy Lessons from the Great Masters"
 creator: "Robert Beverly Hale and Terence Coyle"
-year:
+year: 1977
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780823002818"
+lccn: "2003265337"
+citation: "Hale, R.B. and Coyle, T. (2000) *Anatomy Lessons from the Great Masters*. Watson-Guptill Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780823002818"
+amazon: "https://www.amazon.co.uk/dp/0823002810?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823002818"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+One hundred figure drawings by masters such as Michelangelo, Leonardo and Rubens, each analysed for the anatomy beneath the surface.
 
 ## Why it matters
 
+Suggested in a thread asking for friendly anatomy books, as an easier one.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the first edition (1977; LCCN 77012810) and the paperback cited (LCCN 2003265337).
 
 ## Recommended in
 

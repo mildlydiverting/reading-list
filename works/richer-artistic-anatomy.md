@@ -2,11 +2,17 @@
 id: "richer-artistic-anatomy"
 title: "Artistic Anatomy"
 creator: "Paul Richer"
-year:
+year: 1971
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780823002207"
+lccn: "73146794"
+citation: "Richer, P. (1971) *Artistic Anatomy*. Translated and edited by R.B. Hale. Watson-Guptill Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780823002207"
+amazon: "https://www.amazon.co.uk/dp/0823002209?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823002207"
 topics: []
 score: 3
 mentions: 3
@@ -26,11 +32,17 @@ topics_suggested:
 
 ## Description
 
+A classic anatomy for artists by a French physician and sculptor, describing the skeleton and muscles with precise line drawings.
 
 ## Why it matters
 
+Recommended as a strictly anatomical book in a thread on friendly anatomy books, and for the technical side in a thread on advanced books for refining figure drawing.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 73146794). `year` is this English edition.
+
+Checked 21 Dec 2026: Google Books record for the English edition names Robert Beverly Hale as translator and editor; Google Books and Open Library hold the French original, Anatomie artistique (1890). `year` stays as the English edition.
 
 ## Recommended in
 

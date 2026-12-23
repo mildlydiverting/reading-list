@@ -2,11 +2,17 @@
 id: "hale-drawing-lessons-from-great-masters"
 title: "Drawing Lessons from the Great Masters"
 creator: "Robert Beverly Hale"
-year:
+year: 1964
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780823014019"
+lccn: "2009455118"
+citation: "Hale, R.B. (2009) *Drawing Lessons from the Great Masters*. 45th anniversary edn. Watson-Guptill Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780823014019"
+amazon: "https://www.amazon.co.uk/dp/0823014010?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823014019"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+Hale, who taught anatomy at the Art Students League, analyses one hundred master drawings to show how they handle line, light, mass and anatomy.
 
 ## Why it matters
 
+Named in a thread asking which art books people really recommend.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the first edition (1964; LCCN 64024246) and the anniversary edition cited (LCCN 2009455118).
 
 ## Recommended in
 

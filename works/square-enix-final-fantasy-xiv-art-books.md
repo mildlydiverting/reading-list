@@ -4,7 +4,7 @@ title: "Final Fantasy XIV art books"
 creator: "Square Enix"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
 topics: []
@@ -23,11 +23,15 @@ topics_suggested: []
 
 ## Description
 
+Square Enix's official art books for the online game Final Fantasy XIV, usually two volumes per expansion (*The Art of Ishgard*, *The Art of the Revolution*, *The Art of Reflection* and later). They collect character, environment, equipment and monster art, with comments from the art team.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Looking for video game art books recommendations!”: many volumes, with art from various Final Fantasy artists.
 
 ## Notes
+
+Checked 21 Dec 2026: LC records for *The Art of Ishgard: Stone and Steel* and *The Scars of War* (2021), *The Art of Reflection: Histories Unwritten* (2021) and the Dawntrail volume (2025), all Square Enix Books, El Segundo.
 
 ## Recommended in
 

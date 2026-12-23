@@ -4,9 +4,10 @@ title: "Le Japon artistique"
 creator: "Siegfried Bing (ed.)"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://archive.org/details/artisticjapanill03bing"
 topics: []
 score: 1
 mentions: 1
@@ -24,13 +25,15 @@ topics_suggested:
 
 ## Description
 
+A monthly magazine edited by the dealer Siegfried Bing, published in 36 issues from 1888 to 1891, in French, English (*Artistic Japan*) and German editions. Each issue paired colour plates of Japanese prints, paintings and objects with essays by critics.
 
 ## Why it matters
 
+In the Reddit thread “If I was a student artist in 1890 what key books would have been required reading?”, the commenter named it as the publication Van Gogh read, though he found it a little dry.
 
 ## Notes
 
-#TODO - a periodical (1888-1891), not a book: check the type and add a link (e.g. an online scan).
+Checked 21 Dec 2026: Wikipedia, 'Artistic Japan' (36 issues, three languages); Internet Archive scan of the English edition, vol. 3 (Getty Research Institute). The Archive gives the date as 1881, which is wrong. Also scanned by Cornell and the Deutsche Digitale Bibliothek. Type should be 'series' or 'article' rather than 'website'. #TODO - Kim: decide: change the type if you agree.
 
 ## Recommended in
 

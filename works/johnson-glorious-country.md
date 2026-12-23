@@ -2,12 +2,18 @@
 id: "johnson-glorious-country"
 title: "Glorious Country: How the Artist Frederic Church Brought the World to America and America to the World"
 creator: "Victoria Johnson"
-year:
+year: 2026
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Glorious Country"
+isbn: "9781982196295"
+lccn: "2026348564"
+citation: "Johnson, V. (2026) *Glorious Country: How the Artist Frederic Church Brought the World to America and America to the World*. Scribner."
+bookshop: "https://uk.bookshop.org/a/18816/9781982196295"
+amazon: "https://www.amazon.co.uk/dp/1982196297?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781982196295"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+A biography of Frederic Church, the Hudson River School painter of vast landscapes from the Andes to the Arctic, published for his bicentenary.
 
 ## Why it matters
 
+Called excellent by a commenter who was reading it, in a thread asking for books on the Hudson River School.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2026348564).
 
 ## Recommended in
 

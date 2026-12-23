@@ -1,12 +1,19 @@
 ---
 id: "bradley-drawing-people"
-title: "Drawing People"
+title: "Drawing People: How to Portray the Clothed Figure"
 creator: "Barbara Bradley"
-year:
+year: 2003
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Drawing People"
+isbn: "9781581803594"
+lccn: "2003042043"
+citation: "Bradley, B. (2003) *Drawing People: How to Portray the Clothed Figure*. North Light Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781581803594"
+amazon: "https://www.amazon.co.uk/dp/1581803591?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781581803594"
 topics: []
 score: 1
 mentions: 1
@@ -22,15 +29,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Drawing People
+# Drawing People: How to Portray the Clothed Figure
 
 ## Description
 
+A figure-drawing course by an illustrator and teacher, moving from proportion and value to the folds and drape of clothing on figures at rest and in action.
 
 ## Why it matters
 
+In a top-five list of anatomy books, singled out for how much it covers clothing.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2003042043).
 
 ## Recommended in
 

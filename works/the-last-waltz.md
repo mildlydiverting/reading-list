@@ -2,11 +2,13 @@
 id: "the-last-waltz"
 title: "The Last Waltz"
 creator: "Martin Scorsese"
-year:
+year: 1978
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/The_Last_Waltz"
+citation: "Scorsese, M. (dir.) (1978) *The Last Waltz* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+Martin Scorsese's film of the Band's farewell concert at Winterland, San Francisco, in November 1976, with guests including Bob Dylan, Eric Clapton and Neil Young, plus interviews and studio pieces.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q847599).
 
 ## Recommended in
 

@@ -2,11 +2,13 @@
 id: "marshall-anatomy-for-artists"
 title: "Anatomy for Artists"
 creator: "John Marshall"
-year:
+year: 1878
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+lccn: "10019725"
+citation: "Marshall, J. (1883) *Anatomy for Artists*. 2nd edn. Smith, Elder, & Co."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,17 @@ topics_suggested:
 
 ## Description
 
+A Victorian anatomy textbook by the surgeon John Marshall, describing the skeleton and muscles for art students.
 
 ## Why it matters
 
+Named in a thread on the books an art student in 1890 would have used, as a standard at the Royal Academy Schools.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 10019725). for the second edition.
+
+Checked 21 Dec 2026: Google Books holds a scan of the 1878 edition (id lsPYeLwFEh4C), confirming 1878 as the first year.
 
 ## Recommended in
 

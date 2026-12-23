@@ -1,12 +1,19 @@
 ---
 id: "hollender-joy-botanical-drawing"
-title: "The Joy of Botanical Drawing"
+title: "The Joy of Botanical Drawing: A Step-by-Step Guide to Drawing and Painting Flowers, Leaves, Fruit, and More"
 creator: "Wendy Hollender"
-year:
+year: 2020
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Joy of Botanical Drawing"
+isbn: "9781984856715"
+lccn: "2019021685"
+citation: "Hollender, W. (2020) *The Joy of Botanical Drawing: A Step-by-Step Guide to Drawing and Painting Flowers, Leaves, Fruit, and More*. Watson-Guptill."
+bookshop: "https://uk.bookshop.org/a/18816/9781984856715"
+amazon: "https://www.amazon.co.uk/dp/1984856715?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781984856715"
 topics: []
 score: 1
 mentions: 1
@@ -21,15 +28,19 @@ topics_suggested:
   - "colour"
 ---
 
-# The Joy of Botanical Drawing
+# The Joy of Botanical Drawing: A Step-by-Step Guide to Drawing and Painting Flowers, Leaves, Fruit, and More
 
 ## Description
 
+Short, step-by-step lessons in realistic botanical drawing with coloured pencil and watercolour pencil, from leaves and petals to seed heads and fruit.
 
 ## Why it matters
 
+Called fantastic for shading, especially with coloured pencils, in a thread asking for book or course recommendations.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2019021685).
 
 ## Recommended in
 

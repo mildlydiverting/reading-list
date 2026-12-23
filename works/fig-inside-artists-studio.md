@@ -2,11 +2,17 @@
 id: "fig-inside-artists-studio"
 title: "Inside the Artist's Studio"
 creator: "Joe Fig"
-year:
+year: 2015
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781616893040"
+lccn: "2015000441"
+citation: "Fig, J. (2015) *Inside the Artist's Studio*. Princeton Architectural Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781616893040"
+amazon: "https://www.amazon.co.uk/dp/1616893044?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781616893040"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Interviews with contemporary American artists about their studios and working days, with photographs and Fig's own miniature models of each studio.
 
 ## Why it matters
 
+Named in a thread asking for books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2015000441).
 
 ## Recommended in
 

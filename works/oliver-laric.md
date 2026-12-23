@@ -3,10 +3,17 @@ id: "oliver-laric"
 title: "Oliver Laric"
 creator: ""
 year:
+born: 1981
+died:
+nationality: "Austrian"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia:
+wikidata: "Q55236291"
+ulan: "500721910"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Austrian artist whose videos, sculptures and 3D scans explore copies, versions and how images change as they pass between hands. His videos often use animation.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q55236291), checked 21 Dec 2026.
 
 ## Recommended in
 

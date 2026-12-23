@@ -2,11 +2,17 @@
 id: "cobussen-thresholds"
 title: "Thresholds: Rethinking Spirituality Through Music"
 creator: "Marcel Cobussen"
-year:
+year: 2008
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780754664796"
+lccn: "2007050739"
+citation: "Cobussen, M. (2008) *Thresholds: Rethinking Spirituality Through Music*. Ashgate."
+bookshop: "https://uk.bookshop.org/a/18816/9780754664796"
+amazon: "https://www.amazon.co.uk/dp/0754664791?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780754664796"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A philosophical study of spirituality in music, drawing on Heidegger, Bataille and Derrida and on music from Coltrane and Pärt to the Eagles.
 
 ## Why it matters
 
+On the original poster's own list, in a thread asking for books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2007050739).
 
 ## Recommended in
 

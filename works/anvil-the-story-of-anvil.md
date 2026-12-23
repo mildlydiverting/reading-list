@@ -2,11 +2,13 @@
 id: "anvil-the-story-of-anvil"
 title: "Anvil! The Story of Anvil"
 creator: "Sacha Gervasi"
-year:
+year: 2008
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Anvil!_The_Story_of_Anvil"
+citation: "Gervasi, S. (dir.) (2008) *Anvil! The Story of Anvil* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary about the Canadian metal band Anvil, decades past their brief promise. The members work day jobs, survive a disastrous European tour and keep going to make another album.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”: about persistence, and making work long after anyone expects you to.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q612994).
 
 ## Recommended in
 

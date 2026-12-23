@@ -1,12 +1,19 @@
 ---
 id: "robertson-how-render"
-title: "How to Render"
-creator: "Scott Robertson"
-year:
+title: "How to Render: The Fundamentals of Light, Shadow and Reflectivity"
+creator: "Scott Robertson and Thomas Bertling"
+year: 2014
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "How to Render"
+isbn: "9781933492964"
+lccn: "2014947671"
+citation: "Robertson, S. and Bertling, T. (2014) *How to Render: The Fundamentals of Light, Shadow and Reflectivity*. Design Studio Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781933492964"
+amazon: "https://www.amazon.co.uk/dp/1933492961?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781933492964"
 topics: []
 score: 2
 mentions: 2
@@ -20,15 +27,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# How to Render
+# How to Render: The Fundamentals of Light, Shadow and Reflectivity
 
 ## Description
 
+The follow-up to How to Draw, explaining how light, shadow and reflection reveal form, so that drawn objects look solid and made of real materials.
 
 ## Why it matters
 
+Named in a thread on fundamentals as very dense, dry and hard work, and quoted in another as a suggestion for self-study.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2014947671).
 
 ## Recommended in
 

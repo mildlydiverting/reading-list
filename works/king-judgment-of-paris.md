@@ -2,11 +2,17 @@
 id: "king-judgment-of-paris"
 title: "The Judgment of Paris: The Revolutionary Decade That Gave the World Impressionism"
 creator: "Ross King"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780802714664"
+lccn: "2005031089"
+citation: "King, R. (2006) *The Judgment of Paris: The Revolutionary Decade That Gave the World Impressionism*. Walker & Co."
+bookshop: "https://uk.bookshop.org/a/18816/9780802714664"
+amazon: "https://www.amazon.co.uk/dp/0802714668?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780802714664"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A narrative history of the 1860s in Paris, told through the rival careers of Manet and the celebrated academic painter Meissonier, as Impressionism took shape.
 
 ## Why it matters
 
+Ross King was recommended in an r/ArtHistory thread for his book on the birth of Impressionism.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2005031089).
 
 ## Recommended in
 

@@ -3,10 +3,17 @@ id: "christine-rebet"
 title: "Christine Rebet"
 creator: ""
 year:
+born: 1971
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.christinerebet.net"
+wikipedia:
+wikidata: "Q95209956"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Artist born in Lyon who lives between New York and Paris. She makes thousands of ink drawings and animates them frame by frame, in the manner of early cinema, to explore illusion, memory and history.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”.
 
 ## Notes
+
+- Sources: [MAC Lyon](https://www.mac-lyon.com/en/programmation/christine-rebet) (born 1971, Lyon) and [the artist's biography](https://www.christinerebet.net/biography/), checked 21 Dec 2026; Wikidata Q95209956 (director, animator, born 1971).
 
 ## Recommended in
 

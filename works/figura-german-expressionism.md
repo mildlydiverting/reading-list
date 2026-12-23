@@ -2,11 +2,17 @@
 id: "figura-german-expressionism"
 title: "German Expressionism: The Graphic Impulse"
 creator: "Starr Figura"
-year:
+year: 2011
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780870707957"
+lccn: "2011920065"
+citation: "Figura, S. (2011) *German Expressionism: The Graphic Impulse*. Museum of Modern Art."
+bookshop: "https://uk.bookshop.org/a/18816/9780870707957"
+amazon: "https://www.amazon.co.uk/dp/0870707957?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780870707957"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+The catalogue of a Museum of Modern Art exhibition of German Expressionist prints, showing how woodcuts, etchings and lithographs were central to the movement.
 
 ## Why it matters
 
+Highly recommended in a thread on favourite artist books, though the commenter admitted it didn't fit the original poster's conditions.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2011920065).
 
 ## Recommended in
 

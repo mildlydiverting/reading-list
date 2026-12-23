@@ -2,11 +2,18 @@
 id: "mccloud-reinventing-comics"
 title: "Reinventing Comics"
 creator: "Scott McCloud"
-year:
+year: 2000
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781563896958"
+lccn: "00710457"
+url: "https://openlibrary.org/works/OL276031W"
+citation: "McCloud, S. (2000) *Reinventing Comics*. Paradox Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781563896958"
+amazon: "https://www.amazon.co.uk/dp/1563896958?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781563896958"
 topics: []
 score: 2
 mentions: 1
@@ -24,11 +31,17 @@ topics_suggested:
 
 ## Description
 
+McCloud's follow-up to Understanding Comics, again told in comics form. It looks at where the medium was heading around 2000: comics as literature and art, creators' rights, diversity, and what digital publishing might do.
 
 ## Why it matters
 
+Recommended in a thread asking for good books, alongside McCloud's other books, for learning to make comics.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 00710457) and Open Library.
+
+Checked 21 Dec 2026: Google Books record for the 2000 edition (ISBN 9781563896958, 237 pages, matching the Paradox Press LC record). New ISBN, so shop links need building.
 
 ## Recommended in
 

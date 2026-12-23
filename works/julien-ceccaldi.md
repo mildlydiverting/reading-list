@@ -3,10 +3,17 @@ id: "julien-ceccaldi"
 title: "Julien Ceccaldi"
 creator: ""
 year:
+born: 1987
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.julien.ceccaldi.org"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Artist born in Montreal and based in New York. Through painting, drawing and comics he tells stories of characters seeking love and success, drawing on shōjo manga.
 
 ## Why it matters
 
+Named by the person asking in the Reddit thread “Contemporary artists working with animation”, with his show 'Unplugged' at Edouard Montassut as an example.
 
 ## Notes
+
+- Sources: [LUMA Arles](https://www.luma.org/en/arles/artists-thinkers-a-z/julien-ceccaldi) and the artist's site, checked 21 Dec 2026. MoMA lists him as France/Canada.
 
 ## Recommended in
 

@@ -43,7 +43,7 @@ A window onto an artist's curiosity; the commenter recommends compiled and trans
 
 ## Notes
 
-#TODO - many selections exist; Richter's Oxford World's Classics edition chosen. Year is this edition's
+#TODO - Kim: choose an edition: many selections exist; Richter's Oxford World's Classics edition chosen. Year is this edition's
 
 ## Recommended in
 

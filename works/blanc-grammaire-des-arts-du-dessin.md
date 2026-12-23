@@ -1,12 +1,15 @@
 ---
 id: "blanc-grammaire-des-arts-du-dessin"
-title: "Grammaire des arts du dessin"
+title: "Grammaire des arts du dessin: architecture, sculpture, peinture"
 creator: "Charles Blanc"
-year:
+year: 1867
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Grammaire des arts du dessin"
+lccn: "10002269"
+citation: "Blanc, C. (1867) *Grammaire des arts du dessin: architecture, sculpture, peinture*. Renouard."
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +23,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# Grammaire des arts du dessin
+# Grammaire des arts du dessin: architecture, sculpture, peinture
 
 ## Description
 
+A systematic treatise on the principles of architecture, sculpture and painting by a director of fine arts in France. Its chapters on colour were widely read by painters.
 
 ## Why it matters
 
+Named in a thread asking what key books a student artist in 1890 would have read: 1867, the École des Beaux-Arts.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 10002269). French only; an English translation of part of it appeared as The Grammar of Painting and Engraving.
 
 ## Recommended in
 

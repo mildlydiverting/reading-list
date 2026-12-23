@@ -1,12 +1,19 @@
 ---
 id: "gage-color-culture"
-title: "Color and Culture"
+title: "Color and Culture: Practice and Meaning from Antiquity to Abstraction"
 creator: "John Gage"
-year:
+year: 1993
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Color and Culture"
+isbn: "9780500027936"
+lccn: "2024934198"
+citation: "Gage, J. (2024) *Color and Culture: Practice and Meaning from Antiquity to Abstraction*. Thames & Hudson."
+bookshop: "https://uk.bookshop.org/a/18816/9780500027936"
+amazon: "https://www.amazon.co.uk/dp/0500027935?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780500027936"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# Color and Culture
+# Color and Culture: Practice and Meaning from Antiquity to Abstraction
 
 ## Description
 
+A wide-ranging history of how colour has been made, used and understood in Western art and thought, from the Greeks to abstract painting.
 
 ## Why it matters
 
+Named in a thread on favourite art books by someone who liked it as an art student.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the 1993 first North American edition (LCCN 93077614) and the 2024 Thames & Hudson edition cited (LCCN 2024934198).
 
 ## Recommended in
 

@@ -1,12 +1,19 @@
 ---
 id: "shlain-art-physics"
-title: "Art and Physics"
+title: "Art and Physics: Parallel Visions in Space, Time and Light"
 creator: "Leonard Shlain"
-year:
+year: 1991
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Art and Physics"
+isbn: "9780688097523"
+lccn: "91014655"
+citation: "Shlain, L. (1991) *Art and Physics: Parallel Visions in Space, Time, and Light*. Morrow."
+bookshop: "https://uk.bookshop.org/a/18816/9780688097523"
+amazon: "https://www.amazon.co.uk/dp/0688097529?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780688097523"
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +26,19 @@ venues:
 topics_suggested: []
 ---
 
-# Art and Physics
+# Art and Physics: Parallel Visions in Space, Time and Light
 
 ## Description
 
+Shlain argues that artists have often anticipated the big shifts in physics, picturing new ideas of space, time and light before scientists described them. He pairs movements such as Cubism with developments such as relativity.
 
 ## Why it matters
 
+Suggested in a thread asking which art books people really recommend, with no comment attached.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 91014655).
 
 ## Recommended in
 

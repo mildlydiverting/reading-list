@@ -3,11 +3,18 @@ id: "jose-guadalupe-posada"
 title: "José Guadalupe Posada"
 creator: ""
 year:
+born: 1852
+died: 1913
+nationality: "Mexican"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Posada"
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Jos%C3%A9_Guadalupe_Posada"
+wikidata: "Q732526"
+ulan: "500032573"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Mexican printmaker and illustrator. His calaveras, satirical skeletons printed on cheap broadsides, became an emblem of Mexican popular art.
 
 ## Why it matters
 
+Suggested in the Reddit thread “What are good / freely accessible online art courses about 19th / 20th century art” as a two-week exercise: study a calavera broadside at the Harry Ransom Center to see how text and image work together.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q732526), checked 21 Dec 2026. Wikidata also gives 1851 as a birth year.
 
 ## Recommended in
 

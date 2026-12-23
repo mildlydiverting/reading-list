@@ -2,11 +2,17 @@
 id: "joseph-anatomy"
 title: "Anatomy: A Complete Guide to the Human Body, for Artists and Students"
 creator: "Christopher Joseph"
-year:
+year: 2006
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781435156708"
+lccn: "2015300801"
+citation: "Joseph, C. (2014) *Anatomy: A Complete Guide to the Human Body, for Artists & Students*. Metro Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781435156708"
+amazon: "https://www.amazon.co.uk/dp/1435156706?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781435156708"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A compact anatomy reference built on the engravings from Gray's Anatomy, with plainer text explaining each system of the body.
 
 ## Why it matters
 
+Named in a thread asking for the best book on improving anatomy.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2015300801). First published in 2006 as Pocket Anatomy (LCCN 2005924640, Barron's US edition).
 
 ## Recommended in
 

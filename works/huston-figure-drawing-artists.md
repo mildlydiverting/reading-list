@@ -1,12 +1,19 @@
 ---
 id: "huston-figure-drawing-artists"
-title: "Figure Drawing for Artists"
+title: "Figure Drawing for Artists: Making Every Mark Count"
 creator: "Steve Huston"
-year:
+year: 2016
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Figure Drawing for Artists"
+isbn: "9781631590658"
+lccn: "2018277532"
+citation: "Huston, S. (2016) *Figure Drawing for Artists: Making Every Mark Count*. Rockport Publishers."
+bookshop: "https://uk.bookshop.org/a/18816/9781631590658"
+amazon: "https://www.amazon.co.uk/dp/1631590650?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781631590658"
 topics: []
 score: 2
 mentions: 2
@@ -22,15 +29,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Figure Drawing for Artists
+# Figure Drawing for Artists: Making Every Mark Count
 
 ## Description
 
+A figure drawing course built on two ideas, the body as simple solid forms and the rhythm of gesture, taught from first marks to finished drawing.
 
 ## Why it matters
 
+Recommended in two figure drawing threads as good and accessible; one commenter wished it had more construction options.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2018277532).
 
 ## Recommended in
 

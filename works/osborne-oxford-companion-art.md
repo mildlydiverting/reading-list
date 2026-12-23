@@ -2,11 +2,17 @@
 id: "osborne-oxford-companion-art"
 title: "The Oxford Companion to Art"
 creator: "Harold Osborne (ed.)"
-year:
+year: 1970
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780198661078"
+lccn: "71526168"
+citation: "Osborne, H. (ed.) (1970) *The Oxford Companion to Art*. Clarendon Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780198661078"
+amazon: "https://www.amazon.co.uk/dp/019866107X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780198661078"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A one-volume encyclopedia of art, with entries on artists, movements, styles and techniques.
 
 ## Why it matters
 
+The original poster of a thread about reference books you can't live without had just picked it up.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 71526168); ISBN-13 worked out from the record's ISBN-10.
 
 ## Recommended in
 

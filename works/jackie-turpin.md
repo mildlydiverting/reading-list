@@ -3,10 +3,17 @@ id: "jackie-turpin"
 title: "Jackie Turpin"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://jackieturpin.com"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Los Angeles-based artist, filmmaker, designer and teacher. Her saturated, hyper-kinetic animations mix traditional technique with digital experiment, drawing on personal mythology, pop culture and media history.
 
 ## Why it matters
 
+Named in the Reddit thread “Contemporary artists working with animation”, for her work on Instagram.
 
 ## Notes
+
+- Sources: [the artist's site](https://jackieturpin.com/Contact) and [UCLA Design Media Arts](https://www.design.ucla.edu/people/jackie-turpin), checked 21 Dec 2026. #TODO - Kim: decide: the thread gives only an Instagram handle; confirm this is the right Jackie Turpin.
 
 ## Recommended in
 

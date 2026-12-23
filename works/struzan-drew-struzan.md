@@ -1,12 +1,18 @@
 ---
 id: "struzan-drew-struzan"
 title: "Drew Struzan: Oeuvre"
-creator: "Drew Struzan"
-year:
+creator: "Drew Struzan and Dylan Struzan"
+year: 2011
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780857685575"
+lccn: "2011501931"
+citation: "Struzan, D. and Struzan, D. (2011) *Drew Struzan: Oeuvre*. Titan Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780857685575"
+amazon: "https://www.amazon.co.uk/dp/0857685570?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780857685575"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A large collection of the illustrator's work, best known for film posters such as Star Wars, Indiana Jones and Blade Runner. It also covers album and book covers and personal pieces.
 
 ## Why it matters
 
+Named in a thread of favourite art books for learning, with no comment attached.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2011501931).
 
 ## Recommended in
 

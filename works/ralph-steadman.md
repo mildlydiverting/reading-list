@@ -3,10 +3,17 @@ id: "ralph-steadman"
 title: "Ralph Steadman"
 creator: ""
 year:
+born: 1936
+died:
+nationality: "British"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "http://www.ralphsteadman.com"
+wikipedia: "https://en.wikipedia.org/wiki/Ralph_Steadman"
+wikidata: "Q1354212"
+ulan: "500022057"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+British cartoonist and illustrator, known for splattered, savage ink drawings and his work with Hunter S. Thompson.
 
 ## Why it matters
 
+Named in the Reddit thread “Favorite book of drawings/sketches”: the commenter keeps a book of his drawings.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q1354212), checked 21 Dec 2026.
 
 ## Recommended in
 

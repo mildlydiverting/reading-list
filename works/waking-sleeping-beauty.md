@@ -2,11 +2,13 @@
 id: "waking-sleeping-beauty"
 title: "Waking Sleeping Beauty"
 creator: "Don Hahn"
-year:
+year: 2009
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Waking_Sleeping_Beauty"
+citation: "Hahn, D. (dir.) (2009) *Waking Sleeping Beauty* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary, made largely from archive footage and interviews, about Disney's feature animation studio from 1984 to 1994, from its slump to the run of hits known as the Disney Renaissance.
 
 ## Why it matters
 
+In the Reddit thread “What Books and Movies Explain and Enhance Creativity?”, the commenter said they rewatch it for a boost.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia (premiered Telluride 2009; released March 2010) and Wikidata (Q3795562).
 
 ## Recommended in
 

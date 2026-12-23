@@ -40,7 +40,7 @@ For many readers the way in to van Gogh's letters. On a Goodreads list of artist
 
 ## Notes
 
-#TODO - the Goodreads list links a Romanian edition (Dragă Theo); check it is this selection. See also [[van-gogh-1914-letters-of-vincent-van-gogh]].
+#TODO - Kim: decide: the Goodreads list links a Romanian edition (Dragă Theo); check it is this selection. See also [[van-gogh-1914-letters-of-vincent-van-gogh]].
 - 9 Dec 2026: Bookshop link removed: no Bookshop page for 9780452275041 (404). ISBN and Amazon link kept.
 
 ## Recommended in

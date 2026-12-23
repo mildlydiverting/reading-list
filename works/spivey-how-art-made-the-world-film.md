@@ -2,12 +2,14 @@
 id: "spivey-how-art-made-the-world-film"
 title: "How Art Made the World"
 creator: "Nigel Spivey"
-year:
+year: 2005
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "How Art Made the World"
+url: "https://en.wikipedia.org/wiki/How_Art_Made_the_World"
+citation: "Spivey, N. (presenter) (2005) *How Art Made the World* [Television series]. BBC One."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested: []
 
 ## Description
 
+A five-part BBC series presented by the classicist Nigel Spivey on how images shaped human society, from cave paintings and Ice Age figures to Egyptian and Greek bodies.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Art history-related book request” for linking art to perception and cognition; the commenter thought it better than reading about the subject.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia (BBC One, June to July 2005, five episodes). Also shown on PBS, per the mention.
 
 ## Recommended in
 

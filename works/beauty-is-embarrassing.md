@@ -2,11 +2,13 @@
 id: "beauty-is-embarrassing"
 title: "Beauty Is Embarrassing"
 creator: "Neil Berkeley"
-year:
+year: 2012
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.pbs.org/independentlens/documentaries/beauty-is-embarrassing/"
+citation: "Berkeley, N. (dir.) (2012) *Beauty Is Embarrassing* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary about the artist Wayne White, from underground cartoonist and designer on *Pee-wee's Playhouse* to painter of word paintings and maker of giant puppets.
 
 ## Why it matters
 
+Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”: a warm portrait of an artist who refuses to take art too seriously.
 
 ## Notes
+
+Checked 21 Dec 2026: PBS Independent Lens page (director Neil Berkeley; broadcast January 2013). Premiered at SXSW in 2012 (SXSW schedule and press, found by search).
 
 ## Recommended in
 

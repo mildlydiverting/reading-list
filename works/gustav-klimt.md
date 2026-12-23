@@ -3,11 +3,18 @@ id: "gustav-klimt"
 title: "Gustav Klimt"
 creator: ""
 year:
+born: 1862
+died: 1918
+nationality: "Austrian"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Klimt"
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Gustav_Klimt"
+wikidata: "Q34661"
+ulan: "500030531"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested: []
 
 ## Description
 
+Austrian Symbolist painter and a founder of the Vienna Secession. His portraits and allegories mix flat gold ornament with sensual figures.
 
 ## Why it matters
 
+Suggested in the Reddit thread “What shall I study next?”, along with the Jugendstil style.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q34661), checked 21 Dec 2026. Wikidata gives citizenship as the Austrian Empire.
 
 ## Recommended in
 

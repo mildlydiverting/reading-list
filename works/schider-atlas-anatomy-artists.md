@@ -1,12 +1,19 @@
 ---
 id: "schider-atlas-anatomy-artists"
-title: "Atlas of Anatomy for Artists"
+title: "An Atlas of Anatomy for Artists"
 creator: "Fritz Schider"
-year:
+year: 1948
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Atlas of Anatomy for Artists"
+isbn: "9780486202419"
+lccn: "58003622"
+citation: "Schider, F. (1957) *An Atlas of Anatomy for Artists*. 3rd American edn. Dover Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780486202419"
+amazon: "https://www.amazon.co.uk/dp/0486202410?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780486202419"
 topics: []
 score: 1
 mentions: 1
@@ -22,15 +29,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Atlas of Anatomy for Artists
+# An Atlas of Anatomy for Artists
 
 ## Description
 
+A classic anatomy atlas of bones and muscles, with plates and drawings by old masters to show the body in art.
 
 ## Why it matters
 
+In a commenter's top five anatomy books in a thread on drawing the human form; popular at art colleges, with plates from different periods.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the third American edition (LCCN 58003622) and Google Books (ISBN 9780486202419); first American edition 1948 (LCCN 48006553). `year` is the first English edition.
 
 ## Recommended in
 

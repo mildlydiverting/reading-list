@@ -1,14 +1,20 @@
 ---
 id: "art-annotated-dk"
-title: "Art Annotated: The World's 500 Greatest Paintings Explained"
+title: "Art, Annotated: The World's 500 Greatest Paintings Explained"
 creator: "DK"
-year:
+year: 2024
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "DK Annotated"
   - "Art Annotated"
+  - "Art Annotated: The World's 500 Greatest Paintings Explained"
+isbn: "9780593844090"
+citation: "DK (2024) *Art, Annotated: The World's 500 Greatest Paintings Explained*. DK."
+bookshop: "https://uk.bookshop.org/a/18816/9780593844090"
+amazon: "https://www.amazon.co.uk/dp/0593844092?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780593844090"
 topics: []
 score: 2
 mentions: 1
@@ -22,17 +28,19 @@ topics_suggested:
   - "introduction"
 ---
 
-# Art Annotated: The World's 500 Greatest Paintings Explained
+# Art, Annotated: The World's 500 Greatest Paintings Explained
 
 ## Description
 
+A chronological visual survey of around 500 works across more than 3,000 years. Each reproduction comes with annotations pointing out composition, colour, technique and symbolism, and sets the work in its historical context.
 
 ## Why it matters
 
+Suggested to someone looking for art books that explain what you are seeing rather than just showing the picture.
 
 ## Notes
 
-#TODO - DK, September 2024, per the commenter; check the creator and edition.
+Enriched 21 Dec 2026 from Google Books (US edition, 10 September 2024, matching the commenter's date) and Hardcover (credits DK Publishing). The UK edition (29 August 2024, ISBN 9780241679388) has the subtitle 'Your Expert Guide to 500 of the World's Greatest Works of Art'. #TODO - publisher name not stated in the US record; check the imprint.
 
 ## Recommended in
 

@@ -1,12 +1,19 @@
 ---
 id: "roberts-mastering-composition"
-title: "Mastering Composition"
+title: "Mastering Composition: Techniques and Principles to Dramatically Improve Your Painting"
 creator: "Ian Roberts"
-year:
+year: 2008
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Mastering Composition"
+isbn: "9781581809244"
+lccn: "2007021350"
+citation: "Roberts, I. (2008) *Mastering Composition: Techniques and Principles to Dramatically Improve Your Painting*. North Light Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781581809244"
+amazon: "https://www.amazon.co.uk/dp/1581809247?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781581809244"
 topics: []
 score: 2
 mentions: 2
@@ -20,15 +27,19 @@ topics_suggested:
   - "colour"
 ---
 
-# Mastering Composition
+# Mastering Composition: Techniques and Principles to Dramatically Improve Your Painting
 
 ## Description
 
+A clear guide to composition in painting: the underlying structures of a picture, how to arrange shapes and values, and how to lead the eye.
 
 ## Why it matters
 
+Called really useful in a thread for an advanced painter, and named in a thread on resources for light, colour and composition.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2007021350).
 
 ## Recommended in
 

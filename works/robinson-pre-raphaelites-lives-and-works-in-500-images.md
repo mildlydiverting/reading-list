@@ -2,11 +2,12 @@
 id: "robinson-pre-raphaelites-lives-and-works-in-500-images"
 title: "The Pre-Raphaelites: Their Lives and Works in 500 Images"
 creator: "Michael Robinson"
-year:
+year: 2012
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Robinson, M. (2012) *The Pre-Raphaelites: Their Lives and Works in 500 Images*."
 topics: []
 score: 1
 mentions: 1
@@ -23,13 +24,15 @@ topics_suggested: []
 
 ## Description
 
+An illustrated introduction to the Pre-Raphaelite Brotherhood, their lives and contexts, with a gallery of around 290 of their paintings.
 
 ## Why it matters
 
+Named as a favourite in a thread on Pre-Raphaelite books and gifts.
 
 ## Notes
 
-#TODO - creator is a catalogue guess (a 2012 Southwater title by Michael Robinson); confirm.
+Creator and year confirmed 21 Dec 2026 from Google Books (Michael Robinson, 2012). #TODO - publisher and ISBN not in that record; a 2012 Robinson record titled 'The Lives and Works of the Pre-Raphaelites' has ISBN 9780857238986 and may be the same book.
 
 ## Recommended in
 

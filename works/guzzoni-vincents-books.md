@@ -2,11 +2,17 @@
 id: "guzzoni-vincents-books"
 title: "Vincent's Books: Van Gogh and the Writers Who Inspired Him"
 creator: "Mariella Guzzoni"
-year:
+year: 2020
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780226706467"
+lccn: "2019037137"
+citation: "Guzzoni, M. (2020) *Vincent's Books: Van Gogh and the Writers Who Inspired Him*. University of Chicago Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780226706467"
+amazon: "https://www.amazon.co.uk/dp/022670646X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780226706467"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A life of Van Gogh told through what he read: the novels, poetry and religious texts he discussed in his letters and painted in his still lifes.
 
 ## Why it matters
 
+Named in a thread asking what a student artist of 1890 would have read, as a book on what Van Gogh himself read.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2019037137).
 
 ## Recommended in
 

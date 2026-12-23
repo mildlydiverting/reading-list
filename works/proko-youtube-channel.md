@@ -4,10 +4,12 @@ title: "Proko (YouTube channel)"
 creator: "Stan Prokopenko"
 year:
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Proko"
+url: "https://www.youtube.com/user/ProkoTV"
+citation: "Prokopenko, S. (2012–) *Proko* [YouTube channel]. Available at: https://www.youtube.com/user/ProkoTV"
 topics: []
 score: 1
 mentions: 1
@@ -27,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+Stan Prokopenko's YouTube channel of drawing lessons, especially anatomy and figure drawing. The free videos, including a Drawing Basics playlist, sample the paid courses on proko.com.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Anatomy book recs for learning sketching? Maybe some advice on perfectionism?” for its Drawing Basics playlist and many free videos.
 
 ## Notes
+
+Checked 21 Dec 2026: Creator Handbook profile (channel URL, created February 2012, free videos sample paid courses) and Class Central's Drawing Basics listing.
 
 ## Recommended in
 

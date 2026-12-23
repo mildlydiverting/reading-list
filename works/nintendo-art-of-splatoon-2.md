@@ -2,11 +2,17 @@
 id: "nintendo-art-of-splatoon-2"
 title: "The Art of Splatoon 2"
 creator: "Nintendo"
-year:
+year: 2019
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781506713748"
+lccn: "2019937267"
+citation: "Nintendo (2019) *The Art of Splatoon 2*. Dark Horse Books."
+bookshop: "https://uk.bookshop.org/a/18816/9781506713748"
+amazon: "https://www.amazon.co.uk/dp/1506713742?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781506713748"
 topics: []
 score: 3
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+The official art book for the Nintendo Switch game, with nearly 400 pages of character, weapon, clothing and map designs, invented brands, storyboards and background lore.
 
 ## Why it matters
 
+Recommended in a thread asking for video game art books: one commenter praised its size and lore, another its made-up logos, graffiti and clothing brands.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2019937267).
 
 ## Recommended in
 

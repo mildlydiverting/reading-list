@@ -2,11 +2,16 @@
 id: "john-paul-ii-letter-to-artists"
 title: "Letter of His Holiness Pope John Paul II to Artists"
 creator: "Pope John Paul II"
-year:
+year: 1999
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781568543383"
+citation: "John Paul II (1999) *Letter to Artists*. Liturgy Training Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9781568543383"
+amazon: "https://www.amazon.co.uk/dp/1568543387?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781568543383"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +29,15 @@ topics_suggested:
 
 ## Description
 
+A short open letter from Pope John Paul II to 'all who are passionately dedicated to the search for new epiphanies of beauty', on art as a vocation and on the Church's long bond with artists.
 
 ## Why it matters
 
+On the original poster's own list in a thread on books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Google Books record for the Liturgy Training Publications edition (no Library of Congress record found). The text is also on the Vatican website.
 
 ## Recommended in
 

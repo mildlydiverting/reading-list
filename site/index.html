@@ -13,6 +13,8 @@
 
 <!-- Apply a saved theme before the page paints, so it doesn't flash. -->
 <script>try{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
+<!-- The whole list as plain Markdown, for agents and anything else that doesn't run JavaScript. Written by scripts/build.py. -->
+<link rel="alternate" type="text/markdown" href="reading-list.md" title="The full list as Markdown">
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -41,6 +43,8 @@
   <p>Search and filter by topic, source or media type. Books are scored by mentions in <span data-count="lists">102</span> reddit threads, and link back to those sources. 'Official' sources (like university or gallery reading lists) don't contribute to the score, because I think that's more interesting. Yes, it's vibe coded, but with care and thought by a middle-aged art auntie with a BFA from a posh art school and a thirty year career making stuff on the web.</p>
 
   <p>Links marked * are affiliate links: I may earn a small commission if you buy through them (because this middle-aged art auntie needs a new boiler, dammit).</p>
+
+  <p>Prefer plain text, or reading this with an AI agent? Here's <a href="reading-list.md">the full list as a Markdown file</a>, the same thing as <a href="reading-list.txt">a text page that opens in your browser</a>, and <a href="data.json">the raw data</a> (JSON).</p>
 </header>
 
 <div class="cats" id="cats" aria-label="Category"></div>

@@ -2,11 +2,17 @@
 id: "warnke-the-court-artist"
 title: "The Court Artist: On the Ancestry of the Modern Artist"
 creator: "Martin Warnke"
-year:
+year: 1993
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780521363754"
+lccn: "92029567"
+citation: "Warnke, M. (1993) *The Court Artist: On the Ancestry of the Modern Artist*. Cambridge University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780521363754"
+amazon: "https://www.amazon.co.uk/dp/0521363756?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780521363754"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+Warnke argues that the modern idea of the independent artist grew from the privileges of artists at princely courts, not from the guilds of free cities.
 
 ## Why it matters
 
+Part of a specialist list, given in a thread on 'artist' as a social category.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 92029567). `year` is the first English edition.
 
 ## Recommended in
 

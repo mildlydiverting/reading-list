@@ -2,11 +2,17 @@
 id: "bonfante-warren-louvre"
 title: "The Louvre"
 creator: "Alexandra Bonfante-Warren"
-year:
+year: 2000
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780760734902"
+lccn: "2012288513"
+citation: "Bonfante-Warren, A. (2003) *The Louvre*. Metro Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780760734902"
+amazon: "https://www.amazon.co.uk/dp/0760734909?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780760734902"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+An illustrated history of the Louvre, from fortress to palace to museum, with highlights from each of its departments.
 
 ## Why it matters
 
+Named in a thread on favourite artist books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2012288513); first-publication year from Open Library.
 
 ## Recommended in
 

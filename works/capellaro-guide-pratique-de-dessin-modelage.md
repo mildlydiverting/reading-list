@@ -2,11 +2,12 @@
 id: "capellaro-guide-pratique-de-dessin-modelage"
 title: "Guide pratique de dessin-modelage"
 creator: "Charles Romain Capellaro"
-year:
+year: 1890
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+citation: "Capellaro, C.R. (1890) *Guide pratique de dessin-modelage*."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +25,15 @@ topics_suggested:
 
 ## Description
 
+A French sculptor's practical manual of 1890 on modelling, casting and sculpture, with set-ups for teaching rooms and a technical vocabulary.
 
 ## Why it matters
 
+Named in a thread asking what key books a student artist in 1890 would have read, as a sculpture manual of the time.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Google Books. #TODO - publisher not given in the records found; no modern edition.
 
 ## Recommended in
 

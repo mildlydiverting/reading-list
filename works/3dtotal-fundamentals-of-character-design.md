@@ -1,12 +1,18 @@
 ---
 id: "3dtotal-fundamentals-of-character-design"
-title: "Fundamentals of Character Design"
+title: "Fundamentals of Character Design: How to Create Engaging Characters for Illustration, Animation and Concept Art"
 creator: "3dtotal Publishing"
-year:
+year: 2020
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Fundamentals of Character Design"
+isbn: "9781912843183"
+citation: "3dtotal Publishing (2020) *Fundamentals of Character Design: How to Create Engaging Characters for Illustration, Animation and Concept Art*. 3dtotal Publishing."
+bookshop: "https://uk.bookshop.org/a/18816/9781912843183"
+amazon: "https://www.amazon.co.uk/dp/1912843188?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781912843183"
 topics: []
 score: 1
 mentions: 1
@@ -21,15 +27,19 @@ topics_suggested:
   - "illustration"
 ---
 
-# Fundamentals of Character Design
+# Fundamentals of Character Design: How to Create Engaging Characters for Illustration, Animation and Concept Art
 
 ## Description
 
+A visual guide to the basics of character design: shape language, proportion, expression and how a character carries a story. Professional artists contribute examples and walkthroughs.
 
 ## Why it matters
 
+Recommended in a thread asking for good character design books, for making characters for illustration, animation and visual development.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Google Books and Open Library (no LC record found).
 
 ## Recommended in
 

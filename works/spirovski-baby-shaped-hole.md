@@ -41,7 +41,7 @@ Author: [[Loribelle Spirovski]] (2025). ‘‘A baby-shaped hole’: When creati
 
 https://archive.is/Et1f3
 
-The Sydney Morning Herald site could not be read by the fetch tool, so this rests on the text in the note above. #TODO - check the publication date: the citation says 25 July, the link contains 9 June (20250609).
+The Sydney Morning Herald site could not be read by the fetch tool, so this rests on the text in the note above. #TODO - Kim: open by hand: check the publication date: the citation says 25 July, the link contains 9 June (20250609).
 
 ## Recommended in
 

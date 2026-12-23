@@ -2,11 +2,17 @@
 id: "meyer-americas-great-illustrators"
 title: "America's Great Illustrators"
 creator: "Susan E. Meyer"
-year:
+year: 1978
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780810906631"
+lccn: "77012715"
+citation: "Meyer, S.E. (1978) *America's Great Illustrators*. H.N. Abrams."
+bookshop: "https://uk.bookshop.org/a/18816/9780810906631"
+amazon: "https://www.amazon.co.uk/dp/0810906635?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780810906631"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+An illustrated history of the golden age of American illustration, told through ten artists, including Howard Pyle, N.C. Wyeth, Maxfield Parrish, J.C. Leyendecker and Norman Rockwell.
 
 ## Why it matters
 
+Named in a thread asking for favourite reference books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 77012715).
 
 ## Recommended in
 

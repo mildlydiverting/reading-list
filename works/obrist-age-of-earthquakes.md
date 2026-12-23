@@ -1,13 +1,19 @@
 ---
 id: "obrist-age-of-earthquakes"
 title: "The Age of Earthquakes: A Guide to the Extreme Present"
-creator: "Douglas Coupland, Shumon Basar and Hans Ulrich Obrist"
-year:
+creator: "Shumon Basar, Douglas Coupland and Hans Ulrich Obrist"
+year: 2015
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "The Age of Earthquakes"
+isbn: "9780399173868"
+lccn: "2015303087"
+citation: "Basar, S., Coupland, D. and Obrist, H.U. (2015) *The Age of Earthquakes: A Guide to the Extreme Present*. Blue Rider Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780399173868"
+amazon: "https://www.amazon.co.uk/dp/0399173862?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780399173868"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+A graphic, slogan-heavy book about how the internet is changing how we think and feel, in the spirit of McLuhan's The Medium is the Massage. Text and images work together page by page.
 
 ## Why it matters
 
+Named by a commenter in a recommendations thread who had recently got into it.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2015303087). Creator order follows the LC record.
 
 ## Recommended in
 

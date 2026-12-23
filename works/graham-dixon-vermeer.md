@@ -2,11 +2,17 @@
 id: "graham-dixon-vermeer"
 title: "Vermeer: A Life Lost and Found"
 creator: "Andrew Graham-Dixon"
-year:
+year: 2025
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781324124115"
+lccn: "2026932492"
+citation: "Graham-Dixon, A. (2026) *Vermeer: A Life Lost and Found*. W.W. Norton & Company."
+bookshop: "https://uk.bookshop.org/a/18816/9781324124115"
+amazon: "https://www.amazon.co.uk/dp/1324124113?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781324124115"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A new biography of Vermeer drawing on archive research in Delft. It presents him as engaged with the religious and political conflicts of his time, and close to a persecuted peace movement.
 
 ## Why it matters
 
+Named in a thread asking for art history books, by someone who liked this biography.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record of the US edition (LCCN 2026932492). The UK edition appeared in 2025 (Hardcover and Google Books records).
 
 ## Recommended in
 

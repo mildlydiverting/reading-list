@@ -2,11 +2,13 @@
 id: "campt-visual-frequency-of-black-life"
 title: "The Visual Frequency of Black Life: Love, Labor, and the Practice of Refusal"
 creator: "Tina Campt"
-year:
+year: 2019
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://doi.org/10.1215/01642472-758503"
+citation: "Campt, T.M. (2019) 'The visual frequency of Black life: love, labor, and the practice of refusal', *Social Text*, 37(3), pp. 25–46."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+Campt writes about how Black artists use photography and film to show Black life on its own terms, and about refusal as a creative practice against the ways Black people have been pictured.
 
 ## Why it matters
 
+In the Reddit thread “What is a book, essay, or chapter you think should be in all art history curriculums?”, the original poster said it struck them as illuminating.
 
 ## Notes
+
+Checked 21 Dec 2026: Crossref record (Social Text 37(3), September 2019, pp. 25–46; DOI 10.1215/01642472-758503). Crossref gives only the main title; subtitle as in the thread. Description written from the title and journal context, not from reading the essay. #TODO - read before relying on the description.
 
 ## Recommended in
 

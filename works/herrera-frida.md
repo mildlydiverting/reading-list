@@ -2,12 +2,18 @@
 id: "herrera-frida"
 title: "Frida: A Biography of Frida Kahlo"
 creator: "Hayden Herrera"
-year:
+year: 1983
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Hayden Herrera's biography of Frida Kahlo"
+isbn: "9780060118433"
+lccn: "80008688"
+citation: "Herrera, H. (1983) *Frida: A Biography of Frida Kahlo*. Harper & Row."
+bookshop: "https://uk.bookshop.org/a/18816/9780060118433"
+amazon: "https://www.amazon.co.uk/dp/0060118431?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780060118433"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested: []
 
 ## Description
 
+The biography that did most to bring Frida Kahlo to wide attention, tracing her life, illness, marriage to Diego Rivera and politics alongside her paintings.
 
 ## Why it matters
 
+Remembered as good in an r/ArtHistory thread asking for art history book suggestions, though the commenter had read it some time ago.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 80008688).
 
 ## Recommended in
 

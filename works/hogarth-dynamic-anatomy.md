@@ -2,11 +2,17 @@
 id: "hogarth-dynamic-anatomy"
 title: "Dynamic Anatomy"
 creator: "Burne Hogarth"
-year:
+year: 1958
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780823015528"
+lccn: "2003102368"
+citation: "Hogarth, B. (2003) *Dynamic Anatomy*. Rev. and expanded edn. Watson-Guptill Publications."
+bookshop: "https://uk.bookshop.org/a/18816/9780823015528"
+amazon: "https://www.amazon.co.uk/dp/0823015521?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780823015528"
 topics: []
 score: 6
 mentions: 5
@@ -26,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Burne Hogarth, the Tarzan comic artist, shows the muscles and masses of the body in exaggerated, twisting motion. A classic for drawing the figure with energy rather than as a static diagram.
 
 ## Why it matters
 
+Recommended in two anatomy threads: one for its dynamic figures in motion with the skin peeled away, the other for breaking the body down simply into basic muscle groups.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record for the revised edition (LCCN 2003102368); first published 1958 (LCCN 57010690).
 
 ## Recommended in
 

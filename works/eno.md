@@ -2,11 +2,13 @@
 id: "eno"
 title: "Eno"
 creator: "Gary Hustwit"
-year:
+year: 2024
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Eno_(2024_film)"
+citation: "Hustwit, G. (dir.) (2024) *Eno* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A documentary about the musician and producer Brian Eno. Software picks and orders the footage afresh for each screening, so no two showings are the same.
 
 ## Why it matters
 
+Named in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”. Its form puts Eno's ideas about generative art into practice.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q124320668). Premiered at Sundance, January 2024.
 
 ## Recommended in
 

@@ -4,9 +4,10 @@ title: "Pangrok Sulap"
 creator: ""
 year:
 type: "organisation"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://collection.qagoma.qld.gov.au/page/pangrok-sulap"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +24,15 @@ topics_suggested: []
 
 ## Description
 
+A collective of Indigenous Dusun and Murut artists, musicians and activists, founded in 2010 in Ranau, Sabah, in Malaysian Borneo. Since 2012 it has made large woodcut prints on social and environmental issues such as logging and corruption. Its slogan means 'Don't buy, make it yourself'.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Exploring contemporary art networks in Southeast Asia” as an artist collective in Sabah, active for over a decade and running its own space.
 
 ## Notes
+
+Checked 21 Dec 2026: QAGOMA collection page (founding, members, woodcut from 2012, aims). The Star (Malaysia) articles to 2024 found by search, so still active. Link is QAGOMA's page; no official site checked.
 
 ## Recommended in
 

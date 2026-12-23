@@ -1,13 +1,17 @@
 ---
 id: "morelli-italian-masters-in-german-galleries"
-title: "Italian Masters in German Galleries"
+title: "Italian Masters in German Galleries: A Critical Essay on the Italian Pictures in the Galleries of Munich, Dresden, Berlin"
 creator: "Giovanni Morelli"
-year:
+year: 1883
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Maestros italianos en las galerías alemanas"
+  - "Italian Masters in German Galleries"
+lccn: "03011212"
+url: "https://openlibrary.org/works/OL3553088W"
+citation: "Morelli, G. (1883) *Italian Masters in German Galleries: A Critical Essay on the Italian Pictures in the Galleries of Munich, Dresden, Berlin*. Translated by L.M. Richter. G. Bell and Sons."
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +24,19 @@ venues:
 topics_suggested: []
 ---
 
-# Italian Masters in German Galleries
+# Italian Masters in German Galleries: A Critical Essay on the Italian Pictures in the Galleries of Munich, Dresden, Berlin
 
 ## Description
 
+Morelli's study of Italian paintings in three German collections, where he tests attributions by comparing small details such as ears and hands. It helped found the method of connoisseurship that bears his name.
 
 ## Why it matters
 
+Named, in Spanish, in an r/ArtHistory thread about a single book that changed how you saw art history: it showed the commenter that Vasari had belittled northern Italian painting.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 03011212) and Open Library. #TODO - Kim: choose an edition: no modern print edition chosen; current reprints are print-on-demand.
 
 ## Recommended in
 

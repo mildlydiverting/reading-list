@@ -2,11 +2,17 @@
 id: "grant-business-being-artist"
 title: "The Business of Being an Artist"
 creator: "Daniel Grant"
-year:
+year: 1991
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781581156737"
+lccn: "2009039893"
+citation: "Grant, D. (2010) *The Business of Being an Artist*. 4th edn. Allworth Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781581156737"
+amazon: "https://www.amazon.co.uk/dp/1581156731?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781581156737"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A practical guide to the business side of an art career: galleries, pricing, marketing, contracts, grants and taxes.
 
 ## Why it matters
 
+On a list of business books for artists, in a thread for an advanced painter about to go professional.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the first edition (1991; LCCN 91071887) and the fourth edition cited (LCCN 2009039893).
 
 ## Recommended in
 

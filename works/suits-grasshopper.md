@@ -2,11 +2,17 @@
 id: "suits-grasshopper"
 title: "The Grasshopper: Games, Life and Utopia"
 creator: "Bernard Suits"
-year:
+year: 1978
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781554812158"
+lccn: "2019410084"
+citation: "Suits, B. (2014) *The Grasshopper: Games, Life, and Utopia*. 3rd edn. Broadview Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781554812158"
+amazon: "https://www.amazon.co.uk/dp/1554812151?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781554812158"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +30,15 @@ topics_suggested:
 
 ## Description
 
+A playful work of philosophy, told as dialogues with Aesop's grasshopper, that defines playing a game as 'the voluntary attempt to overcome unnecessary obstacles'. It asks whether play is what a good life is for.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2019410084); first published 1978 (LCCN 78008989).
 
 ## Recommended in
 

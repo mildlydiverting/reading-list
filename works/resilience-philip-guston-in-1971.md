@@ -1,12 +1,18 @@
 ---
 id: "resilience-philip-guston-in-1971"
 title: "Resilience: Philip Guston in 1971"
-creator: ""
-year:
+creator: "Musa Mayer"
+year: 2019
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9783906915470"
+url: "https://openlibrary.org/works/OL21878357W"
+citation: "Mayer, M. (2019) *Resilience: Philip Guston in 1971*. Hauser & Wirth Publishers."
+bookshop: "https://uk.bookshop.org/a/18816/9783906915470"
+amazon: "https://www.amazon.co.uk/dp/3906915476?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783906915470"
 topics: []
 score: 1
 mentions: 1
@@ -23,13 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A book on the work Guston made in 1971, the year after critics savaged his first figurative show. He spent much of it in Rome, looking again at the art of the past, and came back to the hooded figures and stories of his late style.
 
 ## Why it matters
 
+Recommended in a Guston thread as very good once you have the career overview, though limited to one contentious year.
 
 ## Notes
 
-#TODO - creator and publisher not given.
+Enriched 21 Dec 2026 from Google Books (Hauser & Wirth Publishers, 22 October 2019) and the Open Library works page.
 
 ## Recommended in
 

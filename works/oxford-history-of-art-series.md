@@ -4,9 +4,10 @@ title: "Oxford History of Art"
 creator: "Oxford University Press"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Oxford_History_of_Art"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +25,15 @@ topics_suggested:
 
 ## Description
 
+A series of more than thirty short illustrated books from Oxford University Press, published from 1997. Some cover a period (*Medieval Art*), others a theme or medium (*The Photograph*, *Fashion*), with volumes on world art, architecture and design.
 
 ## Why it matters
 
+Simply called 'good' in the Reddit thread “Essential Reading?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia (OUP; over 30 volumes; earliest 1997).
 
 ## Recommended in
 

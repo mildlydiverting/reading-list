@@ -1,12 +1,15 @@
 ---
 id: "grabar-byzantine-painting"
-title: "Byzantine Painting"
+title: "Byzantine Painting: Historical and Critical Study"
 creator: "André Grabar"
-year:
+year: 1953
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Byzantine Painting"
+lccn: "53011064"
+citation: "Grabar, A. (1953) *Byzantine Painting: Historical and Critical Study*. Skira."
 topics: []
 score: 1
 mentions: 1
@@ -19,15 +22,19 @@ venues:
 topics_suggested: []
 ---
 
-# Byzantine Painting
+# Byzantine Painting: Historical and Critical Study
 
 ## Description
 
+A volume in Skira's Great Centuries of Painting series, surveying Byzantine mosaics, wall paintings and manuscripts, with the series' tipped-in colour plates.
 
 ## Why it matters
 
+Named in a thread on favourite artist books; the commenter meant the Skira volume.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 53011064). No ISBN on the 1953 edition.
 
 ## Recommended in
 

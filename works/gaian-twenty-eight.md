@@ -37,7 +37,7 @@ First-hand accounts of a recent episode of British queer history. On a Tender Gr
 
 ## Notes
 
-#TODO - check whether Gaian is editor or author.
+#TODO - Kim: decide: check whether Gaian is editor or author.
 
 ## Recommended in
 

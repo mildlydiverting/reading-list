@@ -2,11 +2,17 @@
 id: "read-meaning-art"
 title: "The Meaning of Art"
 creator: "Herbert Read"
-year:
+year: 1931
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780571096589"
+lccn: "84670135"
+citation: "Read, H. (1972) *The Meaning of Art*. New and rev. edn. Faber and Faber."
+bookshop: "https://uk.bookshop.org/a/18816/9780571096589"
+amazon: "https://www.amazon.co.uk/dp/0571096581?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780571096589"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,17 @@ topics_suggested: []
 
 ## Description
 
+A short introduction to looking at art, in brief chapters that move from ideas such as form and rhythm to periods and artists across history.
 
 ## Why it matters
 
+Called a lovely introduction to the visual arts in a thread from someone who felt they knew nothing about art and architecture.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 84670135).
+
+Checked 21 Dec 2026: LC record for the first edition, Faber & Faber, London, 1931 (LCCN 32001726). `year` set to 1931.
 
 ## Recommended in
 

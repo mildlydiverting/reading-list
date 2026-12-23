@@ -2,11 +2,17 @@
 id: "dabrowski-drawings-of-philip-guston"
 title: "The Drawings of Philip Guston"
 creator: "Magdalena Dabrowski"
-year:
+year: 1988
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780870703522"
+lccn: "88061669"
+citation: "Dabrowski, M. (1988) *The Drawings of Philip Guston*. Museum of Modern Art."
+bookshop: "https://uk.bookshop.org/a/18816/9780870703522"
+amazon: "https://www.amazon.co.uk/dp/0870703528?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780870703522"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+The catalogue of MoMA's 1988 retrospective of Guston's drawings, from his early figurative work through abstraction to the late cartoon-like pictures.
 
 ## Why it matters
 
+Suggested in a thread asking for the best books of Guston reproductions; the commenter notes the full PDF is on MoMA's website.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 88061669).
 
 ## Recommended in
 

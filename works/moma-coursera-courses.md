@@ -1,14 +1,15 @@
 ---
 id: "moma-coursera-courses"
 title: "MoMA courses on Coursera"
-creator: ""
+creator: "Museum of Modern Art"
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Modern Art & Ideas"
   - "In the Studio: Postwar Abstract Painting"
+url: "https://www.coursera.org/learn/modern-art-ideas"
 topics: []
 score: 1
 mentions: 1
@@ -26,13 +27,15 @@ topics_suggested:
 
 ## Description
 
+Free online courses from MoMA on Coursera. *Modern Art & Ideas* (about seven hours) looks at modern art through themes; *In the Studio: Postwar Abstract Painting* looks at the materials and methods of the New York School painters.
 
 ## Why it matters
 
+Recommended in the Reddit thread “What are good / freely accessible online art courses about 19the / 20th century art”: short, with a sequence and readings.
 
 ## Notes
 
-#TODO - the commenter named two free-to-audit courses (Modern Art & Ideas; In the Studio: Postwar Abstract Painting); add the links.
+Checked 21 Dec 2026: both course pages opened (https://www.coursera.org/learn/modern-art-ideas, instructor Lisa Mazzola; https://www.coursera.org/learn/painting, instructors Corey D'Augustine and Alex Roediger). Both say 'Enroll for free'; certificates cost extra.
 
 ## Recommended in
 

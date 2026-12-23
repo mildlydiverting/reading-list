@@ -1,12 +1,19 @@
 ---
 id: "glimcher-sketchbooks-of-picasso"
-title: "The Sketchbooks of Picasso"
-creator: "Arnold Glimcher and Marc Glimcher"
-year:
+title: "Je Suis le Cahier: The Sketchbooks of Picasso"
+creator: "Arnold Glimcher and Marc Glimcher (eds)"
+year: 1986
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Sketchbooks of Picasso"
+isbn: "9780871130815"
+lccn: "86047536"
+citation: "Glimcher, A. and Glimcher, M. (eds) (1986) *Je Suis le Cahier: The Sketchbooks of Picasso*. Atlantic Monthly Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780871130815"
+amazon: "https://www.amazon.co.uk/dp/0871130815?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780871130815"
 topics: []
 score: 1
 mentions: 1
@@ -20,17 +27,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# The Sketchbooks of Picasso
+# Je Suis le Cahier: The Sketchbooks of Picasso
 
 ## Description
 
+A record of Picasso's private sketchbooks, kept from 1894 into the 1960s, with leaves reproduced in sequence. Essays by art historians accompany the sections.
 
 ## Why it matters
 
+Named in a thread on favourite books of drawings and sketches as very good.
 
 ## Notes
 
-#TODO - creator is a guess from the title; confirm.
+Confirmed 21 Dec 2026 from the Library of Congress record (LCCN 86047536; Atlantic Monthly Press, first edition, 1986). A 1996 reissue is titled 'The Sketchbooks of Picasso' (ISBN 9780871136725, Google Books).
 
 ## Recommended in
 

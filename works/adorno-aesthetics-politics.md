@@ -2,11 +2,17 @@
 id: "adorno-aesthetics-politics"
 title: "Aesthetics and Politics"
 creator: "Theodor Adorno, Walter Benjamin, Ernst Bloch, Bertolt Brecht and Georg Lukács"
-year:
+year: 1977
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781844676644"
+lccn: "2010537581"
+citation: "Adorno, T.W., Benjamin, W., Bloch, E., Brecht, B. and Lukács, G. (2010) *Aesthetics and Politics*. Verso."
+bookshop: "https://uk.bookshop.org/a/18816/9781844676644"
+amazon: "https://www.amazon.co.uk/dp/1844676641?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781844676644"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+The key debates within German Marxism, in the 1930s and after, about what art should do politically: realism against modernism, Lukács against Brecht, Adorno against Benjamin. Each exchange is introduced and set in context.
 
 ## Why it matters
 
+Named as basic theory in a thread asking for the reference or art book people can't live without.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2010537581); first-publication year from Open Library.
 
 ## Recommended in
 

@@ -2,11 +2,17 @@
 id: "koerner-art-in-a-state-of-siege"
 title: "Art in a State of Siege"
 creator: "Joseph Leo Koerner"
-year:
+year: 2025
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780691267210"
+lccn: "2024018746"
+citation: "Koerner, J. L. (2025) *Art in a State of Siege*. Princeton University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780691267210"
+amazon: "https://www.amazon.co.uk/dp/0691267219?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780691267210"
 topics: []
 score: 1
 mentions: 1
@@ -23,13 +29,15 @@ topics_suggested: []
 
 ## Description
 
+Koerner follows three images made in dangerous times: Bosch's Garden of Earthly Delights, a 1927 self-portrait by Max Beckmann, and William Kentridge's animated drawings from apartheid South Africa. He asks what art does when the rule of law breaks down.
 
 ## Why it matters
 
+Offered in a thread on art and protest; the commenter hadn't finished it but thought it might fit exactly.
 
 ## Notes
 
-#TODO - 2025 book named by title only; confirm subtitle and publisher.
+Enriched 21 Dec 2026 from the Library of Congress record (LCCN 2024018746; Princeton University Press, 2025, 364 pages). No subtitle in the record.
 
 ## Recommended in
 

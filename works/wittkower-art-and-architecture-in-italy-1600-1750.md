@@ -2,11 +2,17 @@
 id: "wittkower-art-and-architecture-in-italy-1600-1750"
 title: "Art and Architecture in Italy, 1600-1750"
 creator: "Rudolf Wittkower"
-year:
+year: 1958
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780300078909"
+lccn: "98049066"
+citation: "Wittkower, R. (1999) *Art and Architecture in Italy, 1600–1750*. 6th edn. Revised by J. Connors and J. Montagu. Yale University Press."
+bookshop: "https://uk.bookshop.org/a/18816/9780300078909"
+amazon: "https://www.amazon.co.uk/dp/0300078900?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780300078909"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+The standard survey of Italian Baroque painting, sculpture and architecture, from Caravaggio and the Carracci to Bernini and Borromini. Written for the Pelican History of Art.
 
 ## Why it matters
 
+Suggested as a university text covering the most iconic works, in a thread about Renaissance and mythological art.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 98049066); first published 1958 (LCCN 59001991).
 
 ## Recommended in
 

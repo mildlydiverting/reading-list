@@ -2,12 +2,14 @@
 id: "sontag-notes-on-camp"
 title: "Notes on \"Camp\""
 creator: "Susan Sontag"
-year:
+year: 1964
 type: "article"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Notes on Camp"
+url: "https://en.wikipedia.org/wiki/Notes_on_%22Camp%22"
+citation: "Sontag, S. (1964) 'Notes on \"camp\"', *Partisan Review*, 31(4), pp. 515–530."
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Sontag's essay, written as a set of numbered notes and dedicated to Oscar Wilde, tries to pin down camp: a taste for artifice, exaggeration and style over content. It brought the word into mainstream criticism.
 
 ## Why it matters
 
+Named in the Reddit thread “What is a book, essay, or chapter you think should be in all art history curriculums?”.
 
 ## Notes
+
+Checked 21 Dec 2026: Wikipedia (Partisan Review 31(4), Fall 1964, pp. 515–530; collected in *Against Interpretation*, 1966). Boston University's digitised Partisan Review has the issue (found by search).
 
 ## Recommended in
 

@@ -2,11 +2,13 @@
 id: "ryuichi-sakamoto-coda"
 title: "Ryuichi Sakamoto: Coda"
 creator: "Stephen Nomura Schible"
-year:
+year: 2017
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Ryuichi_Sakamoto:_Coda"
+citation: "Schible, S.N. (dir.) (2017) *Ryuichi Sakamoto: Coda* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+A portrait of the composer Ryuichi Sakamoto during his treatment for cancer, his activism after Fukushima and his return to making music.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q55356128).
 
 ## Recommended in
 

@@ -3,11 +3,18 @@ id: "ann-kullberg"
 title: "Ann Kullberg"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Ann Kullberg colored pencil books"
+url: "https://annkullberg.com"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+Coloured pencil artist and teacher. She has published COLOR, a magazine for coloured pencil artists, since 1999, along with books, videos and classes by herself and many other artists.
 
 ## Why it matters
 
+Recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)”: Kullberg publishes dozens of coloured pencil artists.
 
 ## Notes
+
+- Sources: [annkullberg.com](https://annkullberg.com) and [Penguin Random House](https://www.penguinrandomhouse.com/authors/2208611/ann-kullberg/) (author of Colored Pencil Portraits Step by Step), checked 21 Dec 2026. Nationality not stated in either source.
 
 ## Recommended in
 

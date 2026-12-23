@@ -3,11 +3,18 @@ id: "kim-jung-gi"
 title: "Kim Jung Gi"
 creator: ""
 year:
+born: 1975
+died: 2022
+nationality: "South Korean"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "Kim Jung Gi artbooks"
+url: "https://kimjunggi.net"
+wikipedia: "https://en.wikipedia.org/wiki/Kim_Jung_Gi"
+wikidata: "Q19715284"
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +32,15 @@ topics_suggested:
 
 ## Description
 
+South Korean comic artist famous for vast, detailed drawings made in ink straight onto the page, from memory and without underdrawing.
 
 ## Why it matters
 
+Recommended in the Reddit thread “What are some of your favorite art books? (For learning or for inspiration)”: not a teaching book, but his sketchbooks taught the commenter a lot about perspective.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q19715284), checked 21 Dec 2026.
 
 ## Recommended in
 

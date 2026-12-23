@@ -3,10 +3,17 @@ id: "gesina-ter-borch"
 title: "Gesina ter Borch"
 creator: ""
 year:
+born: 1631
+died: 1690
+nationality:
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url:
+wikipedia: "https://en.wikipedia.org/wiki/Gesina_ter_Borch"
+wikidata: "Q1519218"
+ulan: "500021244"
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Dutch artist of the seventeenth century, sister of the painter Gerard ter Borch. She kept albums of drawings and watercolours, many now in the Rijksmuseum.
 
 ## Why it matters
 
+Named in the Reddit thread “Favorite book of drawings/sketches”, with a pointer to the large set of her drawings on Wikimedia Commons.
 
 ## Notes
+
+- Source: [Wikidata](https://www.wikidata.org/wiki/Q1519218), checked 21 Dec 2026. Wikidata gives citizenship as the Dutch Republic.
 
 ## Recommended in
 

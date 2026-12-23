@@ -1,13 +1,16 @@
 ---
 id: "chevreul-law-of-contrast-of-colours"
-title: "On the Law of the Contrast of Colors"
+title: "The Laws of Contrast of Colour"
 creator: "Michel Eugène Chevreul"
-year:
+year: 1857
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases:
   - "The Principles of Harmony and Contrast of Colours"
+  - "On the Law of the Contrast of Colors"
+lccn: "19004500"
+citation: "Chevreul, M.E. (1858) *The Laws of Contrast of Colour and Their Application to the Arts*. Translated by J. Spanton. 2nd edn. G. Routledge."
 topics: []
 score: 1
 mentions: 1
@@ -21,15 +24,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# On the Law of the Contrast of Colors
+# The Laws of Contrast of Colour
 
 ## Description
 
+Chevreul's study of simultaneous contrast: how colours placed side by side change each other. It grew out of his work at the Gobelins dye works and was read closely by painters.
 
 ## Why it matters
 
+Named in a thread on what a student artist in 1890 would have read: the book Seurat read for his theories of pointillism.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 19004500) and Open Library. `year` is the first English edition found (Spanton translation).
 
 ## Recommended in
 

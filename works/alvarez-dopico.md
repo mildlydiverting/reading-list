@@ -3,10 +3,17 @@ id: "alvarez-dopico"
 title: "Clara Ilham Álvarez Dopico"
 creator: ""
 year:
+born:
+died:
+nationality:
 type: "writer"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.ucm.es/historiadelarte/clara-ilham-alvarez-dopico"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,13 +31,15 @@ topics_suggested:
 
 ## Description
 
+Art historian at the Universidad Complutense de Madrid, specialising in Islamic art. Her doctorate (Sorbonne and Oviedo, 2010) was on the ceramic tile work of eighteenth-century Tunis.
 
 ## Why it matters
 
+Named in the Reddit thread “Looking for book/source recommendations on the colonial suppression & erasure of traditional crafts” for her work on the Maghreb and French colonial craft policy.
 
 ## Notes
 
-#TODO - named only as someone working in Paris and Madrid on the Maghreb and French protectorate craft policy. Identify and add a source.
+- Sources: [Complutense department page](https://www.ucm.es/historiadelarte/clara-ilham-alvarez-dopico) and [Dialnet](https://dialnet.unirioja.es/servlet/autor?codigo=2601494), checked 21 Dec 2026. Identified.
 
 ## Recommended in
 

@@ -2,11 +2,13 @@
 id: "pina"
 title: "Pina"
 creator: "Wim Wenders"
-year:
+year: 2011
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://en.wikipedia.org/wiki/Pina_(film)"
+citation: "Wenders, W. (dir.) (2011) *Pina* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +26,15 @@ topics_suggested:
 
 ## Description
 
+Wim Wenders's 3D tribute to the choreographer Pina Bausch. Her Tanztheater Wuppertal dancers perform excerpts from four of her major works and new pieces staged around Wuppertal.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q327027).
 
 ## Recommended in
 

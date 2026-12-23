@@ -1,12 +1,19 @@
 ---
 id: "kim-drawing-basics-beyond"
-title: "Drawing Basics and Beyond"
-creator: "Soriè Kim"
-year:
+title: "Drawing Basics and Beyond: Transform Observation into Imagination"
+creator: "Sorie Kim"
+year: 2024
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Drawing Basics and Beyond"
+isbn: "9780760385272"
+lccn: "2023050490"
+citation: "Kim, S. (2024) *Drawing Basics and Beyond: Transform Observation into Imagination*. Rockport."
+bookshop: "https://uk.bookshop.org/a/18816/9780760385272"
+amazon: "https://www.amazon.co.uk/dp/0760385270?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780760385272"
 topics: []
 score: 1
 mentions: 1
@@ -22,15 +29,19 @@ topics_suggested:
   - "drawing"
 ---
 
-# Drawing Basics and Beyond
+# Drawing Basics and Beyond: Transform Observation into Imagination
 
 ## Description
 
+A sketchbook course that moves from drawing what you see to using those studies to invent imaginative work.
 
 ## Why it matters
 
+An honourable mention in a thread on books for learning the fundamentals; the commenter had only seen some pages, but found them informative.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2023050490).
 
 ## Recommended in
 

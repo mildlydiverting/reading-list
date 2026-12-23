@@ -1,12 +1,19 @@
 ---
 id: "rowan-bright-way"
-title: "The Bright Way"
+title: "The Bright Way: Five Steps to Freeing the Creative Within"
 creator: "Diana Rowan"
-year:
+year: 2020
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "The Bright Way"
+isbn: "9781608686445"
+lccn: "2019049213"
+citation: "Rowan, D. (2020) *The Bright Way: Five Steps to Freeing the Creative Within*. New World Library."
+bookshop: "https://uk.bookshop.org/a/18816/9781608686445"
+amazon: "https://www.amazon.co.uk/dp/1608686442?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781608686445"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +27,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# The Bright Way
+# The Bright Way: Five Steps to Freeing the Creative Within
 
 ## Description
 
+A musician and teacher offers exercises, meditations and affirmations to help artists, writers and musicians get past creative blocks and performance nerves.
 
 ## Why it matters
 
+On the original poster's own list in a thread about books and films that explain and enhance creativity.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2019049213).
 
 ## Recommended in
 

@@ -2,6 +2,14 @@
 
 Newest first. One entry per working session.
 
+## 2026-12-21 — enrichment pass and todo clean-up
+
+- Enriched 266 books (batches 30 to 34), 67 people and the Group of Seven (people-15, batch 36), and 72 films, websites, articles, series, organisations and the podcast (batch 35). Sources are named in each work's Notes.
+- Todo fixes: 22 catalogue checks resolved (batch 37); 19 loosely named works identified and enriched (batch 38), including Stein and Cooper, whose details had been written from memory and are now checked against LC records.
+- Corrections: titles or creators fixed for *Inspirations* (Apted), the Allee Willis film (Spraic), *Swamp Dogg* (third director), *Civilisations*, Obelisk Art History, Ex-Puritan's "On Reading and Feeling" (Stagg), *Final Fantasy Ultimania Archive*, EDAYA, *Alfred Leslie: The Killing Cycle*, *Chinese Painting*, *Chinese Bronze Ware*, *Je Suis le Cahier*. Old titles kept in `aliases`.
+- 13 superseded `#TODO` lines removed (including `alvarez-dopico`, now identified). 39 works that could not be identified got a `#TODO - Kim: …` note with candidates.
+- Build clean: 1,954 works, 2,781 mentions, 201 lists; 93 still to enrich. Not committed.
+
 ## 2026-12-20 (night) — new Reddit clips processed (33 threads)
 
 - Processed all 33 clips in `lists/_inbox/`: 32 r/ArtHistory, 1 r/ContemporaryArt (`1y7us5n`). Clips moved to `lists/`. r/ArtHistory venue already existed.

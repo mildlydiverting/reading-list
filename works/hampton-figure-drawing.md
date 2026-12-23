@@ -2,11 +2,17 @@
 id: "hampton-figure-drawing"
 title: "Figure Drawing: Design and Invention"
 creator: "Michael Hampton"
-year:
+year: 2010
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780615272818"
+lccn: "2010281571"
+citation: "Hampton, M. (2010) *Figure Drawing: Design and Invention*. M. Hampton."
+bookshop: "https://uk.bookshop.org/a/18816/9780615272818"
+amazon: "https://www.amazon.co.uk/dp/0615272819?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780615272818"
 topics: []
 score: 18
 mentions: 10
@@ -27,11 +33,15 @@ topics_suggested:
 
 ## Description
 
+A self-published figure-drawing book that reduces the body to simple, designed forms and gesture, so that figures can be drawn from imagination.
 
 ## Why it matters
 
+Recommended in three threads on fundamentals and anatomy, though one original poster found it, like Bridgman and Loomis, quite difficult.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2010281571).
 
 ## Recommended in
 

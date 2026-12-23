@@ -2,11 +2,17 @@
 id: "edwards-drawing-right-side-brain"
 title: "Drawing on the Right Side of the Brain"
 creator: "Betty Edwards"
-year:
+year: 1979
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781585429196"
+lccn: "2012001232"
+citation: "Edwards, B. (2012) *Drawing on the Right Side of the Brain*. 4th edn. Tarcher/Penguin."
+bookshop: "https://uk.bookshop.org/a/18816/9781585429196"
+amazon: "https://www.amazon.co.uk/dp/1585429198?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781585429196"
 topics: []
 score: 7
 mentions: 5
@@ -27,11 +33,15 @@ topics_suggested:
 
 ## Description
 
+A drawing course that sets out to switch off the habit of drawing symbols and switch on careful looking. Its exercises, such as upside-down copying and contour drawing, train perception of edges, spaces, light and proportion.
 
 ## Why it matters
 
+Recommended in several beginners' threads for its simple, effective exercises. One commenter added that it works only if you actually do them.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records for the first edition (Tarcher, 1979; LCCN 78062794) and the fourth edition cited (LCCN 2012001232).
 
 ## Recommended in
 

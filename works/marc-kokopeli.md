@@ -3,10 +3,17 @@ id: "marc-kokopeli"
 title: "Marc Kokopeli"
 creator: ""
 year:
+born: 1987
+died:
+nationality: "American"
 type: "artist"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://edouardmontassut.com/artists/marc-kokopeli"
+wikipedia:
+wikidata:
+ulan:
 topics: []
 score: 1
 mentions: 1
@@ -24,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+American artist based in New York who works across sculpture, installation and moving image. His darkly comic work looks at how childhood, cartoons and children's television shape identity.
 
 ## Why it matters
 
+Named by the person asking in the Reddit thread “Contemporary artists working with animation”, citing his exhibition at Galerie Isabella Bortolozzi, Berlin.
 
 ## Notes
+
+- Sources: [Edouard Montassut](https://edouardmontassut.com/artists/marc-kokopeli) (born 1987, United States) and [Urbane Künste Ruhr](https://www.urbanekuensteruhr.de/en/artists/marc-kokopeli), checked 21 Dec 2026.
 
 ## Recommended in
 

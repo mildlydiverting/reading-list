@@ -4,9 +4,10 @@ title: "Fire Emblem art books"
 creator: "Nintendo"
 year:
 type: "series"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://lccn.loc.gov/2016008226"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +24,15 @@ topics_suggested: []
 
 ## Description
 
+Art books for Nintendo and Intelligent Systems' Fire Emblem games. *The Art of Fire Emblem: Awakening* (Dark Horse, 2016) gathers character and weapon designs, storyboards, profiles and the game's full script.
 
 ## Why it matters
 
+Recommended in the Reddit thread “Looking for video game art books recommendations!” for great art; the Awakening book was the commenter's first. Some are hard to find and expensive.
 
 ## Notes
+
+Checked 21 Dec 2026: LC record for *The Art of Fire Emblem: Awakening* (LCCN 2016008226; Dark Horse, first English edition, 2016) and Google Books description. Other volumes not checked.
 
 ## Recommended in
 

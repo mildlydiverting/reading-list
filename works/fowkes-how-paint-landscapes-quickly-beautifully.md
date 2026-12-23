@@ -2,11 +2,17 @@
 id: "fowkes-how-paint-landscapes-quickly-beautifully"
 title: "How to Paint Landscapes Quickly and Beautifully in Watercolor and Gouache"
 creator: "Nathan Fowkes"
-year:
+year: 2019
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9781624650499"
+lccn: "2019947506"
+citation: "Fowkes, N. (2019) *How to Paint Landscapes Quickly and Beautifully in Watercolor and Gouache*. Design Studio Press."
+bookshop: "https://uk.bookshop.org/a/18816/9781624650499"
+amazon: "https://www.amazon.co.uk/dp/162465049X?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9781624650499"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +29,15 @@ topics_suggested: []
 
 ## Description
 
+A practical guide to painting landscapes on location in watercolour and gouache, by an artist who works in film animation. It covers simplifying a scene, light, texture and limited palettes.
 
 ## Why it matters
 
+Suggested in a thread on art books as gifts, as good at explaining how to do the thing rather than just giving pictures to copy.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2019947506).
 
 ## Recommended in
 

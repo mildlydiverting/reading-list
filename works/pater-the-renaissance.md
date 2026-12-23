@@ -2,11 +2,13 @@
 id: "pater-the-renaissance"
 title: "The Renaissance: Studies in Art and Poetry"
 creator: "Walter Pater"
-year:
+year: 1873
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://openlibrary.org/works/OL43676W"
+citation: "Pater, W. (1873) *The Renaissance: Studies in Art and Poetry*."
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +25,15 @@ topics_suggested: []
 
 ## Description
 
+Essays on Renaissance artists and writers, from Botticelli and Leonardo to Winckelmann. Its conclusion, urging readers to live for intense moments of experience, became a touchstone for Aestheticism.
 
 ## Why it matters
 
+Called crucial on a list of graduate school readings in an r/ArtHistory thread.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from Open Library (works page dated 1873); LC holds later Macmillan printings (1903, 1910). #TODO - Kim: choose an edition: choose a modern print edition and ISBN, and add its publisher to the citation.
 
 ## Recommended in
 

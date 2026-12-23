@@ -2,11 +2,17 @@
 id: "loomis-drawing-head-hands"
 title: "Drawing the Head and Hands"
 creator: "Andrew Loomis"
-year:
+year: 1956
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+isbn: "9780857680976"
+lccn: "2011501843"
+citation: "Loomis, A. (2011) *Drawing the Head and Hands*. Titan Books."
+bookshop: "https://uk.bookshop.org/a/18816/9780857680976"
+amazon: "https://www.amazon.co.uk/dp/0857680978?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9780857680976"
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +31,15 @@ topics_suggested:
 
 ## Description
 
+Andrew Loomis's method for constructing the head from a ball and planes, then the features, ages and expressions, with a section on hands.
 
 ## Why it matters
 
+Recommended in a thread asking for books on face anatomy, with the advice that classes beat books.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 2011501843). First published by Viking in 1956 (LCCN 55009640).
 
 ## Recommended in
 

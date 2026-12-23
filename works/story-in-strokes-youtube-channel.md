@@ -31,7 +31,7 @@ topics_suggested:
 
 ## Notes
 
-#TODO - YouTube channel; add the link and a description.
+#TODO - Kim: open by hand: YouTube channel; add the link and a description. Channel: https://www.youtube.com/@StoryinStrokes (its description could not be read automatically).
 
 ## Recommended in
 

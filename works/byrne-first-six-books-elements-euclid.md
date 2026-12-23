@@ -1,12 +1,20 @@
 ---
 id: "byrne-first-six-books-elements-euclid"
-title: "The First Six Books of the Elements of Euclid"
+title: "The First Six Books of the Elements of Euclid, in Which Coloured Diagrams and Symbols Are Used Instead of Letters for the Greater Ease of Learners"
 creator: "Oliver Byrne"
-year:
+year: 1847
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Byrne's Euclid"
+  - "The First Six Books of the Elements of Euclid"
+isbn: "9783836517751"
+lccn: "2011468307"
+citation: "Byrne, O. (2010) *The First Six Books of the Elements of Euclid, in Which Coloured Diagrams and Symbols Are Used Instead of Letters for the Greater Ease of Learners*. Taschen."
+bookshop: "https://uk.bookshop.org/a/18816/9783836517751"
+amazon: "https://www.amazon.co.uk/dp/3836517752?tag=mildlydiverti-21"
+openlibrary: "https://openlibrary.org/isbn/9783836517751"
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +28,19 @@ topics_suggested:
   - "art-education"
 ---
 
-# The First Six Books of the Elements of Euclid
+# The First Six Books of the Elements of Euclid, in Which Coloured Diagrams and Symbols Are Used Instead of Letters for the Greater Ease of Learners
 
 ## Description
 
+Byrne's 1847 edition of Euclid, which replaces letters with blocks of red, yellow and blue. It is now admired as much for its design as for its geometry.
 
 ## Why it matters
 
+Listed in a thread on favourite art books as fantastic for geometric composition.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress records (first edition 1847, LCCN 03019358; Taschen facsimile LCCN 2011468307).
 
 ## Recommended in
 

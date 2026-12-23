@@ -4,9 +4,11 @@ title: "Heads, Features and Faces"
 creator: "George B. Bridgman"
 year:
 type: "book"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+lccn: "62012598"
+citation: "Bridgman, G.B. (1962) *Heads, Features, and Faces*. Rev. edn. Sterling."
 topics: []
 score: 1
 mentions: 1
@@ -25,11 +27,15 @@ topics_suggested:
 
 ## Description
 
+Bridgman's lecture notes and drawings on the construction of the head and the anatomy of the face, feature by feature.
 
 ## Why it matters
 
+Recommended in a request for books: lecture notes and drawings on facial anatomy and construction.
 
 ## Notes
+
+Enriched as a book on 21 December 2026, from the Library of Congress record (LCCN 62012598). #TODO - first-edition year not found (LC has a second edition of 1936); no ISBN edition confirmed.
 
 ## Recommended in
 

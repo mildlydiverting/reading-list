@@ -1,12 +1,15 @@
 ---
 id: "some-kind-of-monster"
-title: "Some Kind of Monster"
+title: "Metallica: Some Kind of Monster"
 creator: "Joe Berlinger and Bruce Sinofsky"
-year:
+year: 2004
 type: "film"
-status: "to enrich"
+status: "enriched"
 checked: false
-aliases: []
+aliases:
+  - "Some Kind of Monster"
+url: "https://en.wikipedia.org/wiki/Metallica:_Some_Kind_of_Monster"
+citation: "Berlinger, J. and Sinofsky, B. (dirs) (2004) *Metallica: Some Kind of Monster* [Film]."
 topics: []
 score: 1
 mentions: 1
@@ -20,15 +23,19 @@ topics_suggested:
   - "creativity"
 ---
 
-# Some Kind of Monster
+# Metallica: Some Kind of Monster
 
 ## Description
 
+A documentary following Metallica from 2001 to 2003 as they make *St. Anger*, with group therapy, James Hetfield's rehab and the bassist's departure along the way.
 
 ## Why it matters
 
+On the original poster's own list in the Reddit thread “What Books and Movies Explain and Enhance Creativity?”: a close look at a creative partnership under strain.
 
 ## Notes
+
+Checked 21 Dec 2026 against Wikipedia and Wikidata (Q1321023).
 
 ## Recommended in
 

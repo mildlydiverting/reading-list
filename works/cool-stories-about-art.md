@@ -4,9 +4,10 @@ title: "Cool Stories About Art"
 creator: ""
 year:
 type: "website"
-status: "to enrich"
+status: "enriched"
 checked: false
 aliases: []
+url: "https://www.coolstoriesabout.art"
 topics: []
 score: 1
 mentions: 1
@@ -23,11 +24,15 @@ topics_suggested: []
 
 ## Description
 
+A Substack newsletter that tells the stories behind paintings and artists, aiming to make learning about art fun. It sends around ten stories a month.
 
 ## Why it matters
 
+Recommended in the Reddit thread “I'm dumb about art and architecture and want to stop just nodding in museums, what should I read?” as a Substack with new stories several times a week.
 
 ## Notes
+
+Checked 21 Dec 2026: home page opened. The author isn't named on the site; Reletter lists Douglas Kennedy, which is not confirmed. Paid tiers exist.
 
 ## Recommended in
 
